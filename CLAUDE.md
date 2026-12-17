@@ -62,7 +62,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 | 1   | Scaffold: routes, Zustand + URL sync, shell, next-intl + RTL              | done   |
 | 2   | Design system + /styleguide                                               | done   |
 | 3   | Time scale + timeline (`/lib/time/scale.ts`, tests)                       | done   |
-| 4   | Data layer: Zod schemas, loaders, seed scripts, validation, first dataset | todo   |
+| 4   | Data layer: Zod schemas, loaders, seed scripts, validation, first dataset | done   |
 | 5   | World map: styles, polities, morphing, certainty, layers                  | todo   |
 | 6   | Chronicle sidebar                                                         | todo   |
 | 7   | Key figures + Prophets/Rulers lanes                                       | todo   |
@@ -92,19 +92,18 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 - `components/timeline/`: Timeline (zoom presets, ± zoom, overview strip with the zoom lens, axis, Eras lane, handle = `role=slider`), MarkerLane (deep-time markers; tooltip shows central value, range, certainty, sources), hooks (element width, canvas text measuring).
 - `lib/time/scale.ts`: `toPosition`/`fromPosition` (p 0 = 13.8 Ga … 1 = 2026; `SEAM` = 0.3 = 5000 BCE = 7,025 years ago), `stepAt`, `stepTime` (grid-snapped, skips year 0, crosses the seam), `snapForDrag`, re-exports `formatTime`. `lib/time/eras.ts`: recorded-history eras (weight = share of the 70%, keyboard step). `lib/time/view.ts`: zoom lens (`ZONE_VIEWS`, `zoomView`, `revealInView`). `lib/time/ticks.ts`: tick candidates + greedy non-overlapping placement. `lib/time/keys.ts`: slider keys (RTL swaps ←/→).
 - `lib/perf/rafThrottle.ts`: `rafThrottle` (drag → one store update per frame; `flush` on pointerup) and `debounce`.
-- `data/deep-time.json` + `lib/data/deepTime.ts`: deep-time eras and markers, Zod-validated at import; each record has `sources[]` (title, https URL, year accessed) and an optional `range {min,max}` in years ago.
 - `lib/i18n/catalog.ts`: `ui(key)` → `{en, ar}`, `uiText`, `countForms`; `arMessages` (the Arabic projection given to next-intl).
 - `scripts/i18n.mjs`: `npm run i18n` syncs `messages/ar.json` with `en.json` (new/changed English → `reviewed: false`) and writes `docs/arabic-review.md`; `--check` fails if either is stale.
 - `/[locale]/styleguide`: every token and component in EN + AR, on dark and parchment, with contrast ratios.
-- Scripts: `npm run dev | build | lint | typecheck | test | check`; `npm run test:e2e` (Playwright, needs `npm run build` first).
+- Scripts: `npm run dev | build | lint | typecheck | test | check | validate:data`; `npm run test:e2e` (Playwright, needs `npm run build` first).
 
 ## URL format
 
-| Param   | Example                      | Meaning                                                                                                            |
-| ------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| `t`     | `632`, `-500`                | Calendar year; negative = BCE; no year 0; range −5000 … 2026                                                       |
-| `t`     | `-13.8Ga`, `-66Ma`, `-300ka` | Years ago (deep time): Ga = 10⁹, Ma = 10⁶, ka = 10³; must be > 7,025 years ago (older than 5000 BCE) and ≤ 13.8 Ga |
-| `focus` | `all` · `islam` · `prophets` | Focus mode                                                                                                         |
+| Param   | Example                      | Meaning                                                                                                                                                         |
+| ------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `t`     | `632`, `-500`                | Calendar year; negative = BCE; no year 0; range −5000 … 2026                                                                                                    |
+| `t`     | `-13.8Ga`, `-66Ma`, `-300ka` | Years ago (deep time): Ga = 10⁹, Ma = 10⁶, ka = 10³; must be > 7,025 years ago (older than 5000 BCE) and ≤ 13.82 Ga (the track starts just before the Big Bang) |
+| `focus` | `all` · `islam` · `prophets` | Focus mode                                                                                                                                                      |
 
 Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the default. Serialization picks the largest unit (`2,800,000` → `-2.8Ma`) and round-trips exactly for integer years-ago.
 
@@ -123,12 +122,27 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 - Drag: pointer events → `rafThrottle(setTime)`; deep-time drags round to 3 significant digits. Ctrl/⌘+wheel zooms around the pointer, horizontal wheel pans.
 - Marker hit areas are 44px, narrowed to the gap between neighbours (min 16px) so close markers stay reachable; zoom in to separate them.
 
+## Data layer (phase 4)
+
+- **Tables** (`data/<table>.json`, schemas in `lib/data/schema.ts`): sources, polities, border_snapshots, events, figures, documents, images, stats, country_periods, sacred_sequence; `sourceChunk` is designed for RAG but not populated (`docs/rag-plan.md`).
+- **Provenance on every record**: `created_by` (human | agent), `agent_model` (required for agents, null for humans), `verified_by` (required when verified/approved), `review_status` (draft | verified | approved | rejected), `updated_at`, `certainty`, `source_ids` (≥ 1). Agents add records the same way: draft + model name.
+- **Text**: every localized field is `{ en, ar, ar_reviewed }`; events, figures and documents have `summary` + nullable `body`. `npm run i18n` lists every data string in `docs/arabic-review.md` (key = `table/id field`).
+- **Time**: `timeValue` = `{ year, earliest?, latest? }` (calendar, no year 0, −5000…2026) or `{ ago, earliest?, latest? }` (deep time only, ≤ 13.82 Ga); `when` = `{kind:'point', at}` or `{kind:'span', start, end}`. In years-ago values `earliest` is the larger number.
+- **IDs**: stable kebab-case slugs; `wikidata_qid`, `seshat_id` (polities), `openiti_id` (documents, figures) where they exist.
+- **Religious rules (validator)**: honorific `pbuh` (ﷺ) only for `muhammad`, `as` for other prophets, `ra`/`ra_f` for companions by gender, null otherwise; prophets and companions have `image_id: null` and no image may depict them; names never embed honorifics (the UI adds them); sacred-lane entries need `quran_refs` (references only) and `reviewed_by`.
+- **Access**: `lib/data/source.ts` (`DataSource`: `getWorldAt`, `getCountryAt`, `getEventsInWindow`, `getFiguresAt`, `getSacredSequence`, `getDeepTimeEvents`, `getSources`, `getImage`, `getDocuments`; all async). `lib/data/static.ts`: `StaticJsonSource` + `getDataSource()` (server only). It never returns rejected records, and hides unapproved religious records unless `ATLAS_SHOW_DRAFTS=1`. Country view picks the smallest-area period when Cliopatria rows overlap.
+- **Timeline**: `lib/data/timelineLane.ts` turns deep-time events into era bands and markers; spans (Great Oxidation Event) are bands, published ranges are whiskers clamped to the track.
+- **Validation**: `lib/data/validate.ts` (pure; tests include broken fixtures) via `npm run validate:data` (`scripts/validate-data.ts`, run with tsx): schemas, unique ids, references, snapshot overlaps per polity and within polity validity, every feature in all three LOD files, real Arabic in every `ar`, religious rules. Warnings list unreviewed religious records.
+- **Import scripts** (`scripts/data/`): `import-cliopatria.mjs` (Cliopatria v0.2.2, CC BY 4.0, from `data/raw/`, gitignored → polities, snapshots, area stats, Egypt periods; mapshaper LODs: 8% / 30% / full, `keep-shapes`), `bootstrap-curated.mjs` (one-time: sources, events, figures, documents, images, sacred lane; dates/labels/licences from Wikidata and Commons), `wikidata.mjs` (lookup helper). After bootstrap, `data/*.json` is the source of truth.
+- **Gaps and disagreements**: `docs/data-gaps.md`. Never fill a gap by hand without a source.
+
 ## Known follow-ups
 
 - The Arabic UI copy was written by Claude; the owner (a native speaker) reviews it via `docs/arabic-review.md` and sets `reviewed: true` in `messages/ar.json`.
 - Recorded-history era boundaries are conventional and Eurasia-centred (they only shape the scale); revisit with regional era lanes.
 - Client components that format time import the message catalog (both JSON files, ~10 kB gzipped); trim in phase 14.
 - `next build` lists `/[locale]` and `/deep-time` as SSG (●), but they read `searchParams` and render per request (verified: server HTML contains the URL's year).
+- Border files are 2.0 / 2.6 / 4.5 MB (lod0/1/2, all 397 snapshots, 6-figure precision only at lod2). Phase 5: load per moment (split by snapshot or convert to vector tiles) instead of whole files.
 - Next 15's bundled postcss is pinned via `overrides` to clear advisories (`npm audit --omit=dev` is clean).
 
 ## Definition of done (summary)

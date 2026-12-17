@@ -10,8 +10,8 @@ export const PRESENT_YEAR = 2026;
 export const MIN_YEAR = -5000;
 /** 5000 BCE expressed as years ago (2026 + 5000 - 1, since there is no year 0). */
 export const ZONE_BOUNDARY_YEARS_AGO = PRESENT_YEAR - MIN_YEAR - 1;
-/** Age of the universe, the start of the track. */
-export const MAX_YEARS_AGO = 13_800_000_000;
+/** Start of the track: just before the Big Bang (13.787 ± 0.020 Ga, Planck 2018), so its range fits. */
+export const MAX_YEARS_AGO = 13_820_000_000;
 
 export function isValidYear(year: number): boolean {
   return Number.isInteger(year) && year !== 0 && year >= MIN_YEAR && year <= PRESENT_YEAR;

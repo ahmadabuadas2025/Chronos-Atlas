@@ -73,8 +73,8 @@ test.describe('timeline keyboard and direction', () => {
     await page.keyboard.press('PageUp');
     await expect(handle).toHaveAttribute('aria-valuetext', '680 CE');
     await page.keyboard.press('Home');
-    await expect(handle).toHaveAttribute('aria-valuetext', '13.8 billion years ago');
-    await expect(page).toHaveURL(/t=-13\.8Ga/);
+    await expect(handle).toHaveAttribute('aria-valuetext', '13.82 billion years ago');
+    await expect(page).toHaveURL(/t=-13\.82Ga/);
     await page.keyboard.press('End');
     await expect(handle).toHaveAttribute('aria-valuetext', '2026 CE');
   });
@@ -184,3 +184,61 @@ test('a deep-time marker tooltip shows the central value, range and source', asy
     'https://doi.org/10.1038/nature19355',
   );
 });
+
+for (const locale of locales) {
+  test(`the Great Oxidation Event is a band; ranges stay inside the track (${locale})`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto(`/${locale}`);
+    // Fully zoomed out the Big Bang range (13.807 bn) sits at the very start of the track.
+    const inside = async () =>
+      page.evaluate(() => {
+        const axis = document.querySelector('[data-testid="axis"]')!.getBoundingClientRect();
+        return [
+          ...document.querySelectorAll('[data-testid^="range-"], [data-testid^="band-"]'),
+        ].map((el) => {
+          const r = el.getBoundingClientRect();
+          return {
+            id: el.getAttribute('data-testid'),
+            ok: r.left >= axis.left - 0.5 && r.right <= axis.right + 0.5,
+          };
+        });
+      });
+    for (const r of await inside()) expect(r.ok, r.id ?? '').toBe(true);
+    await page.locator('[data-zone="deep"]').click();
+    for (const r of await inside()) expect(r.ok, r.id ?? '').toBe(true);
+
+    const band = page.getByTestId('band-great-oxidation');
+    await expect(band).toBeVisible();
+    expect((await band.boundingBox())!.width).toBeGreaterThan(4);
+    // Jump to the event and zoom in around it; the band widens with the zoom.
+    const narrow = (await band.boundingBox())!.width;
+    await page.getByTestId('marker-great-oxidation').click();
+    const zoomIn = page.getByRole('button', { name: locale === 'en' ? 'Zoom in' : 'تكبير' });
+    for (let i = 0; i < 4; i++) await zoomIn.click();
+    expect((await band.boundingBox())!.width).toBeGreaterThan(narrow * 4);
+    for (const r of await inside()) expect(r.ok, r.id ?? '').toBe(true);
+    await page.mouse.move(0, 0);
+    const timeline = page
+      .locator('section')
+      .filter({ has: page.getByTestId('axis') })
+      .last();
+    await timeline.scrollIntoViewIfNeeded();
+    await timeline.screenshot({ path: `docs/screenshots/timeline-${locale}-goe-band.png` });
+
+    await page.getByTestId('marker-great-oxidation').hover();
+    const tip = page.getByTestId('marker-tooltip');
+    if (locale === 'en') {
+      await expect(tip).toContainText('2.43 billion years ago – 2.22 billion years ago');
+      await expect(tip).toContainText('End range: 2.32 billion years ago – 2.22 billion years ago');
+    } else {
+      await expect(tip).toContainText('نطاق النهاية');
+    }
+    await expect(tip.getByRole('link').first()).toHaveAttribute(
+      'href',
+      'https://doi.org/10.1038/s41586-021-03393-7',
+    );
+    await page.screenshot({ path: `docs/screenshots/timeline-${locale}-goe-tooltip.png` });
+  });
+}

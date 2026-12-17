@@ -1,0 +1,90 @@
+/**
+ * The data access contract. Pages and components talk to a `DataSource`, never to files:
+ * `StaticJsonSource` reads /data today; a Postgres + PostGIS + pgvector source can replace
+ * it later with the same queries. Every method is async for that reason.
+ */
+import type { FocusMode as Focus } from '@/lib/url/state';
+import type { TimePoint } from '@/lib/time/types';
+import type {
+  AtlasDocument,
+  AtlasEvent,
+  AtlasImage,
+  BorderSnapshot,
+  CountryPeriod,
+  Figure,
+  Polity,
+  SacredEntry,
+  Source,
+  Stat,
+} from './schema';
+
+/** One polity drawn at a moment: its record, the border snapshot in force, its area if known. */
+export interface PolityAt {
+  polity: Polity;
+  snapshot: BorderSnapshot;
+  area: Stat | null;
+}
+
+export interface WorldAt {
+  t: TimePoint;
+  polities: PolityAt[];
+}
+
+export interface CountryAt {
+  iso: string;
+  t: TimePoint;
+  /** The period in force (the smallest-area one when Cliopatria rows overlap), or null: [NO DATA]. */
+  period: CountryPeriod | null;
+  /** Every period covering t (overlaps happen at transitions). */
+  candidates: CountryPeriod[];
+  polity: Polity | null;
+  snapshot: BorderSnapshot | null;
+}
+
+/** Years before and after t. For deep time the caller scales it to the zoom. */
+export interface TimeWindow {
+  before: number;
+  after: number;
+}
+
+export interface EventFilters {
+  focus?: Focus;
+  categories?: AtlasEvent['category'][];
+  minImportance?: number;
+  /** Most important first, then oldest first; cut to this many. */
+  limit?: number;
+}
+
+export interface FigureFilters {
+  focus?: Focus;
+  kinds?: Figure['kind'][];
+  polityIds?: string[];
+}
+
+export interface SacredStep extends SacredEntry {
+  figure: Figure | null;
+}
+
+export interface DataSource {
+  getWorldAt(t: TimePoint): Promise<WorldAt>;
+  getCountryAt(iso: string, t: TimePoint): Promise<CountryAt>;
+  getEventsInWindow(
+    t: TimePoint,
+    window: TimeWindow,
+    filters?: EventFilters,
+  ): Promise<AtlasEvent[]>;
+  getFiguresAt(t: TimePoint, filters?: FigureFilters): Promise<Figure[]>;
+  getSacredSequence(): Promise<SacredStep[]>;
+  /** Deep-time eras and markers for the timeline (events in deep-time categories). */
+  getDeepTimeEvents(): Promise<AtlasEvent[]>;
+  getSources(ids: readonly string[]): Promise<Source[]>;
+  getImage(id: string): Promise<AtlasImage | null>;
+  getDocuments(filters?: { focus?: Focus }): Promise<AtlasDocument[]>;
+}
+
+/** Simplified border files, coarse to fine; feature ids match `BorderSnapshot.feature_id`. */
+export const BORDER_LODS = [
+  '/data/geo/borders-lod0.geojson',
+  '/data/geo/borders-lod1.geojson',
+  '/data/geo/borders-lod2.geojson',
+] as const;

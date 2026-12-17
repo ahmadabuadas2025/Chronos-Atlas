@@ -1,5 +1,5 @@
 /**
- * The two-zone timeline scale. Position p runs from 0 (13.8 billion years ago) to 1 (2026).
+ * The two-zone timeline scale. Position p runs from 0 (13.82 billion years ago) to 1 (2026).
  *
  * - Deep time, p ∈ [0, SEAM]: logarithmic in years ago, from 13.8 Ga down to the seam
  *   at 5000 BCE (7,025 years ago). Each factor of ten gets the same width.

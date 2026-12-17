@@ -1,3 +1,6 @@
 messages/ar.json
 docs/arabic-review.md
-data/deep-time.json
+# Generated data (written by scripts/data/*, checked by npm run validate:data)
+data/*.json
+public/data/
+scripts/data/seed/

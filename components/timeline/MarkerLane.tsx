@@ -4,28 +4,52 @@ import { useTranslations } from 'next-intl';
 import { useId, useState } from 'react';
 import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
 import type { Locale } from '@/i18n/routing';
-import type { Certainty } from '@/lib/design/labels';
+import type { LaneBound, TimelineMarker } from '@/lib/data/timelineLane';
 import { uiText } from '@/lib/i18n/catalog';
-import { formatNumber, type LocalizedText } from '@/lib/i18n/text';
+import { formatNumber } from '@/lib/i18n/text';
 import { formatTime } from '@/lib/time/format';
 import { toPosition } from '@/lib/time/scale';
 import type { TimePoint } from '@/lib/time/types';
 import { toViewFraction, type View } from '@/lib/time/view';
 
-export interface TimelineMarker {
-  id: string;
-  yearsAgo: number;
-  range: { min: number; max: number } | null;
-  label: LocalizedText;
-  certainty: Certainty;
-  sources: { title: string; url: string; accessed: number }[];
-}
+export type { TimelineMarker };
 
 const ago = (yearsAgo: number): TimePoint => ({ kind: 'ago', yearsAgo });
+const clamp01 = (f: number) => Math.min(1, Math.max(0, f));
+const pct = (f: number) => `${f * 100}%`;
+
+/** A published range drawn on the track, clamped so it never runs past either end of the view. */
+function Whisker({ view, b, testId }: { view: View; b: LaneBound; testId: string }) {
+  if (b.earliest === null || b.latest === null) return null;
+  const f0 = toViewFraction(view, toPosition(ago(b.earliest)));
+  const f1 = toViewFraction(view, toPosition(ago(b.latest)));
+  if (f1 < 0 || f0 > 1) return null;
+  const a = clamp01(f0);
+  const z = clamp01(f1);
+  return (
+    <span
+      data-testid={testId}
+      className="absolute top-[2.375rem] h-px bg-gold/70"
+      style={{ insetInlineStart: pct(a), width: pct(z - a) }}
+    />
+  );
+}
+
+function RangeLine({ label, b, locale }: { label: string; b: LaneBound; locale: Locale }) {
+  if (b.earliest === null || b.latest === null) return null;
+  return (
+    <p className="t-body-sm text-(--fg-muted)">
+      {label}: <bdi>{formatTime(ago(b.earliest), locale)}</bdi> –{' '}
+      <bdi>{formatTime(ago(b.latest), locale)}</bdi>
+    </p>
+  );
+}
 
 /**
- * Deep-time markers. Each is a button (jump to the moment); hovering or focusing it opens
- * a card with the central value, the range and the sources.
+ * Deep-time markers. A point is a diamond; a span (e.g. the Great Oxidation Event) is a band
+ * from start to end, with its diamond at the start. Published ranges are thin whiskers,
+ * clamped to the track. Each diamond is a button (jump to the moment); hovering or focusing it
+ * opens a card with the value, ranges, certainty and sources.
  */
 export function MarkerLane({
   markers,
@@ -44,7 +68,8 @@ export function MarkerLane({
   const t = useTranslations('timeline');
   const [active, setActive] = useState<string | null>(null);
   const baseId = useId();
-  const xs = markers.map((m) => toViewFraction(view, toPosition(ago(m.yearsAgo))) * width);
+  const fs = markers.map((m) => toViewFraction(view, toPosition(ago(m.start.value))));
+  const xs = fs.map((f) => f * width);
   /** Hit-area width: 44px, narrowed to the space between neighbours (min 16px). */
   const hitWidth = (i: number) => {
     const gaps = [xs[i - 1], xs[i + 1]]
@@ -54,100 +79,144 @@ export function MarkerLane({
   };
 
   return (
-    <ul className="relative" aria-label={t('laneMarkers')}>
-      {markers.map((m, i) => {
-        const hit = hitWidth(i);
-        const f = toViewFraction(view, toPosition(ago(m.yearsAgo)));
-        if (f < 0 || f > 1) return null;
-        const open = active === m.id;
-        const tipId = `${baseId}-${m.id}`;
-        const value = formatTime(ago(m.yearsAgo), locale);
-        // Keep the card on screen near the ends of the track.
-        const align =
-          f < 0.2
-            ? 'start-0 -ms-5'
-            : f > 0.8
-              ? 'end-0 -me-5'
-              : 'start-0 -translate-x-1/2 rtl:translate-x-1/2';
-        return (
-          <li
-            key={m.id}
-            data-marker
-            className="absolute inset-y-0 w-0"
-            style={{ insetInlineStart: `${f * 100}%` }}
-            onMouseEnter={() => setActive(m.id)}
-            onMouseLeave={() => setActive((a) => (a === m.id ? null : a))}
-            onFocus={() => setActive(m.id)}
-            onBlur={(e) => {
-              if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setActive(null);
-            }}
-            onKeyDown={(e) => {
-              if (e.key === 'Escape') setActive(null);
-            }}
-          >
-            <button
-              type="button"
-              className="absolute top-0 grid h-11 place-items-center"
-              style={{ width: hit, marginInlineStart: -hit / 2 }}
-              aria-label={`${m.label[locale]}, ${value}`}
-              aria-describedby={open ? tipId : undefined}
-              onClick={() => onSelect(ago(m.yearsAgo))}
-              data-testid={`marker-${m.id}`}
+    <div className="relative">
+      {/* Bands and whiskers sit under the buttons and take no pointer events. */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+        {markers.map((m) => {
+          let band = null;
+          if (m.end) {
+            const f0 = toViewFraction(view, toPosition(ago(m.start.value)));
+            const f1 = toViewFraction(view, toPosition(ago(m.end.value)));
+            if (f1 >= 0 && f0 <= 1) {
+              const a = clamp01(f0);
+              const z = clamp01(f1);
+              band = (
+                <span
+                  data-testid={`band-${m.id}`}
+                  className="absolute top-[1.875rem] h-1.5 border-y border-gold/80 bg-gold/40"
+                  style={{ insetInlineStart: pct(a), width: `max(2px, ${pct(z - a)})` }}
+                />
+              );
+            }
+          }
+          return (
+            <span key={m.id}>
+              {band}
+              <Whisker view={view} b={m.start} testId={`range-${m.id}-start`} />
+              {m.end ? <Whisker view={view} b={m.end} testId={`range-${m.id}-end`} /> : null}
+            </span>
+          );
+        })}
+      </div>
+
+      <ul className="relative h-full" aria-label={t('laneMarkers')}>
+        {markers.map((m, i) => {
+          const hit = hitWidth(i);
+          const f = fs[i]!;
+          if (f < 0 || f > 1) return null;
+          const open = active === m.id;
+          const tipId = `${baseId}-${m.id}`;
+          const start = formatTime(ago(m.start.value), locale);
+          const end = m.end ? formatTime(ago(m.end.value), locale) : null;
+          // Keep the card on screen near the ends of the track.
+          const align =
+            f < 0.2
+              ? 'start-0 -ms-5'
+              : f > 0.8
+                ? 'end-0 -me-5'
+                : 'start-0 -translate-x-1/2 rtl:translate-x-1/2';
+          return (
+            <li
+              key={m.id}
+              data-marker
+              className="absolute inset-y-0 w-0"
+              style={{ insetInlineStart: pct(f) }}
+              onMouseEnter={() => setActive(m.id)}
+              onMouseLeave={() => setActive((a) => (a === m.id ? null : a))}
+              onFocus={() => setActive(m.id)}
+              onBlur={(e) => {
+                if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setActive(null);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Escape') setActive(null);
+              }}
             >
-              <span
-                className="size-2.5 rotate-45 border border-gold bg-obsidian"
-                aria-hidden="true"
-              />
-            </button>
-            {open ? (
-              <div
-                id={tipId}
-                role="tooltip"
-                className={`surface-parchment absolute bottom-full z-20 mb-1 w-72 border border-(--line) p-3 shadow-lg ${align}`}
-                data-testid="marker-tooltip"
+              <button
+                type="button"
+                className="absolute top-0 grid h-11 place-items-center"
+                style={{ width: hit, marginInlineStart: -hit / 2 }}
+                aria-label={`${m.label[locale]}, ${end ? `${start} – ${end}` : start}`}
+                aria-describedby={open ? tipId : undefined}
+                onClick={() => onSelect(ago(m.start.value))}
+                data-testid={`marker-${m.id}`}
               >
-                <p className="t-label text-(--fg)">{m.label[locale]}</p>
-                <p className="t-body mt-0.5 text-(--fg)">
-                  <bdi>{value}</bdi>
-                </p>
-                {m.range ? (
-                  <p className="t-body-sm text-(--fg-muted)">
-                    {uiText('ui.range', locale)}: <bdi>{formatTime(ago(m.range.max), locale)}</bdi>{' '}
-                    – <bdi>{formatTime(ago(m.range.min), locale)}</bdi>
+                <span
+                  className="size-2.5 rotate-45 border border-gold bg-obsidian"
+                  aria-hidden="true"
+                />
+              </button>
+              {open ? (
+                <div
+                  id={tipId}
+                  role="tooltip"
+                  className={`surface-parchment absolute bottom-full z-20 mb-1 w-72 border border-(--line) p-3 shadow-lg ${align}`}
+                  data-testid="marker-tooltip"
+                >
+                  <p className="t-label text-(--fg)">{m.label[locale]}</p>
+                  <p className="t-body mt-0.5 text-(--fg)">
+                    <bdi>{start}</bdi>
+                    {end ? (
+                      <>
+                        {' – '}
+                        <bdi>{end}</bdi>
+                      </>
+                    ) : null}
                   </p>
-                ) : null}
-                <div className="mt-2">
-                  <CertaintyBadge level={m.certainty} locale={locale} />
+                  {m.end ? (
+                    <>
+                      <RangeLine
+                        label={uiText('ui.rangeStart', locale)}
+                        b={m.start}
+                        locale={locale}
+                      />
+                      <RangeLine label={uiText('ui.rangeEnd', locale)} b={m.end} locale={locale} />
+                    </>
+                  ) : (
+                    <RangeLine label={uiText('ui.range', locale)} b={m.start} locale={locale} />
+                  )}
+                  <div className="mt-2">
+                    <CertaintyBadge level={m.certainty} locale={locale} />
+                  </div>
+                  <p className="t-caption mt-2 text-(--fg-muted)">{uiText('ui.source', locale)}:</p>
+                  <ul className="t-caption space-y-1 text-(--fg)">
+                    {m.sources.map((s) => (
+                      <li key={s.url + s.title}>
+                        <a
+                          href={s.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          lang="en"
+                          dir="ltr"
+                          className="text-(--accent) underline underline-offset-2"
+                        >
+                          {s.title}
+                        </a>{' '}
+                        <span className="text-(--fg-muted)">
+                          (
+                          {uiText('ui.accessed', locale, {
+                            year: formatNumber(s.accessed, locale, { grouping: false }),
+                          })}
+                          )
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <p className="t-caption mt-2 text-(--fg-muted)">{uiText('ui.source', locale)}:</p>
-                <ul className="t-caption space-y-1 text-(--fg)">
-                  {m.sources.map((s) => (
-                    <li key={s.url + s.title}>
-                      <a
-                        href={s.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        lang="en"
-                        dir="ltr"
-                        className="text-(--accent) underline underline-offset-2"
-                      >
-                        {s.title}
-                      </a>{' '}
-                      <span className="text-(--fg-muted)">
-                        (
-                        {uiText('ui.accessed', locale, {
-                          year: formatNumber(s.accessed, locale, { grouping: false }),
-                        })}
-                        )
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ) : null}
-          </li>
-        );
-      })}
-    </ul>
+              ) : null}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
   );
 }

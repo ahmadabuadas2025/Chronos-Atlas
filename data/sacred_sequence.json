@@ -1,0 +1,181 @@
+[
+  {
+    "id": "sacred-adam",
+    "order": 1,
+    "figure_id": "adam",
+    "title": {
+      "en": "Adam",
+      "ar": "آدم",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "2:30-38"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Creation of Adam and his descent to earth.",
+      "ar": "خلق آدم وهبوطه إلى الأرض.",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran"
+    ]
+  },
+  {
+    "id": "sacred-nuh",
+    "order": 2,
+    "figure_id": "nuh",
+    "title": {
+      "en": "Nuh",
+      "ar": "نوح",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "71:1-28",
+      "11:25-49"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Nuh calls his people; the flood and the ark.",
+      "ar": "دعوة نوح قومه، والطوفان والسفينة.",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran"
+    ]
+  },
+  {
+    "id": "sacred-ibrahim",
+    "order": 3,
+    "figure_id": "ibrahim",
+    "title": {
+      "en": "Ibrahim",
+      "ar": "إبراهيم",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "6:74-83",
+      "14:35-41"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Ibrahim turns from idols to the One God; his prayer for Mecca.",
+      "ar": "إعراض إبراهيم عن الأصنام إلى الإله الواحد، ودعاؤه لمكة.",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran"
+    ]
+  },
+  {
+    "id": "sacred-musa",
+    "order": 4,
+    "figure_id": "musa",
+    "title": {
+      "en": "Musa",
+      "ar": "موسى",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "20:9-98",
+      "28:3-46"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Musa is called at the fire, sent to Pharaoh, and leads the Children of Israel out of Egypt.",
+      "ar": "نداء موسى عند النار، وإرساله إلى فرعون، وخروجه ببني إسرائيل من مصر.",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran"
+    ]
+  },
+  {
+    "id": "sacred-isa",
+    "order": 5,
+    "figure_id": "isa",
+    "title": {
+      "en": "Isa",
+      "ar": "عيسى",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "19:16-36",
+      "3:45-59"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "The annunciation to Maryam and the birth of Isa.",
+      "ar": "البشارة لمريم وميلاد عيسى.",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran"
+    ]
+  },
+  {
+    "id": "sacred-muhammad",
+    "order": 6,
+    "figure_id": "muhammad",
+    "title": {
+      "en": "Muhammad ﷺ",
+      "ar": "محمد ﷺ",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "33:40",
+      "48:29"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Muhammad ﷺ, the seal of the prophets.",
+      "ar": "محمد ﷺ خاتم النبيين.",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran"
+    ]
+  }
+]

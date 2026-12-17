@@ -1,0 +1,383 @@
+[
+  {
+    "id": "cliopatria",
+    "kind": "dataset",
+    "title": "Cliopatria: a geospatial database of world-wide political entities from 3400 BCE to 2024 CE",
+    "authors": [
+      "Bennett, J. S.",
+      "Seshat Global History Databank"
+    ],
+    "year": 2025,
+    "publisher": "Seshat Global History Databank",
+    "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+    "doi": "10.1038/s41597-025-04516-9",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "version": "v0.2.2",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "wikidata",
+    "kind": "database",
+    "title": "Wikidata",
+    "authors": [
+      "Wikidata contributors"
+    ],
+    "year": null,
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/",
+    "doi": null,
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "wikimedia-commons",
+    "kind": "database",
+    "title": "Wikimedia Commons",
+    "authors": [
+      "Wikimedia Commons contributors"
+    ],
+    "year": null,
+    "publisher": "Wikimedia Foundation",
+    "url": "https://commons.wikimedia.org/",
+    "doi": null,
+    "license": {
+      "name": "Per file (see images.json)",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Licensing"
+    },
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "ics-chart",
+    "kind": "reference",
+    "title": "International Chronostratigraphic Chart",
+    "authors": [
+      "International Commission on Stratigraphy"
+    ],
+    "year": null,
+    "publisher": "International Commission on Stratigraphy",
+    "url": "https://stratigraphy.org/chart",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "quran",
+    "kind": "scripture",
+    "title": "The Qur'an (references only; text fetched from a trusted API when shown)",
+    "authors": [],
+    "year": null,
+    "publisher": null,
+    "url": "https://quran.com/",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "openiti",
+    "kind": "database",
+    "title": "OpenITI: Open Islamicate Texts Initiative corpus",
+    "authors": [
+      "OpenITI contributors"
+    ],
+    "year": null,
+    "publisher": "OpenITI",
+    "url": "https://github.com/OpenITI",
+    "doi": null,
+    "license": {
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "planck-2018",
+    "kind": "article",
+    "title": "Planck 2018 results. VI. Cosmological parameters",
+    "authors": [
+      "Planck Collaboration"
+    ],
+    "year": 2020,
+    "publisher": "Astronomy & Astrophysics",
+    "url": "https://doi.org/10.1051/0004-6361/201833910",
+    "doi": "10.1051/0004-6361/201833910",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "connelly-2012",
+    "kind": "article",
+    "title": "The Absolute Chronology and Thermal Processing of Solids in the Solar Protoplanetary Disk",
+    "authors": [
+      "Connelly, J. N.",
+      "Bizzarro, M."
+    ],
+    "year": 2012,
+    "publisher": "Science",
+    "url": "https://doi.org/10.1126/science.1226919",
+    "doi": "10.1126/science.1226919",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "dalrymple-2001",
+    "kind": "article",
+    "title": "The age of the Earth in the twentieth century: a problem (mostly) solved",
+    "authors": [
+      "Dalrymple, G. B."
+    ],
+    "year": 2001,
+    "publisher": "Geological Society, London, Special Publications",
+    "url": "https://doi.org/10.1144/GSL.SP.2001.190.01.14",
+    "doi": "10.1144/GSL.SP.2001.190.01.14",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "nutman-2016",
+    "kind": "article",
+    "title": "Rapid emergence of life shown by discovery of 3,700-million-year-old microbial structures",
+    "authors": [
+      "Nutman, A. P.",
+      "Bennett, V. C."
+    ],
+    "year": 2016,
+    "publisher": "Nature",
+    "url": "https://doi.org/10.1038/nature19355",
+    "doi": "10.1038/nature19355",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "bell-2015",
+    "kind": "article",
+    "title": "Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon",
+    "authors": [
+      "Bell, E. A.",
+      "Boehnke, P."
+    ],
+    "year": 2015,
+    "publisher": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.1517557112",
+    "doi": "10.1073/pnas.1517557112",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "djokic-2017",
+    "kind": "article",
+    "title": "Earliest signs of life on land preserved in ca. 3.5 Ga hot spring deposits",
+    "authors": [
+      "Djokic, T.",
+      "Van Kranendonk, M. J."
+    ],
+    "year": 2017,
+    "publisher": "Nature Communications",
+    "url": "https://doi.org/10.1038/ncomms15263",
+    "doi": "10.1038/ncomms15263",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "gumsley-2017",
+    "kind": "article",
+    "title": "Timing and tempo of the Great Oxidation Event",
+    "authors": [
+      "Gumsley, A. P.",
+      "Chamberlain, K. R."
+    ],
+    "year": 2017,
+    "publisher": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.1608824114",
+    "doi": "10.1073/pnas.1608824114",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "poulton-2021",
+    "kind": "article",
+    "title": "A 200-million-year delay in permanent atmospheric oxygenation",
+    "authors": [
+      "Poulton, S. W.",
+      "Bekker, A."
+    ],
+    "year": 2021,
+    "publisher": "Nature",
+    "url": "https://doi.org/10.1038/s41586-021-03393-7",
+    "doi": "10.1038/s41586-021-03393-7",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "renne-2013",
+    "kind": "article",
+    "title": "Time Scales of Critical Events Around the Cretaceous-Paleogene Boundary",
+    "authors": [
+      "Renne, P. R.",
+      "Deino, A. L."
+    ],
+    "year": 2013,
+    "publisher": "Science",
+    "url": "https://doi.org/10.1126/science.1230492",
+    "doi": "10.1126/science.1230492",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "harmand-2015",
+    "kind": "article",
+    "title": "3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya",
+    "authors": [
+      "Harmand, S.",
+      "Lewis, J. E."
+    ],
+    "year": 2015,
+    "publisher": "Nature",
+    "url": "https://doi.org/10.1038/nature14464",
+    "doi": "10.1038/nature14464",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "richter-2017",
+    "kind": "article",
+    "title": "The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age",
+    "authors": [
+      "Richter, D.",
+      "Grün, R."
+    ],
+    "year": 2017,
+    "publisher": "Nature",
+    "url": "https://doi.org/10.1038/nature22335",
+    "doi": "10.1038/nature22335",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hublin-2017",
+    "kind": "article",
+    "title": "New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens",
+    "authors": [
+      "Hublin, J.-J.",
+      "Ben-Ncer, A."
+    ],
+    "year": 2017,
+    "publisher": "Nature",
+    "url": "https://doi.org/10.1038/nature22336",
+    "doi": "10.1038/nature22336",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17"
+  }
+]

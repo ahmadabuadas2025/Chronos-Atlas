@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "kind": "caliphate",
+    "valid": {
+      "start": 750,
+      "end": 1259
+    },
+    "color": null,
+    "wikidata_qid": "Q12536",
+    "seshat_id": "iq_abbasid_cal_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "achaemenid-empire",
+    "name": {
+      "en": "Achaemenid Empire",
+      "ar": "الإمبراطورية الأخمينية",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": -550,
+      "end": -327
+    },
+    "color": null,
+    "wikidata_qid": "Q389688",
+    "seshat_id": "ir_achaemenid_emp",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "arab-republic-of-egypt",
+    "name": {
+      "en": "Arab Republic of Egypt",
+      "ar": "جمهورية مصر العربية",
+      "ar_reviewed": false
+    },
+    "kind": "republic",
+    "valid": {
+      "start": 1973,
+      "end": 2024
+    },
+    "color": null,
+    "wikidata_qid": "Q79",
+    "seshat_id": "eg_egypt_modern_2",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "assyrian-egypt",
+    "name": {
+      "en": "Assyrian Egypt",
+      "ar": "مصر تحت الحكم الآشوري",
+      "ar_reviewed": false
+    },
+    "kind": "other",
+    "valid": {
+      "start": -650,
+      "end": -616
+    },
+    "color": null,
+    "wikidata_qid": "Q10914393",
+    "seshat_id": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate",
+    "name": {
+      "en": "Ayyubid Sultanate",
+      "ar": "الدولة الأيوبية",
+      "ar_reviewed": false
+    },
+    "kind": "sultanate",
+    "valid": {
+      "start": 1177,
+      "end": 1249
+    },
+    "color": null,
+    "wikidata_qid": "Q180114",
+    "seshat_id": "eg_ayyubid_sultanate",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "british-africa",
+    "name": {
+      "en": "British Africa",
+      "ar": "أفريقيا البريطانية",
+      "ar_reviewed": false
+    },
+    "kind": "other",
+    "valid": {
+      "start": 1885,
+      "end": 1960
+    },
+    "color": null,
+    "wikidata_qid": "Q179848",
+    "seshat_id": "gb_british_emp_2",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "byzantine-empire",
+    "name": {
+      "en": "Byzantine Empire",
+      "ar": "الإمبراطورية البيزنطية",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": 633,
+      "end": 1452
+    },
+    "color": "porphyry",
+    "wikidata_qid": "Q12544",
+    "seshat_id": "tr_byzantine_emp_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "early-dynastic-period-of-egypt",
+    "name": {
+      "en": "Early Dynastic Period of Egypt",
+      "ar": "عصر الأسر المصرية المبكرة",
+      "ar_reviewed": false
+    },
+    "kind": "other",
+    "valid": {
+      "start": -3000,
+      "end": -2501
+    },
+    "color": null,
+    "wikidata_qid": "Q187979",
+    "seshat_id": "eg_dynasty_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "ar": "الإمبراطورية الرومانية الشرقية",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": 395,
+      "end": 632
+    },
+    "color": "porphyry",
+    "wikidata_qid": "Q12544",
+    "seshat_id": "tr_east_roman_emp",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate",
+    "name": {
+      "en": "Fatimid Caliphate",
+      "ar": "الدولة الفاطمية",
+      "ar_reviewed": false
+    },
+    "kind": "caliphate",
+    "valid": {
+      "start": 911,
+      "end": 1176
+    },
+    "color": null,
+    "wikidata_qid": "Q160307",
+    "seshat_id": "tn_fatimid_cal",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "french-consulate",
+    "name": {
+      "en": "French Consulate",
+      "ar": "حكومة القناصل الفرنسية 1799–1804",
+      "ar_reviewed": false
+    },
+    "kind": "other",
+    "valid": {
+      "start": 1800,
+      "end": 1804
+    },
+    "color": null,
+    "wikidata_qid": "Q877619",
+    "seshat_id": "fr_bourbon_k_2",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "french-directory",
+    "name": {
+      "en": "French Directory",
+      "ar": "حكومة المديرين الفرنسية 1795 ـ 1799",
+      "ar_reviewed": false
+    },
+    "kind": "other",
+    "valid": {
+      "start": 1796,
+      "end": 1799
+    },
+    "color": null,
+    "wikidata_qid": "Q219817",
+    "seshat_id": "fr_bourbon_k_2",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ghassanids",
+    "name": {
+      "en": "Ghassanids",
+      "ar": "غساسنة",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": 510,
+      "end": 633
+    },
+    "color": null,
+    "wikidata_qid": "Q733668",
+    "seshat_id": "jo_ghassanid_k",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "han-dynasty",
+    "name": {
+      "en": "Han Dynasty",
+      "ar": "سلالة هان الحاكمة",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": -206,
+      "end": 237
+    },
+    "color": "jade",
+    "wikidata_qid": "Q7209",
+    "seshat_id": "cn_western_han_dyn",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "harshas-empire",
+    "name": {
+      "en": "Harsha's Empire",
+      "ar": "إمبراطورية هارشا",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": 612,
+      "end": 655
+    },
+    "color": "gold",
+    "wikidata_qid": "Q216895",
+    "seshat_id": "in_harsha_emp",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "hyksos",
+    "name": {
+      "en": "Hyksos",
+      "ar": "هكسوس",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": -1800,
+      "end": -1501
+    },
+    "color": null,
+    "wikidata_qid": "Q192319",
+    "seshat_id": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khedivate-of-egypt",
+    "name": {
+      "en": "Khedivate of Egypt",
+      "ar": "الخديوية المصرية",
+      "ar_reviewed": false
+    },
+    "kind": "kingdom",
+    "valid": {
+      "start": 1866,
+      "end": 1884
+    },
+    "color": null,
+    "wikidata_qid": "Q127861",
+    "seshat_id": "eg_egypt_modern_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-axum",
+    "name": {
+      "en": "Kingdom of Axum",
+      "ar": "مملكة أكسوم",
+      "ar_reviewed": false
+    },
+    "kind": "kingdom",
+    "valid": {
+      "start": -50,
+      "end": 946
+    },
+    "color": "bronze",
+    "wikidata_qid": "Q139377",
+    "seshat_id": "et_aksum_emp_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt",
+    "name": {
+      "en": "Kingdom of Egypt",
+      "ar": "المملكة المصرية",
+      "ar_reviewed": false
+    },
+    "kind": "kingdom",
+    "valid": {
+      "start": 1922,
+      "end": 1952
+    },
+    "color": null,
+    "wikidata_qid": "Q124943",
+    "seshat_id": "eg_egypt_modern_2",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-kush",
+    "name": {
+      "en": "Kingdom of Kush",
+      "ar": "مملكة كوش",
+      "ar_reviewed": false
+    },
+    "kind": "kingdom",
+    "valid": {
+      "start": -1000,
+      "end": 346
+    },
+    "color": null,
+    "wikidata_qid": "Q241790",
+    "seshat_id": "eg_kushite",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kushan-empire",
+    "name": {
+      "en": "Kushan Empire",
+      "ar": "الإمبراطورية الكوشانية",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": 30,
+      "end": 237
+    },
+    "color": "gold",
+    "wikidata_qid": "Q25979",
+    "seshat_id": "af_kushan_emp",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "lakhmid-kingdom",
+    "name": {
+      "en": "Lakhmid Kingdom",
+      "ar": "مناذرة",
+      "ar_reviewed": false
+    },
+    "kind": "kingdom",
+    "valid": {
+      "start": 270,
+      "end": 633
+    },
+    "color": null,
+    "wikidata_qid": "Q943191",
+    "seshat_id": "iq_lakhmid_k",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "lower-egypt",
+    "name": {
+      "en": "Lower Egypt",
+      "ar": "مصر السفلى",
+      "ar_reviewed": false
+    },
+    "kind": "other",
+    "valid": {
+      "start": -2200,
+      "end": -2001
+    },
+    "color": null,
+    "wikidata_qid": "Q177819",
+    "seshat_id": "eg_old_k_2",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "macedonian-empire",
+    "name": {
+      "en": "Macedonian Empire",
+      "ar": "مملكة مقدونيا",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": -675,
+      "end": -292
+    },
+    "color": null,
+    "wikidata_qid": "Q83958",
+    "seshat_id": "gr_macedonian_emp",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate",
+    "name": {
+      "en": "Mamluk Sultanate",
+      "ar": "الدولة المملوكية",
+      "ar_reviewed": false
+    },
+    "kind": "sultanate",
+    "valid": {
+      "start": 1241,
+      "end": 1518
+    },
+    "color": null,
+    "wikidata_qid": "Q282428",
+    "seshat_id": "eg_mamluk_sultanate_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mayan-city-states",
+    "name": {
+      "en": "Mayan City-States",
+      "ar": "دويلات المايا",
+      "ar_reviewed": false
+    },
+    "kind": "city-states",
+    "valid": {
+      "start": -247,
+      "end": 849
+    },
+    "color": "lapis",
+    "wikidata_qid": "Q28567",
+    "seshat_id": "gt_tikal_early_classic",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "middle-kingdom-of-egypt",
+    "name": {
+      "en": "Middle Kingdom of Egypt",
+      "ar": "المملكة المصرية الوسطى",
+      "ar_reviewed": false
+    },
+    "kind": "kingdom",
+    "valid": {
+      "start": -2000,
+      "end": -1601
+    },
+    "color": null,
+    "wikidata_qid": "Q191324",
+    "seshat_id": "eg_middle_k",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "muhammad-ali-dynasty",
+    "name": {
+      "en": "Muhammad Ali Dynasty",
+      "ar": "الأسرة العلوية",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": 1805,
+      "end": 1865
+    },
+    "color": null,
+    "wikidata_qid": "Q3057606",
+    "seshat_id": "eg_egypt_modern_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "neo-assyrian-empire",
+    "name": {
+      "en": "Neo-Assyrian Empire",
+      "ar": "الإمبراطورية الآشورية الحديثة",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": -900,
+      "end": -601
+    },
+    "color": null,
+    "wikidata_qid": "Q10914393",
+    "seshat_id": "iq_neo_assyrian_emp",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "new-kingdom-of-egypt",
+    "name": {
+      "en": "New Kingdom of Egypt",
+      "ar": "الإمبراطورية المصرية",
+      "ar_reviewed": false
+    },
+    "kind": "kingdom",
+    "valid": {
+      "start": -1500,
+      "end": -1001
+    },
+    "color": null,
+    "wikidata_qid": "Q180568",
+    "seshat_id": "eg_new_k_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "old-kingdom-of-egypt",
+    "name": {
+      "en": "Old Kingdom of Egypt",
+      "ar": "المملكة المصرية القديمة",
+      "ar_reviewed": false
+    },
+    "kind": "kingdom",
+    "valid": {
+      "start": -2500,
+      "end": -2201
+    },
+    "color": null,
+    "wikidata_qid": "Q177819",
+    "seshat_id": "eg_old_k_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": 1305,
+      "end": 1923
+    },
+    "color": null,
+    "wikidata_qid": "Q12560",
+    "seshat_id": "tr_ottoman_emirate",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "palmyrene-empire",
+    "name": {
+      "en": "Palmyrene Empire",
+      "ar": "مملكة تدمر",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": 261,
+      "end": 269
+    },
+    "color": null,
+    "wikidata_qid": "Q877875",
+    "seshat_id": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "parthian-empire",
+    "name": {
+      "en": "Parthian Empire",
+      "ar": "الإمبراطورية الفرثية",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": -239,
+      "end": 237
+    },
+    "color": "terracotta",
+    "wikidata_qid": "Q1986139",
+    "seshat_id": "ir_parthian_emp_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom",
+    "name": {
+      "en": "Ptolemaic Kingdom",
+      "ar": "المملكة البطلمية",
+      "ar_reviewed": false
+    },
+    "kind": "kingdom",
+    "valid": {
+      "start": -331,
+      "end": -28
+    },
+    "color": null,
+    "wikidata_qid": "Q2320005",
+    "seshat_id": "eg_ptolemaic_k_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate",
+    "name": {
+      "en": "Rashidun Caliphate",
+      "ar": "الخلافة الراشدة",
+      "ar_reviewed": false
+    },
+    "kind": "caliphate",
+    "valid": {
+      "start": 633,
+      "end": 665
+    },
+    "color": "islamicGreen",
+    "wikidata_qid": "Q12490507",
+    "seshat_id": "sa_rashidun_dyn",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "republic-of-egypt",
+    "name": {
+      "en": "Republic of Egypt",
+      "ar": "جمهورية مصر",
+      "ar_reviewed": false
+    },
+    "kind": "republic",
+    "valid": {
+      "start": 1953,
+      "end": 1957
+    },
+    "color": null,
+    "wikidata_qid": "Q3087763",
+    "seshat_id": "eg_egypt_modern_2",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "roman-empire",
+    "name": {
+      "en": "Roman Empire",
+      "ar": "الإمبراطورية الرومانية",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": -31,
+      "end": 394
+    },
+    "color": "porphyry",
+    "wikidata_qid": "Q2277",
+    "seshat_id": "it_roman_principate",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sasanian-empire",
+    "name": {
+      "en": "Sasanian Empire",
+      "ar": "الإمبراطورية الساسانية",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": 215,
+      "end": 643
+    },
+    "color": "terracotta",
+    "wikidata_qid": "Q83891",
+    "seshat_id": "ir_sassanid_emp_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "seleucid-empire",
+    "name": {
+      "en": "Seleucid Empire",
+      "ar": "الإمبراطورية السلوقية",
+      "ar_reviewed": false
+    },
+    "kind": "empire",
+    "valid": {
+      "start": -318,
+      "end": -64
+    },
+    "color": null,
+    "wikidata_qid": "Q93180",
+    "seshat_id": "ir_seleucid_emp",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sui-dynasty",
+    "name": {
+      "en": "Sui Dynasty",
+      "ar": "مملكة سوي",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": 587,
+      "end": 627
+    },
+    "color": "jade",
+    "wikidata_qid": "Q7405",
+    "seshat_id": "cn_sui_dyn",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tang-dynasty",
+    "name": {
+      "en": "Tang Dynasty",
+      "ar": "سلالة تانغ الحاكمة",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": 623,
+      "end": 910
+    },
+    "color": "jade",
+    "wikidata_qid": "Q9683",
+    "seshat_id": "cn_tang_dyn_1",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "thirtieth-dynasty-of-egypt",
+    "name": {
+      "en": "Thirtieth Dynasty of Egypt",
+      "ar": "الأسرة المصرية الثلاثون",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": -383,
+      "end": -338
+    },
+    "color": null,
+    "wikidata_qid": "Q386303",
+    "seshat_id": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tulunids",
+    "name": {
+      "en": "Tulunids",
+      "ar": "السلالة الطولونية",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": 875,
+      "end": 910
+    },
+    "color": null,
+    "wikidata_qid": "Q726798",
+    "seshat_id": "eg_thulunid_ikhshidid",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "twenty-first-dynasty-of-egypt",
+    "name": {
+      "en": "Twenty-first Dynasty of Egypt",
+      "ar": "الأسرة المصرية الحادية والعشرون",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": -1000,
+      "end": -901
+    },
+    "color": null,
+    "wikidata_qid": "Q748151",
+    "seshat_id": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "twenty-second-dynasty-of-egypt",
+    "name": {
+      "en": "Twenty-second Dynasty of Egypt",
+      "ar": "الأسرة المصرية الثانية والعشرون",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": -900,
+      "end": -701
+    },
+    "color": null,
+    "wikidata_qid": "Q737629",
+    "seshat_id": "eg_thebes_libyan",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "twenty-sixth-dynasty-of-egypt",
+    "name": {
+      "en": "Twenty-sixth Dynasty of Egypt",
+      "ar": "الأسرة المصرية السادسة والعشرون",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": -615,
+      "end": -531
+    },
+    "color": null,
+    "wikidata_qid": "Q662410",
+    "seshat_id": "eg_saite",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "twenty-third-dynasty-of-egypt",
+    "name": {
+      "en": "Twenty-third Dynasty of Egypt",
+      "ar": "الأسرة المصرية الثالثة والعشرون",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": -800,
+      "end": -701
+    },
+    "color": null,
+    "wikidata_qid": "Q748170",
+    "seshat_id": "eg_thebes_libyan",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate",
+    "name": {
+      "en": "Umayyad Caliphate",
+      "ar": "الدولة الأموية",
+      "ar_reviewed": false
+    },
+    "kind": "caliphate",
+    "valid": {
+      "start": 656,
+      "end": 756
+    },
+    "color": "islamicGreen",
+    "wikidata_qid": "Q8575586",
+    "seshat_id": "sy_umayyad_cal",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "united-arab-republic",
+    "name": {
+      "en": "United Arab Republic",
+      "ar": "الجمهورية العربية المتحدة",
+      "ar_reviewed": false
+    },
+    "kind": "republic",
+    "valid": {
+      "start": 1958,
+      "end": 1972
+    },
+    "color": null,
+    "wikidata_qid": "Q170468",
+    "seshat_id": "eg_egypt_modern_2",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "zengid-dynasty",
+    "name": {
+      "en": "Zengid Dynasty",
+      "ar": "الدولة الزنكية",
+      "ar_reviewed": false
+    },
+    "kind": "dynasty",
+    "valid": {
+      "start": 1139,
+      "end": 1259
+    },
+    "color": null,
+    "wikidata_qid": "Q189545",
+    "seshat_id": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria",
+      "wikidata"
+    ]
+  }
+]

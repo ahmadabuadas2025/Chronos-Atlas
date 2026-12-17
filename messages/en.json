@@ -159,7 +159,9 @@
     "credit": "Credit",
     "license": "License",
     "source": "Source",
-    "accessed": "accessed {year}"
+    "accessed": "accessed {year}",
+    "rangeStart": "Start range",
+    "rangeEnd": "End range"
   },
   "count": {
     "sources": {

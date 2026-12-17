@@ -1,0 +1,185 @@
+[
+  {
+    "id": "constitution-of-medina",
+    "title": {
+      "en": "Constitution of Medina",
+      "ar": "صحيفة المدينة",
+      "ar_reviewed": false
+    },
+    "kind": "charter",
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 622
+      }
+    },
+    "author_figure_id": null,
+    "language": "ar",
+    "quran_refs": [],
+    "religious": true,
+    "tags": [
+      "islam"
+    ],
+    "wikidata_qid": "Q158687",
+    "openiti_id": null,
+    "summary": {
+      "en": "An agreement among the communities of Medina, preserved in the early biographies of the Prophet ﷺ.",
+      "ar": "اتفاق بين جماعات المدينة، محفوظ في كتب السيرة النبوية المبكرة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "treaty-of-hudaybiyyah-text",
+    "title": {
+      "en": "Treaty of Hudaybiyyah (text)",
+      "ar": "نص صلح الحديبية",
+      "ar_reviewed": false
+    },
+    "kind": "treaty",
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 628
+      }
+    },
+    "author_figure_id": null,
+    "language": "ar",
+    "quran_refs": [],
+    "religious": true,
+    "tags": [
+      "islam"
+    ],
+    "wikidata_qid": "Q1647162",
+    "openiti_id": null,
+    "summary": {
+      "en": "The terms of the truce of Hudaybiyyah as transmitted in the sira and hadith literature.",
+      "ar": "بنود صلح الحديبية كما وردت في كتب السيرة والحديث.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tabari-history",
+    "title": {
+      "en": "History of the Prophets and Kings (al-Tabari)",
+      "ar": "تاريخ الرسل والملوك (الطبري)",
+      "ar_reviewed": false
+    },
+    "kind": "chronicle",
+    "when": null,
+    "author_figure_id": null,
+    "language": "ar",
+    "quran_refs": [],
+    "religious": false,
+    "tags": [
+      "islam"
+    ],
+    "wikidata_qid": "Q129048",
+    "openiti_id": "0310Tabari.Tarikh",
+    "summary": {
+      "en": "Al-Tabari’s universal chronicle, a principal source for the early caliphate and the conquests.",
+      "ar": "تاريخ الطبري العام، من أهم مصادر الخلافة المبكرة والفتوح.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "openiti"
+    ]
+  },
+  {
+    "id": "ibn-hisham-sira",
+    "title": {
+      "en": "The Sira of Ibn Hisham",
+      "ar": "السيرة النبوية لابن هشام",
+      "ar_reviewed": false
+    },
+    "kind": "biography",
+    "when": null,
+    "author_figure_id": null,
+    "language": "ar",
+    "quran_refs": [],
+    "religious": true,
+    "tags": [
+      "islam"
+    ],
+    "wikidata_qid": "Q1436115",
+    "openiti_id": "0213IbnHisham.SiraNabawiyya",
+    "summary": {
+      "en": "Ibn Hisham’s recension of Ibn Ishaq’s biography of the Prophet ﷺ.",
+      "ar": "رواية ابن هشام لسيرة ابن إسحاق النبوية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata",
+      "openiti"
+    ]
+  },
+  {
+    "id": "baladhuri-futuh",
+    "title": {
+      "en": "Futuh al-Buldan (al-Baladhuri)",
+      "ar": "فتوح البلدان (البلاذري)",
+      "ar_reviewed": false
+    },
+    "kind": "chronicle",
+    "when": null,
+    "author_figure_id": null,
+    "language": "ar",
+    "quran_refs": [],
+    "religious": false,
+    "tags": [
+      "islam"
+    ],
+    "wikidata_qid": "Q5510585",
+    "openiti_id": "0279Baladhuri.FutuhBuldan",
+    "summary": {
+      "en": "Al-Baladhuri’s account of the early Muslim conquests, region by region.",
+      "ar": "رواية البلاذري للفتوح الإسلامية المبكرة إقليمًا إقليمًا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "openiti"
+    ]
+  }
+]

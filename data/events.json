@@ -1,0 +1,1987 @@
+[
+  {
+    "id": "era-before-earth",
+    "title": {
+      "en": "Before Earth",
+      "ar": "ما قبل الأرض",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 13787000000
+      },
+      "end": {
+        "ago": 4567300000
+      }
+    },
+    "category": "geologic-era",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": "porphyry",
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Before Earth: from 13.787 billion years ago to 4.567 billion years ago.",
+      "ar": "ما قبل الأرض: من قبل ١٣٫٧٨٧ مليار سنة إلى قبل ٤٫٥٦٧ مليار سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "planck-2018"
+    ]
+  },
+  {
+    "id": "era-hadean",
+    "title": {
+      "en": "Hadean",
+      "ar": "الدهر الهادي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 4567300000
+      },
+      "end": {
+        "ago": 4031000000
+      }
+    },
+    "category": "geologic-era",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": "terracotta",
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Hadean: from 4.567 billion years ago to 4.031 billion years ago.",
+      "ar": "الدهر الهادي: من قبل ٤٫٥٦٧ مليار سنة إلى قبل ٤٫٠٣١ مليار سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart"
+    ]
+  },
+  {
+    "id": "era-archean",
+    "title": {
+      "en": "Archean",
+      "ar": "الدهر الأركي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 4031000000
+      },
+      "end": {
+        "ago": 2500000000
+      }
+    },
+    "category": "geologic-era",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": "bronze",
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Archean: from 4.031 billion years ago to 2.5 billion years ago.",
+      "ar": "الدهر الأركي: من قبل ٤٫٠٣١ مليار سنة إلى قبل ٢٫٥ مليار سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart"
+    ]
+  },
+  {
+    "id": "era-proterozoic",
+    "title": {
+      "en": "Proterozoic",
+      "ar": "الدهر البروتيروزوي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 2500000000
+      },
+      "end": {
+        "ago": 538800000
+      }
+    },
+    "category": "geologic-era",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": "lapis",
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Proterozoic: from 2.5 billion years ago to 538.8 million years ago.",
+      "ar": "الدهر البروتيروزوي: من قبل ٢٫٥ مليار سنة إلى قبل ٥٣٨٫٨ مليون سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart"
+    ]
+  },
+  {
+    "id": "era-paleozoic",
+    "title": {
+      "en": "Paleozoic",
+      "ar": "حقب الحياة القديمة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 538800000
+      },
+      "end": {
+        "ago": 251902000
+      }
+    },
+    "category": "geologic-era",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": "jade",
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Paleozoic: from 538.8 million years ago to 251.902 million years ago.",
+      "ar": "حقب الحياة القديمة: من قبل ٥٣٨٫٨ مليون سنة إلى قبل ٢٥١٫٩٠٢ مليون سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart"
+    ]
+  },
+  {
+    "id": "era-mesozoic",
+    "title": {
+      "en": "Mesozoic",
+      "ar": "حقب الحياة الوسطى",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 251902000
+      },
+      "end": {
+        "ago": 66000000
+      }
+    },
+    "category": "geologic-era",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": "terracotta",
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Mesozoic: from 251.902 million years ago to 66 million years ago.",
+      "ar": "حقب الحياة الوسطى: من قبل ٢٥١٫٩٠٢ مليون سنة إلى قبل ٦٦ مليون سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart"
+    ]
+  },
+  {
+    "id": "era-cenozoic",
+    "title": {
+      "en": "Cenozoic",
+      "ar": "حقب الحياة الحديثة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 66000000
+      },
+      "end": {
+        "ago": 2580000
+      }
+    },
+    "category": "geologic-era",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": "lapis",
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Cenozoic: from 66 million years ago to 2.58 million years ago.",
+      "ar": "حقب الحياة الحديثة: من قبل ٦٦ مليون سنة إلى قبل ٢٫٥٨ مليون سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart"
+    ]
+  },
+  {
+    "id": "era-pleistocene",
+    "title": {
+      "en": "Pleistocene",
+      "ar": "عصر البليستوسين",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 2580000
+      },
+      "end": {
+        "ago": 11700
+      }
+    },
+    "category": "geologic-era",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": "jade",
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Pleistocene: from 2.58 million years ago to 11,700 years ago.",
+      "ar": "عصر البليستوسين: من قبل ٢٫٥٨ مليون سنة إلى قبل ١١٬٧٠٠ سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart"
+    ]
+  },
+  {
+    "id": "era-holocene",
+    "title": {
+      "en": "Holocene",
+      "ar": "عصر الهولوسين",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 11700
+      },
+      "end": {
+        "year": -5000
+      }
+    },
+    "category": "geologic-era",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": "gold",
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Holocene: from 11,700 years ago to 7,025 years ago.",
+      "ar": "عصر الهولوسين: من قبل ١١٬٧٠٠ سنة إلى قبل ٧٬٠٢٥ سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart"
+    ]
+  },
+  {
+    "id": "big-bang",
+    "title": {
+      "en": "Big Bang",
+      "ar": "الانفجار العظيم",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "ago": 13787000000,
+        "earliest": 13807000000,
+        "latest": 13767000000
+      }
+    },
+    "category": "cosmic",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "The universe begins; the cosmic microwave background dates it to 13.787 ± 0.020 billion years ago.",
+      "ar": "بداية الكون؛ يحدّد إشعاعُ الخلفية الكونية الميكروي عمرَه بنحو ١٣٫٧٨٧ ± ٠٫٠٢٠ مليار سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "planck-2018"
+    ]
+  },
+  {
+    "id": "solar-system",
+    "title": {
+      "en": "Solar System forms",
+      "ar": "تشكّل المجموعة الشمسية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "ago": 4567300000,
+        "earliest": 4567460000,
+        "latest": 4567140000
+      }
+    },
+    "category": "cosmic",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "The oldest solids in the Solar System, calcium-aluminium-rich inclusions, formed 4,567.30 ± 0.16 million years ago.",
+      "ar": "تشكّلت أقدم المواد الصلبة في المجموعة الشمسية قبل ٤٥٦٧٫٣٠ ± ٠٫١٦ مليون سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "connelly-2012"
+    ]
+  },
+  {
+    "id": "earth",
+    "title": {
+      "en": "Earth forms",
+      "ar": "تشكّل الأرض",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "ago": 4540000000,
+        "earliest": 4590000000,
+        "latest": 4490000000
+      }
+    },
+    "category": "cosmic",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Radiometric dating places the formation of the Earth at 4.54 ± 0.05 billion years ago.",
+      "ar": "يحدّد التأريخ الإشعاعي تشكّل الأرض بنحو ٤٫٥٤ ± ٠٫٠٥ مليار سنة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "dalrymple-2001"
+    ]
+  },
+  {
+    "id": "first-life",
+    "title": {
+      "en": "Earliest evidence of life",
+      "ar": "أقدم آثار الحياة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "ago": 3700000000,
+        "earliest": 4100000000,
+        "latest": 3480000000
+      }
+    },
+    "category": "life",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "The earliest proposed traces of life range from contested 4.1-billion-year-old carbon to 3.48-billion-year-old hot-spring deposits; 3.7-billion-year-old stromatolites are a widely cited marker.",
+      "ar": "تتراوح أقدم آثار الحياة المقترحة بين كربون عمره ٤٫١ مليار سنة (مختلف فيه) ورواسب ينابيع حارة عمرها ٣٫٤٨ مليار سنة؛ وتُعدّ ستروماتوليتات عمرها ٣٫٧ مليار سنة علامة شائعة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "nutman-2016",
+      "bell-2015",
+      "djokic-2017"
+    ]
+  },
+  {
+    "id": "cambrian",
+    "title": {
+      "en": "Cambrian explosion begins",
+      "ar": "بداية الانفجار الكامبري",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "ago": 538800000,
+        "earliest": 539000000,
+        "latest": 538600000
+      }
+    },
+    "category": "life",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "The Cambrian Period begins 538.8 ± 0.2 million years ago, with a rapid diversification of animal life.",
+      "ar": "يبدأ العصر الكامبري قبل ٥٣٨٫٨ ± ٠٫٢ مليون سنة مع تنوّع سريع في الحياة الحيوانية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart"
+    ]
+  },
+  {
+    "id": "k-pg",
+    "title": {
+      "en": "Dinosaur extinction (K–Pg)",
+      "ar": "انقراض الديناصورات",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "ago": 66000000
+      }
+    },
+    "category": "life",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "A mass extinction at the Cretaceous–Paleogene boundary, 66.0 million years ago, ends the non-avian dinosaurs; an asteroid impact occurred within 33,000 years of it.",
+      "ar": "انقراض جماعي عند الحد الطباشيري-الباليوجيني قبل ٦٦ مليون سنة أنهى الديناصورات غير الطائرة، ووقع اصطدام كويكب في حدود ٣٣ ألف سنة منه.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "ics-chart",
+      "renne-2013"
+    ]
+  },
+  {
+    "id": "stone-tools",
+    "title": {
+      "en": "Oldest known stone tools",
+      "ar": "أقدم الأدوات الحجرية المعروفة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "ago": 3300000
+      }
+    },
+    "category": "human-origins",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Stone tools from Lomekwi 3 in Kenya, about 3.3 million years old, are the oldest known.",
+      "ar": "أدوات حجرية من موقع لومكوي ٣ في كينيا عمرها نحو ٣٫٣ مليون سنة، وهي الأقدم المعروفة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "harmand-2015"
+    ]
+  },
+  {
+    "id": "homo-sapiens",
+    "title": {
+      "en": "Earliest Homo sapiens fossils",
+      "ar": "أقدم أحافير الإنسان العاقل",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "ago": 315000,
+        "earliest": 349000,
+        "latest": 281000
+      }
+    },
+    "category": "human-origins",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Fossils from Jebel Irhoud, Morocco, dated to 315 ± 34 thousand years ago, are the earliest known Homo sapiens.",
+      "ar": "أحافير جبل إيغود في المغرب، المؤرخة بـ٣١٥ ± ٣٤ ألف سنة، هي أقدم ما يُعرف من الإنسان العاقل.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "richter-2017",
+      "hublin-2017"
+    ]
+  },
+  {
+    "id": "great-oxidation",
+    "title": {
+      "en": "Great Oxidation Event",
+      "ar": "حدث الأكسدة العظيم",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "ago": 2430000000
+      },
+      "end": {
+        "ago": 2220000000,
+        "earliest": 2320000000,
+        "latest": 2220000000
+      }
+    },
+    "category": "life",
+    "tags": [
+      "deep-time"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Oxygen first rose in the atmosphere about 2.43 billion years ago, then fluctuated for some 200 million years; permanent oxygenation came about 2.22 billion years ago (earlier estimates: 2.32 billion).",
+      "ar": "ارتفع الأكسجين في الغلاف الجوي أول مرة قبل نحو ٢٫٤٣ مليار سنة، ثم تذبذب نحو ٢٠٠ مليون سنة، واستقر نهائيًا قبل نحو ٢٫٢٢ مليار سنة (وتقديرات سابقة: ٢٫٣٢ مليار).",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "poulton-2021",
+      "gumsley-2017"
+    ]
+  },
+  {
+    "id": "trajans-parthian-campaign",
+    "title": {
+      "en": "Trajan's Parthian campaign",
+      "ar": "حملة طريانوس الفرثية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 115
+      },
+      "end": {
+        "year": 117
+      }
+    },
+    "category": "military",
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "polity_ids": [
+      "roman-empire",
+      "parthian-empire"
+    ],
+    "figure_ids": [
+      "trajan"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q3651751",
+    "summary": {
+      "en": "Trajan campaigns against Parthia and briefly takes Mesopotamia, the high-water mark of Roman expansion.",
+      "ar": "يشنّ تراجان حملة على الفرثيين ويستولي على بلاد الرافدين مؤقتًا، وهي ذروة التوسع الروماني.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "death-of-trajan",
+    "title": {
+      "en": "Death of Trajan; Hadrian becomes emperor",
+      "ar": "وفاة تراجان وتولّي هادريان الحكم",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 117
+      }
+    },
+    "category": "political",
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "roman-empire"
+    ],
+    "figure_ids": [
+      "trajan",
+      "hadrian"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Trajan dies in 117 and is succeeded by Hadrian, who gives up the new eastern provinces.",
+      "ar": "يتوفى تراجان سنة ١١٧ ويخلفه هادريان الذي يتخلى عن الولايات الشرقية الجديدة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "first-revelation",
+    "title": {
+      "en": "First revelation",
+      "ar": "نزول الوحي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 610
+      }
+    },
+    "category": "religious",
+    "tags": [
+      "islam",
+      "prophets"
+    ],
+    "importance": 5,
+    "religious": true,
+    "polity_ids": [],
+    "figure_ids": [
+      "muhammad"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q4115424",
+    "summary": {
+      "en": "In Islamic tradition, the Prophet Muhammad ﷺ receives the first revelation in the cave of Hira near Mecca.",
+      "ar": "وفق التراث الإسلامي، نزل الوحي أول مرة على النبي محمد ﷺ في غار حراء قرب مكة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "hijra",
+    "title": {
+      "en": "The Hijra: migration to Medina",
+      "ar": "الهجرة النبوية إلى المدينة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 622
+      }
+    },
+    "category": "migration",
+    "tags": [
+      "islam",
+      "prophets"
+    ],
+    "importance": 5,
+    "religious": true,
+    "polity_ids": [],
+    "figure_ids": [
+      "muhammad",
+      "abu-bakr"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q131482",
+    "summary": {
+      "en": "The Prophet Muhammad ﷺ and his followers migrate from Mecca to Medina; the Hijri calendar counts its years from this event.",
+      "ar": "هاجر النبي محمد ﷺ وأصحابه من مكة إلى المدينة، ومن هذا الحدث يبدأ التقويم الهجري.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-badr",
+    "title": {
+      "en": "Battle of Badr",
+      "ar": "غزوة بدر",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 624
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": true,
+    "polity_ids": [],
+    "figure_ids": [
+      "muhammad"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q486124",
+    "summary": {
+      "en": "The Muslims of Medina defeat a larger Meccan force at Badr.",
+      "ar": "انتصر مسلمو المدينة على جيش قريش الأكبر عددًا في بدر.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-uhud",
+    "title": {
+      "en": "Battle of Uhud",
+      "ar": "غزوة أحد",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 625
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": true,
+    "polity_ids": [],
+    "figure_ids": [
+      "muhammad"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q488278",
+    "summary": {
+      "en": "Meccan forces fight the Muslims at Mount Uhud near Medina; the Muslims suffer heavy losses.",
+      "ar": "قاتلت قريش المسلمين عند جبل أحد قرب المدينة، وتكبّد المسلمون خسائر كبيرة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-the-trench",
+    "title": {
+      "en": "Battle of the Trench",
+      "ar": "غزوة الخندق",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 627
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": true,
+    "polity_ids": [],
+    "figure_ids": [
+      "muhammad"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q826083",
+    "summary": {
+      "en": "A confederate army besieges Medina, which is defended by a trench; the siege fails.",
+      "ar": "حاصرت الأحزاب المدينة المحصّنة بخندق، وفشل الحصار.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "treaty-of-hudaybiyyah",
+    "title": {
+      "en": "Treaty of Hudaybiyyah",
+      "ar": "صلح الحديبية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 628
+      }
+    },
+    "category": "treaty",
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": true,
+    "polity_ids": [],
+    "figure_ids": [
+      "muhammad"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1647162",
+    "summary": {
+      "en": "A truce between the Muslims of Medina and the Quraysh of Mecca.",
+      "ar": "هدنة بين مسلمي المدينة وقريش في مكة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-mutah",
+    "title": {
+      "en": "Battle of Mu'tah",
+      "ar": "غزوة مؤتة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 629
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 2,
+    "religious": true,
+    "polity_ids": [
+      "eastern-roman-empire",
+      "ghassanids"
+    ],
+    "figure_ids": [
+      "khalid-ibn-al-walid"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1639459",
+    "summary": {
+      "en": "The first major clash between Muslim forces and Byzantine-allied troops, east of the Jordan.",
+      "ar": "أول مواجهة كبرى بين المسلمين وقوات حليفة للبيزنطيين شرق نهر الأردن.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "conquest-of-mecca",
+    "title": {
+      "en": "Conquest of Mecca",
+      "ar": "فتح مكة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 630,
+        "earliest": 629
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": true,
+    "polity_ids": [],
+    "figure_ids": [
+      "muhammad"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q2092033",
+    "summary": {
+      "en": "The Muslims enter Mecca largely without fighting.",
+      "ar": "دخل المسلمون مكة دون قتال يُذكر.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "death-of-muhammad",
+    "title": {
+      "en": "Death of the Prophet Muhammad ﷺ",
+      "ar": "وفاة النبي محمد ﷺ",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 632
+      }
+    },
+    "category": "religious",
+    "tags": [
+      "islam",
+      "prophets"
+    ],
+    "importance": 5,
+    "religious": true,
+    "polity_ids": [],
+    "figure_ids": [
+      "muhammad",
+      "abu-bakr"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "The Prophet Muhammad ﷺ dies in Medina; Abu Bakr becomes the first caliph.",
+      "ar": "توفي النبي محمد ﷺ في المدينة، وأصبح أبو بكر أول الخلفاء.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ridda-wars",
+    "title": {
+      "en": "Ridda Wars",
+      "ar": "حروب الردة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 632
+      },
+      "end": {
+        "year": 633
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "figure_ids": [
+      "abu-bakr",
+      "khalid-ibn-al-walid"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1348630",
+    "summary": {
+      "en": "Abu Bakr’s campaigns bring the tribes of Arabia back under Medina’s authority.",
+      "ar": "حملات أبي بكر التي أعادت قبائل الجزيرة العربية إلى سلطة المدينة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "muslim-conquest-of-persia",
+    "title": {
+      "en": "Muslim conquest of Persia",
+      "ar": "الفتح الإسلامي لفارس",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 633
+      },
+      "end": {
+        "year": 654
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate",
+      "sasanian-empire"
+    ],
+    "figure_ids": [
+      "umar",
+      "yazdegerd-iii"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q887684",
+    "summary": {
+      "en": "Arab Muslim armies conquer the Sasanian Empire, ending four centuries of Sasanian rule.",
+      "ar": "فتحت الجيوش العربية المسلمة الإمبراطورية الساسانية منهيةً أربعة قرون من حكمها.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-the-yarmuk",
+    "title": {
+      "en": "Battle of the Yarmuk",
+      "ar": "معركة اليرموك",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 636
+      },
+      "end": {
+        "year": 636
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate",
+      "eastern-roman-empire"
+    ],
+    "figure_ids": [
+      "khalid-ibn-al-walid",
+      "heraclius"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q194226",
+    "summary": {
+      "en": "A decisive Muslim victory over the Byzantine army that opens Syria to the caliphate.",
+      "ar": "انتصار حاسم للمسلمين على الجيش البيزنطي فتح بلاد الشام أمام الخلافة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-al-qadisiyyah",
+    "title": {
+      "en": "Battle of al-Qadisiyyah",
+      "ar": "معركة القادسية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 636
+      },
+      "end": {
+        "year": 636
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate",
+      "sasanian-empire"
+    ],
+    "figure_ids": [
+      "umar"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q836844",
+    "summary": {
+      "en": "Muslim forces defeat the Sasanian army in Iraq.",
+      "ar": "هزمت القوات الإسلامية الجيش الساساني في العراق.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "siege-of-jerusalem-637",
+    "title": {
+      "en": "Siege of Jerusalem",
+      "ar": "فتح بيت المقدس",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 636
+      },
+      "end": {
+        "year": 637
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate",
+      "eastern-roman-empire"
+    ],
+    "figure_ids": [
+      "umar"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q815154",
+    "summary": {
+      "en": "Jerusalem surrenders to the caliphate after a siege; Umar comes to receive the city.",
+      "ar": "استسلمت القدس للخلافة بعد حصار، وقدم عمر لتسلّم المدينة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "arab-conquest-of-egypt",
+    "title": {
+      "en": "Arab conquest of Egypt",
+      "ar": "الفتح الإسلامي لمصر",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 639
+      },
+      "end": {
+        "year": 642
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate",
+      "eastern-roman-empire"
+    ],
+    "figure_ids": [
+      "umar"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q317519",
+    "summary": {
+      "en": "Muslim armies take Byzantine Egypt, including Alexandria.",
+      "ar": "فتحت الجيوش الإسلامية مصر البيزنطية بما فيها الإسكندرية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-nahavand",
+    "title": {
+      "en": "Battle of Nahavand",
+      "ar": "معركة نهاوند",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 642
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate",
+      "sasanian-empire"
+    ],
+    "figure_ids": [
+      "umar",
+      "yazdegerd-iii"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q603549",
+    "summary": {
+      "en": "The last great Sasanian field army is defeated in western Iran.",
+      "ar": "هُزم آخر جيش ساساني كبير في غرب إيران.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "assassination-of-uthman",
+    "title": {
+      "en": "Assassination of Uthman",
+      "ar": "مقتل عثمان بن عفان",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 656
+      }
+    },
+    "category": "political",
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "figure_ids": [
+      "uthman"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q3625539",
+    "summary": {
+      "en": "The third caliph is killed in Medina, opening the First Fitna.",
+      "ar": "قُتل الخليفة الثالث في المدينة، فبدأت الفتنة الأولى.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "first-fitna",
+    "title": {
+      "en": "First Fitna",
+      "ar": "الفتنة الأولى",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 656
+      },
+      "end": {
+        "year": 661
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate",
+      "umayyad-caliphate"
+    ],
+    "figure_ids": [
+      "ali",
+      "aisha"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1417059",
+    "summary": {
+      "en": "A civil war over the caliphate after the death of Uthman.",
+      "ar": "حرب أهلية على الخلافة بعد مقتل عثمان.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-the-camel",
+    "title": {
+      "en": "Battle of the Camel",
+      "ar": "موقعة الجمل",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 656
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "figure_ids": [
+      "ali",
+      "aisha"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1133574",
+    "summary": {
+      "en": "Ali’s forces fight those of Aisha, Talha and al-Zubayr near Basra.",
+      "ar": "قاتلت قوات علي قوات عائشة وطلحة والزبير قرب البصرة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-siffin",
+    "title": {
+      "en": "Battle of Siffin",
+      "ar": "معركة صفين",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 657
+      },
+      "end": {
+        "year": 657
+      }
+    },
+    "category": "military",
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "figure_ids": [
+      "ali"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q735876",
+    "summary": {
+      "en": "Ali’s army meets that of Mu’awiya on the Euphrates; the battle ends in arbitration.",
+      "ar": "التقى جيش علي بجيش معاوية على الفرات، وانتهت المعركة بالتحكيم.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "assassination-of-ali",
+    "title": {
+      "en": "Assassination of Ali",
+      "ar": "اغتيال علي بن أبي طالب",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 661
+      }
+    },
+    "category": "political",
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "figure_ids": [
+      "ali"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q20650851",
+    "summary": {
+      "en": "The fourth caliph is assassinated in Kufa, ending the Rashidun era.",
+      "ar": "اغتيل الخليفة الرابع في الكوفة، فانتهى عهد الخلفاء الراشدين.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-founded",
+    "title": {
+      "en": "Umayyad Caliphate founded",
+      "ar": "قيام الدولة الأموية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 661
+      }
+    },
+    "category": "political",
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "umayyad-caliphate"
+    ],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "Mu’awiya becomes caliph and the caliphate passes to the Umayyad family, ruling from Damascus.",
+      "ar": "أصبح معاوية خليفة وانتقلت الخلافة إلى بني أمية وعاصمتهم دمشق.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "byzantine-sasanian-war-602-628",
+    "title": {
+      "en": "Byzantine–Sasanian War of 602–628",
+      "ar": "الحرب البيزنطية الساسانية (٦٠٢–٦٢٨)",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 602
+      },
+      "end": {
+        "year": 628
+      }
+    },
+    "category": "military",
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "eastern-roman-empire",
+      "sasanian-empire"
+    ],
+    "figure_ids": [
+      "heraclius",
+      "khosrow-ii"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q2326099",
+    "summary": {
+      "en": "The last and longest war between the two empires leaves both exhausted on the eve of the Arab conquests.",
+      "ar": "آخر الحروب بين الإمبراطوريتين وأطولها، تركتهما منهكتين عشية الفتوحات العربية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "battle-of-nineveh-627",
+    "title": {
+      "en": "Battle of Nineveh",
+      "ar": "معركة نينوى",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 627
+      }
+    },
+    "category": "military",
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "polity_ids": [
+      "eastern-roman-empire",
+      "sasanian-empire"
+    ],
+    "figure_ids": [
+      "heraclius"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q755966",
+    "summary": {
+      "en": "Heraclius defeats a Sasanian army near Nineveh, turning the war in Byzantium’s favour.",
+      "ar": "هزم هرقل جيشًا ساسانيًا قرب نينوى، فمالت الحرب لصالح بيزنطة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tang-dynasty-founded",
+    "title": {
+      "en": "Tang dynasty founded",
+      "ar": "قيام سلالة تانغ",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 618
+      }
+    },
+    "category": "political",
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "polity_ids": [
+      "tang-dynasty",
+      "sui-dynasty"
+    ],
+    "figure_ids": [
+      "taizong"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": null,
+    "summary": {
+      "en": "The Tang dynasty replaces the Sui and reunifies China.",
+      "ar": "حلّت سلالة تانغ محل سلالة سوي وأعادت توحيد الصين.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  }
+]

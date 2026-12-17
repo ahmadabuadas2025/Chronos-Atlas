@@ -74,8 +74,12 @@ function sourceFiles(dir: string): string[] {
 }
 
 describe('no Arabic UI copy outside messages/ar.json', () => {
-  // Character data, not copy: digit tables, script-detection ranges, the ﷺ ligature check.
-  const allowed = new Set(['lib/i18n/text.ts', 'components/ui/Medallion.tsx']);
+  // text.ts: digit tables; Medallion: the honorific glyphs; validate.ts: honorific patterns it rejects in names.
+  const allowed = new Set([
+    'lib/i18n/text.ts',
+    'components/ui/Medallion.tsx',
+    'lib/data/validate.ts',
+  ]);
   const ARABIC = /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]/;
 
   it('finds no Arabic-script strings in app/, components/, lib/, i18n/', () => {

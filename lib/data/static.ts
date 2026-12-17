@@ -1,0 +1,224 @@
+/**
+ * StaticJsonSource: the DataSource over the JSON tables in /data (validated with Zod at load).
+ * Server-side only (pages and server components); clients get the small results as props.
+ */
+import borderSnapshots from '@/data/border_snapshots.json';
+import countryPeriods from '@/data/country_periods.json';
+import documents from '@/data/documents.json';
+import events from '@/data/events.json';
+import figures from '@/data/figures.json';
+import images from '@/data/images.json';
+import polities from '@/data/polities.json';
+import sacredSequence from '@/data/sacred_sequence.json';
+import sources from '@/data/sources.json';
+import stats from '@/data/stats.json';
+import { PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
+import type { FocusMode } from '@/lib/url/state';
+import {
+  tables,
+  timeValueYearsAgo,
+  type AtlasEvent,
+  type Dataset,
+  type Figure,
+  type TableName,
+} from './schema';
+import type {
+  CountryAt,
+  DataSource,
+  EventFilters,
+  FigureFilters,
+  PolityAt,
+  SacredStep,
+  TimeWindow,
+  WorldAt,
+} from './source';
+
+/** Parse every table (throws on invalid data, so a bad file fails the build). */
+export function parseDataset(raw: Record<TableName, unknown>): Dataset {
+  const out = {} as Record<TableName, unknown>;
+  for (const name of Object.keys(tables) as TableName[]) out[name] = tables[name].parse(raw[name]);
+  return out as unknown as Dataset;
+}
+
+/** Years before 2026 (astronomical count, so there is no year-0 gap). */
+const yearsAgo = (t: TimePoint) =>
+  t.kind === 'ago' ? t.yearsAgo : PRESENT_YEAR - (t.year < 0 ? t.year + 1 : t.year);
+
+/** Central extent of a `when`, as [older, younger] in years ago. */
+export function whenExtent(w: AtlasEvent['when']): [number, number] {
+  return w.kind === 'point'
+    ? [timeValueYearsAgo(w.at), timeValueYearsAgo(w.at)]
+    : [timeValueYearsAgo(w.start), timeValueYearsAgo(w.end)];
+}
+
+/**
+ * When a birth year is unknown, a figure counts as living for at most this many years before
+ * their death. A query window only: it never produces a displayed date.
+ */
+const UNKNOWN_BIRTH_WINDOW = 100;
+
+function matchesFocus(tags: readonly string[], focus: FocusMode | undefined) {
+  if (!focus || focus === 'all') return true;
+  return tags.includes(focus === 'islam' ? 'islam' : 'prophets');
+}
+
+export interface StaticJsonSourceOptions {
+  /**
+   * Publishing mode: religious records are shown only once approved (and sacred-lane
+   * entries only with a reviewer). Rejected records are never shown.
+   */
+  publishedOnly: boolean;
+}
+
+export class StaticJsonSource implements DataSource {
+  private readonly d: Dataset;
+
+  constructor(
+    data: Dataset,
+    private readonly opts: StaticJsonSourceOptions,
+  ) {
+    const visible = <T extends { review_status: string; religious?: boolean }>(r: T) =>
+      r.review_status !== 'rejected' &&
+      (!opts.publishedOnly || !r.religious || r.review_status === 'approved');
+    this.d = {
+      ...data,
+      polities: data.polities.filter(visible),
+      border_snapshots: data.border_snapshots.filter(visible),
+      events: data.events.filter(visible),
+      figures: data.figures.filter(visible),
+      documents: data.documents.filter(visible),
+      images: data.images.filter(visible),
+      stats: data.stats.filter(visible),
+      country_periods: data.country_periods.filter(visible),
+      sacred_sequence: data.sacred_sequence.filter(
+        (s) => visible(s) && (!opts.publishedOnly || s.reviewed_by !== null),
+      ),
+    };
+  }
+
+  private snapshotsAt(year: number) {
+    return this.d.border_snapshots.filter((s) => s.valid.start <= year && year <= s.valid.end);
+  }
+
+  private polityAt(year: number, polityId: string): PolityAt | null {
+    const polity = this.d.polities.find((p) => p.id === polityId);
+    const snapshot = this.snapshotsAt(year).find((s) => s.polity_id === polityId);
+    if (!polity || !snapshot) return null;
+    const area =
+      this.d.stats.find((s) => s.metric === 'area' && s.id === `area-${snapshot.id}`) ?? null;
+    return { polity, snapshot, area };
+  }
+
+  async getWorldAt(t: TimePoint): Promise<WorldAt> {
+    if (t.kind !== 'year') return { t, polities: [] };
+    const ids = [...new Set(this.snapshotsAt(t.year).map((s) => s.polity_id))];
+    const polities = ids
+      .map((id) => this.polityAt(t.year, id))
+      .filter((p): p is PolityAt => p !== null);
+    polities.sort((a, b) => (b.area?.value ?? 0) - (a.area?.value ?? 0));
+    return { t, polities };
+  }
+
+  async getCountryAt(iso: string, t: TimePoint): Promise<CountryAt> {
+    const none: CountryAt = { iso, t, period: null, candidates: [], polity: null, snapshot: null };
+    if (t.kind !== 'year') return none;
+    const candidates = this.d.country_periods.filter(
+      (c) => c.iso === iso && c.valid.start <= t.year && t.year <= c.valid.end,
+    );
+    if (!candidates.length) return none;
+    const scored = candidates.map((c) => ({
+      c,
+      at: c.polity_id ? this.polityAt(t.year, c.polity_id) : null,
+    }));
+    scored.sort((a, b) => (a.at?.area?.value ?? Infinity) - (b.at?.area?.value ?? Infinity));
+    const best = scored[0]!;
+    return {
+      iso,
+      t,
+      period: best.c,
+      candidates,
+      polity: best.at?.polity ?? this.d.polities.find((p) => p.id === best.c.polity_id) ?? null,
+      snapshot: best.at?.snapshot ?? null,
+    };
+  }
+
+  async getEventsInWindow(t: TimePoint, window: TimeWindow, filters: EventFilters = {}) {
+    const now = yearsAgo(t);
+    const older = now + window.before;
+    const younger = now - window.after;
+    const out = this.d.events.filter((e) => {
+      const [start, end] = whenExtent(e.when);
+      if (start < younger || end > older) return false;
+      if (filters.categories && !filters.categories.includes(e.category)) return false;
+      if (filters.minImportance && e.importance < filters.minImportance) return false;
+      return matchesFocus(e.tags, filters.focus);
+    });
+    out.sort(
+      (a, b) => b.importance - a.importance || whenExtent(b.when)[0] - whenExtent(a.when)[0],
+    );
+    return filters.limit ? out.slice(0, filters.limit) : out;
+  }
+
+  async getFiguresAt(t: TimePoint, filters: FigureFilters = {}): Promise<Figure[]> {
+    const now = yearsAgo(t);
+    return this.d.figures.filter((f) => {
+      if (!f.died && !f.born) return false; // undated (e.g. prophets of the sacred lane)
+      const end = f.died ? timeValueYearsAgo(f.died, 'latest') : 0;
+      const start = f.born ? timeValueYearsAgo(f.born, 'earliest') : end + UNKNOWN_BIRTH_WINDOW;
+      if (now > start || now < end) return false;
+      if (filters.kinds && !filters.kinds.includes(f.kind)) return false;
+      if (filters.polityIds && !f.polity_ids.some((p) => filters.polityIds!.includes(p)))
+        return false;
+      return matchesFocus(f.tags, filters.focus);
+    });
+  }
+
+  async getSacredSequence(): Promise<SacredStep[]> {
+    return [...this.d.sacred_sequence]
+      .sort((a, b) => a.order - b.order)
+      .map((s) => ({ ...s, figure: this.d.figures.find((f) => f.id === s.figure_id) ?? null }));
+  }
+
+  async getDeepTimeEvents() {
+    return this.d.events
+      .filter((e) => e.tags.includes('deep-time'))
+      .sort((a, b) => whenExtent(b.when)[0] - whenExtent(a.when)[0]);
+  }
+
+  async getSources(ids: readonly string[]) {
+    return ids.map((id) => this.d.sources.find((s) => s.id === id)).filter((s) => s !== undefined);
+  }
+
+  async getImage(id: string) {
+    return this.d.images.find((i) => i.id === id) ?? null;
+  }
+
+  async getDocuments(filters: { focus?: FocusMode } = {}) {
+    return this.d.documents.filter((d) => matchesFocus(d.tags, filters.focus));
+  }
+}
+
+let cached: StaticJsonSource | null = null;
+
+/**
+ * The app's data source. Drafts of religious records are hidden unless ATLAS_SHOW_DRAFTS=1
+ * (for reviewers working locally); nothing religious is published without approval.
+ */
+export function getDataSource(): DataSource {
+  cached ??= new StaticJsonSource(
+    parseDataset({
+      sources,
+      polities,
+      border_snapshots: borderSnapshots,
+      events,
+      figures,
+      documents,
+      images,
+      stats,
+      country_periods: countryPeriods,
+      sacred_sequence: sacredSequence,
+    }),
+    { publishedOnly: process.env.ATLAS_SHOW_DRAFTS !== '1' },
+  );
+  return cached;
+}

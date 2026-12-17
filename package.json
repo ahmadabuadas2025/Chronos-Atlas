@@ -13,9 +13,12 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "format": "prettier --write .",
-    "check": "npm run lint && npm run typecheck && npm run i18n:check && npm run test",
+    "check": "npm run lint && npm run typecheck && npm run i18n:check && npm run validate:data && npm run test",
     "i18n": "node scripts/i18n.mjs",
-    "i18n:check": "node scripts/i18n.mjs --check"
+    "i18n:check": "node scripts/i18n.mjs --check",
+    "validate:data": "tsx scripts/validate-data.ts",
+    "data:import:cliopatria": "node scripts/data/import-cliopatria.mjs",
+    "data:bootstrap": "node scripts/data/bootstrap-curated.mjs"
   },
   "dependencies": {
     "next": "15.5.31",
@@ -38,8 +41,10 @@
     "eslint": "^9",
     "eslint-config-next": "15.5.31",
     "eslint-config-prettier": "^10",
+    "mapshaper": "^0.8.23",
     "prettier": "^3",
     "tailwindcss": "^4",
+    "tsx": "^4.23.16",
     "typescript": "^5.8",
     "vitest": "^3"
   }

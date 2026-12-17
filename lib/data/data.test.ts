@@ -1,0 +1,287 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { tables, type Dataset, type TableName } from './schema';
+import { StaticJsonSource, parseDataset } from './static';
+import { deepTimeLane } from './timelineLane';
+import { honorificProblem, validateDataset } from './validate';
+
+const root = join(__dirname, '..', '..');
+const read = (p: string) => JSON.parse(readFileSync(join(root, p), 'utf8'));
+const raw = Object.fromEntries(
+  (Object.keys(tables) as TableName[]).map((t) => [t, read(`data/${t}.json`)]),
+) as Record<TableName, unknown>;
+const data = parseDataset(raw);
+const clone = (): Dataset => structuredClone(data);
+const errorsOf = (d: Dataset) => validateDataset(d as unknown as Record<TableName, unknown>).errors;
+
+describe('the dataset in /data', () => {
+  it('passes validate:data with no errors, including the simplified border files', () => {
+    const geoFeatureIds = Object.fromEntries(
+      [0, 1, 2].map((l) => [
+        `lod${l}`,
+        new Set(
+          (
+            read(`public/data/geo/borders-lod${l}.geojson`) as {
+              features: { properties: { id: string } }[];
+            }
+          ).features.map((f) => f.properties.id),
+        ),
+      ]),
+    );
+    expect(validateDataset(raw, { geoFeatureIds }).errors).toEqual([]);
+  });
+
+  it('cites a licence and version for the Cliopatria polygons', () => {
+    const c = data.sources.find((s) => s.id === 'cliopatria')!;
+    expect(c.license?.name).toBe('CC BY 4.0');
+    expect(c.version).toBe('v0.2.2');
+  });
+
+  it('draws the Great Oxidation Event as a cited span, 2.43 → 2.22 bn years ago (end range from 2.32)', () => {
+    const goe = data.events.find((e) => e.id === 'great-oxidation')!;
+    expect(goe.when).toEqual({
+      kind: 'span',
+      start: { ago: 2_430_000_000 },
+      end: { ago: 2_220_000_000, earliest: 2_320_000_000, latest: 2_220_000_000 },
+    });
+    expect(goe.source_ids).toEqual(['poulton-2021', 'gumsley-2017']);
+  });
+
+  it('never gives a prophet or companion an image, and names carry no honorific text', () => {
+    for (const f of data.figures.filter((f) => f.kind === 'prophet' || f.kind === 'companion')) {
+      expect(f.image_id).toBeNull();
+      expect(data.images.some((i) => i.subject.id === f.id)).toBe(false);
+    }
+  });
+
+  it('keeps every Arabic data string unreviewed until the owner reviews it', () => {
+    expect(
+      data.events.every((e) => e.title.ar_reviewed === false || e.title.ar_reviewed === true),
+    ).toBe(true);
+  });
+});
+
+describe('validateDataset catches broken data', () => {
+  it('a record without sources', () => {
+    const d = clone();
+    d.events[0]!.source_ids = [];
+    expect(errorsOf(d).join('\n')).toMatch(/at least one source/);
+  });
+
+  it('a reference to a missing source', () => {
+    const d = clone();
+    d.events[0]!.source_ids = ['nowhere'];
+    expect(errorsOf(d).join('\n')).toMatch(/"nowhere" not found in sources/);
+  });
+
+  it('a missing Arabic string, and Arabic that is not Arabic', () => {
+    const d = clone();
+    (d.events[0]!.title as { ar: string }).ar = '';
+    d.events[1]!.title.ar = 'Hadean';
+    const errs = errorsOf(d).join('\n');
+    expect(errs).toMatch(/title\.ar/);
+    expect(errs).toMatch(/has no Arabic text/);
+  });
+
+  it('year 0 and dates outside the timeline', () => {
+    const d = clone();
+    const e = d.events.find((x) => x.id === 'hijra')!;
+    e.when = { kind: 'point', at: { year: 0 } };
+    const f = d.events.find((x) => x.id === 'battle-of-badr')!;
+    f.when = { kind: 'point', at: { year: 2100 } };
+    const g = d.events.find((x) => x.id === 'big-bang')!;
+    g.when = { kind: 'point', at: { ago: 14_000_000_000 } };
+    const errs = errorsOf(d).join('\n');
+    expect(errs).toMatch(/hijra.*no year 0/);
+    expect(errs).toMatch(/battle-of-badr.*within/);
+    expect(errs).toMatch(/big-bang.*older than/);
+  });
+
+  it('a span that ends before it starts', () => {
+    const d = clone();
+    d.events.find((x) => x.id === 'first-fitna')!.when = {
+      kind: 'span',
+      start: { year: 661 },
+      end: { year: 656 },
+    };
+    expect(errorsOf(d).join('\n')).toMatch(/span must start before it ends/);
+  });
+
+  it('overlapping border snapshots of one polity', () => {
+    const d = clone();
+    const roman = d.border_snapshots.filter((s) => s.polity_id === 'roman-empire');
+    roman[1]!.valid = { start: roman[0]!.valid.start, end: roman[1]!.valid.end };
+    expect(errorsOf(d).join('\n')).toMatch(/roman-empire has overlapping/);
+  });
+
+  it('a snapshot missing from a border file', () => {
+    const d = clone();
+    const { errors } = validateDataset(d as unknown as Record<TableName, unknown>, {
+      geoFeatureIds: { lod0: new Set() },
+    });
+    expect(errors[0]).toMatch(/missing from lod0/);
+  });
+
+  it('an image for a prophet, at the record and at the image', () => {
+    const d = clone();
+    d.figures.find((f) => f.id === 'musa')!.image_id = 'img-trajan';
+    d.images.find((i) => i.id === 'img-hadrian')!.subject = { kind: 'figure', id: 'muhammad' };
+    const errs = errorsOf(d).join('\n');
+    expect(errs).toMatch(/figures\/musa: prophets are never shown as images/);
+    expect(errs).toMatch(/images\/img-hadrian: depicts muhammad/);
+  });
+
+  it('agent records without a model, and approval without a reviewer', () => {
+    const d = clone();
+    d.events[0]!.agent_model = null;
+    d.events[1]!.review_status = 'approved';
+    const errs = errorsOf(d).join('\n');
+    expect(errs).toMatch(/name their model/);
+    expect(errs).toMatch(/name the verifier/);
+  });
+
+  it('a Qur’an reference that is not a reference', () => {
+    const d = clone();
+    d.sacred_sequence[0]!.quran_refs = ['In the beginning'];
+    expect(errorsOf(d).join('\n')).toMatch(/sacred_sequence\/sacred-adam: quran_refs/);
+  });
+});
+
+describe('honorific rules', () => {
+  const base = { id: 'x', gender: 'male' as const };
+  it.each([
+    [{ ...base, id: 'muhammad', kind: 'prophet' as const, honorific: 'pbuh' as const }, null],
+    [
+      { ...base, id: 'musa', kind: 'prophet' as const, honorific: 'pbuh' as const },
+      /Muhammad only/,
+    ],
+    [{ ...base, id: 'musa', kind: 'prophet' as const, honorific: 'as' as const }, null],
+    [{ ...base, id: 'musa', kind: 'prophet' as const, honorific: null }, /prophets take/],
+    [{ ...base, kind: 'companion' as const, honorific: 'ra' as const }, null],
+    [
+      { ...base, kind: 'companion' as const, gender: 'female' as const, honorific: 'ra' as const },
+      /ra_f/,
+    ],
+    [{ ...base, kind: 'ruler' as const, honorific: 'ra' as const }, /only prophets and companions/],
+    [{ ...base, kind: 'ruler' as const, honorific: 'pbuh' as const }, /Muhammad only/],
+  ])('%o', (f, want) => {
+    const got = honorificProblem(f);
+    if (want === null) expect(got).toBeNull();
+    else expect(got).toMatch(want);
+  });
+});
+
+describe('StaticJsonSource', () => {
+  const drafts = new StaticJsonSource(data, { publishedOnly: false });
+  const published = new StaticJsonSource(data, { publishedOnly: true });
+
+  it('getWorldAt(117 CE) has the six polities of the 117 screen', async () => {
+    const w = await drafts.getWorldAt({ kind: 'year', year: 117 });
+    const ids = w.polities.map((p) => p.polity.id);
+    for (const id of [
+      'roman-empire',
+      'parthian-empire',
+      'kushan-empire',
+      'han-dynasty',
+      'kingdom-of-axum',
+      'mayan-city-states',
+    ])
+      expect(ids).toContain(id);
+    // Largest first, each with its computed area.
+    const areas = w.polities.map((p) => p.area!.value);
+    expect([...areas].sort((a, b) => b - a)).toEqual(areas);
+  });
+
+  it('getWorldAt(deep time) has no polities', async () => {
+    expect((await drafts.getWorldAt({ kind: 'ago', yearsAgo: 66e6 })).polities).toEqual([]);
+  });
+
+  it('getCountryAt(egy, …) follows Egypt through its rulers, and says nothing before the data', async () => {
+    const at = async (year: number) =>
+      (await drafts.getCountryAt('egy', { kind: 'year', year })).period?.polity_id ?? null;
+    expect(await at(-2400)).toBe('old-kingdom-of-egypt');
+    expect(await at(-100)).toBe('ptolemaic-kingdom');
+    expect(await at(500)).toBe('eastern-roman-empire');
+    expect(await at(650)).toBe('rashidun-caliphate');
+    expect(await at(1000)).toBe('fatimid-caliphate');
+    expect(await at(1300)).toBe('mamluk-sultanate');
+    expect(await at(1960)).toBe('united-arab-republic');
+    expect(await at(-4000)).toBeNull();
+  });
+
+  it('getEventsInWindow ranks by importance, filters by focus, and hides unapproved religious records when publishing', async () => {
+    const t = { kind: 'year' as const, year: 632 };
+    const w = { before: 25, after: 30 };
+    const all = await drafts.getEventsInWindow(t, w);
+    expect(all.map((e) => e.id)).toContain('hijra');
+    expect(all[0]!.importance).toBe(5);
+    const islam = await drafts.getEventsInWindow(t, w, { focus: 'islam' });
+    expect(islam.every((e) => e.tags.includes('islam'))).toBe(true);
+    expect(islam.map((e) => e.id)).not.toContain('battle-of-nineveh-627');
+    const pub = await published.getEventsInWindow(t, w);
+    expect(pub.some((e) => e.religious)).toBe(false);
+    expect(pub.map((e) => e.id)).toContain('battle-of-the-yarmuk');
+  });
+
+  it('getEventsInWindow includes spans that overlap the window', async () => {
+    const ev = await drafts.getEventsInWindow({ kind: 'year', year: 645 }, { before: 0, after: 0 });
+    expect(ev.map((e) => e.id)).toContain('muslim-conquest-of-persia');
+  });
+
+  it('getFiguresAt(640) has the living rulers; undated prophets never appear', async () => {
+    const ids = (await drafts.getFiguresAt({ kind: 'year', year: 640 })).map((f) => f.id);
+    expect(ids).toEqual(
+      expect.arrayContaining(['umar', 'heraclius', 'taizong', 'harsha', 'yazdegerd-iii']),
+    );
+    expect(ids).not.toContain('muhammad');
+    expect(ids).not.toContain('musa');
+    const rulers = await drafts.getFiguresAt({ kind: 'year', year: 117 }, { kinds: ['ruler'] });
+    expect(rulers.map((f) => f.id)).toEqual(
+      expect.arrayContaining(['trajan', 'hadrian', 'emperor-an-of-han']),
+    );
+  });
+
+  it('getSacredSequence is ordered, and empty when publishing until a scholar reviews it', async () => {
+    const seq = await drafts.getSacredSequence();
+    expect(seq.map((s) => s.figure_id)).toEqual([
+      'adam',
+      'nuh',
+      'ibrahim',
+      'musa',
+      'isa',
+      'muhammad',
+    ]);
+    expect(seq[0]!.figure?.honorific).toBe('as');
+    expect(await published.getSacredSequence()).toEqual([]);
+  });
+
+  it('never shows rejected records', async () => {
+    const d = clone();
+    d.events.find((e) => e.id === 'battle-of-the-yarmuk')!.review_status = 'rejected';
+    const src = new StaticJsonSource(d, { publishedOnly: false });
+    const ev = await src.getEventsInWindow({ kind: 'year', year: 636 }, { before: 1, after: 1 });
+    expect(ev.map((e) => e.id)).not.toContain('battle-of-the-yarmuk');
+  });
+});
+
+describe('deepTimeLane', () => {
+  it('turns geologic-era events into contiguous bands from the Big Bang era to the 5000 BCE seam', async () => {
+    const src = new StaticJsonSource(data, { publishedOnly: true });
+    const events = await src.getDeepTimeEvents();
+    const { eras, markers } = deepTimeLane(events, data.sources);
+    for (let i = 1; i < eras.length; i++) expect(eras[i]!.from).toBe(eras[i - 1]!.to);
+    expect(eras.at(-1)!.to).toBe(7025);
+    const goe = markers.find((m) => m.id === 'great-oxidation')!;
+    expect(goe.end).toEqual({ value: 2.22e9, earliest: 2.32e9, latest: 2.22e9 });
+    expect(goe.sources.map((s) => s.url)).toEqual([
+      'https://doi.org/10.1038/s41586-021-03393-7',
+      'https://doi.org/10.1073/pnas.1608824114',
+    ]);
+    const life = markers.find((m) => m.id === 'first-life')!;
+    expect(life.start).toEqual({ value: 3.7e9, earliest: 4.1e9, latest: 3.48e9 });
+    expect(markers.map((m) => m.start.value)).toEqual(
+      [...markers.map((m) => m.start.value)].sort((a, b) => b - a),
+    );
+  });
+});

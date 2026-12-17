@@ -6,9 +6,8 @@ import { Button } from '@/components/ui/Button';
 import { Chip } from '@/components/ui/Chip';
 import { MinusIcon, PlusIcon } from '@/components/ui/icons';
 import { dirFor, type Locale } from '@/i18n/routing';
-import { colors, type ColorToken } from '@/lib/design/tokens';
+import { colors } from '@/lib/design/tokens';
 import { ui } from '@/lib/i18n/catalog';
-import type { LocalizedText } from '@/lib/i18n/text';
 import { rafThrottle } from '@/lib/perf/rafThrottle';
 import { useAtlas } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
@@ -28,20 +27,13 @@ import {
 } from '@/lib/time/view';
 import { TimeLabel } from '@/components/shell/TimeLabel';
 import { useElementWidth, useTextMeasure } from './hooks';
-import { MarkerLane, type TimelineMarker } from './MarkerLane';
+import type { TimelineEra, TimelineMarker } from '@/lib/data/timelineLane';
+import { MarkerLane } from './MarkerLane';
 
-export interface TimelineEra {
-  id: string;
-  /** Older bound, years ago. */
-  from: number;
-  /** Younger bound, years ago. */
-  to: number;
-  label: LocalizedText;
-  color: ColorToken;
-}
+export type { TimelineEra };
 
 export interface TimelineProps {
-  /** Deep-time eras and markers from data/deep-time.json (validated on the server). */
+  /** Deep-time eras and markers: events from the DataSource (see lib/data/timelineLane.ts). */
   deepEras: TimelineEra[];
   markers: TimelineMarker[];
 }

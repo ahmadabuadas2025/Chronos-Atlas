@@ -1,0 +1,900 @@
+[
+  {
+    "id": "muhammad",
+    "name": {
+      "en": "Muhammad",
+      "ar": "محمد",
+      "ar_reviewed": false
+    },
+    "kind": "prophet",
+    "roles": [
+      "prophet"
+    ],
+    "gender": "male",
+    "honorific": "pbuh",
+    "born": {
+      "year": 570,
+      "latest": 571
+    },
+    "died": {
+      "year": 632
+    },
+    "polity_ids": [],
+    "tags": [
+      "islam",
+      "prophets"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q9458",
+    "openiti_id": null,
+    "summary": {
+      "en": "The Prophet of Islam ﷺ; born in Mecca, he died in Medina in 632.",
+      "ar": "نبي الإسلام ﷺ؛ وُلد في مكة وتوفي في المدينة سنة ٦٣٢.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khadijah",
+    "name": {
+      "en": "Khadija bint Khuwaylid",
+      "ar": "خديجة بنت خويلد",
+      "ar_reviewed": false
+    },
+    "kind": "companion",
+    "roles": [
+      "merchant"
+    ],
+    "gender": "female",
+    "honorific": "ra_f",
+    "born": null,
+    "died": {
+      "year": 619
+    },
+    "polity_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q42034",
+    "openiti_id": null,
+    "summary": {
+      "en": "The first wife of the Prophet Muhammad ﷺ and the first to accept Islam.",
+      "ar": "أولى زوجات النبي محمد ﷺ وأول من آمن به.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "abu-bakr",
+    "name": {
+      "en": "Abu Bakr",
+      "ar": "أبو بكر الصديق",
+      "ar_reviewed": false
+    },
+    "kind": "companion",
+    "roles": [
+      "caliph"
+    ],
+    "gender": "male",
+    "honorific": "ra",
+    "born": {
+      "year": 573
+    },
+    "died": {
+      "year": 634
+    },
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q334923",
+    "openiti_id": null,
+    "summary": {
+      "en": "Companion of the Prophet ﷺ and the first caliph (632–634).",
+      "ar": "صاحب النبي ﷺ وأول الخلفاء (٦٣٢–٦٣٤).",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "umar",
+    "name": {
+      "en": "Umar ibn al-Khattab",
+      "ar": "عمر بن الخطاب",
+      "ar_reviewed": false
+    },
+    "kind": "companion",
+    "roles": [
+      "caliph"
+    ],
+    "gender": "male",
+    "honorific": "ra",
+    "born": {
+      "year": 583
+    },
+    "died": {
+      "year": 644
+    },
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q8467",
+    "openiti_id": null,
+    "summary": {
+      "en": "The second caliph (634–644), under whom Syria, Iraq, Egypt and much of Iran were conquered.",
+      "ar": "الخليفة الثاني (٦٣٤–٦٤٤)، وفي عهده فُتحت الشام والعراق ومصر وأكثر إيران.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "uthman",
+    "name": {
+      "en": "Uthman ibn Affan",
+      "ar": "عثمان بن عفان",
+      "ar_reviewed": false
+    },
+    "kind": "companion",
+    "roles": [
+      "caliph"
+    ],
+    "gender": "male",
+    "honorific": "ra",
+    "born": {
+      "year": 574,
+      "latest": 575
+    },
+    "died": {
+      "year": 656
+    },
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q37731",
+    "openiti_id": null,
+    "summary": {
+      "en": "The third caliph (644–656), remembered for the standard written copy of the Qur’an.",
+      "ar": "الخليفة الثالث (٦٤٤–٦٥٦)، ويُذكر بجمع المصحف في نسخة معتمدة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ali",
+    "name": {
+      "en": "Ali ibn Abi Talib",
+      "ar": "علي بن أبي طالب",
+      "ar_reviewed": false
+    },
+    "kind": "companion",
+    "roles": [
+      "caliph"
+    ],
+    "gender": "male",
+    "honorific": "ra",
+    "born": {
+      "year": 599
+    },
+    "died": {
+      "year": 661
+    },
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q39619",
+    "openiti_id": null,
+    "summary": {
+      "en": "Cousin and son-in-law of the Prophet ﷺ and the fourth caliph (656–661).",
+      "ar": "ابن عم النبي ﷺ وصهره، ورابع الخلفاء (٦٥٦–٦٦١).",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "aisha",
+    "name": {
+      "en": "Aisha bint Abi Bakr",
+      "ar": "عائشة بنت أبي بكر",
+      "ar_reviewed": false
+    },
+    "kind": "companion",
+    "roles": [
+      "scholar"
+    ],
+    "gender": "female",
+    "honorific": "ra_f",
+    "born": null,
+    "died": {
+      "year": 678,
+      "earliest": 677
+    },
+    "polity_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q4730963",
+    "openiti_id": null,
+    "summary": {
+      "en": "Wife of the Prophet ﷺ and a major transmitter of hadith.",
+      "ar": "زوجة النبي ﷺ ومن أكثر رواة الحديث.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khalid-ibn-al-walid",
+    "name": {
+      "en": "Khalid ibn al-Walid",
+      "ar": "خالد بن الوليد",
+      "ar_reviewed": false
+    },
+    "kind": "companion",
+    "roles": [
+      "general"
+    ],
+    "gender": "male",
+    "honorific": "ra",
+    "born": {
+      "year": 582
+    },
+    "died": {
+      "year": 642
+    },
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q26918",
+    "openiti_id": null,
+    "summary": {
+      "en": "Commander in the Ridda Wars and the conquest of Syria, including the Yarmuk.",
+      "ar": "قائد في حروب الردة وفتح الشام، ومنها اليرموك.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "heraclius",
+    "name": {
+      "en": "Heraclius",
+      "ar": "هرقل",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "roles": [
+      "emperor"
+    ],
+    "gender": "male",
+    "honorific": null,
+    "born": {
+      "year": 575
+    },
+    "died": {
+      "year": 641
+    },
+    "polity_ids": [
+      "eastern-roman-empire"
+    ],
+    "tags": [],
+    "image_id": "img-heraclius",
+    "religious": false,
+    "wikidata_qid": "Q41852",
+    "openiti_id": null,
+    "summary": {
+      "en": "Byzantine emperor (610–641) who defeated the Sasanians and then lost Syria and Egypt to the caliphate.",
+      "ar": "إمبراطور بيزنطي (٦١٠–٦٤١) هزم الساسانيين ثم خسر الشام ومصر للخلافة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khosrow-ii",
+    "name": {
+      "en": "Khosrow II",
+      "ar": "كسرى الثاني",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "roles": [
+      "shahanshah"
+    ],
+    "gender": "male",
+    "honorific": null,
+    "born": {
+      "year": 570
+    },
+    "died": {
+      "year": 628
+    },
+    "polity_ids": [
+      "sasanian-empire"
+    ],
+    "tags": [],
+    "image_id": "img-khosrow-ii",
+    "religious": false,
+    "wikidata_qid": "Q212732",
+    "openiti_id": null,
+    "summary": {
+      "en": "Sasanian king of kings whose war with Byzantium reached Egypt and Constantinople.",
+      "ar": "ملك ملوك الساسانيين، بلغت حربه مع بيزنطة مصر والقسطنطينية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "yazdegerd-iii",
+    "name": {
+      "en": "Yazdegerd III",
+      "ar": "يزدجرد الثالث",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "roles": [
+      "shahanshah"
+    ],
+    "gender": "male",
+    "honorific": null,
+    "born": {
+      "year": 624
+    },
+    "died": {
+      "year": 652
+    },
+    "polity_ids": [
+      "sasanian-empire"
+    ],
+    "tags": [],
+    "image_id": "img-yazdegerd-iii",
+    "religious": false,
+    "wikidata_qid": "Q208463",
+    "openiti_id": null,
+    "summary": {
+      "en": "The last Sasanian king, who died in flight after the Muslim conquest of Iran.",
+      "ar": "آخر ملوك الساسانيين، مات هاربًا بعد الفتح الإسلامي لإيران.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "taizong",
+    "name": {
+      "en": "Emperor Taizong of Tang",
+      "ar": "الإمبراطور تايزونغ",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "roles": [
+      "emperor"
+    ],
+    "gender": "male",
+    "honorific": null,
+    "born": {
+      "year": 598
+    },
+    "died": {
+      "year": 649
+    },
+    "polity_ids": [
+      "tang-dynasty"
+    ],
+    "tags": [],
+    "image_id": "img-taizong",
+    "religious": false,
+    "wikidata_qid": "Q9701",
+    "openiti_id": null,
+    "summary": {
+      "en": "Second Tang emperor (626–649), who consolidated the dynasty and expanded it into Central Asia.",
+      "ar": "ثاني أباطرة تانغ (٦٢٦–٦٤٩)، رسّخ حكم السلالة ووسّعه في آسيا الوسطى.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "harsha",
+    "name": {
+      "en": "Harsha",
+      "ar": "هارشا",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "roles": [
+      "king"
+    ],
+    "gender": "male",
+    "honorific": null,
+    "born": {
+      "year": 590
+    },
+    "died": {
+      "year": 647
+    },
+    "polity_ids": [
+      "harshas-empire"
+    ],
+    "tags": [],
+    "image_id": "img-harsha",
+    "religious": false,
+    "wikidata_qid": "Q216895",
+    "openiti_id": null,
+    "summary": {
+      "en": "King who ruled much of northern India from Kannauj in the early seventh century.",
+      "ar": "ملك حكم معظم شمال الهند من قنّوج في مطلع القرن السابع.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "trajan",
+    "name": {
+      "en": "Trajan",
+      "ar": "تراجان",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "roles": [
+      "emperor"
+    ],
+    "gender": "male",
+    "honorific": null,
+    "born": {
+      "year": 53
+    },
+    "died": {
+      "year": 117
+    },
+    "polity_ids": [
+      "roman-empire"
+    ],
+    "tags": [],
+    "image_id": "img-trajan",
+    "religious": false,
+    "wikidata_qid": "Q1425",
+    "openiti_id": null,
+    "summary": {
+      "en": "Roman emperor (98–117) under whom the empire reached its greatest extent.",
+      "ar": "إمبراطور روماني (٩٨–١١٧) بلغت الإمبراطورية في عهده أقصى اتساعها.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "hadrian",
+    "name": {
+      "en": "Hadrian",
+      "ar": "هادريان",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "roles": [
+      "emperor"
+    ],
+    "gender": "male",
+    "honorific": null,
+    "born": {
+      "year": 76
+    },
+    "died": {
+      "year": 138
+    },
+    "polity_ids": [
+      "roman-empire"
+    ],
+    "tags": [],
+    "image_id": "img-hadrian",
+    "religious": false,
+    "wikidata_qid": "Q1427",
+    "openiti_id": null,
+    "summary": {
+      "en": "Roman emperor (117–138) who consolidated the frontiers, including Hadrian’s Wall in Britain.",
+      "ar": "إمبراطور روماني (١١٧–١٣٨) ثبّت حدود الإمبراطورية، ومنها سور هادريان في بريطانيا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emperor-an-of-han",
+    "name": {
+      "en": "Emperor An of Han",
+      "ar": "الإمبراطور آن من هان",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "roles": [
+      "emperor"
+    ],
+    "gender": "male",
+    "honorific": null,
+    "born": {
+      "year": 94
+    },
+    "died": {
+      "year": 125
+    },
+    "polity_ids": [
+      "han-dynasty"
+    ],
+    "tags": [],
+    "image_id": null,
+    "religious": false,
+    "wikidata_qid": "Q7285",
+    "openiti_id": null,
+    "summary": {
+      "en": "Eastern Han emperor reigning in 117.",
+      "ar": "إمبراطور من سلالة هان الشرقية كان يحكم سنة ١١٧.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "adam",
+    "name": {
+      "en": "Adam",
+      "ar": "آدم",
+      "ar_reviewed": false
+    },
+    "kind": "prophet",
+    "roles": [
+      "prophet"
+    ],
+    "gender": "male",
+    "honorific": "as",
+    "born": null,
+    "died": null,
+    "polity_ids": [],
+    "tags": [
+      "prophets"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q2001710",
+    "openiti_id": null,
+    "summary": {
+      "en": "The first human and the first prophet in Islamic belief.",
+      "ar": "أول البشر وأول الأنبياء في العقيدة الإسلامية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata",
+      "quran"
+    ]
+  },
+  {
+    "id": "nuh",
+    "name": {
+      "en": "Noah (Nuh)",
+      "ar": "نوح",
+      "ar_reviewed": false
+    },
+    "kind": "prophet",
+    "roles": [
+      "prophet"
+    ],
+    "gender": "male",
+    "honorific": "as",
+    "born": null,
+    "died": null,
+    "polity_ids": [],
+    "tags": [
+      "prophets"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q1782672",
+    "openiti_id": null,
+    "summary": {
+      "en": "Prophet sent to his people, saved with the believers in the ark.",
+      "ar": "نبي أُرسل إلى قومه ونجا مع المؤمنين في السفينة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata",
+      "quran"
+    ]
+  },
+  {
+    "id": "ibrahim",
+    "name": {
+      "en": "Abraham (Ibrahim)",
+      "ar": "إبراهيم",
+      "ar_reviewed": false
+    },
+    "kind": "prophet",
+    "roles": [
+      "prophet"
+    ],
+    "gender": "male",
+    "honorific": "as",
+    "born": null,
+    "died": null,
+    "polity_ids": [],
+    "tags": [
+      "prophets"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q1768161",
+    "openiti_id": null,
+    "summary": {
+      "en": "Prophet revered as the forefather of the Abrahamic faiths.",
+      "ar": "نبي يُجلّ بوصفه أبا الأديان الإبراهيمية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata",
+      "quran"
+    ]
+  },
+  {
+    "id": "musa",
+    "name": {
+      "en": "Moses (Musa)",
+      "ar": "موسى",
+      "ar_reviewed": false
+    },
+    "kind": "prophet",
+    "roles": [
+      "prophet"
+    ],
+    "gender": "male",
+    "honorific": "as",
+    "born": null,
+    "died": null,
+    "polity_ids": [],
+    "tags": [
+      "prophets"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q1990155",
+    "openiti_id": null,
+    "summary": {
+      "en": "Prophet sent to Pharaoh and the Children of Israel.",
+      "ar": "نبي أُرسل إلى فرعون وبني إسرائيل.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata",
+      "quran"
+    ]
+  },
+  {
+    "id": "isa",
+    "name": {
+      "en": "Jesus (Isa)",
+      "ar": "عيسى",
+      "ar_reviewed": false
+    },
+    "kind": "prophet",
+    "roles": [
+      "prophet"
+    ],
+    "gender": "male",
+    "honorific": "as",
+    "born": null,
+    "died": null,
+    "polity_ids": [],
+    "tags": [
+      "prophets"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q51664",
+    "openiti_id": null,
+    "summary": {
+      "en": "Prophet, son of Maryam, in Islamic belief.",
+      "ar": "نبي، ابن مريم، في العقيدة الإسلامية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata",
+      "quran"
+    ]
+  }
+]

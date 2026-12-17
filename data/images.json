@@ -1,0 +1,205 @@
+[
+  {
+    "id": "img-heraclius",
+    "file": "Heraclius and Heraclius Constantine solidus.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Heraclius_and_Heraclius_Constantine_solidus.jpg",
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Heraclius_and_Heraclius_Constantine_solidus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": {
+      "en": "Gold solidus of Heraclius with his son Heraclius Constantine",
+      "ar": "دينار ذهبي لهرقل مع ابنه هرقل قسطنطين",
+      "ar_reviewed": false
+    },
+    "credit": "Unknown author",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "figure",
+      "id": "heraclius"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-khosrow-ii",
+    "file": "KhosrauIIGoldCoinCroppedHistoryofIran.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:KhosrauIIGoldCoinCroppedHistoryofIran.jpg",
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/KhosrauIIGoldCoinCroppedHistoryofIran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": {
+      "en": "Gold coin of Khosrow II",
+      "ar": "عملة ذهبية لكسرى الثاني",
+      "ar_reviewed": false
+    },
+    "credit": "Classical Numismatic Group; [1]",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "subject": {
+      "kind": "figure",
+      "id": "khosrow-ii"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-yazdegerd-iii",
+    "file": "Coin of the Sasanian king Yazdegerd III, 651 mint (Cropped).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Coin_of_the_Sasanian_king_Yazdegerd_III,_651_mint_(Cropped).jpg",
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Coin_of_the_Sasanian_king_Yazdegerd_III%2C_651_mint_%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": {
+      "en": "Silver coin of Yazdegerd III",
+      "ar": "عملة فضية ليزدجرد الثالث",
+      "ar_reviewed": false
+    },
+    "credit": "Classical Numismatic Group; [1]",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "subject": {
+      "kind": "figure",
+      "id": "yazdegerd-iii"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-taizong",
+    "file": "TangTaizong.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:TangTaizong.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/TangTaizong.jpg/960px-TangTaizong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Portrait of Emperor Taizong of Tang",
+      "ar": "صورة الإمبراطور تايزونغ",
+      "ar_reviewed": false
+    },
+    "credit": "Unknown artist",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "figure",
+      "id": "taizong"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-harsha",
+    "file": "Harshavardhana Circa AD 606-647.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Harshavardhana_Circa_AD_606-647.jpg",
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Harshavardhana_Circa_AD_606-647.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": {
+      "en": "Coin of Harsha",
+      "ar": "عملة للملك هارشا",
+      "ar_reviewed": false
+    },
+    "credit": "CNG Coins",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "subject": {
+      "kind": "figure",
+      "id": "harsha"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-trajan",
+    "file": "Traianus Glyptothek Munich 336.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Traianus_Glyptothek_Munich_336.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Traianus_Glyptothek_Munich_336.jpg/960px-Traianus_Glyptothek_Munich_336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Marble bust of Trajan",
+      "ar": "تمثال نصفي رخامي لتراجان",
+      "ar_reviewed": false
+    },
+    "credit": "Unknown artist",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "figure",
+      "id": "trajan"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-hadrian",
+    "file": "Bust Hadrian Musei Capitolini MC817.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Bust_Hadrian_Musei_Capitolini_MC817.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bust_Hadrian_Musei_Capitolini_MC817.jpg/960px-Bust_Hadrian_Musei_Capitolini_MC817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Marble bust of Hadrian",
+      "ar": "تمثال نصفي رخامي لهادريان",
+      "ar_reviewed": false
+    },
+    "credit": "Marie-Lan Nguyen",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "figure",
+      "id": "hadrian"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  }
+]

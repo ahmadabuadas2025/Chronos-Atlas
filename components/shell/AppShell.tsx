@@ -1,7 +1,8 @@
 import { getTranslations } from 'next-intl/server';
 import { Suspense, type ReactNode } from 'react';
 import { Timeline } from '@/components/timeline/Timeline';
-import { deepTime } from '@/lib/data/deepTime';
+import { getDataSource } from '@/lib/data/static';
+import { deepTimeLane } from '@/lib/data/timelineLane';
 import { AtlasStoreProvider } from '@/lib/store/provider';
 import type { UrlState } from '@/lib/url/state';
 import { Header } from './Header';
@@ -19,6 +20,12 @@ interface AppShellProps {
 
 export async function AppShell({ initialState, title, subtitle, children }: AppShellProps) {
   const t = await getTranslations();
+  const data = getDataSource();
+  const deepEvents = await data.getDeepTimeEvents();
+  const lane = deepTimeLane(
+    deepEvents,
+    await data.getSources([...new Set(deepEvents.flatMap((e) => e.source_ids))]),
+  );
 
   return (
     <AtlasStoreProvider initialState={initialState}>
@@ -61,25 +68,7 @@ export async function AppShell({ initialState, title, subtitle, children }: AppS
               <p className="t-body-sm text-(--fg-muted)">{t('noData')}</p>
             </section>
 
-            <Timeline
-              deepEras={deepTime.eras.map(({ id, from, to, label, color }) => ({
-                id,
-                from,
-                to,
-                label,
-                color,
-              }))}
-              markers={deepTime.markers.map(
-                ({ id, yearsAgo, range, label, certainty, sources }) => ({
-                  id,
-                  yearsAgo,
-                  range,
-                  label,
-                  certainty,
-                  sources,
-                }),
-              )}
-            />
+            <Timeline deepEras={lane.eras} markers={lane.markers} />
           </main>
 
           <aside

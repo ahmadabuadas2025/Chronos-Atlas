@@ -1,0 +1,467 @@
+/**
+ * The data model: one source of truth (Zod) for validation and TypeScript types.
+ *
+ * Every table is an array of records in data/<table>.json. Records carry provenance
+ * (who created them, human or agent; review status; certainty; sources), so AI agents
+ * can propose records later without schema changes: an agent writes review_status
+ * "draft" with created_by "agent" and its model name, and a human verifies or approves.
+ *
+ * Postgres mapping (later): one table per key below; localized fields flatten to
+ * <field>_en / <field>_ar / <field>_ar_reviewed columns; `when` to start/end columns.
+ * See docs/rag-plan.md.
+ */
+import { z } from 'zod';
+import { certaintyLevels } from '@/lib/design/labels';
+import { colors, type ColorToken } from '@/lib/design/tokens';
+import { MAX_YEARS_AGO, MIN_YEAR, PRESENT_YEAR, ZONE_BOUNDARY_YEARS_AGO } from '@/lib/time/types';
+
+// ---------- Primitives ----------
+
+/** Our own stable IDs: lowercase kebab-case slugs. Never reused, never renamed. */
+export const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'must be a kebab-case slug');
+export const wikidataQid = z.string().regex(/^Q[1-9]\d*$/, 'must be a Wikidata QID like Q2277');
+/** OpenITI text or author URI, e.g. 0310Tabari.Tarikh */
+export const openitiId = z.string().regex(/^\d{4}[A-Za-z]+(?:\.[A-Za-z0-9]+){0,2}$/);
+/** Qur'an reference only (never the text): "2:30-38", "71:1-28", "33:40". */
+export const quranRef = z
+  .string()
+  .regex(/^(?:[1-9]\d?|10\d|11[0-4]):[1-9]\d{0,2}(?:-[1-9]\d{0,2})?$/);
+const httpsUrl = z.url({ protocol: /^https$/ });
+
+/** Every user-facing data string: both languages, and its own Arabic review flag. */
+export const localized = z
+  .object({ en: z.string().trim().min(1), ar: z.string().trim().min(1), ar_reviewed: z.boolean() })
+  .strict();
+
+export const certainty = z.enum(certaintyLevels);
+export const colorToken = z.enum(Object.keys(colors) as [ColorToken, ...ColorToken[]]);
+
+// ---------- Time ----------
+
+/** Calendar year: integer, BCE negative, no year 0, inside 5000 BCE … 2026. */
+export const calendarYear = z
+  .number()
+  .int()
+  .refine((y) => y !== 0, 'there is no year 0')
+  .refine(
+    (y) => y >= MIN_YEAR && y <= PRESENT_YEAR,
+    `year must be within ${MIN_YEAR} … ${PRESENT_YEAR}`,
+  );
+
+/** Years before present, for deep time only (older than 5000 BCE). */
+export const deepYearsAgo = z
+  .number()
+  .positive()
+  .refine(
+    (n) => n > ZONE_BOUNDARY_YEARS_AGO,
+    'years-ago values are for deep time (older than 5000 BCE)',
+  )
+  .refine((n) => n <= MAX_YEARS_AGO, `must not be older than ${MAX_YEARS_AGO} years`);
+
+/**
+ * A moment with an optional uncertainty range. `earliest`/`latest` are in the same unit
+ * as the value: years for { year }, years ago for { ago } (so earliest ≥ value ≥ latest there).
+ */
+export const timeValue = z.union([
+  z
+    .object({
+      year: calendarYear,
+      earliest: calendarYear.optional(),
+      latest: calendarYear.optional(),
+    })
+    .strict()
+    .refine(
+      (v) => (v.earliest ?? v.year) <= v.year && v.year <= (v.latest ?? v.year),
+      'need earliest ≤ year ≤ latest',
+    ),
+  z
+    .object({
+      ago: deepYearsAgo,
+      earliest: z.number().positive().optional(),
+      latest: z.number().positive().optional(),
+    })
+    .strict()
+    .refine(
+      (v) => (v.earliest ?? v.ago) >= v.ago && v.ago >= (v.latest ?? v.ago),
+      'need earliest ≥ ago ≥ latest (years ago)',
+    ),
+]);
+export type TimeValue = z.infer<typeof timeValue>;
+
+/** Years before 2026 for a time value (comparable across both units). */
+export function timeValueYearsAgo(
+  v: TimeValue,
+  bound: 'value' | 'earliest' | 'latest' = 'value',
+): number {
+  if ('ago' in v) return bound === 'value' ? v.ago : (v[bound] ?? v.ago);
+  const y = bound === 'value' ? v.year : (v[bound] ?? v.year);
+  return PRESENT_YEAR - (y < 0 ? y + 1 : y);
+}
+
+export const pointWhen = z.object({ kind: z.literal('point'), at: timeValue }).strict();
+export const spanWhen = z
+  .object({ kind: z.literal('span'), start: timeValue, end: timeValue })
+  .strict()
+  .refine(
+    (w) => timeValueYearsAgo(w.start) >= timeValueYearsAgo(w.end),
+    'span must start before it ends',
+  );
+export const when = z.union([pointWhen, spanWhen]);
+export type When = z.infer<typeof when>;
+
+/** A span in calendar years only (polity validity, border snapshots, country periods). */
+export const yearSpan = z
+  .object({ start: calendarYear, end: calendarYear })
+  .strict()
+  .refine((s) => s.start <= s.end, 'start must not be after end');
+
+// ---------- Provenance ----------
+
+export const reviewStatus = z.enum(['draft', 'verified', 'approved', 'rejected']);
+export type ReviewStatus = z.infer<typeof reviewStatus>;
+
+const provenanceFields = {
+  created_by: z.enum(['human', 'agent']),
+  /** Model that created the record, when created_by is "agent" (e.g. "claude-opus-5-5"). */
+  agent_model: z.string().min(1).nullable(),
+  /** Person who verified/approved the record. */
+  verified_by: z.string().min(1).nullable(),
+  review_status: reviewStatus,
+  updated_at: z.iso.date(),
+};
+
+const sourcedFields = {
+  ...provenanceFields,
+  certainty,
+  /** At least one source, always. */
+  source_ids: z.array(slug).min(1, 'every record needs at least one source'),
+};
+
+type Prov = {
+  created_by: 'human' | 'agent';
+  agent_model: string | null;
+  verified_by: string | null;
+  review_status: ReviewStatus;
+};
+function checkProvenance(r: Prov, ctx: z.RefinementCtx) {
+  if (r.created_by === 'agent' && !r.agent_model)
+    ctx.addIssue({
+      code: 'custom',
+      path: ['agent_model'],
+      message: 'agent-created records name their model',
+    });
+  if (r.created_by === 'human' && r.agent_model)
+    ctx.addIssue({
+      code: 'custom',
+      path: ['agent_model'],
+      message: 'human-created records have no agent_model',
+    });
+  if ((r.review_status === 'verified' || r.review_status === 'approved') && !r.verified_by)
+    ctx.addIssue({
+      code: 'custom',
+      path: ['verified_by'],
+      message: 'verified/approved records name the verifier',
+    });
+}
+
+// ---------- Tables ----------
+
+export const source = z
+  .object({
+    id: slug,
+    kind: z.enum(['book', 'article', 'dataset', 'database', 'web', 'scripture', 'reference']),
+    title: z.string().min(1),
+    authors: z.array(z.string().min(1)).default([]),
+    year: z.number().int().nullable(),
+    publisher: z.string().min(1).nullable(),
+    url: httpsUrl.nullable(),
+    doi: z
+      .string()
+      .regex(/^10\.\d{4,9}\/\S+$/)
+      .nullable(),
+    /** Required for datasets/databases (CC BY, CC0, …). */
+    license: z
+      .object({ name: z.string().min(1), url: httpsUrl })
+      .strict()
+      .nullable(),
+    /** Version or release of a dataset. */
+    version: z.string().min(1).nullable(),
+    accessed: z.number().int().min(1990).max(2100),
+    ...provenanceFields,
+  })
+  .strict()
+  .superRefine((s, ctx) => {
+    checkProvenance(s, ctx);
+    if ((s.kind === 'dataset' || s.kind === 'database') && !s.license)
+      ctx.addIssue({
+        code: 'custom',
+        path: ['license'],
+        message: 'datasets must record their license',
+      });
+    if (!s.url && !s.doi)
+      ctx.addIssue({ code: 'custom', path: ['url'], message: 'a source needs a URL or DOI' });
+  });
+
+export const polity = z
+  .object({
+    id: slug,
+    name: localized,
+    kind: z.enum([
+      'empire',
+      'kingdom',
+      'caliphate',
+      'sultanate',
+      'dynasty',
+      'republic',
+      'confederation',
+      'city-states',
+      'province',
+      'other',
+    ]),
+    /** Overall span covered by our border snapshots. */
+    valid: yearSpan,
+    color: colorToken.nullable(),
+    wikidata_qid: wikidataQid.nullable(),
+    seshat_id: z.string().min(1).nullable(),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+export const borderSnapshot = z
+  .object({
+    id: slug,
+    polity_id: slug,
+    valid: yearSpan,
+    /** Feature id in public/data/geo/borders-lod{0,1,2}.geojson. */
+    feature_id: slug,
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+const textFields = {
+  /** Short text for cards and tooltips; also the first chunk for retrieval. */
+  summary: localized,
+  /** Longer prose, suitable for embedding later. Null until written. */
+  body: localized.nullable(),
+};
+
+export const eventCategory = z.enum([
+  'cosmic',
+  'geologic-era',
+  'life',
+  'human-origins',
+  'political',
+  'military',
+  'religious',
+  'treaty',
+  'cultural',
+  'migration',
+]);
+
+export const event = z
+  .object({
+    id: slug,
+    title: localized,
+    when,
+    category: eventCategory,
+    /** Focus tags: "islam", "prophets", "deep-time", … */
+    tags: z.array(slug).default([]),
+    /** 1 (minor) … 5 (world-defining); ranks the top-events window. */
+    importance: z.number().int().min(1).max(5),
+    religious: z.boolean(),
+    polity_ids: z.array(slug).default([]),
+    figure_ids: z.array(slug).default([]),
+    place: z
+      .object({
+        name: localized,
+        lon: z.number().min(-180).max(180),
+        lat: z.number().min(-90).max(90),
+      })
+      .strict()
+      .nullable(),
+    /** Timeline colour for era bands. */
+    color: colorToken.nullable(),
+    wikidata_qid: wikidataQid.nullable(),
+    ...textFields,
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+/** ﷺ (Muhammad only), عليه السلام (prophets), رضي الله عنه / عنها (companions). */
+export const honorific = z.enum(['pbuh', 'as', 'ra', 'ra_f']);
+export type Honorific = z.infer<typeof honorific>;
+
+export const figure = z
+  .object({
+    id: slug,
+    name: localized,
+    kind: z.enum(['prophet', 'companion', 'ruler', 'scholar', 'military', 'other']),
+    roles: z.array(slug).default([]),
+    gender: z.enum(['male', 'female']),
+    honorific: honorific.nullable(),
+    born: timeValue.nullable(),
+    died: timeValue.nullable(),
+    polity_ids: z.array(slug).default([]),
+    tags: z.array(slug).default([]),
+    /** Always null for prophets and companions (enforced). */
+    image_id: slug.nullable(),
+    religious: z.boolean(),
+    wikidata_qid: wikidataQid.nullable(),
+    openiti_id: openitiId.nullable(),
+    ...textFields,
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+export const documentRecord = z
+  .object({
+    id: slug,
+    title: localized,
+    kind: z.enum([
+      'treaty',
+      'letter',
+      'chronicle',
+      'biography',
+      'inscription',
+      'charter',
+      'scripture-reference',
+      'other',
+    ]),
+    when: when.nullable(),
+    author_figure_id: slug.nullable(),
+    /** ISO 639 code of the original language. */
+    language: z.string().regex(/^[a-z]{2,3}$/),
+    /** References only; Qur'an text is never stored. */
+    quran_refs: z.array(quranRef).default([]),
+    religious: z.boolean(),
+    tags: z.array(slug).default([]),
+    wikidata_qid: wikidataQid.nullable(),
+    openiti_id: openitiId.nullable(),
+    ...textFields,
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+export const image = z
+  .object({
+    id: slug,
+    /** Wikimedia Commons file name. */
+    file: z.string().min(1),
+    page_url: httpsUrl,
+    thumb_url: httpsUrl,
+    alt: localized,
+    credit: z.string().min(1),
+    license: z.object({ name: z.string().min(1), url: httpsUrl.nullable() }).strict(),
+    subject: z
+      .object({ kind: z.enum(['figure', 'event', 'polity', 'document']), id: slug })
+      .strict(),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+export const stat = z
+  .object({
+    id: slug,
+    metric: z.enum(['area', 'population', 'cities', 'gdp']),
+    scope: z.object({ kind: z.enum(['world', 'polity', 'country']), id: slug.nullable() }).strict(),
+    at: when,
+    value: z.number(),
+    range: z.object({ low: z.number(), high: z.number() }).strict().nullable(),
+    unit: z.enum(['km2', 'people', 'count', 'usd-1990']),
+    method: z.enum(['reported', 'computed', 'estimated']),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+export const countryPeriod = z
+  .object({
+    id: slug,
+    /** Lowercase ISO 3166-1 alpha-3 of the modern country. */
+    iso: z.string().regex(/^[a-z]{3}$/),
+    polity_id: slug.nullable(),
+    name: localized,
+    valid: yearSpan,
+    summary: localized.nullable(),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+export const sacredEntry = z
+  .object({
+    id: slug,
+    order: z.number().int().positive(),
+    figure_id: slug,
+    title: localized,
+    /** No dates: the sacred lane is ordered, not dated. */
+    quran_refs: z.array(quranRef).min(1),
+    religious: z.literal(true),
+    summary: localized,
+    /** Scholar who reviewed the entry; required before it is published. */
+    reviewed_by: z.string().min(1).nullable(),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+/**
+ * Retrieval chunks of source texts (designed, not populated yet; see docs/rag-plan.md).
+ * `locator` points into the source: a page, a verse ("2:255"), an OpenITI milestone.
+ */
+export const sourceChunk = z
+  .object({
+    id: slug,
+    source_id: slug,
+    chunk_text: z.string().min(1),
+    lang: z.enum(['en', 'ar']),
+    locator: z.string().min(1),
+    ...provenanceFields,
+  })
+  .strict();
+
+export const tables = {
+  sources: z.array(source),
+  polities: z.array(polity),
+  border_snapshots: z.array(borderSnapshot),
+  events: z.array(event),
+  figures: z.array(figure),
+  documents: z.array(documentRecord),
+  images: z.array(image),
+  stats: z.array(stat),
+  country_periods: z.array(countryPeriod),
+  sacred_sequence: z.array(sacredEntry),
+} as const;
+
+export type TableName = keyof typeof tables;
+export type Source = z.infer<typeof source>;
+export type Polity = z.infer<typeof polity>;
+export type BorderSnapshot = z.infer<typeof borderSnapshot>;
+export type AtlasEvent = z.infer<typeof event>;
+export type Figure = z.infer<typeof figure>;
+export type AtlasDocument = z.infer<typeof documentRecord>;
+export type AtlasImage = z.infer<typeof image>;
+export type Stat = z.infer<typeof stat>;
+export type CountryPeriod = z.infer<typeof countryPeriod>;
+export type SacredEntry = z.infer<typeof sacredEntry>;
+export type SourceChunk = z.infer<typeof sourceChunk>;
+export type Localized = z.infer<typeof localized>;
+
+export interface Dataset {
+  sources: Source[];
+  polities: Polity[];
+  border_snapshots: BorderSnapshot[];
+  events: AtlasEvent[];
+  figures: Figure[];
+  documents: AtlasDocument[];
+  images: AtlasImage[];
+  stats: Stat[];
+  country_periods: CountryPeriod[];
+  sacred_sequence: SacredEntry[];
+}

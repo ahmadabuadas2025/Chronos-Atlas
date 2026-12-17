@@ -649,6 +649,16 @@
       "en": "accessed {year}",
       "ar": "تاريخ الاطلاع {year}",
       "reviewed": false
+    },
+    "rangeStart": {
+      "en": "Start range",
+      "ar": "نطاق البداية",
+      "reviewed": false
+    },
+    "rangeEnd": {
+      "en": "End range",
+      "ar": "نطاق النهاية",
+      "reviewed": false
     }
   },
   "count": {

@@ -1,0 +1,7148 @@
+[
+  {
+    "id": "abbasid-caliphate-751-754",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 751,
+      "end": 754
+    },
+    "feature_id": "abbasid-caliphate-751-754",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-755-756",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 755,
+      "end": 756
+    },
+    "feature_id": "abbasid-caliphate-755-756",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-757-762",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 757,
+      "end": 762
+    },
+    "feature_id": "abbasid-caliphate-757-762",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-763-767",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 763,
+      "end": 767
+    },
+    "feature_id": "abbasid-caliphate-763-767",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-768-777",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 768,
+      "end": 777
+    },
+    "feature_id": "abbasid-caliphate-768-777",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-778-782",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 778,
+      "end": 782
+    },
+    "feature_id": "abbasid-caliphate-778-782",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-783-792",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 783,
+      "end": 792
+    },
+    "feature_id": "abbasid-caliphate-783-792",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-793-799",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 793,
+      "end": 799
+    },
+    "feature_id": "abbasid-caliphate-793-799",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-800-813",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 800,
+      "end": 813
+    },
+    "feature_id": "abbasid-caliphate-800-813",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-814-824",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 814,
+      "end": 824
+    },
+    "feature_id": "abbasid-caliphate-814-824",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-825-829",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 825,
+      "end": 829
+    },
+    "feature_id": "abbasid-caliphate-825-829",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-830-839",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 830,
+      "end": 839
+    },
+    "feature_id": "abbasid-caliphate-830-839",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-840-849",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 840,
+      "end": 849
+    },
+    "feature_id": "abbasid-caliphate-840-849",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-850-859",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 850,
+      "end": 859
+    },
+    "feature_id": "abbasid-caliphate-850-859",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-860-865",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 860,
+      "end": 865
+    },
+    "feature_id": "abbasid-caliphate-860-865",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-866-869",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 866,
+      "end": 869
+    },
+    "feature_id": "abbasid-caliphate-866-869",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-870-874",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 870,
+      "end": 874
+    },
+    "feature_id": "abbasid-caliphate-870-874",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-911-921",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 911,
+      "end": 921
+    },
+    "feature_id": "abbasid-caliphate-911-921",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-922-925",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 922,
+      "end": 925
+    },
+    "feature_id": "abbasid-caliphate-922-925",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-926-935",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 926,
+      "end": 935
+    },
+    "feature_id": "abbasid-caliphate-926-935",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-936-946",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 936,
+      "end": 946
+    },
+    "feature_id": "abbasid-caliphate-936-946",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-947-959",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 947,
+      "end": 959
+    },
+    "feature_id": "abbasid-caliphate-947-959",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-960-969",
+    "polity_id": "abbasid-caliphate",
+    "valid": {
+      "start": 960,
+      "end": 969
+    },
+    "feature_id": "abbasid-caliphate-960-969",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "achaemenid-empire-333bce-332bce",
+    "polity_id": "achaemenid-empire",
+    "valid": {
+      "start": -333,
+      "end": -332
+    },
+    "feature_id": "achaemenid-empire-333bce-332bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "achaemenid-empire-337bce-334bce",
+    "polity_id": "achaemenid-empire",
+    "valid": {
+      "start": -337,
+      "end": -334
+    },
+    "feature_id": "achaemenid-empire-337bce-334bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "achaemenid-empire-404bce-384bce",
+    "polity_id": "achaemenid-empire",
+    "valid": {
+      "start": -404,
+      "end": -384
+    },
+    "feature_id": "achaemenid-empire-404bce-384bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "achaemenid-empire-450bce-405bce",
+    "polity_id": "achaemenid-empire",
+    "valid": {
+      "start": -450,
+      "end": -405
+    },
+    "feature_id": "achaemenid-empire-450bce-405bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "achaemenid-empire-480bce-451bce",
+    "polity_id": "achaemenid-empire",
+    "valid": {
+      "start": -480,
+      "end": -451
+    },
+    "feature_id": "achaemenid-empire-480bce-451bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "achaemenid-empire-500bce-481bce",
+    "polity_id": "achaemenid-empire",
+    "valid": {
+      "start": -500,
+      "end": -481
+    },
+    "feature_id": "achaemenid-empire-500bce-481bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "achaemenid-empire-530bce-501bce",
+    "polity_id": "achaemenid-empire",
+    "valid": {
+      "start": -530,
+      "end": -501
+    },
+    "feature_id": "achaemenid-empire-530bce-501bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "arab-republic-of-egypt-1973-1975",
+    "polity_id": "arab-republic-of-egypt",
+    "valid": {
+      "start": 1973,
+      "end": 1975
+    },
+    "feature_id": "arab-republic-of-egypt-1973-1975",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "arab-republic-of-egypt-1976-1982",
+    "polity_id": "arab-republic-of-egypt",
+    "valid": {
+      "start": 1976,
+      "end": 1982
+    },
+    "feature_id": "arab-republic-of-egypt-1976-1982",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "arab-republic-of-egypt-1983-2024",
+    "polity_id": "arab-republic-of-egypt",
+    "valid": {
+      "start": 1983,
+      "end": 2024
+    },
+    "feature_id": "arab-republic-of-egypt-1983-2024",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "assyrian-egypt-630bce-616bce",
+    "polity_id": "assyrian-egypt",
+    "valid": {
+      "start": -630,
+      "end": -616
+    },
+    "feature_id": "assyrian-egypt-630bce-616bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "assyrian-egypt-650bce-631bce",
+    "polity_id": "assyrian-egypt",
+    "valid": {
+      "start": -650,
+      "end": -631
+    },
+    "feature_id": "assyrian-egypt-650bce-631bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate-1177-1187",
+    "polity_id": "ayyubid-sultanate",
+    "valid": {
+      "start": 1177,
+      "end": 1187
+    },
+    "feature_id": "ayyubid-sultanate-1177-1187",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate-1188-1191",
+    "polity_id": "ayyubid-sultanate",
+    "valid": {
+      "start": 1188,
+      "end": 1191
+    },
+    "feature_id": "ayyubid-sultanate-1188-1191",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate-1192-1201",
+    "polity_id": "ayyubid-sultanate",
+    "valid": {
+      "start": 1192,
+      "end": 1201
+    },
+    "feature_id": "ayyubid-sultanate-1192-1201",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate-1202-1219",
+    "polity_id": "ayyubid-sultanate",
+    "valid": {
+      "start": 1202,
+      "end": 1219
+    },
+    "feature_id": "ayyubid-sultanate-1202-1219",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate-1220-1226",
+    "polity_id": "ayyubid-sultanate",
+    "valid": {
+      "start": 1220,
+      "end": 1226
+    },
+    "feature_id": "ayyubid-sultanate-1220-1226",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate-1227-1235",
+    "polity_id": "ayyubid-sultanate",
+    "valid": {
+      "start": 1227,
+      "end": 1235
+    },
+    "feature_id": "ayyubid-sultanate-1227-1235",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate-1236-1240",
+    "polity_id": "ayyubid-sultanate",
+    "valid": {
+      "start": 1236,
+      "end": 1240
+    },
+    "feature_id": "ayyubid-sultanate-1236-1240",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate-1241-1249",
+    "polity_id": "ayyubid-sultanate",
+    "valid": {
+      "start": 1241,
+      "end": 1249
+    },
+    "feature_id": "ayyubid-sultanate-1241-1249",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1885-1889",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1885,
+      "end": 1889
+    },
+    "feature_id": "british-africa-1885-1889",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1890-1894",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1890,
+      "end": 1894
+    },
+    "feature_id": "british-africa-1890-1894",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1895-1897",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1895,
+      "end": 1897
+    },
+    "feature_id": "british-africa-1895-1897",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1898-1899",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1898,
+      "end": 1899
+    },
+    "feature_id": "british-africa-1898-1899",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1900-1904",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1900,
+      "end": 1904
+    },
+    "feature_id": "british-africa-1900-1904",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1905-1907",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1905,
+      "end": 1907
+    },
+    "feature_id": "british-africa-1905-1907",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1908-1910",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1908,
+      "end": 1910
+    },
+    "feature_id": "british-africa-1908-1910",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1911-1912",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1911,
+      "end": 1912
+    },
+    "feature_id": "british-africa-1911-1912",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1913-1913",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1913,
+      "end": 1913
+    },
+    "feature_id": "british-africa-1913-1913",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1914-1914",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1914,
+      "end": 1914
+    },
+    "feature_id": "british-africa-1914-1914",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1915-1915",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1915,
+      "end": 1915
+    },
+    "feature_id": "british-africa-1915-1915",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1916-1916",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1916,
+      "end": 1916
+    },
+    "feature_id": "british-africa-1916-1916",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1917-1917",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1917,
+      "end": 1917
+    },
+    "feature_id": "british-africa-1917-1917",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1918-1918",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1918,
+      "end": 1918
+    },
+    "feature_id": "british-africa-1918-1918",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1919-1919",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1919,
+      "end": 1919
+    },
+    "feature_id": "british-africa-1919-1919",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "british-africa-1920-1921",
+    "polity_id": "british-africa",
+    "valid": {
+      "start": 1920,
+      "end": 1921
+    },
+    "feature_id": "british-africa-1920-1921",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "byzantine-empire-633-633",
+    "polity_id": "byzantine-empire",
+    "valid": {
+      "start": 633,
+      "end": 633
+    },
+    "feature_id": "byzantine-empire-633-633",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "byzantine-empire-634-637",
+    "polity_id": "byzantine-empire",
+    "valid": {
+      "start": 634,
+      "end": 637
+    },
+    "feature_id": "byzantine-empire-634-637",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "byzantine-empire-638-640",
+    "polity_id": "byzantine-empire",
+    "valid": {
+      "start": 638,
+      "end": 640
+    },
+    "feature_id": "byzantine-empire-638-640",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "byzantine-empire-641-643",
+    "polity_id": "byzantine-empire",
+    "valid": {
+      "start": 641,
+      "end": 643
+    },
+    "feature_id": "byzantine-empire-641-643",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "byzantine-empire-644-646",
+    "polity_id": "byzantine-empire",
+    "valid": {
+      "start": 644,
+      "end": 646
+    },
+    "feature_id": "byzantine-empire-644-646",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "byzantine-empire-647-655",
+    "polity_id": "byzantine-empire",
+    "valid": {
+      "start": 647,
+      "end": 655
+    },
+    "feature_id": "byzantine-empire-647-655",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "byzantine-empire-656-660",
+    "polity_id": "byzantine-empire",
+    "valid": {
+      "start": 656,
+      "end": 660
+    },
+    "feature_id": "byzantine-empire-656-660",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "byzantine-empire-661-665",
+    "polity_id": "byzantine-empire",
+    "valid": {
+      "start": 661,
+      "end": 665
+    },
+    "feature_id": "byzantine-empire-661-665",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "early-dynastic-period-of-egypt-2700bce-2501bce",
+    "polity_id": "early-dynastic-period-of-egypt",
+    "valid": {
+      "start": -2700,
+      "end": -2501
+    },
+    "feature_id": "early-dynastic-period-of-egypt-2700bce-2501bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "early-dynastic-period-of-egypt-3000bce-2701bce",
+    "polity_id": "early-dynastic-period-of-egypt",
+    "valid": {
+      "start": -3000,
+      "end": -2701
+    },
+    "feature_id": "early-dynastic-period-of-egypt-3000bce-2701bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-395-395",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 395,
+      "end": 395
+    },
+    "feature_id": "eastern-roman-empire-395-395",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-396-396",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 396,
+      "end": 396
+    },
+    "feature_id": "eastern-roman-empire-396-396",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-397-401",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 397,
+      "end": 401
+    },
+    "feature_id": "eastern-roman-empire-397-401",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-402-406",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 402,
+      "end": 406
+    },
+    "feature_id": "eastern-roman-empire-402-406",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-407-438",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 407,
+      "end": 438
+    },
+    "feature_id": "eastern-roman-empire-407-438",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-439-440",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 439,
+      "end": 440
+    },
+    "feature_id": "eastern-roman-empire-439-440",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-441-442",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 441,
+      "end": 442
+    },
+    "feature_id": "eastern-roman-empire-441-442",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-443-450",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 443,
+      "end": 450
+    },
+    "feature_id": "eastern-roman-empire-443-450",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-451-451",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 451,
+      "end": 451
+    },
+    "feature_id": "eastern-roman-empire-451-451",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-452-454",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 452,
+      "end": 454
+    },
+    "feature_id": "eastern-roman-empire-452-454",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-455-458",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 455,
+      "end": 458
+    },
+    "feature_id": "eastern-roman-empire-455-458",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-459-468",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 459,
+      "end": 468
+    },
+    "feature_id": "eastern-roman-empire-459-468",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-469-479",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 469,
+      "end": 479
+    },
+    "feature_id": "eastern-roman-empire-469-479",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-480-489",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 480,
+      "end": 489
+    },
+    "feature_id": "eastern-roman-empire-480-489",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-490-509",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 490,
+      "end": 509
+    },
+    "feature_id": "eastern-roman-empire-490-509",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-510-522",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 510,
+      "end": 522
+    },
+    "feature_id": "eastern-roman-empire-510-522",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-523-533",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 523,
+      "end": 533
+    },
+    "feature_id": "eastern-roman-empire-523-533",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-534-535",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 534,
+      "end": 535
+    },
+    "feature_id": "eastern-roman-empire-534-535",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-536-539",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 536,
+      "end": 539
+    },
+    "feature_id": "eastern-roman-empire-536-539",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-540-545",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 540,
+      "end": 545
+    },
+    "feature_id": "eastern-roman-empire-540-545",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-546-554",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 546,
+      "end": 554
+    },
+    "feature_id": "eastern-roman-empire-546-554",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-555-560",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 555,
+      "end": 560
+    },
+    "feature_id": "eastern-roman-empire-555-560",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-561-566",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 561,
+      "end": 566
+    },
+    "feature_id": "eastern-roman-empire-561-566",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-567-568",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 567,
+      "end": 568
+    },
+    "feature_id": "eastern-roman-empire-567-568",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-569-576",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 569,
+      "end": 576
+    },
+    "feature_id": "eastern-roman-empire-569-576",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-577-586",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 577,
+      "end": 586
+    },
+    "feature_id": "eastern-roman-empire-577-586",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-587-591",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 587,
+      "end": 591
+    },
+    "feature_id": "eastern-roman-empire-587-591",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-592-601",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 592,
+      "end": 601
+    },
+    "feature_id": "eastern-roman-empire-592-601",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-602-611",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 602,
+      "end": 611
+    },
+    "feature_id": "eastern-roman-empire-602-611",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-612-616",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 612,
+      "end": 616
+    },
+    "feature_id": "eastern-roman-empire-612-616",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-617-622",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 617,
+      "end": 622
+    },
+    "feature_id": "eastern-roman-empire-617-622",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-623-625",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 623,
+      "end": 625
+    },
+    "feature_id": "eastern-roman-empire-623-625",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-626-626",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 626,
+      "end": 626
+    },
+    "feature_id": "eastern-roman-empire-626-626",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-627-627",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 627,
+      "end": 627
+    },
+    "feature_id": "eastern-roman-empire-627-627",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-628-628",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 628,
+      "end": 628
+    },
+    "feature_id": "eastern-roman-empire-628-628",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-629-629",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 629,
+      "end": 629
+    },
+    "feature_id": "eastern-roman-empire-629-629",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire-630-632",
+    "polity_id": "eastern-roman-empire",
+    "valid": {
+      "start": 630,
+      "end": 632
+    },
+    "feature_id": "eastern-roman-empire-630-632",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1015-1017",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1015,
+      "end": 1017
+    },
+    "feature_id": "fatimid-caliphate-1015-1017",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1018-1027",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1018,
+      "end": 1027
+    },
+    "feature_id": "fatimid-caliphate-1018-1027",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1028-1055",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1028,
+      "end": 1055
+    },
+    "feature_id": "fatimid-caliphate-1028-1055",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1056-1065",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1056,
+      "end": 1065
+    },
+    "feature_id": "fatimid-caliphate-1056-1065",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1066-1071",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1066,
+      "end": 1071
+    },
+    "feature_id": "fatimid-caliphate-1066-1071",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1072-1093",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1072,
+      "end": 1093
+    },
+    "feature_id": "fatimid-caliphate-1072-1093",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1094-1098",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1094,
+      "end": 1098
+    },
+    "feature_id": "fatimid-caliphate-1094-1098",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1099-1110",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1099,
+      "end": 1110
+    },
+    "feature_id": "fatimid-caliphate-1099-1110",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1111-1151",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1111,
+      "end": 1151
+    },
+    "feature_id": "fatimid-caliphate-1111-1151",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-1152-1168",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 1152,
+      "end": 1168
+    },
+    "feature_id": "fatimid-caliphate-1152-1168",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-970-979",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 970,
+      "end": 979
+    },
+    "feature_id": "fatimid-caliphate-970-979",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-980-989",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 980,
+      "end": 989
+    },
+    "feature_id": "fatimid-caliphate-980-989",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-990-1014",
+    "polity_id": "fatimid-caliphate",
+    "valid": {
+      "start": 990,
+      "end": 1014
+    },
+    "feature_id": "fatimid-caliphate-990-1014",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "french-consulate-1800-1802",
+    "polity_id": "french-consulate",
+    "valid": {
+      "start": 1800,
+      "end": 1802
+    },
+    "feature_id": "french-consulate-1800-1802",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "french-directory-1799-1799",
+    "polity_id": "french-directory",
+    "valid": {
+      "start": 1799,
+      "end": 1799
+    },
+    "feature_id": "french-directory-1799-1799",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ghassanids-602-616",
+    "polity_id": "ghassanids",
+    "valid": {
+      "start": 602,
+      "end": 616
+    },
+    "feature_id": "ghassanids-602-616",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ghassanids-629-632",
+    "polity_id": "ghassanids",
+    "valid": {
+      "start": 629,
+      "end": 632
+    },
+    "feature_id": "ghassanids-629-632",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ghassanids-633-633",
+    "polity_id": "ghassanids",
+    "valid": {
+      "start": 633,
+      "end": 633
+    },
+    "feature_id": "ghassanids-633-633",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "han-dynasty-117-153",
+    "polity_id": "han-dynasty",
+    "valid": {
+      "start": 117,
+      "end": 153
+    },
+    "feature_id": "han-dynasty-117-153",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "harshas-empire-612-622",
+    "polity_id": "harshas-empire",
+    "valid": {
+      "start": 612,
+      "end": 622
+    },
+    "feature_id": "harshas-empire-612-622",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "harshas-empire-623-625",
+    "polity_id": "harshas-empire",
+    "valid": {
+      "start": 623,
+      "end": 625
+    },
+    "feature_id": "harshas-empire-623-625",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "harshas-empire-626-632",
+    "polity_id": "harshas-empire",
+    "valid": {
+      "start": 626,
+      "end": 632
+    },
+    "feature_id": "harshas-empire-626-632",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "harshas-empire-633-643",
+    "polity_id": "harshas-empire",
+    "valid": {
+      "start": 633,
+      "end": 643
+    },
+    "feature_id": "harshas-empire-633-643",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "harshas-empire-644-646",
+    "polity_id": "harshas-empire",
+    "valid": {
+      "start": 644,
+      "end": 646
+    },
+    "feature_id": "harshas-empire-644-646",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "harshas-empire-647-655",
+    "polity_id": "harshas-empire",
+    "valid": {
+      "start": 647,
+      "end": 655
+    },
+    "feature_id": "harshas-empire-647-655",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "hyksos-1600bce-1501bce",
+    "polity_id": "hyksos",
+    "valid": {
+      "start": -1600,
+      "end": -1501
+    },
+    "feature_id": "hyksos-1600bce-1501bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "khedivate-of-egypt-1866-1876",
+    "polity_id": "khedivate-of-egypt",
+    "valid": {
+      "start": 1866,
+      "end": 1876
+    },
+    "feature_id": "khedivate-of-egypt-1866-1876",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "khedivate-of-egypt-1877-1884",
+    "polity_id": "khedivate-of-egypt",
+    "valid": {
+      "start": 1877,
+      "end": 1884
+    },
+    "feature_id": "khedivate-of-egypt-1877-1884",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-axum-50bce-237",
+    "polity_id": "kingdom-of-axum",
+    "valid": {
+      "start": -50,
+      "end": 237
+    },
+    "feature_id": "kingdom-of-axum-50bce-237",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-axum-602-805",
+    "polity_id": "kingdom-of-axum",
+    "valid": {
+      "start": 602,
+      "end": 805
+    },
+    "feature_id": "kingdom-of-axum-602-805",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1922-1925",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1922,
+      "end": 1925
+    },
+    "feature_id": "kingdom-of-egypt-1922-1925",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1926-1929",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1926,
+      "end": 1929
+    },
+    "feature_id": "kingdom-of-egypt-1926-1929",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1930-1931",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1930,
+      "end": 1931
+    },
+    "feature_id": "kingdom-of-egypt-1930-1931",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1932-1935",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1932,
+      "end": 1935
+    },
+    "feature_id": "kingdom-of-egypt-1932-1935",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1936-1939",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1936,
+      "end": 1939
+    },
+    "feature_id": "kingdom-of-egypt-1936-1939",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1940-1940",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1940,
+      "end": 1940
+    },
+    "feature_id": "kingdom-of-egypt-1940-1940",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1941-1941",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1941,
+      "end": 1941
+    },
+    "feature_id": "kingdom-of-egypt-1941-1941",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1942-1942",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1942,
+      "end": 1942
+    },
+    "feature_id": "kingdom-of-egypt-1942-1942",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1943-1943",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1943,
+      "end": 1943
+    },
+    "feature_id": "kingdom-of-egypt-1943-1943",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1944-1945",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1944,
+      "end": 1945
+    },
+    "feature_id": "kingdom-of-egypt-1944-1945",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1946-1947",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1946,
+      "end": 1947
+    },
+    "feature_id": "kingdom-of-egypt-1946-1947",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt-1948-1952",
+    "polity_id": "kingdom-of-egypt",
+    "valid": {
+      "start": 1948,
+      "end": 1952
+    },
+    "feature_id": "kingdom-of-egypt-1948-1952",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kingdom-of-kush-700bce-676bce",
+    "polity_id": "kingdom-of-kush",
+    "valid": {
+      "start": -700,
+      "end": -676
+    },
+    "feature_id": "kingdom-of-kush-700bce-676bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "kushan-empire-117-126",
+    "polity_id": "kushan-empire",
+    "valid": {
+      "start": 117,
+      "end": 126
+    },
+    "feature_id": "kushan-empire-117-126",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "lakhmid-kingdom-629-632",
+    "polity_id": "lakhmid-kingdom",
+    "valid": {
+      "start": 629,
+      "end": 632
+    },
+    "feature_id": "lakhmid-kingdom-629-632",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "lakhmid-kingdom-633-633",
+    "polity_id": "lakhmid-kingdom",
+    "valid": {
+      "start": 633,
+      "end": 633
+    },
+    "feature_id": "lakhmid-kingdom-633-633",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "lower-egypt-2100bce-2001bce",
+    "polity_id": "lower-egypt",
+    "valid": {
+      "start": -2100,
+      "end": -2001
+    },
+    "feature_id": "lower-egypt-2100bce-2001bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "lower-egypt-2200bce-2101bce",
+    "polity_id": "lower-egypt",
+    "valid": {
+      "start": -2200,
+      "end": -2101
+    },
+    "feature_id": "lower-egypt-2200bce-2101bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "macedonian-empire-315bce-308bce",
+    "polity_id": "macedonian-empire",
+    "valid": {
+      "start": -315,
+      "end": -308
+    },
+    "feature_id": "macedonian-empire-315bce-308bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "macedonian-empire-318bce-316bce",
+    "polity_id": "macedonian-empire",
+    "valid": {
+      "start": -318,
+      "end": -316
+    },
+    "feature_id": "macedonian-empire-318bce-316bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "macedonian-empire-323bce-319bce",
+    "polity_id": "macedonian-empire",
+    "valid": {
+      "start": -323,
+      "end": -319
+    },
+    "feature_id": "macedonian-empire-323bce-319bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1250-1259",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1250,
+      "end": 1259
+    },
+    "feature_id": "mamluk-sultanate-1250-1259",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1260-1271",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1260,
+      "end": 1271
+    },
+    "feature_id": "mamluk-sultanate-1260-1271",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1272-1278",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1272,
+      "end": 1278
+    },
+    "feature_id": "mamluk-sultanate-1272-1278",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1279-1293",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1279,
+      "end": 1293
+    },
+    "feature_id": "mamluk-sultanate-1279-1293",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1294-1343",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1294,
+      "end": 1343
+    },
+    "feature_id": "mamluk-sultanate-1294-1343",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1344-1351",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1344,
+      "end": 1351
+    },
+    "feature_id": "mamluk-sultanate-1344-1351",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1352-1362",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1352,
+      "end": 1362
+    },
+    "feature_id": "mamluk-sultanate-1352-1362",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1363-1374",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1363,
+      "end": 1374
+    },
+    "feature_id": "mamluk-sultanate-1363-1374",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1375-1384",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1375,
+      "end": 1384
+    },
+    "feature_id": "mamluk-sultanate-1375-1384",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1385-1401",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1385,
+      "end": 1401
+    },
+    "feature_id": "mamluk-sultanate-1385-1401",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1402-1406",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1402,
+      "end": 1406
+    },
+    "feature_id": "mamluk-sultanate-1402-1406",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1407-1414",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1407,
+      "end": 1414
+    },
+    "feature_id": "mamluk-sultanate-1407-1414",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1415-1467",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1415,
+      "end": 1467
+    },
+    "feature_id": "mamluk-sultanate-1415-1467",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1468-1511",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1468,
+      "end": 1511
+    },
+    "feature_id": "mamluk-sultanate-1468-1511",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1512-1515",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1512,
+      "end": 1515
+    },
+    "feature_id": "mamluk-sultanate-1512-1515",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-1516-1518",
+    "polity_id": "mamluk-sultanate",
+    "valid": {
+      "start": 1516,
+      "end": 1518
+    },
+    "feature_id": "mamluk-sultanate-1516-1518",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mayan-city-states-247bce-259",
+    "polity_id": "mayan-city-states",
+    "valid": {
+      "start": -247,
+      "end": 259
+    },
+    "feature_id": "mayan-city-states-247bce-259",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "middle-kingdom-of-egypt-1800bce-1601bce",
+    "polity_id": "middle-kingdom-of-egypt",
+    "valid": {
+      "start": -1800,
+      "end": -1601
+    },
+    "feature_id": "middle-kingdom-of-egypt-1800bce-1601bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "middle-kingdom-of-egypt-2000bce-1801bce",
+    "polity_id": "middle-kingdom-of-egypt",
+    "valid": {
+      "start": -2000,
+      "end": -1801
+    },
+    "feature_id": "middle-kingdom-of-egypt-2000bce-1801bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "muhammad-ali-dynasty-1805-1810",
+    "polity_id": "muhammad-ali-dynasty",
+    "valid": {
+      "start": 1805,
+      "end": 1810
+    },
+    "feature_id": "muhammad-ali-dynasty-1805-1810",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "muhammad-ali-dynasty-1811-1821",
+    "polity_id": "muhammad-ali-dynasty",
+    "valid": {
+      "start": 1811,
+      "end": 1821
+    },
+    "feature_id": "muhammad-ali-dynasty-1811-1821",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "muhammad-ali-dynasty-1822-1833",
+    "polity_id": "muhammad-ali-dynasty",
+    "valid": {
+      "start": 1822,
+      "end": 1833
+    },
+    "feature_id": "muhammad-ali-dynasty-1822-1833",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "muhammad-ali-dynasty-1834-1839",
+    "polity_id": "muhammad-ali-dynasty",
+    "valid": {
+      "start": 1834,
+      "end": 1839
+    },
+    "feature_id": "muhammad-ali-dynasty-1834-1839",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "muhammad-ali-dynasty-1840-1841",
+    "polity_id": "muhammad-ali-dynasty",
+    "valid": {
+      "start": 1840,
+      "end": 1841
+    },
+    "feature_id": "muhammad-ali-dynasty-1840-1841",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "muhammad-ali-dynasty-1842-1847",
+    "polity_id": "muhammad-ali-dynasty",
+    "valid": {
+      "start": 1842,
+      "end": 1847
+    },
+    "feature_id": "muhammad-ali-dynasty-1842-1847",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "muhammad-ali-dynasty-1848-1865",
+    "polity_id": "muhammad-ali-dynasty",
+    "valid": {
+      "start": 1848,
+      "end": 1865
+    },
+    "feature_id": "muhammad-ali-dynasty-1848-1865",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "neo-assyrian-empire-675bce-651bce",
+    "polity_id": "neo-assyrian-empire",
+    "valid": {
+      "start": -675,
+      "end": -651
+    },
+    "feature_id": "neo-assyrian-empire-675bce-651bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "new-kingdom-of-egypt-1150bce-1001bce",
+    "polity_id": "new-kingdom-of-egypt",
+    "valid": {
+      "start": -1150,
+      "end": -1001
+    },
+    "feature_id": "new-kingdom-of-egypt-1150bce-1001bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "new-kingdom-of-egypt-1240bce-1151bce",
+    "polity_id": "new-kingdom-of-egypt",
+    "valid": {
+      "start": -1240,
+      "end": -1151
+    },
+    "feature_id": "new-kingdom-of-egypt-1240bce-1151bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "new-kingdom-of-egypt-1300bce-1241bce",
+    "polity_id": "new-kingdom-of-egypt",
+    "valid": {
+      "start": -1300,
+      "end": -1241
+    },
+    "feature_id": "new-kingdom-of-egypt-1300bce-1241bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "new-kingdom-of-egypt-1400bce-1301bce",
+    "polity_id": "new-kingdom-of-egypt",
+    "valid": {
+      "start": -1400,
+      "end": -1301
+    },
+    "feature_id": "new-kingdom-of-egypt-1400bce-1301bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "new-kingdom-of-egypt-1500bce-1401bce",
+    "polity_id": "new-kingdom-of-egypt",
+    "valid": {
+      "start": -1500,
+      "end": -1401
+    },
+    "feature_id": "new-kingdom-of-egypt-1500bce-1401bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "old-kingdom-of-egypt-2300bce-2201bce",
+    "polity_id": "old-kingdom-of-egypt",
+    "valid": {
+      "start": -2300,
+      "end": -2201
+    },
+    "feature_id": "old-kingdom-of-egypt-2300bce-2201bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "old-kingdom-of-egypt-2500bce-2301bce",
+    "polity_id": "old-kingdom-of-egypt",
+    "valid": {
+      "start": -2500,
+      "end": -2301
+    },
+    "feature_id": "old-kingdom-of-egypt-2500bce-2301bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1519-1520",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1519,
+      "end": 1520
+    },
+    "feature_id": "ottoman-empire-1519-1520",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1521-1525",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1521,
+      "end": 1525
+    },
+    "feature_id": "ottoman-empire-1521-1525",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1526-1528",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1526,
+      "end": 1528
+    },
+    "feature_id": "ottoman-empire-1526-1528",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1529-1533",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1529,
+      "end": 1533
+    },
+    "feature_id": "ottoman-empire-1529-1533",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1534-1539",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1534,
+      "end": 1539
+    },
+    "feature_id": "ottoman-empire-1534-1539",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1540-1546",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1540,
+      "end": 1546
+    },
+    "feature_id": "ottoman-empire-1540-1546",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1547-1551",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1547,
+      "end": 1551
+    },
+    "feature_id": "ottoman-empire-1547-1551",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1552-1555",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1552,
+      "end": 1555
+    },
+    "feature_id": "ottoman-empire-1552-1555",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1556-1563",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1556,
+      "end": 1563
+    },
+    "feature_id": "ottoman-empire-1556-1563",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1564-1571",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1564,
+      "end": 1571
+    },
+    "feature_id": "ottoman-empire-1564-1571",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1572-1578",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1572,
+      "end": 1578
+    },
+    "feature_id": "ottoman-empire-1572-1578",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1579-1587",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1579,
+      "end": 1587
+    },
+    "feature_id": "ottoman-empire-1579-1587",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1588-1594",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1588,
+      "end": 1594
+    },
+    "feature_id": "ottoman-empire-1588-1594",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1595-1599",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1595,
+      "end": 1599
+    },
+    "feature_id": "ottoman-empire-1595-1599",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1600-1601",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1600,
+      "end": 1601
+    },
+    "feature_id": "ottoman-empire-1600-1601",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1602-1608",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1602,
+      "end": 1608
+    },
+    "feature_id": "ottoman-empire-1602-1608",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1609-1611",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1609,
+      "end": 1611
+    },
+    "feature_id": "ottoman-empire-1609-1611",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1612-1621",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1612,
+      "end": 1621
+    },
+    "feature_id": "ottoman-empire-1612-1621",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1622-1625",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1622,
+      "end": 1625
+    },
+    "feature_id": "ottoman-empire-1622-1625",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1626-1635",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1626,
+      "end": 1635
+    },
+    "feature_id": "ottoman-empire-1626-1635",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1636-1639",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1636,
+      "end": 1639
+    },
+    "feature_id": "ottoman-empire-1636-1639",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1640-1644",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1640,
+      "end": 1644
+    },
+    "feature_id": "ottoman-empire-1640-1644",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1645-1647",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1645,
+      "end": 1647
+    },
+    "feature_id": "ottoman-empire-1645-1647",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1648-1661",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1648,
+      "end": 1661
+    },
+    "feature_id": "ottoman-empire-1648-1661",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1662-1669",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1662,
+      "end": 1669
+    },
+    "feature_id": "ottoman-empire-1662-1669",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1670-1672",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1670,
+      "end": 1672
+    },
+    "feature_id": "ottoman-empire-1670-1672",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1673-1676",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1673,
+      "end": 1676
+    },
+    "feature_id": "ottoman-empire-1673-1676",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1677-1682",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1677,
+      "end": 1682
+    },
+    "feature_id": "ottoman-empire-1677-1682",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1683-1686",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1683,
+      "end": 1686
+    },
+    "feature_id": "ottoman-empire-1683-1686",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1687-1690",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1687,
+      "end": 1690
+    },
+    "feature_id": "ottoman-empire-1687-1690",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1691-1695",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1691,
+      "end": 1695
+    },
+    "feature_id": "ottoman-empire-1691-1695",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1696-1699",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1696,
+      "end": 1699
+    },
+    "feature_id": "ottoman-empire-1696-1699",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1700-1705",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1700,
+      "end": 1705
+    },
+    "feature_id": "ottoman-empire-1700-1705",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1706-1712",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1706,
+      "end": 1712
+    },
+    "feature_id": "ottoman-empire-1706-1712",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1713-1717",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1713,
+      "end": 1717
+    },
+    "feature_id": "ottoman-empire-1713-1717",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1718-1726",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1718,
+      "end": 1726
+    },
+    "feature_id": "ottoman-empire-1718-1726",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1727-1733",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1727,
+      "end": 1733
+    },
+    "feature_id": "ottoman-empire-1727-1733",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1734-1737",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1734,
+      "end": 1737
+    },
+    "feature_id": "ottoman-empire-1734-1737",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1738-1740",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1738,
+      "end": 1740
+    },
+    "feature_id": "ottoman-empire-1738-1740",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1741-1743",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1741,
+      "end": 1743
+    },
+    "feature_id": "ottoman-empire-1741-1743",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1744-1747",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1744,
+      "end": 1747
+    },
+    "feature_id": "ottoman-empire-1744-1747",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1748-1751",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1748,
+      "end": 1751
+    },
+    "feature_id": "ottoman-empire-1748-1751",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1752-1756",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1752,
+      "end": 1756
+    },
+    "feature_id": "ottoman-empire-1752-1756",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1757-1768",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1757,
+      "end": 1768
+    },
+    "feature_id": "ottoman-empire-1757-1768",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1769-1771",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1769,
+      "end": 1771
+    },
+    "feature_id": "ottoman-empire-1769-1771",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1772-1774",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1772,
+      "end": 1774
+    },
+    "feature_id": "ottoman-empire-1772-1774",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1775-1775",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1775,
+      "end": 1775
+    },
+    "feature_id": "ottoman-empire-1775-1775",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1776-1779",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1776,
+      "end": 1779
+    },
+    "feature_id": "ottoman-empire-1776-1779",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1780-1782",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1780,
+      "end": 1782
+    },
+    "feature_id": "ottoman-empire-1780-1782",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1783-1787",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1783,
+      "end": 1787
+    },
+    "feature_id": "ottoman-empire-1783-1787",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1788-1790",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1788,
+      "end": 1790
+    },
+    "feature_id": "ottoman-empire-1788-1790",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1791-1791",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1791,
+      "end": 1791
+    },
+    "feature_id": "ottoman-empire-1791-1791",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1792-1793",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1792,
+      "end": 1793
+    },
+    "feature_id": "ottoman-empire-1792-1793",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1794-1795",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1794,
+      "end": 1795
+    },
+    "feature_id": "ottoman-empire-1794-1795",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1796-1796",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1796,
+      "end": 1796
+    },
+    "feature_id": "ottoman-empire-1796-1796",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1797-1798",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1797,
+      "end": 1798
+    },
+    "feature_id": "ottoman-empire-1797-1798",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ottoman-empire-1803-1804",
+    "polity_id": "ottoman-empire",
+    "valid": {
+      "start": 1803,
+      "end": 1804
+    },
+    "feature_id": "ottoman-empire-1803-1804",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "palmyrene-empire-261-262",
+    "polity_id": "palmyrene-empire",
+    "valid": {
+      "start": 261,
+      "end": 262
+    },
+    "feature_id": "palmyrene-empire-261-262",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "palmyrene-empire-263-269",
+    "polity_id": "palmyrene-empire",
+    "valid": {
+      "start": 263,
+      "end": 269
+    },
+    "feature_id": "palmyrene-empire-263-269",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "parthian-empire-117-126",
+    "polity_id": "parthian-empire",
+    "valid": {
+      "start": 117,
+      "end": 126
+    },
+    "feature_id": "parthian-empire-117-126",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-110bce-92bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -110,
+      "end": -92
+    },
+    "feature_id": "ptolemaic-kingdom-110bce-92bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-126bce-111bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -126,
+      "end": -111
+    },
+    "feature_id": "ptolemaic-kingdom-126bce-111bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-164bce-127bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -164,
+      "end": -127
+    },
+    "feature_id": "ptolemaic-kingdom-164bce-127bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-188bce-171bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -188,
+      "end": -171
+    },
+    "feature_id": "ptolemaic-kingdom-188bce-171bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-197bce-189bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -197,
+      "end": -189
+    },
+    "feature_id": "ptolemaic-kingdom-197bce-189bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-202bce-198bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -202,
+      "end": -198
+    },
+    "feature_id": "ptolemaic-kingdom-202bce-198bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-203bce-203bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -203,
+      "end": -203
+    },
+    "feature_id": "ptolemaic-kingdom-203bce-203bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-212bce-204bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -212,
+      "end": -204
+    },
+    "feature_id": "ptolemaic-kingdom-212bce-204bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-216bce-213bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -216,
+      "end": -213
+    },
+    "feature_id": "ptolemaic-kingdom-216bce-213bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-218bce-217bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -218,
+      "end": -217
+    },
+    "feature_id": "ptolemaic-kingdom-218bce-217bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-230bce-219bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -230,
+      "end": -219
+    },
+    "feature_id": "ptolemaic-kingdom-230bce-219bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-239bce-231bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -239,
+      "end": -231
+    },
+    "feature_id": "ptolemaic-kingdom-239bce-231bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-247bce-240bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -247,
+      "end": -240
+    },
+    "feature_id": "ptolemaic-kingdom-247bce-240bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-256bce-248bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -256,
+      "end": -248
+    },
+    "feature_id": "ptolemaic-kingdom-256bce-248bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-264bce-257bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -264,
+      "end": -257
+    },
+    "feature_id": "ptolemaic-kingdom-264bce-257bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-272bce-265bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -272,
+      "end": -265
+    },
+    "feature_id": "ptolemaic-kingdom-272bce-265bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-277bce-273bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -277,
+      "end": -273
+    },
+    "feature_id": "ptolemaic-kingdom-277bce-273bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-279bce-278bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -279,
+      "end": -278
+    },
+    "feature_id": "ptolemaic-kingdom-279bce-278bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-281bce-280bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -281,
+      "end": -280
+    },
+    "feature_id": "ptolemaic-kingdom-281bce-280bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-291bce-282bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -291,
+      "end": -282
+    },
+    "feature_id": "ptolemaic-kingdom-291bce-282bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-301bce-292bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -301,
+      "end": -292
+    },
+    "feature_id": "ptolemaic-kingdom-301bce-292bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-307bce-302bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -307,
+      "end": -302
+    },
+    "feature_id": "ptolemaic-kingdom-307bce-302bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-30bce-28bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -30,
+      "end": -28
+    },
+    "feature_id": "ptolemaic-kingdom-30bce-28bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-31bce-31bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -31,
+      "end": -31
+    },
+    "feature_id": "ptolemaic-kingdom-31bce-31bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-326bce-324bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -326,
+      "end": -324
+    },
+    "feature_id": "ptolemaic-kingdom-326bce-324bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-331bce-327bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -331,
+      "end": -327
+    },
+    "feature_id": "ptolemaic-kingdom-331bce-327bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-50bce-32bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -50,
+      "end": -32
+    },
+    "feature_id": "ptolemaic-kingdom-50bce-32bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ptolemaic-kingdom-91bce-51bce",
+    "polity_id": "ptolemaic-kingdom",
+    "valid": {
+      "start": -91,
+      "end": -51
+    },
+    "feature_id": "ptolemaic-kingdom-91bce-51bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate-633-633",
+    "polity_id": "rashidun-caliphate",
+    "valid": {
+      "start": 633,
+      "end": 633
+    },
+    "feature_id": "rashidun-caliphate-633-633",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate-634-637",
+    "polity_id": "rashidun-caliphate",
+    "valid": {
+      "start": 634,
+      "end": 637
+    },
+    "feature_id": "rashidun-caliphate-634-637",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate-638-640",
+    "polity_id": "rashidun-caliphate",
+    "valid": {
+      "start": 638,
+      "end": 640
+    },
+    "feature_id": "rashidun-caliphate-638-640",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate-641-643",
+    "polity_id": "rashidun-caliphate",
+    "valid": {
+      "start": 641,
+      "end": 643
+    },
+    "feature_id": "rashidun-caliphate-641-643",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate-644-646",
+    "polity_id": "rashidun-caliphate",
+    "valid": {
+      "start": 644,
+      "end": 646
+    },
+    "feature_id": "rashidun-caliphate-644-646",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate-647-655",
+    "polity_id": "rashidun-caliphate",
+    "valid": {
+      "start": 647,
+      "end": 655
+    },
+    "feature_id": "rashidun-caliphate-647-655",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate-656-660",
+    "polity_id": "rashidun-caliphate",
+    "valid": {
+      "start": 656,
+      "end": 660
+    },
+    "feature_id": "rashidun-caliphate-656-660",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate-661-665",
+    "polity_id": "rashidun-caliphate",
+    "valid": {
+      "start": 661,
+      "end": 665
+    },
+    "feature_id": "rashidun-caliphate-661-665",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "republic-of-egypt-1953-1955",
+    "polity_id": "republic-of-egypt",
+    "valid": {
+      "start": 1953,
+      "end": 1955
+    },
+    "feature_id": "republic-of-egypt-1953-1955",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "republic-of-egypt-1956-1957",
+    "polity_id": "republic-of-egypt",
+    "valid": {
+      "start": 1956,
+      "end": 1957
+    },
+    "feature_id": "republic-of-egypt-1956-1957",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-1-5",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 1,
+      "end": 5
+    },
+    "feature_id": "roman-empire-1-5",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-106-113",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 106,
+      "end": 113
+    },
+    "feature_id": "roman-empire-106-113",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-114-116",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 114,
+      "end": 116
+    },
+    "feature_id": "roman-empire-114-116",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-117-126",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 117,
+      "end": 126
+    },
+    "feature_id": "roman-empire-117-126",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-127-153",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 127,
+      "end": 153
+    },
+    "feature_id": "roman-empire-127-153",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-14-22",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 14,
+      "end": 22
+    },
+    "feature_id": "roman-empire-14-22",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-14bce-1bce",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": -14,
+      "end": -1
+    },
+    "feature_id": "roman-empire-14bce-1bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-154-160",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 154,
+      "end": 160
+    },
+    "feature_id": "roman-empire-154-160",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-161-164",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 161,
+      "end": 164
+    },
+    "feature_id": "roman-empire-161-164",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-165-183",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 165,
+      "end": 183
+    },
+    "feature_id": "roman-empire-165-183",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-184-196",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 184,
+      "end": 196
+    },
+    "feature_id": "roman-empire-184-196",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-197-206",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 197,
+      "end": 206
+    },
+    "feature_id": "roman-empire-197-206",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-19bce-15bce",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": -19,
+      "end": -15
+    },
+    "feature_id": "roman-empire-19bce-15bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-207-214",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 207,
+      "end": 214
+    },
+    "feature_id": "roman-empire-207-214",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-215-237",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 215,
+      "end": 237
+    },
+    "feature_id": "roman-empire-215-237",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-23-42",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 23,
+      "end": 42
+    },
+    "feature_id": "roman-empire-23-42",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-238-246",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 238,
+      "end": 246
+    },
+    "feature_id": "roman-empire-238-246",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-247-259",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 247,
+      "end": 259
+    },
+    "feature_id": "roman-empire-247-259",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-25bce-20bce",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": -25,
+      "end": -20
+    },
+    "feature_id": "roman-empire-25bce-20bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-260-260",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 260,
+      "end": 260
+    },
+    "feature_id": "roman-empire-260-260",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-270-282",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 270,
+      "end": 282
+    },
+    "feature_id": "roman-empire-270-282",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-27bce-26bce",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": -27,
+      "end": -26
+    },
+    "feature_id": "roman-empire-27bce-26bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-283-286",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 283,
+      "end": 286
+    },
+    "feature_id": "roman-empire-283-286",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-287-298",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 287,
+      "end": 298
+    },
+    "feature_id": "roman-empire-287-298",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-299-305",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 299,
+      "end": 305
+    },
+    "feature_id": "roman-empire-299-305",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-306-307",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 306,
+      "end": 307
+    },
+    "feature_id": "roman-empire-306-307",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-308-310",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 308,
+      "end": 310
+    },
+    "feature_id": "roman-empire-308-310",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-311-312",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 311,
+      "end": 312
+    },
+    "feature_id": "roman-empire-311-312",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-313-323",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 313,
+      "end": 323
+    },
+    "feature_id": "roman-empire-313-323",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-324-336",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 324,
+      "end": 336
+    },
+    "feature_id": "roman-empire-324-336",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-337-337",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 337,
+      "end": 337
+    },
+    "feature_id": "roman-empire-337-337",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-338-346",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 338,
+      "end": 346
+    },
+    "feature_id": "roman-empire-338-346",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-347-352",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 347,
+      "end": 352
+    },
+    "feature_id": "roman-empire-347-352",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-353-357",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 353,
+      "end": 357
+    },
+    "feature_id": "roman-empire-353-357",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-358-366",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 358,
+      "end": 366
+    },
+    "feature_id": "roman-empire-358-366",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-367-370",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 367,
+      "end": 370
+    },
+    "feature_id": "roman-empire-367-370",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-371-377",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 371,
+      "end": 377
+    },
+    "feature_id": "roman-empire-371-377",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-378-382",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 378,
+      "end": 382
+    },
+    "feature_id": "roman-empire-378-382",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-383-386",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 383,
+      "end": 386
+    },
+    "feature_id": "roman-empire-383-386",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-387-389",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 387,
+      "end": 389
+    },
+    "feature_id": "roman-empire-387-389",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-390-393",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 390,
+      "end": 393
+    },
+    "feature_id": "roman-empire-390-393",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-394-394",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 394,
+      "end": 394
+    },
+    "feature_id": "roman-empire-394-394",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-43-50",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 43,
+      "end": 50
+    },
+    "feature_id": "roman-empire-43-50",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-51-59",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 51,
+      "end": 59
+    },
+    "feature_id": "roman-empire-51-59",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-6-8",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 6,
+      "end": 8
+    },
+    "feature_id": "roman-empire-6-8",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-60-67",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 60,
+      "end": 67
+    },
+    "feature_id": "roman-empire-60-67",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-68-77",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 68,
+      "end": 77
+    },
+    "feature_id": "roman-empire-68-77",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-78-83",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 78,
+      "end": 83
+    },
+    "feature_id": "roman-empire-78-83",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-84-90",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 84,
+      "end": 90
+    },
+    "feature_id": "roman-empire-84-90",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-9-13",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 9,
+      "end": 13
+    },
+    "feature_id": "roman-empire-9-13",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "roman-empire-91-105",
+    "polity_id": "roman-empire",
+    "valid": {
+      "start": 91,
+      "end": 105
+    },
+    "feature_id": "roman-empire-91-105",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-602-611",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 602,
+      "end": 611
+    },
+    "feature_id": "sasanian-empire-602-611",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-612-616",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 612,
+      "end": 616
+    },
+    "feature_id": "sasanian-empire-612-616",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-617-622",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 617,
+      "end": 622
+    },
+    "feature_id": "sasanian-empire-617-622",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-623-625",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 623,
+      "end": 625
+    },
+    "feature_id": "sasanian-empire-623-625",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-626-626",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 626,
+      "end": 626
+    },
+    "feature_id": "sasanian-empire-626-626",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-627-627",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 627,
+      "end": 627
+    },
+    "feature_id": "sasanian-empire-627-627",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-628-628",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 628,
+      "end": 628
+    },
+    "feature_id": "sasanian-empire-628-628",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-629-629",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 629,
+      "end": 629
+    },
+    "feature_id": "sasanian-empire-629-629",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-630-632",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 630,
+      "end": 632
+    },
+    "feature_id": "sasanian-empire-630-632",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-633-633",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 633,
+      "end": 633
+    },
+    "feature_id": "sasanian-empire-633-633",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-634-637",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 634,
+      "end": 637
+    },
+    "feature_id": "sasanian-empire-634-637",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-638-640",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 638,
+      "end": 640
+    },
+    "feature_id": "sasanian-empire-638-640",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sasanian-empire-641-643",
+    "polity_id": "sasanian-empire",
+    "valid": {
+      "start": 641,
+      "end": 643
+    },
+    "feature_id": "sasanian-empire-641-643",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "seleucid-empire-170bce-165bce",
+    "polity_id": "seleucid-empire",
+    "valid": {
+      "start": -170,
+      "end": -165
+    },
+    "feature_id": "seleucid-empire-170bce-165bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sui-dynasty-602-611",
+    "polity_id": "sui-dynasty",
+    "valid": {
+      "start": 602,
+      "end": 611
+    },
+    "feature_id": "sui-dynasty-602-611",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sui-dynasty-612-616",
+    "polity_id": "sui-dynasty",
+    "valid": {
+      "start": 612,
+      "end": 616
+    },
+    "feature_id": "sui-dynasty-612-616",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sui-dynasty-617-622",
+    "polity_id": "sui-dynasty",
+    "valid": {
+      "start": 617,
+      "end": 622
+    },
+    "feature_id": "sui-dynasty-617-622",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sui-dynasty-623-625",
+    "polity_id": "sui-dynasty",
+    "valid": {
+      "start": 623,
+      "end": 625
+    },
+    "feature_id": "sui-dynasty-623-625",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sui-dynasty-626-627",
+    "polity_id": "sui-dynasty",
+    "valid": {
+      "start": 626,
+      "end": 627
+    },
+    "feature_id": "sui-dynasty-626-627",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-623-625",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 623,
+      "end": 625
+    },
+    "feature_id": "tang-dynasty-623-625",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-626-626",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 626,
+      "end": 626
+    },
+    "feature_id": "tang-dynasty-626-626",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-627-627",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 627,
+      "end": 627
+    },
+    "feature_id": "tang-dynasty-627-627",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-628-629",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 628,
+      "end": 629
+    },
+    "feature_id": "tang-dynasty-628-629",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-630-632",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 630,
+      "end": 632
+    },
+    "feature_id": "tang-dynasty-630-632",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-633-637",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 633,
+      "end": 637
+    },
+    "feature_id": "tang-dynasty-633-637",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-638-640",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 638,
+      "end": 640
+    },
+    "feature_id": "tang-dynasty-638-640",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-641-646",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 641,
+      "end": 646
+    },
+    "feature_id": "tang-dynasty-641-646",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-647-655",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 647,
+      "end": 655
+    },
+    "feature_id": "tang-dynasty-647-655",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-656-660",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 656,
+      "end": 660
+    },
+    "feature_id": "tang-dynasty-656-660",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tang-dynasty-661-665",
+    "polity_id": "tang-dynasty",
+    "valid": {
+      "start": 661,
+      "end": 665
+    },
+    "feature_id": "tang-dynasty-661-665",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "thirtieth-dynasty-of-egypt-366bce-338bce",
+    "polity_id": "thirtieth-dynasty-of-egypt",
+    "valid": {
+      "start": -366,
+      "end": -338
+    },
+    "feature_id": "thirtieth-dynasty-of-egypt-366bce-338bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "thirtieth-dynasty-of-egypt-383bce-367bce",
+    "polity_id": "thirtieth-dynasty-of-egypt",
+    "valid": {
+      "start": -383,
+      "end": -367
+    },
+    "feature_id": "thirtieth-dynasty-of-egypt-383bce-367bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tulunids-875-877",
+    "polity_id": "tulunids",
+    "valid": {
+      "start": 875,
+      "end": 877
+    },
+    "feature_id": "tulunids-875-877",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tulunids-878-910",
+    "polity_id": "tulunids",
+    "valid": {
+      "start": 878,
+      "end": 910
+    },
+    "feature_id": "tulunids-878-910",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "twenty-first-dynasty-of-egypt-1000bce-901bce",
+    "polity_id": "twenty-first-dynasty-of-egypt",
+    "valid": {
+      "start": -1000,
+      "end": -901
+    },
+    "feature_id": "twenty-first-dynasty-of-egypt-1000bce-901bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "twenty-second-dynasty-of-egypt-900bce-801bce",
+    "polity_id": "twenty-second-dynasty-of-egypt",
+    "valid": {
+      "start": -900,
+      "end": -801
+    },
+    "feature_id": "twenty-second-dynasty-of-egypt-900bce-801bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "twenty-sixth-dynasty-of-egypt-550bce-531bce",
+    "polity_id": "twenty-sixth-dynasty-of-egypt",
+    "valid": {
+      "start": -550,
+      "end": -531
+    },
+    "feature_id": "twenty-sixth-dynasty-of-egypt-550bce-531bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "twenty-sixth-dynasty-of-egypt-600bce-551bce",
+    "polity_id": "twenty-sixth-dynasty-of-egypt",
+    "valid": {
+      "start": -600,
+      "end": -551
+    },
+    "feature_id": "twenty-sixth-dynasty-of-egypt-600bce-551bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "twenty-sixth-dynasty-of-egypt-615bce-601bce",
+    "polity_id": "twenty-sixth-dynasty-of-egypt",
+    "valid": {
+      "start": -615,
+      "end": -601
+    },
+    "feature_id": "twenty-sixth-dynasty-of-egypt-615bce-601bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "twenty-third-dynasty-of-egypt-800bce-701bce",
+    "polity_id": "twenty-third-dynasty-of-egypt",
+    "valid": {
+      "start": -800,
+      "end": -701
+    },
+    "feature_id": "twenty-third-dynasty-of-egypt-800bce-701bce",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-656-660",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 656,
+      "end": 660
+    },
+    "feature_id": "umayyad-caliphate-656-660",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-661-665",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 661,
+      "end": 665
+    },
+    "feature_id": "umayyad-caliphate-661-665",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-666-673",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 666,
+      "end": 673
+    },
+    "feature_id": "umayyad-caliphate-666-673",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-674-681",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 674,
+      "end": 681
+    },
+    "feature_id": "umayyad-caliphate-674-681",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-692-704",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 692,
+      "end": 704
+    },
+    "feature_id": "umayyad-caliphate-692-704",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-705-709",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 705,
+      "end": 709
+    },
+    "feature_id": "umayyad-caliphate-705-709",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-710-717",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 710,
+      "end": 717
+    },
+    "feature_id": "umayyad-caliphate-710-717",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-718-723",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 718,
+      "end": 723
+    },
+    "feature_id": "umayyad-caliphate-718-723",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-724-731",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 724,
+      "end": 731
+    },
+    "feature_id": "umayyad-caliphate-724-731",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-732-740",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 732,
+      "end": 740
+    },
+    "feature_id": "umayyad-caliphate-732-740",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-741-749",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 741,
+      "end": 749
+    },
+    "feature_id": "umayyad-caliphate-741-749",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate-750-750",
+    "polity_id": "umayyad-caliphate",
+    "valid": {
+      "start": 750,
+      "end": 750
+    },
+    "feature_id": "umayyad-caliphate-750-750",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "united-arab-republic-1958-1959",
+    "polity_id": "united-arab-republic",
+    "valid": {
+      "start": 1958,
+      "end": 1959
+    },
+    "feature_id": "united-arab-republic-1958-1959",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "united-arab-republic-1960-1960",
+    "polity_id": "united-arab-republic",
+    "valid": {
+      "start": 1960,
+      "end": 1960
+    },
+    "feature_id": "united-arab-republic-1960-1960",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "united-arab-republic-1961-1966",
+    "polity_id": "united-arab-republic",
+    "valid": {
+      "start": 1961,
+      "end": 1966
+    },
+    "feature_id": "united-arab-republic-1961-1966",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "united-arab-republic-1967-1972",
+    "polity_id": "united-arab-republic",
+    "valid": {
+      "start": 1967,
+      "end": 1972
+    },
+    "feature_id": "united-arab-republic-1967-1972",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "zengid-dynasty-1169-1176",
+    "polity_id": "zengid-dynasty",
+    "valid": {
+      "start": 1169,
+      "end": 1176
+    },
+    "feature_id": "zengid-dynasty-1169-1176",
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-17",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  }
+]
