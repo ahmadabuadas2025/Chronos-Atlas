@@ -1,0 +1,62 @@
+{
+  "app": {
+    "name": "Chronos Atlas",
+    "tagline": "An atlas of world history, from the Big Bang to today",
+    "skipToMap": "Skip to map"
+  },
+  "nav": {
+    "label": "Main",
+    "world": "World",
+    "country": "Country",
+    "civilizations": "Civilizations",
+    "compare": "Compare",
+    "deepTime": "Deep time",
+    "comingSoon": "Coming soon",
+    "chooseCountry": "Choose a country"
+  },
+  "focus": {
+    "label": "Focus",
+    "all": "All world",
+    "islam": "Islamic history",
+    "prophets": "Abrahamic prophets"
+  },
+  "search": {
+    "label": "Search",
+    "placeholder": "Search people, places, events"
+  },
+  "locale": {
+    "label": "Language",
+    "switchTo": "العربية",
+    "short": "ع"
+  },
+  "map": {
+    "label": "World map",
+    "placeholder": "The map arrives in phase 5."
+  },
+  "stats": {
+    "label": "Key statistics"
+  },
+  "chronicle": {
+    "title": "Chronicle",
+    "selectedYear": "Selected moment",
+    "empty": "No sourced records for this moment yet."
+  },
+  "events": {
+    "title": "Top events"
+  },
+  "timeline": {
+    "label": "Timeline",
+    "earlier": "Earlier",
+    "later": "Later",
+    "placeholder": "The full two-zone timeline arrives in phase 3."
+  },
+  "country": {
+    "title": "Country view",
+    "notFound": "This country is not in the atlas yet."
+  },
+  "deepTime": {
+    "title": "Deep time",
+    "subtitle": "From the Big Bang to the dawn of recorded history"
+  },
+  "noData": "[NO DATA]"
+}

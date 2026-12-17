@@ -1,0 +1,73 @@
+@import 'tailwindcss';
+
+/* Base tokens. Phase 2 expands these into the full design system. */
+@theme {
+  --color-obsidian: #14110d;
+  --color-panel: #1a1611;
+  --color-bronze: #4a3d28;
+  --color-gold: #c9a24a;
+  --color-gold-bright: #f0d48a;
+  --color-parchment: #e9dcc0;
+  --color-ink: #2b2116;
+  --color-terracotta: #9c3d26;
+  --color-lapis: #2f5d8a;
+  --color-jade: #4f7a5c;
+  --color-porphyry: #6b4a7a;
+  --color-islamic-green: #2f7a4f;
+  --color-ocean: #18232a;
+  --color-land: #3a3125;
+
+  --font-display: var(--font-cinzel), 'Times New Roman', serif;
+  --font-body: var(--font-cormorant), Georgia, serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background: var(--color-obsidian);
+  color: var(--color-parchment);
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+html[lang='ar'] {
+  --font-display: var(--font-reem-kufi), 'Noto Kufi Arabic', sans-serif;
+  --font-body: var(--font-amiri), 'Noto Naskh Arabic', serif;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* English display type is engraved uppercase; Arabic has no case and must not be letter-spaced. */
+html[lang='en'] .engraved {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+/* Reem Kufi is a geometric Kufi face and needs more size than Cinzel to stay legible. */
+html[lang='ar'] .engraved {
+  font-size: 1.15em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold-bright);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
