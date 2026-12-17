@@ -1,0 +1,389 @@
+'use client';
+
+import { useLocale, useTranslations } from 'next-intl';
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { Button } from '@/components/ui/Button';
+import { Chip } from '@/components/ui/Chip';
+import { MinusIcon, PlusIcon } from '@/components/ui/icons';
+import { dirFor, type Locale } from '@/i18n/routing';
+import { colors, type ColorToken } from '@/lib/design/tokens';
+import { ui } from '@/lib/i18n/catalog';
+import type { LocalizedText } from '@/lib/i18n/text';
+import { rafThrottle } from '@/lib/perf/rafThrottle';
+import { useAtlas } from '@/lib/store/provider';
+import { formatTime } from '@/lib/time/format';
+import { applyAction, keyToAction } from '@/lib/time/keys';
+import { ERA_SPANS, SEAM, fromPosition, snapForDrag, toPosition } from '@/lib/time/scale';
+import { ticksForView } from '@/lib/time/ticks';
+import {
+  ZONE_VIEWS,
+  clampView,
+  fromViewFraction,
+  revealInView,
+  toViewFraction,
+  viewsEqual,
+  zoomView,
+  type View,
+  type ZoneView,
+} from '@/lib/time/view';
+import { TimeLabel } from '@/components/shell/TimeLabel';
+import { useElementWidth, useTextMeasure } from './hooks';
+import { MarkerLane, type TimelineMarker } from './MarkerLane';
+
+export interface TimelineEra {
+  id: string;
+  /** Older bound, years ago. */
+  from: number;
+  /** Younger bound, years ago. */
+  to: number;
+  label: LocalizedText;
+  color: ColorToken;
+}
+
+export interface TimelineProps {
+  /** Deep-time eras and markers from data/deep-time.json (validated on the server). */
+  deepEras: TimelineEra[];
+  markers: TimelineMarker[];
+}
+
+const ROWS = 'grid-rows-[3rem_2rem_2.75rem]';
+const ZOOM_STEP = 2;
+const pct = (f: number) => `${f * 100}%`;
+
+/**
+ * The global timeline: a two-zone scale (log deep time, era-weighted history), an overview
+ * strip with the zoom lens, an axis with non-overlapping ticks, and lanes.
+ * The handle is a WAI-ARIA slider; dragging updates the store at most once per frame.
+ */
+export function Timeline({ deepEras, markers }: TimelineProps) {
+  const locale = useLocale() as Locale;
+  const dir = dirFor(locale);
+  const t = useTranslations('timeline');
+  const time = useAtlas((s) => s.time);
+  const focus = useAtlas((s) => s.focus);
+  const setTime = useAtlas((s) => s.setTime);
+
+  const [view, setView] = useState<View>(ZONE_VIEWS.all);
+  const plotRef = useRef<HTMLDivElement>(null);
+  const handleRef = useRef<HTMLDivElement>(null);
+  const probeRef = useRef<HTMLSpanElement>(null);
+  const width = useElementWidth(plotRef);
+  const measure = useTextMeasure(probeRef, locale);
+  const keysId = useId();
+
+  const p = toPosition(time);
+  const ticks = useMemo(
+    () => ticksForView(view, width, locale, measure),
+    [view, width, locale, measure],
+  );
+
+  // Keep the handle on screen when time changes from elsewhere (keyboard, URL, markers).
+  useEffect(() => {
+    setView((v) => revealInView(v, p, 0.02));
+  }, [p]);
+
+  // ----- Dragging: one store update per animation frame -----
+  const dragging = useRef(false);
+  const viewRef = useRef(view);
+  viewRef.current = view;
+  const throttledSet = useMemo(() => rafThrottle(setTime), [setTime]);
+  useEffect(() => () => throttledSet.cancel(), [throttledSet]);
+
+  const positionFromClientX = useCallback(
+    (clientX: number) => {
+      const rect = plotRef.current!.getBoundingClientRect();
+      const f =
+        dir === 'rtl' ? (rect.right - clientX) / rect.width : (clientX - rect.left) / rect.width;
+      return fromViewFraction(viewRef.current, Math.min(1, Math.max(0, f)));
+    },
+    [dir],
+  );
+
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.button !== 0 || (e.target as HTMLElement).closest('[data-marker]')) return;
+    dragging.current = true;
+    e.currentTarget.setPointerCapture(e.pointerId);
+    handleRef.current?.focus({ preventScroll: true });
+    throttledSet(snapForDrag(fromPosition(positionFromClientX(e.clientX))));
+    e.preventDefault();
+  };
+  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!dragging.current) return;
+    throttledSet(snapForDrag(fromPosition(positionFromClientX(e.clientX))));
+  };
+  const endDrag = () => {
+    if (!dragging.current) return;
+    dragging.current = false;
+    throttledSet.flush();
+  };
+
+  // ----- Ctrl/⌘ + wheel zooms around the pointer; horizontal wheel pans -----
+  useEffect(() => {
+    const el = plotRef.current;
+    if (!el) return;
+    const onWheel = (e: WheelEvent) => {
+      if (e.ctrlKey || e.metaKey) {
+        e.preventDefault();
+        const anchor = positionFromClientX(e.clientX);
+        setView((v) => zoomView(v, Math.exp(-e.deltaY * 0.002), anchor));
+      } else if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
+        e.preventDefault();
+        const sign = dir === 'rtl' ? -1 : 1;
+        setView((v) => {
+          const shift = ((sign * e.deltaX) / el.clientWidth) * (v.end - v.start);
+          return clampView({ start: v.start + shift, end: v.end + shift });
+        });
+      }
+    };
+    el.addEventListener('wheel', onWheel, { passive: false });
+    return () => el.removeEventListener('wheel', onWheel);
+  }, [dir, positionFromClientX]);
+
+  // ----- Keyboard (slider pattern, direction-aware) -----
+  const onKeyDown = (e: React.KeyboardEvent) => {
+    const action = keyToAction(e.key, dir);
+    if (!action) return;
+    e.preventDefault();
+    setTime(applyAction(time, action));
+  };
+
+  const zoneButtons: { id: ZoneView; label: string }[] = [
+    { id: 'all', label: t('zoomAll') },
+    { id: 'deep', label: t('zoomDeep') },
+    { id: 'history', label: t('zoomHistory') },
+  ];
+  const zoomBy = (factor: number) => setView((v) => zoomView(v, factor, p));
+
+  // ----- Era bands (deep eras from data, history eras from the scale) -----
+  const bands = [
+    ...deepEras.map((e) => ({
+      id: e.id,
+      p0: toPosition({ kind: 'ago', yearsAgo: e.from }),
+      p1: toPosition({ kind: 'ago', yearsAgo: e.to }),
+      label: e.label[locale],
+      color: e.color,
+    })),
+    ...ERA_SPANS.map((s) => ({
+      id: s.era.id,
+      p0: s.p0,
+      p1: s.p1,
+      label: ui(s.era.labelKey)[locale],
+      color: s.era.color,
+    })),
+  ];
+
+  const handleF = toViewFraction(view, p);
+  const seamF = toViewFraction(view, SEAM);
+
+  return (
+    <section
+      aria-label={t('label')}
+      className="surface-dark border-t border-(--line) px-4 pt-2 pb-3"
+      data-testid="timeline"
+    >
+      {/* Controls: zoom presets, current moment, zoom buttons */}
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+        <div role="group" aria-label={t('zoomLabel')} className="flex flex-wrap gap-1.5">
+          {zoneButtons.map((z) => (
+            <Chip
+              key={z.id}
+              size="sm"
+              pressed={viewsEqual(view, ZONE_VIEWS[z.id])}
+              onClick={() => setView(ZONE_VIEWS[z.id])}
+              data-zone={z.id}
+            >
+              {z.label}
+            </Chip>
+          ))}
+        </div>
+        <TimeLabel className="t-display-md order-first w-full text-center text-(--accent-strong) sm:order-none sm:w-auto" />
+        <div className="flex gap-1.5">
+          <Button
+            variant="secondary"
+            className="px-0"
+            aria-label={t('zoomOut')}
+            onClick={() => zoomBy(1 / ZOOM_STEP)}
+          >
+            <MinusIcon />
+          </Button>
+          <Button
+            variant="secondary"
+            className="px-0"
+            aria-label={t('zoomIn')}
+            onClick={() => zoomBy(ZOOM_STEP)}
+          >
+            <PlusIcon />
+          </Button>
+        </div>
+      </div>
+
+      <div className="mt-2 grid grid-cols-[minmax(0,1fr)] gap-x-3 sm:grid-cols-[6.5rem_minmax(0,1fr)]">
+        {/* Overview strip with the zoom lens (mouse shortcut; the zoom buttons are the accessible path) */}
+        <div className="hidden sm:block" />
+        <div aria-hidden="true" className="relative mb-1">
+          <div className="t-caption flex h-5 text-(--fg-muted)">
+            <span className="truncate" style={{ width: pct(SEAM) }}>
+              {t('zoneDeep')}
+            </span>
+            <span className="truncate ps-2">{t('zoneHistory')}</span>
+          </div>
+          <div
+            className="relative h-3 cursor-pointer border border-(--line)"
+            title={t('overview')}
+            onClick={(e) => {
+              const rect = e.currentTarget.getBoundingClientRect();
+              const f =
+                dir === 'rtl'
+                  ? (rect.right - e.clientX) / rect.width
+                  : (e.clientX - rect.left) / rect.width;
+              setView((v) => {
+                const span = v.end - v.start;
+                return clampView({ start: f - span / 2, end: f + span / 2 });
+              });
+            }}
+          >
+            <div className="absolute inset-y-0 start-0 bg-lapis/35" style={{ width: pct(SEAM) }} />
+            <div
+              className="absolute inset-y-0 end-0 bg-bronze/60"
+              style={{ width: pct(1 - SEAM) }}
+            />
+            <div
+              className="absolute -inset-y-0.5 border-2 border-gold-bright"
+              style={{ insetInlineStart: pct(view.start), width: pct(view.end - view.start) }}
+              data-testid="lens"
+            />
+            <div
+              className="absolute -inset-y-1 w-0.5 bg-gold-bright"
+              style={{ insetInlineStart: pct(p) }}
+            />
+          </div>
+        </div>
+
+        {/* Lane labels */}
+        <div className={`t-caption hidden text-(--fg-muted) sm:grid ${ROWS}`}>
+          <span />
+          <span className="self-center">{t('laneEras')}</span>
+          <span className="self-center">{t('laneMarkers')}</span>
+        </div>
+
+        {/* Plot: axis + lanes + handle */}
+        <div
+          ref={plotRef}
+          className={`relative grid touch-none select-none ${ROWS} cursor-ew-resize overflow-visible`}
+          onPointerDown={onPointerDown}
+          onPointerMove={onPointerMove}
+          onPointerUp={endDrag}
+          onPointerCancel={endDrag}
+          data-testid="timeline-plot"
+        >
+          <span ref={probeRef} className="t-caption invisible absolute" aria-hidden="true">
+            0
+          </span>
+
+          {/* Axis */}
+          <div
+            className="relative overflow-hidden border-b border-(--control-line)"
+            aria-hidden="true"
+            data-testid="axis"
+          >
+            {seamF > 0 && seamF < 1 ? (
+              <>
+                <div
+                  className="absolute inset-y-0 start-0 bg-lapis/20"
+                  style={{ width: pct(seamF) }}
+                />
+                <div
+                  className="absolute inset-y-0 w-px bg-gold/70"
+                  style={{ insetInlineStart: pct(seamF) }}
+                />
+              </>
+            ) : seamF >= 1 ? (
+              <div className="absolute inset-0 bg-lapis/20" />
+            ) : null}
+            {width > 0
+              ? ticks.map((tick) => (
+                  <div
+                    key={tick.key}
+                    className="absolute inset-y-0"
+                    style={{ insetInlineStart: pct(tick.x / width) }}
+                  >
+                    <span
+                      className={`absolute bottom-0 w-px bg-(--fg-muted) ${tick.major ? 'h-2.5' : 'h-1.5'}`}
+                    />
+                    <span
+                      className="t-caption absolute top-1 -translate-x-1/2 whitespace-nowrap text-(--fg) rtl:translate-x-1/2"
+                      data-tick
+                    >
+                      {tick.label}
+                    </span>
+                  </div>
+                ))
+              : null}
+          </div>
+
+          {/* Eras lane */}
+          <ul className="relative overflow-hidden" aria-label={t('laneEras')}>
+            {bands.map((b) => {
+              const f0 = Math.max(0, toViewFraction(view, b.p0));
+              const f1 = Math.min(1, toViewFraction(view, b.p1));
+              if (f1 <= 0 || f0 >= 1 || f1 - f0 <= 0) return null;
+              return (
+                <li
+                  key={b.id}
+                  className="t-caption absolute inset-y-0.5 overflow-hidden border-t-2 bg-(--bg) px-1 leading-6 whitespace-nowrap text-(--fg)"
+                  style={{
+                    insetInlineStart: pct(f0),
+                    width: `calc(${pct(f1 - f0)} - 1px)`,
+                    borderTopColor: colors[b.color],
+                  }}
+                  title={b.label}
+                >
+                  <span className="block truncate">{b.label}</span>
+                </li>
+              );
+            })}
+          </ul>
+
+          {/* Deep-time markers lane */}
+          <MarkerLane
+            markers={markers}
+            view={view}
+            width={width}
+            locale={locale}
+            onSelect={setTime}
+          />
+
+          {/* Handle: the slider */}
+          {handleF >= 0 && handleF <= 1 ? (
+            <div
+              className="pointer-events-none absolute inset-y-0 z-10 w-0"
+              style={{ insetInlineStart: pct(handleF) }}
+            >
+              <div className="absolute inset-y-0 -ms-px w-0.5 bg-gold-bright" />
+              <div
+                ref={handleRef}
+                role="slider"
+                tabIndex={0}
+                aria-label={t('slider')}
+                aria-orientation="horizontal"
+                aria-valuemin={0}
+                aria-valuemax={1000}
+                aria-valuenow={Math.round(p * 1000)}
+                aria-valuetext={formatTime(time, locale, { hijri: focus === 'islam' })}
+                aria-describedby={keysId}
+                onKeyDown={onKeyDown}
+                data-testid="timeline-handle"
+                className="pointer-events-auto absolute top-0 -ms-[1.375rem] grid size-11 cursor-grab place-items-center rounded-full outline-offset-0 active:cursor-grabbing"
+              >
+                <span className="size-4 rotate-45 border-2 border-obsidian bg-gold-bright shadow-[0_0_0_1px_var(--color-gold)]" />
+              </div>
+            </div>
+          ) : null}
+        </div>
+      </div>
+      <p id={keysId} className="sr-only">
+        {t('keys')}
+      </p>
+    </section>
+  );
+}

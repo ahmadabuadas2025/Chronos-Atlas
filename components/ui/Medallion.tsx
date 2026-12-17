@@ -1,4 +1,4 @@
-﻿export interface MedallionProps {
+export interface MedallionProps {
   /** The name, in the reader's language. */
   name: string;
   /** Honorific shown after the name (ﷺ, عليه السلام, رضي الله عنه). */

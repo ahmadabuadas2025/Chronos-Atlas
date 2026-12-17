@@ -33,3 +33,19 @@ export function CloseIcon({ className = 'size-5' }: { className?: string }) {
     </svg>
   );
 }
+
+export function PlusIcon({ className = 'size-5' }: { className?: string }) {
+  return (
+    <svg {...svgProps} className={className}>
+      <path d="M12 5 V19 M5 12 H19" />
+    </svg>
+  );
+}
+
+export function MinusIcon({ className = 'size-5' }: { className?: string }) {
+  return (
+    <svg {...svgProps} className={className}>
+      <path d="M5 12 H19" />
+    </svg>
+  );
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatTime } from './format';
+import { formatTime, formatTimeParts } from './format';
 import { hijriYearForCe } from './hijri';
 
 const year = (y: number) => ({ kind: 'year' as const, year: y });
@@ -21,19 +21,39 @@ describe('formatTime: recorded history', () => {
     expect(s.at(-1)).toBe('م');
   });
 
-  it('appends the Hijri year when asked', () => {
-    expect(formatTime(year(632), 'en', { hijri: true })).toBe('632 CE · 11 AH');
-    expect(formatTime(year(632), 'ar', { hijri: true })).toBe('٦٣٢ م / ١١ هـ');
-    expect(formatTime(year(2026), 'ar', { hijri: true })).toBe('٢٠٢٦ م / ١٤٤٨ هـ');
+  it('puts the Hijri year first when asked (Islamic focus)', () => {
+    expect(formatTime(year(632), 'en', { hijri: true })).toBe('11 AH · 632 CE');
+    expect(formatTime(year(632), 'ar', { hijri: true })).toBe('١١ هـ / ٦٣٢ م');
+    expect(formatTime(year(2026), 'ar', { hijri: true })).toBe('١٤٤٨ هـ / ٢٠٢٦ م');
+    expect(formatTimeParts(year(632), 'ar', { hijri: true })).toEqual(['١١ هـ', '٦٣٢ م']);
+  });
+
+  it('builds the Arabic double date from exactly these code points', () => {
+    const cps = (s: string) => [...s].map((c) => c.codePointAt(0)!.toString(16).padStart(4, '0'));
+    // ١١ هـ / ٦٣٢ م
+    expect(cps(formatTime(year(632), 'ar', { hijri: true }))).toEqual([
+      '0661',
+      '0661', // ١١
+      '0020',
+      '0647',
+      '0640', // هـ = HEH then TATWEEL (never tatweel first)
+      '0020',
+      '002f',
+      '0020', // " / "
+      '0666',
+      '0663',
+      '0662', // ٦٣٢
+      '0020',
+      '0645', // م
+    ]);
+    // Without the Hijri year: ٦٣٢ م
+    expect(cps(formatTime(year(632), 'ar'))).toEqual(['0666', '0663', '0662', '0020', '0645']);
+    // No bidi controls or isolates inside the logical string; <bdi> isolates in markup.
+    expect(formatTime(year(632), 'ar', { hijri: true })).not.toMatch(/[‎‏⁦-⁩‪-‮]/);
   });
 
   it('never puts a middle dot next to Arabic-Indic digits (it reads as ٠)', () => {
     expect(formatTime(year(632), 'ar', { hijri: true })).not.toContain('·');
-  });
-
-  it('writes the Hijri suffix number-first: "١١ هـ"', () => {
-    const s = formatTime(year(632), 'ar', { hijri: true });
-    expect(s.endsWith('١١ هـ')).toBe(true);
   });
 
   it('omits the Hijri year before 622', () => {

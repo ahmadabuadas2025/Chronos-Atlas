@@ -1,41 +1,25 @@
+import { countForms, ui } from '@/lib/i18n/catalog';
 import type { CountForms, LocalizedText } from '@/lib/i18n/text';
 
-export const sourceCountForms: CountForms = {
-  en: { one: '{n} source', other: '{n} sources' },
-  ar: {
-    zero: 'لا مصادر',
-    one: 'مصدر واحد',
-    two: 'مصدران',
-    few: '{n} مصادر',
-    many: '{n} مصدرًا',
-    other: '{n} مصدر',
-  },
-};
-
+/** Built-in component strings. The text lives in messages/{en,ar}.json. */
 export const certaintyLevels = ['high', 'medium', 'low', 'traditional'] as const;
 export type Certainty = (typeof certaintyLevels)[number];
 
-/** Built-in component strings. Arabic copy is flagged for native review in CLAUDE.md. */
-export const certaintyLabel: Record<Certainty, LocalizedText> = {
-  high: { en: 'High certainty', ar: 'ثقة عالية' },
-  medium: { en: 'Medium certainty', ar: 'ثقة متوسطة' },
-  low: { en: 'Low certainty', ar: 'ثقة منخفضة' },
-  traditional: { en: 'Traditional dating', ar: 'تأريخ تقليدي' },
-};
+const byLevel = (field: 'label' | 'hint') =>
+  Object.fromEntries(certaintyLevels.map((l) => [l, ui(`certainty.${l}.${field}`)])) as Record<
+    Certainty,
+    LocalizedText
+  >;
 
-export const certaintyHint: Record<Certainty, LocalizedText> = {
-  high: { en: 'Well attested by independent sources', ar: 'موثّق في مصادر مستقلة' },
-  medium: { en: 'Attested, with scholarly debate', ar: 'موثّق مع خلاف بين الباحثين' },
-  low: { en: 'Reconstructed or estimated', ar: 'إعادة بناء أو تقدير' },
-  traditional: {
-    en: 'From religious or traditional accounts',
-    ar: 'من الروايات الدينية أو التقليدية',
-  },
-};
+export const certaintyLabel = byLevel('label');
+export const certaintyHint = byLevel('hint');
+
+export const sourceCountForms: CountForms = countForms('count.sources');
 
 export const uiLabels = {
-  noData: { en: '[NO DATA]', ar: '[لا توجد بيانات]' },
-  range: { en: 'Range', ar: 'المدى' },
-  credit: { en: 'Credit', ar: 'المصدر' },
-  license: { en: 'License', ar: 'الترخيص' },
+  noData: ui('noData'),
+  range: ui('ui.range'),
+  credit: ui('ui.credit'),
+  license: ui('ui.license'),
+  source: ui('ui.source'),
 } satisfies Record<string, LocalizedText>;

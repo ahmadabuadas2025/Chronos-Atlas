@@ -27,8 +27,8 @@
   },
   "locale": {
     "label": "Language",
-    "switchTo": "العربية",
-    "short": "ع"
+    "short": "EN",
+    "endonym": "English"
   },
   "map": {
     "label": "World map",
@@ -49,7 +49,19 @@
     "label": "Timeline",
     "earlier": "Earlier",
     "later": "Later",
-    "placeholder": "The full two-zone timeline arrives in phase 3."
+    "slider": "Moment in time",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "zoomAll": "All time",
+    "zoomDeep": "Deep time",
+    "zoomHistory": "Recorded history",
+    "zoomLabel": "Timeline zoom",
+    "zoneDeep": "Deep time · logarithmic",
+    "zoneHistory": "Recorded history · by era",
+    "laneEras": "Eras",
+    "laneMarkers": "Deep-time markers",
+    "overview": "Whole timeline; the frame shows the zoomed view",
+    "keys": "Arrow keys step, Page Up and Page Down jump ten steps, Home and End go to the ends."
   },
   "country": {
     "title": "Country view",
@@ -103,6 +115,118 @@
     "pictureAlt": "An engraved compass rose in gold on a dark ground",
     "pictureCaption": "Sample plate: the Chronos Atlas compass",
     "pictureCredit": "Chronos Atlas project artwork",
-    "pictureLicense": "CC0 1.0"
+    "pictureLicense": "CC0 1.0",
+    "contrastSample": "Aa",
+    "greens": "Islamic green",
+    "greensIntro": "The brand green is for fills and large text (3:1); parchment text on a green fill must be large too. Body text on parchment uses the darker ink green (4.5:1).",
+    "greenFill": "Fill",
+    "greenLarge": "Large text",
+    "greenBody": "Body text",
+    "greenSample": "Islamic history"
+  },
+  "countries": {
+    "egy": "Egypt",
+    "irq": "Iraq",
+    "irn": "Iran",
+    "sau": "Saudi Arabia",
+    "syr": "Syria",
+    "tur": "Turkey",
+    "chn": "China",
+    "ind": "India",
+    "ita": "Italy",
+    "mex": "Mexico"
+  },
+  "certainty": {
+    "high": {
+      "label": "High certainty",
+      "hint": "Well attested by independent sources"
+    },
+    "medium": {
+      "label": "Medium certainty",
+      "hint": "Attested, with scholarly debate"
+    },
+    "low": {
+      "label": "Low certainty",
+      "hint": "Reconstructed or estimated"
+    },
+    "traditional": {
+      "label": "Traditional dating",
+      "hint": "From religious or traditional accounts"
+    }
+  },
+  "ui": {
+    "range": "Range",
+    "credit": "Credit",
+    "license": "License",
+    "source": "Source",
+    "accessed": "accessed {year}"
+  },
+  "count": {
+    "sources": {
+      "zero": "{n} sources",
+      "one": "{n} source",
+      "two": "{n} sources",
+      "few": "{n} sources",
+      "many": "{n} sources",
+      "other": "{n} sources"
+    }
+  },
+  "time": {
+    "ce": "{n} CE",
+    "bce": "{n} BCE",
+    "ah": "{n} AH",
+    "separator": " · ",
+    "yearsAgo": "{n} years ago",
+    "millionYearsAgo": {
+      "zero": "{n} million years ago",
+      "one": "{n} million years ago",
+      "two": "{n} million years ago",
+      "few": "{n} million years ago",
+      "many": "{n} million years ago",
+      "other": "{n} million years ago"
+    },
+    "billionYearsAgo": {
+      "zero": "{n} billion years ago",
+      "one": "{n} billion years ago",
+      "two": "{n} billion years ago",
+      "few": "{n} billion years ago",
+      "many": "{n} billion years ago",
+      "other": "{n} billion years ago"
+    },
+    "tickCe": "{n}",
+    "tickBce": "{n} BCE",
+    "tickKa": {
+      "zero": "{n} ka",
+      "one": "{n} ka",
+      "two": "{n} ka",
+      "few": "{n} ka",
+      "many": "{n} ka",
+      "other": "{n} ka"
+    },
+    "tickMa": {
+      "zero": "{n} Ma",
+      "one": "{n} Ma",
+      "two": "{n} Ma",
+      "few": "{n} Ma",
+      "many": "{n} Ma",
+      "other": "{n} Ma"
+    },
+    "tickGa": {
+      "zero": "{n} Ga",
+      "one": "{n} Ga",
+      "two": "{n} Ga",
+      "few": "{n} Ga",
+      "many": "{n} Ga",
+      "other": "{n} Ga"
+    }
+  },
+  "eras": {
+    "neolithic": "Neolithic & Copper Age",
+    "bronze": "Bronze Age",
+    "iron": "Iron Age",
+    "classical": "Classical antiquity",
+    "postClassical": "Post-classical era",
+    "earlyModern": "Early modern era",
+    "modern": "Modern era"
   }
 }

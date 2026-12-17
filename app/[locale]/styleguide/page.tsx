@@ -22,7 +22,8 @@ import {
   type ContrastPair,
   type Surface,
 } from '@/lib/design/tokens';
-import { formatNumber, localizeDigits } from '@/lib/i18n/text';
+import { ui } from '@/lib/i18n/catalog';
+import { formatNumber, localizeDigits, localizeNumberString } from '@/lib/i18n/text';
 import { focusModes } from '@/lib/url/state';
 
 type Translator = Awaited<ReturnType<typeof getTranslations<'styleguide'>>>;
@@ -37,10 +38,27 @@ export async function generateMetadata({
   return { title: t('title'), robots: { index: false } };
 }
 
-function formatRatio(fg: ColorToken, bg: ColorToken, locale: Locale): string {
-  const r = contrastRatio(colors[fg], colors[bg]).toFixed(2);
-  return locale === 'ar' ? `${localizeDigits(r.replace('.', '٫'), 'ar')}:١` : `${r}:1`;
+/** "4.50:1" / "٤٫٥٠:١" */
+function ratioText(ratio: number, locale: Locale, digits = 2): string {
+  return `${localizeNumberString(ratio.toFixed(digits), locale)}:${localizeDigits('1', locale)}`;
 }
+
+function formatRatio(fg: ColorToken, bg: ColorToken, locale: Locale): string {
+  return ratioText(contrastRatio(colors[fg], colors[bg]), locale);
+}
+
+/** The two Islamic greens: brand green for fills and large text, ink green for body text. */
+const greenSpecimens: {
+  key: 'greenFill' | 'greenLarge' | 'greenBody';
+  fg: ColorToken;
+  bg: ColorToken;
+  use: ContrastPair['use'];
+  className: string;
+}[] = [
+  { key: 'greenFill', fg: 'parchment', bg: 'islamicGreen', use: 'large-text', className: 't-display-lg' },
+  { key: 'greenLarge', fg: 'islamicGreen', bg: 'parchment', use: 'large-text', className: 't-display-lg' },
+  { key: 'greenBody', fg: 'islamicGreenInk', bg: 'parchment', use: 'text', className: 't-body' },
+];
 
 const useKey: Record<ContrastPair['use'], 'useText' | 'useLargeText' | 'useNonText'> = {
   text: 'useText',
@@ -114,7 +132,6 @@ export default async function StyleguidePage({ params }: { params: Promise<{ loc
     en: await getTranslations({ locale: 'en', namespace: 'focus' }),
     ar: await getTranslations({ locale: 'ar', namespace: 'focus' }),
   };
-  const n = (s: string) => localizeDigits(s, locale);
 
   return (
     <main className="surface-obsidian mx-auto min-h-dvh max-w-7xl px-6 py-8">
@@ -130,7 +147,7 @@ export default async function StyleguidePage({ params }: { params: Promise<{ loc
           locale={locale === 'en' ? 'ar' : 'en'}
           className="inline-flex min-h-11 items-center text-(--accent) hover:underline"
         >
-          {locale === 'en' ? 'العربية' : 'English'}
+          {ui('locale.endonym')[locale === 'en' ? 'ar' : 'en']}
         </Link>
       </nav>
 
@@ -181,7 +198,7 @@ export default async function StyleguidePage({ params }: { params: Promise<{ loc
                       style={{ color: colors[p.fg], backgroundColor: colors[p.bg] }}
                       aria-hidden="true"
                     >
-                      Aa أب
+                      {translators.en('contrastSample')} {translators.ar('contrastSample')}
                     </span>
                     <code dir="ltr">
                       {p.fg} / {p.bg}
@@ -192,8 +209,7 @@ export default async function StyleguidePage({ params }: { params: Promise<{ loc
                     {formatRatio(p.fg, p.bg, locale)}
                   </td>
                   <td className="border-b border-(--line) p-2">
-                    {n(String(contrastTarget[p.use]).replace('.', locale === 'ar' ? '٫' : '.'))}
-                    {locale === 'ar' ? ':١' : ':1'}
+                    {ratioText(contrastTarget[p.use], locale, 1)}
                   </td>
                   <td className="border-b border-(--line) p-2">
                     {pass ? t('pass') : t('fail')} <span dir="ltr">({wcagLevel(ratio)})</span>
@@ -204,6 +220,39 @@ export default async function StyleguidePage({ params }: { params: Promise<{ loc
           </tbody>
         </table>
       </div>
+
+      {/* Islamic green */}
+      <h2 className="t-display-lg mt-12 text-(--accent)">{t('greens')}</h2>
+      <hr className="rule-double my-3" />
+      <p className="t-body-sm max-w-3xl text-(--fg-muted)">{t('greensIntro')}</p>
+      <ul className="mt-4 grid gap-4 md:grid-cols-3" data-testid="greens">
+        {greenSpecimens.map((g) => {
+          const ratio = contrastRatio(colors[g.fg], colors[g.bg]);
+          return (
+            <li key={g.key} className="border border-(--line)">
+              <div
+                className={`flex min-h-24 items-center justify-center p-4 ${g.className}`}
+                style={{ color: colors[g.fg], backgroundColor: colors[g.bg] }}
+              >
+                {t('greenSample')}
+              </div>
+              <div className="t-body-sm space-y-0.5 p-3">
+                <p className="t-label text-(--fg)">{t(g.key)}</p>
+                <p className="text-(--fg-muted)">
+                  <code dir="ltr">
+                    {g.fg} {colors[g.fg]} / {g.bg} {colors[g.bg]}
+                  </code>
+                </p>
+                <p>
+                  {t('ratio')}: <bdi>{ratioText(ratio, locale)}</bdi> · {t('target')}:{' '}
+                  <bdi>{ratioText(contrastTarget[g.use], locale, 1)}</bdi> ·{' '}
+                  {ratio >= contrastTarget[g.use] ? t('pass') : t('fail')}
+                </p>
+              </div>
+            </li>
+          );
+        })}
+      </ul>
 
       {/* Typography */}
       <h2 className="t-display-lg mt-12 text-(--accent)">{t('typography')}</h2>

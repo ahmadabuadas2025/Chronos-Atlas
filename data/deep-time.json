@@ -1,0 +1,307 @@
+{
+  "$comment": "Deep-time markers and eras. yearsAgo is counted back from the present; ranges are { min, max } in years ago where the cited work gives one. Central values are what the cited work reports, unless a note says otherwise. Sources checked against Crossref in 2026.",
+  "eras": [
+    {
+      "id": "before-earth",
+      "from": 13787000000,
+      "to": 4567300000,
+      "label": { "en": "Before Earth", "ar": "ما قبل الأرض" },
+      "color": "porphyry",
+      "sources": [
+        {
+          "title": "Planck 2018 results. VI. Cosmological parameters (Astronomy & Astrophysics 641, A6, 2020)",
+          "url": "https://doi.org/10.1051/0004-6361/201833910",
+          "accessed": 2026
+        }
+      ],
+      "ar_reviewed": false
+    },
+    {
+      "id": "hadean",
+      "from": 4567300000,
+      "to": 4031000000,
+      "label": { "en": "Hadean", "ar": "الدهر الهادي" },
+      "color": "terracotta",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        }
+      ],
+      "ar_reviewed": false
+    },
+    {
+      "id": "archean",
+      "from": 4031000000,
+      "to": 2500000000,
+      "label": { "en": "Archean", "ar": "الدهر الأركي" },
+      "color": "bronze",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        }
+      ],
+      "ar_reviewed": false
+    },
+    {
+      "id": "proterozoic",
+      "from": 2500000000,
+      "to": 538800000,
+      "label": { "en": "Proterozoic", "ar": "الدهر البروتيروزوي" },
+      "color": "lapis",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        }
+      ],
+      "ar_reviewed": false
+    },
+    {
+      "id": "paleozoic",
+      "from": 538800000,
+      "to": 251902000,
+      "label": { "en": "Paleozoic", "ar": "حقب الحياة القديمة" },
+      "color": "jade",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        }
+      ],
+      "ar_reviewed": false
+    },
+    {
+      "id": "mesozoic",
+      "from": 251902000,
+      "to": 66000000,
+      "label": { "en": "Mesozoic", "ar": "حقب الحياة الوسطى" },
+      "color": "terracotta",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        }
+      ],
+      "ar_reviewed": false
+    },
+    {
+      "id": "cenozoic",
+      "from": 66000000,
+      "to": 2580000,
+      "label": { "en": "Cenozoic", "ar": "حقب الحياة الحديثة" },
+      "color": "lapis",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        }
+      ],
+      "ar_reviewed": false
+    },
+    {
+      "id": "pleistocene",
+      "from": 2580000,
+      "to": 11700,
+      "label": { "en": "Pleistocene", "ar": "عصر البليستوسين" },
+      "color": "jade",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        }
+      ],
+      "note": "The chart dates the Holocene base to 11,700 years before AD 2000; the 26-year offset to 2026 is below this scale's resolution.",
+      "ar_reviewed": false
+    },
+    {
+      "id": "holocene",
+      "from": 11700,
+      "to": 7025,
+      "label": { "en": "Holocene", "ar": "عصر الهولوسين" },
+      "color": "gold",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        }
+      ],
+      "note": "Continues into recorded history; the deep-time lane stops at the 5000 BCE seam.",
+      "ar_reviewed": false
+    }
+  ],
+  "markers": [
+    {
+      "id": "big-bang",
+      "yearsAgo": 13787000000,
+      "range": { "min": 13767000000, "max": 13807000000 },
+      "label": { "en": "Big Bang", "ar": "الانفجار العظيم" },
+      "certainty": "high",
+      "sources": [
+        {
+          "title": "Planck 2018 results. VI. Cosmological parameters (Astronomy & Astrophysics 641, A6, 2020)",
+          "url": "https://doi.org/10.1051/0004-6361/201833910",
+          "accessed": 2026
+        }
+      ],
+      "note": "Age of the universe 13.787 ± 0.020 billion years (base ΛCDM).",
+      "ar_reviewed": false
+    },
+    {
+      "id": "solar-system",
+      "yearsAgo": 4567300000,
+      "range": { "min": 4567140000, "max": 4567460000 },
+      "label": { "en": "Solar System forms", "ar": "تشكّل المجموعة الشمسية" },
+      "certainty": "high",
+      "sources": [
+        {
+          "title": "Connelly et al., The Absolute Chronology and Thermal Processing of Solids in the Solar Protoplanetary Disk (Science, 2012)",
+          "url": "https://doi.org/10.1126/science.1226919",
+          "accessed": 2026
+        }
+      ],
+      "note": "Oldest solids (CAIs) 4,567.30 ± 0.16 million years.",
+      "ar_reviewed": false
+    },
+    {
+      "id": "earth",
+      "yearsAgo": 4540000000,
+      "range": { "min": 4490000000, "max": 4590000000 },
+      "label": { "en": "Earth forms", "ar": "تشكّل الأرض" },
+      "certainty": "high",
+      "sources": [
+        {
+          "title": "Dalrymple, The age of the Earth in the twentieth century: a problem (mostly) solved (Geological Society, London, Special Publications 190, 2001)",
+          "url": "https://doi.org/10.1144/GSL.SP.2001.190.01.14",
+          "accessed": 2026
+        }
+      ],
+      "note": "4.54 ± 0.05 billion years.",
+      "ar_reviewed": false
+    },
+    {
+      "id": "first-life",
+      "yearsAgo": 3700000000,
+      "range": { "min": 3480000000, "max": 4100000000 },
+      "label": { "en": "Earliest evidence of life", "ar": "أقدم آثار الحياة" },
+      "certainty": "low",
+      "sources": [
+        {
+          "title": "Nutman et al., Rapid emergence of life shown by discovery of 3,700-million-year-old microbial structures (Nature, 2016)",
+          "url": "https://doi.org/10.1038/nature19355",
+          "accessed": 2026
+        },
+        {
+          "title": "Bell et al., Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon (PNAS, 2015)",
+          "url": "https://doi.org/10.1073/pnas.1517557112",
+          "accessed": 2026
+        },
+        {
+          "title": "Djokic et al., Earliest signs of life on land preserved in ca. 3.5 Ga hot spring deposits (Nature Communications, 2017)",
+          "url": "https://doi.org/10.1038/ncomms15263",
+          "accessed": 2026
+        }
+      ],
+      "note": "Central value: 3.7 Ga stromatolites (Nutman). Range: 3.48 Ga Dresser Formation (Djokic) to the contested 4.1 Ga zircon carbon (Bell).",
+      "ar_reviewed": false
+    },
+    {
+      "id": "great-oxidation",
+      "yearsAgo": 2426000000,
+      "range": null,
+      "label": { "en": "Great Oxidation Event", "ar": "حدث الأكسدة العظيم" },
+      "certainty": "medium",
+      "sources": [
+        {
+          "title": "Gumsley et al., Timing and tempo of the Great Oxidation Event (PNAS, 2017)",
+          "url": "https://doi.org/10.1073/pnas.1608824114",
+          "accessed": 2026
+        }
+      ],
+      "note": "Onset of significant atmospheric oxygenation dated ca. 2,426 million years ago.",
+      "ar_reviewed": false
+    },
+    {
+      "id": "cambrian",
+      "yearsAgo": 538800000,
+      "range": { "min": 538600000, "max": 539000000 },
+      "label": { "en": "Cambrian explosion begins", "ar": "بداية الانفجار الكامبري" },
+      "certainty": "high",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        }
+      ],
+      "note": "Base of the Cambrian 538.8 ± 0.2 million years.",
+      "ar_reviewed": false
+    },
+    {
+      "id": "k-pg",
+      "yearsAgo": 66000000,
+      "range": null,
+      "label": { "en": "Dinosaur extinction (K–Pg)", "ar": "انقراض الديناصورات" },
+      "certainty": "high",
+      "sources": [
+        {
+          "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart",
+          "url": "https://stratigraphy.org/chart",
+          "accessed": 2026
+        },
+        {
+          "title": "Renne et al., Time Scales of Critical Events Around the Cretaceous-Paleogene Boundary (Science, 2013)",
+          "url": "https://doi.org/10.1126/science.1230492",
+          "accessed": 2026
+        }
+      ],
+      "note": "Chart value 66.0 Ma. Renne et al. show the impact within 33,000 years of the extinction.",
+      "ar_reviewed": false
+    },
+    {
+      "id": "stone-tools",
+      "yearsAgo": 3300000,
+      "range": null,
+      "label": { "en": "Oldest known stone tools", "ar": "أقدم الأدوات الحجرية المعروفة" },
+      "certainty": "medium",
+      "sources": [
+        {
+          "title": "Harmand et al., 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya (Nature, 2015)",
+          "url": "https://doi.org/10.1038/nature14464",
+          "accessed": 2026
+        }
+      ],
+      "ar_reviewed": false
+    },
+    {
+      "id": "homo-sapiens",
+      "yearsAgo": 315000,
+      "range": { "min": 281000, "max": 349000 },
+      "label": { "en": "Earliest Homo sapiens fossils", "ar": "أقدم أحافير الإنسان العاقل" },
+      "certainty": "medium",
+      "sources": [
+        {
+          "title": "Richter et al., The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age (Nature, 2017)",
+          "url": "https://doi.org/10.1038/nature22335",
+          "accessed": 2026
+        },
+        {
+          "title": "Hublin et al., New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens (Nature, 2017)",
+          "url": "https://doi.org/10.1038/nature22336",
+          "accessed": 2026
+        }
+      ],
+      "note": "Jebel Irhoud, 315 ± 34 thousand years.",
+      "ar_reviewed": false
+    }
+  ]
+}

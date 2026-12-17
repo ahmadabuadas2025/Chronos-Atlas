@@ -1,10 +1,11 @@
 import { getTranslations } from 'next-intl/server';
 import { Suspense, type ReactNode } from 'react';
+import { Timeline } from '@/components/timeline/Timeline';
+import { deepTime } from '@/lib/data/deepTime';
 import { AtlasStoreProvider } from '@/lib/store/provider';
 import type { UrlState } from '@/lib/url/state';
 import { Header } from './Header';
 import { TimeLabel } from './TimeLabel';
-import { TimelineStepper } from './TimelineStepper';
 import { UrlStateSync } from './UrlStateSync';
 
 interface AppShellProps {
@@ -60,7 +61,25 @@ export async function AppShell({ initialState, title, subtitle, children }: AppS
               <p className="t-body-sm text-(--fg-muted)">{t('noData')}</p>
             </section>
 
-            <TimelineStepper />
+            <Timeline
+              deepEras={deepTime.eras.map(({ id, from, to, label, color }) => ({
+                id,
+                from,
+                to,
+                label,
+                color,
+              }))}
+              markers={deepTime.markers.map(
+                ({ id, yearsAgo, range, label, certainty, sources }) => ({
+                  id,
+                  yearsAgo,
+                  range,
+                  label,
+                  certainty,
+                  sources,
+                }),
+              )}
+            />
           </main>
 
           <aside

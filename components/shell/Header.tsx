@@ -7,6 +7,7 @@ import { CloseIcon, MenuIcon, SearchIcon } from '@/components/ui/icons';
 import { Link, usePathname } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 import { deepDiveCountries, type CountryIso } from '@/lib/countries';
+import { ui } from '@/lib/i18n/catalog';
 import { useAtlas, useStateQuery } from '@/lib/store/provider';
 import { focusModes } from '@/lib/url/state';
 import { CompassLogo } from './CompassLogo';
@@ -180,9 +181,9 @@ export function Header() {
             locale={otherLocale}
             lang={otherLocale}
             className={`${iconButton} t-label px-2`}
-            aria-label={t('locale.switchTo')}
+            aria-label={ui('locale.endonym')[otherLocale]}
           >
-            {t('locale.short')}
+            {ui('locale.short')[otherLocale]}
           </Link>
 
           {/* Menu (<900px) */}

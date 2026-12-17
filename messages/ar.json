@@ -1,108 +1,962 @@
 {
   "app": {
-    "name": "أطلس الزمن",
-    "tagline": "أطلس لتاريخ العالم، من الانفجار العظيم إلى اليوم",
-    "skipToMap": "انتقل إلى الخريطة"
+    "name": {
+      "en": "Chronos Atlas",
+      "ar": "أطلس الزمن",
+      "reviewed": false
+    },
+    "tagline": {
+      "en": "An atlas of world history, from the Big Bang to today",
+      "ar": "أطلس لتاريخ العالم، من الانفجار العظيم إلى اليوم",
+      "reviewed": false
+    },
+    "skipToMap": {
+      "en": "Skip to map",
+      "ar": "انتقل إلى الخريطة",
+      "reviewed": false
+    }
   },
   "nav": {
-    "label": "التنقل الرئيسي",
-    "world": "العالم",
-    "country": "الدولة",
-    "civilizations": "الحضارات",
-    "compare": "مقارنة",
-    "deepTime": "الزمن السحيق",
-    "comingSoon": "قريبًا",
-    "chooseCountry": "اختر دولة",
-    "menu": "القائمة"
+    "label": {
+      "en": "Main",
+      "ar": "التنقل الرئيسي",
+      "reviewed": false
+    },
+    "world": {
+      "en": "World",
+      "ar": "العالم",
+      "reviewed": false
+    },
+    "country": {
+      "en": "Country",
+      "ar": "الدولة",
+      "reviewed": false
+    },
+    "civilizations": {
+      "en": "Civilizations",
+      "ar": "الحضارات",
+      "reviewed": false
+    },
+    "compare": {
+      "en": "Compare",
+      "ar": "مقارنة",
+      "reviewed": false
+    },
+    "deepTime": {
+      "en": "Deep time",
+      "ar": "الزمن السحيق",
+      "reviewed": false
+    },
+    "comingSoon": {
+      "en": "Coming soon",
+      "ar": "قريبًا",
+      "reviewed": false
+    },
+    "chooseCountry": {
+      "en": "Choose a country",
+      "ar": "اختر دولة",
+      "reviewed": false
+    },
+    "menu": {
+      "en": "Menu",
+      "ar": "القائمة",
+      "reviewed": false
+    }
   },
   "focus": {
-    "label": "التركيز",
-    "all": "العالم كله",
-    "islam": "التاريخ الإسلامي",
-    "prophets": "الأنبياء"
+    "label": {
+      "en": "Focus",
+      "ar": "التركيز",
+      "reviewed": false
+    },
+    "all": {
+      "en": "All world",
+      "ar": "العالم كله",
+      "reviewed": false
+    },
+    "islam": {
+      "en": "Islamic history",
+      "ar": "التاريخ الإسلامي",
+      "reviewed": false
+    },
+    "prophets": {
+      "en": "Abrahamic prophets",
+      "ar": "الأنبياء",
+      "reviewed": false
+    }
   },
   "search": {
-    "label": "بحث",
-    "placeholder": "ابحث عن أشخاص وأماكن وأحداث"
+    "label": {
+      "en": "Search",
+      "ar": "بحث",
+      "reviewed": false
+    },
+    "placeholder": {
+      "en": "Search people, places, events",
+      "ar": "ابحث عن أشخاص وأماكن وأحداث",
+      "reviewed": false
+    }
   },
   "locale": {
-    "label": "اللغة",
-    "switchTo": "English",
-    "short": "EN"
+    "label": {
+      "en": "Language",
+      "ar": "اللغة",
+      "reviewed": false
+    },
+    "short": {
+      "en": "EN",
+      "ar": "ع",
+      "reviewed": false,
+      "notes": "Shown on the language switch in the English UI."
+    },
+    "endonym": {
+      "en": "English",
+      "ar": "العربية",
+      "reviewed": false,
+      "notes": "Accessible name of the language switch in the English UI."
+    }
   },
   "map": {
-    "label": "خريطة العالم",
-    "placeholder": "تصل الخريطة في المرحلة الخامسة."
+    "label": {
+      "en": "World map",
+      "ar": "خريطة العالم",
+      "reviewed": false
+    },
+    "placeholder": {
+      "en": "The map arrives in phase 5.",
+      "ar": "تصل الخريطة في المرحلة الخامسة.",
+      "reviewed": false
+    }
   },
   "stats": {
-    "label": "إحصاءات رئيسية"
+    "label": {
+      "en": "Key statistics",
+      "ar": "إحصاءات رئيسية",
+      "reviewed": false
+    }
   },
   "chronicle": {
-    "title": "السجل",
-    "selectedYear": "اللحظة المختارة",
-    "empty": "لا توجد سجلات موثقة لهذه اللحظة بعد."
+    "title": {
+      "en": "Chronicle",
+      "ar": "السجل",
+      "reviewed": false
+    },
+    "selectedYear": {
+      "en": "Selected moment",
+      "ar": "اللحظة المختارة",
+      "reviewed": false
+    },
+    "empty": {
+      "en": "No sourced records for this moment yet.",
+      "ar": "لا توجد سجلات موثقة لهذه اللحظة بعد.",
+      "reviewed": false
+    }
   },
   "events": {
-    "title": "أبرز الأحداث"
+    "title": {
+      "en": "Top events",
+      "ar": "أبرز الأحداث",
+      "reviewed": false
+    }
   },
   "timeline": {
-    "label": "الخط الزمني",
-    "earlier": "أقدم",
-    "later": "أحدث",
-    "placeholder": "يصل الخط الزمني الكامل ذو المنطقتين في المرحلة الثالثة."
+    "label": {
+      "en": "Timeline",
+      "ar": "الخط الزمني",
+      "reviewed": false
+    },
+    "earlier": {
+      "en": "Earlier",
+      "ar": "أقدم",
+      "reviewed": false
+    },
+    "later": {
+      "en": "Later",
+      "ar": "أحدث",
+      "reviewed": false
+    },
+    "slider": {
+      "en": "Moment in time",
+      "ar": "اللحظة الزمنية",
+      "reviewed": false
+    },
+    "zoomIn": {
+      "en": "Zoom in",
+      "ar": "تكبير",
+      "reviewed": false
+    },
+    "zoomOut": {
+      "en": "Zoom out",
+      "ar": "تصغير",
+      "reviewed": false
+    },
+    "zoomAll": {
+      "en": "All time",
+      "ar": "كل الزمن",
+      "reviewed": false
+    },
+    "zoomDeep": {
+      "en": "Deep time",
+      "ar": "الزمن السحيق",
+      "reviewed": false
+    },
+    "zoomHistory": {
+      "en": "Recorded history",
+      "ar": "التاريخ المدوَّن",
+      "reviewed": false
+    },
+    "zoomLabel": {
+      "en": "Timeline zoom",
+      "ar": "تكبير الخط الزمني",
+      "reviewed": false
+    },
+    "zoneDeep": {
+      "en": "Deep time · logarithmic",
+      "ar": "الزمن السحيق · مقياس لوغاريتمي",
+      "reviewed": false
+    },
+    "zoneHistory": {
+      "en": "Recorded history · by era",
+      "ar": "التاريخ المدوَّن · حسب العصر",
+      "reviewed": false
+    },
+    "laneEras": {
+      "en": "Eras",
+      "ar": "العصور",
+      "reviewed": false
+    },
+    "laneMarkers": {
+      "en": "Deep-time markers",
+      "ar": "معالم الزمن السحيق",
+      "reviewed": false
+    },
+    "overview": {
+      "en": "Whole timeline; the frame shows the zoomed view",
+      "ar": "الخط الزمني كاملًا؛ يبيّن الإطار الجزء المكبَّر",
+      "reviewed": false
+    },
+    "keys": {
+      "en": "Arrow keys step, Page Up and Page Down jump ten steps, Home and End go to the ends.",
+      "ar": "تنقّل الأسهم خطوة واحدة، ويقفز Page Up وPage Down عشر خطوات، وينقل Home وEnd إلى الطرفين.",
+      "reviewed": false
+    }
   },
   "country": {
-    "title": "عرض الدولة",
-    "notFound": "هذه الدولة غير موجودة في الأطلس بعد."
+    "title": {
+      "en": "Country view",
+      "ar": "عرض الدولة",
+      "reviewed": false
+    },
+    "notFound": {
+      "en": "This country is not in the atlas yet.",
+      "ar": "هذه الدولة غير موجودة في الأطلس بعد.",
+      "reviewed": false
+    }
   },
   "deepTime": {
-    "title": "الزمن السحيق",
-    "subtitle": "من الانفجار العظيم إلى فجر التاريخ المدوَّن"
+    "title": {
+      "en": "Deep time",
+      "ar": "الزمن السحيق",
+      "reviewed": false
+    },
+    "subtitle": {
+      "en": "From the Big Bang to the dawn of recorded history",
+      "ar": "من الانفجار العظيم إلى فجر التاريخ المدوَّن",
+      "reviewed": false
+    }
   },
-  "noData": "[لا توجد بيانات]",
+  "noData": {
+    "en": "[NO DATA]",
+    "ar": "[لا توجد بيانات]",
+    "reviewed": false
+  },
   "styleguide": {
-    "title": "دليل التصميم",
-    "intro": "رموز التصميم ومكوّنات نظام أطلس الزمن. يظهر كل مكوّن بالإنجليزية والعربية، على الخلفية الداكنة وعلى الرَّق. القيم التجريبية لأغراض التخطيط فقط وليست بيانات تاريخية.",
-    "colours": "الألوان",
-    "contrast": "التباين",
-    "contrastIntro": "كل تركيبة ألوان يجوز للواجهة استخدامها مع نسبة التباين وفق WCAG 2.1. يحتاج النص إلى ٤٫٥:١، والنص الكبير وحدود عناصر التحكم إلى ٣:١.",
-    "typography": "الخطوط",
-    "typographyIntro": "يُستخدم خط ريم الكوفي للعناوين بحجم ٢٠ بكسل فأكثر فقط. أما النص والتسميات الصغيرة فبخط أميري.",
-    "components": "المكوّنات",
-    "pairing": "التركيبة",
-    "use": "الاستخدام",
-    "ratio": "النسبة",
-    "target": "المطلوب",
-    "result": "النتيجة",
-    "pass": "ناجح",
-    "fail": "راسب",
-    "useText": "نص",
-    "useLargeText": "نص كبير",
-    "useNonText": "حدود عنصر تحكم",
-    "surfaceDark": "فاتح على داكن",
-    "surfaceParchment": "داكن على رَق",
-    "surfaceRatios": "على هذه الخلفية: النص {fg}، الخافت {muted}، اللون المميِّز {accent}",
-    "sampleDisplay": "أطلس الزمن",
-    "sampleBody": "خط زمني واحد يقود الخريطة والسجل وأعلام كل عصر.",
-    "samplePlay": "تشغيل",
-    "sampleShare": "مشاركة",
-    "sampleSources": "المصادر",
-    "sampleDisabled": "غير متاح",
-    "sampleMetric": "مقياس تجريبي",
-    "sampleMissing": "مقياس بلا بيانات",
-    "eraLabel": "الحقب الجيولوجية",
-    "eraPaleozoic": "حقب الحياة القديمة",
-    "eraMesozoic": "حقب الحياة الوسطى",
-    "eraCenozoic": "حقب الحياة الحديثة",
-    "panelTitle": "السجل",
-    "panelBody": "تحتوي اللوحات على الشريط الجانبي والطبقات العلوية. يعلو العنوانُ خطًّا مزدوجًا رفيعًا.",
-    "medallionProphet": "محمد",
-    "medallionIbrahim": "إبراهيم",
-    "honorificProphet": "ﷺ",
-    "honorificPeace": "عليه السلام",
-    "pictureAlt": "وردة بوصلة محفورة بالذهبي على خلفية داكنة",
-    "pictureCaption": "لوحة تجريبية: بوصلة أطلس الزمن",
-    "pictureCredit": "عمل فني لمشروع أطلس الزمن",
-    "pictureLicense": "CC0 1.0"
+    "title": {
+      "en": "Style guide",
+      "ar": "دليل التصميم",
+      "reviewed": false
+    },
+    "intro": {
+      "en": "Tokens and components of the Chronos Atlas design system. Every component is shown in English and Arabic, on the dark and the parchment surface. Sample values are placeholders for layout, not historical data.",
+      "ar": "رموز التصميم ومكوّنات نظام أطلس الزمن. يظهر كل مكوّن بالإنجليزية والعربية، على الخلفية الداكنة وعلى الرَّق. القيم التجريبية لأغراض التخطيط فقط وليست بيانات تاريخية.",
+      "reviewed": false
+    },
+    "colours": {
+      "en": "Colours",
+      "ar": "الألوان",
+      "reviewed": false
+    },
+    "contrast": {
+      "en": "Contrast",
+      "ar": "التباين",
+      "reviewed": false
+    },
+    "contrastIntro": {
+      "en": "Every colour pairing the interface may use, with its WCAG 2.1 contrast ratio. Text needs 4.5:1; large text and control outlines need 3:1.",
+      "ar": "كل تركيبة ألوان يجوز للواجهة استخدامها مع نسبة التباين وفق WCAG 2.1. يحتاج النص إلى ٤٫٥:١، والنص الكبير وحدود عناصر التحكم إلى ٣:١.",
+      "reviewed": false
+    },
+    "typography": {
+      "en": "Typography",
+      "ar": "الخطوط",
+      "reviewed": false
+    },
+    "typographyIntro": {
+      "en": "Reem Kufi is used only for display text of 20px and above. Arabic body text and small labels use Amiri.",
+      "ar": "يُستخدم خط ريم الكوفي للعناوين بحجم ٢٠ بكسل فأكثر فقط. أما النص والتسميات الصغيرة فبخط أميري.",
+      "reviewed": false
+    },
+    "components": {
+      "en": "Components",
+      "ar": "المكوّنات",
+      "reviewed": false
+    },
+    "pairing": {
+      "en": "Pairing",
+      "ar": "التركيبة",
+      "reviewed": false
+    },
+    "use": {
+      "en": "Use",
+      "ar": "الاستخدام",
+      "reviewed": false
+    },
+    "ratio": {
+      "en": "Ratio",
+      "ar": "النسبة",
+      "reviewed": false
+    },
+    "target": {
+      "en": "Target",
+      "ar": "المطلوب",
+      "reviewed": false
+    },
+    "result": {
+      "en": "Result",
+      "ar": "النتيجة",
+      "reviewed": false
+    },
+    "pass": {
+      "en": "Pass",
+      "ar": "ناجح",
+      "reviewed": false
+    },
+    "fail": {
+      "en": "Fail",
+      "ar": "راسب",
+      "reviewed": false
+    },
+    "useText": {
+      "en": "Text",
+      "ar": "نص",
+      "reviewed": false
+    },
+    "useLargeText": {
+      "en": "Large text",
+      "ar": "نص كبير",
+      "reviewed": false
+    },
+    "useNonText": {
+      "en": "Control outline",
+      "ar": "حدود عنصر تحكم",
+      "reviewed": false
+    },
+    "surfaceDark": {
+      "en": "Light on dark",
+      "ar": "فاتح على داكن",
+      "reviewed": false
+    },
+    "surfaceParchment": {
+      "en": "Dark on parchment",
+      "ar": "داكن على رَق",
+      "reviewed": false
+    },
+    "surfaceRatios": {
+      "en": "On this surface: text {fg}, muted {muted}, accent {accent}",
+      "ar": "على هذه الخلفية: النص {fg}، الخافت {muted}، اللون المميِّز {accent}",
+      "reviewed": false
+    },
+    "sampleDisplay": {
+      "en": "The Atlas of Time",
+      "ar": "أطلس الزمن",
+      "reviewed": false
+    },
+    "sampleBody": {
+      "en": "One timeline drives the map, the chronicle and the figures of every age.",
+      "ar": "خط زمني واحد يقود الخريطة والسجل وأعلام كل عصر.",
+      "reviewed": false
+    },
+    "samplePlay": {
+      "en": "Play",
+      "ar": "تشغيل",
+      "reviewed": false
+    },
+    "sampleShare": {
+      "en": "Share",
+      "ar": "مشاركة",
+      "reviewed": false
+    },
+    "sampleSources": {
+      "en": "Sources",
+      "ar": "المصادر",
+      "reviewed": false
+    },
+    "sampleDisabled": {
+      "en": "Unavailable",
+      "ar": "غير متاح",
+      "reviewed": false
+    },
+    "sampleMetric": {
+      "en": "Sample metric",
+      "ar": "مقياس تجريبي",
+      "reviewed": false
+    },
+    "sampleMissing": {
+      "en": "Metric without data",
+      "ar": "مقياس بلا بيانات",
+      "reviewed": false
+    },
+    "eraLabel": {
+      "en": "Geological eras",
+      "ar": "الحقب الجيولوجية",
+      "reviewed": false
+    },
+    "eraPaleozoic": {
+      "en": "Paleozoic",
+      "ar": "حقب الحياة القديمة",
+      "reviewed": false
+    },
+    "eraMesozoic": {
+      "en": "Mesozoic",
+      "ar": "حقب الحياة الوسطى",
+      "reviewed": false
+    },
+    "eraCenozoic": {
+      "en": "Cenozoic",
+      "ar": "حقب الحياة الحديثة",
+      "reviewed": false
+    },
+    "panelTitle": {
+      "en": "Chronicle",
+      "ar": "السجل",
+      "reviewed": false
+    },
+    "panelBody": {
+      "en": "Panels hold the sidebar and overlays. The title sits over a thin double rule.",
+      "ar": "تحتوي اللوحات على الشريط الجانبي والطبقات العلوية. يعلو العنوانُ خطًّا مزدوجًا رفيعًا.",
+      "reviewed": false
+    },
+    "medallionProphet": {
+      "en": "Muhammad",
+      "ar": "محمد",
+      "reviewed": false
+    },
+    "medallionIbrahim": {
+      "en": "Ibrahim",
+      "ar": "إبراهيم",
+      "reviewed": false
+    },
+    "honorificProphet": {
+      "en": "ﷺ",
+      "ar": "ﷺ",
+      "reviewed": false
+    },
+    "honorificPeace": {
+      "en": "peace be upon him",
+      "ar": "عليه السلام",
+      "reviewed": false
+    },
+    "pictureAlt": {
+      "en": "An engraved compass rose in gold on a dark ground",
+      "ar": "وردة بوصلة محفورة بالذهبي على خلفية داكنة",
+      "reviewed": false
+    },
+    "pictureCaption": {
+      "en": "Sample plate: the Chronos Atlas compass",
+      "ar": "لوحة تجريبية: بوصلة أطلس الزمن",
+      "reviewed": false
+    },
+    "pictureCredit": {
+      "en": "Chronos Atlas project artwork",
+      "ar": "عمل فني لمشروع أطلس الزمن",
+      "reviewed": false
+    },
+    "pictureLicense": {
+      "en": "CC0 1.0",
+      "ar": "CC0 1.0",
+      "reviewed": false
+    },
+    "contrastSample": {
+      "en": "Aa",
+      "ar": "أب",
+      "reviewed": false
+    },
+    "greens": {
+      "en": "Islamic green",
+      "ar": "الأخضر الإسلامي",
+      "reviewed": false
+    },
+    "greensIntro": {
+      "en": "The brand green is for fills and large text (3:1); parchment text on a green fill must be large too. Body text on parchment uses the darker ink green (4.5:1).",
+      "ar": "الأخضر الأساسي للتعبئة والنص الكبير (٣:١)، والنص الفاتح على تعبئة خضراء يجب أن يكون كبيرًا أيضًا. أما النص العادي على الرَّق فبالأخضر الداكن (٤٫٥:١).",
+      "reviewed": false
+    },
+    "greenFill": {
+      "en": "Fill",
+      "ar": "تعبئة",
+      "reviewed": false
+    },
+    "greenLarge": {
+      "en": "Large text",
+      "ar": "نص كبير",
+      "reviewed": false
+    },
+    "greenBody": {
+      "en": "Body text",
+      "ar": "نص عادي",
+      "reviewed": false
+    },
+    "greenSample": {
+      "en": "Islamic history",
+      "ar": "التاريخ الإسلامي",
+      "reviewed": false
+    }
+  },
+  "countries": {
+    "egy": {
+      "en": "Egypt",
+      "ar": "مصر",
+      "reviewed": false
+    },
+    "irq": {
+      "en": "Iraq",
+      "ar": "العراق",
+      "reviewed": false
+    },
+    "irn": {
+      "en": "Iran",
+      "ar": "إيران",
+      "reviewed": false
+    },
+    "sau": {
+      "en": "Saudi Arabia",
+      "ar": "السعودية",
+      "reviewed": false
+    },
+    "syr": {
+      "en": "Syria",
+      "ar": "سوريا",
+      "reviewed": false
+    },
+    "tur": {
+      "en": "Turkey",
+      "ar": "تركيا",
+      "reviewed": false
+    },
+    "chn": {
+      "en": "China",
+      "ar": "الصين",
+      "reviewed": false
+    },
+    "ind": {
+      "en": "India",
+      "ar": "الهند",
+      "reviewed": false
+    },
+    "ita": {
+      "en": "Italy",
+      "ar": "إيطاليا",
+      "reviewed": false
+    },
+    "mex": {
+      "en": "Mexico",
+      "ar": "المكسيك",
+      "reviewed": false
+    }
+  },
+  "certainty": {
+    "high": {
+      "label": {
+        "en": "High certainty",
+        "ar": "ثقة عالية",
+        "reviewed": false
+      },
+      "hint": {
+        "en": "Well attested by independent sources",
+        "ar": "موثّق في مصادر مستقلة",
+        "reviewed": false
+      }
+    },
+    "medium": {
+      "label": {
+        "en": "Medium certainty",
+        "ar": "ثقة متوسطة",
+        "reviewed": false
+      },
+      "hint": {
+        "en": "Attested, with scholarly debate",
+        "ar": "موثّق مع خلاف بين الباحثين",
+        "reviewed": false
+      }
+    },
+    "low": {
+      "label": {
+        "en": "Low certainty",
+        "ar": "ثقة منخفضة",
+        "reviewed": false
+      },
+      "hint": {
+        "en": "Reconstructed or estimated",
+        "ar": "إعادة بناء أو تقدير",
+        "reviewed": false
+      }
+    },
+    "traditional": {
+      "label": {
+        "en": "Traditional dating",
+        "ar": "تأريخ تقليدي",
+        "reviewed": false
+      },
+      "hint": {
+        "en": "From religious or traditional accounts",
+        "ar": "من الروايات الدينية أو التقليدية",
+        "reviewed": false
+      }
+    }
+  },
+  "ui": {
+    "range": {
+      "en": "Range",
+      "ar": "المدى",
+      "reviewed": false
+    },
+    "credit": {
+      "en": "Credit",
+      "ar": "المصدر",
+      "reviewed": false
+    },
+    "license": {
+      "en": "License",
+      "ar": "الترخيص",
+      "reviewed": false
+    },
+    "source": {
+      "en": "Source",
+      "ar": "المصدر",
+      "reviewed": false
+    },
+    "accessed": {
+      "en": "accessed {year}",
+      "ar": "تاريخ الاطلاع {year}",
+      "reviewed": false
+    }
+  },
+  "count": {
+    "sources": {
+      "zero": {
+        "en": "{n} sources",
+        "ar": "لا مصادر",
+        "reviewed": false,
+        "notes": "CLDR plural category \"zero\". {n} is the count."
+      },
+      "one": {
+        "en": "{n} source",
+        "ar": "مصدر واحد",
+        "reviewed": false,
+        "notes": "CLDR plural category \"one\". {n} is the count."
+      },
+      "two": {
+        "en": "{n} sources",
+        "ar": "مصدران",
+        "reviewed": false,
+        "notes": "CLDR plural category \"two\". {n} is the count."
+      },
+      "few": {
+        "en": "{n} sources",
+        "ar": "{n} مصادر",
+        "reviewed": false,
+        "notes": "CLDR plural category \"few\". {n} is the count."
+      },
+      "many": {
+        "en": "{n} sources",
+        "ar": "{n} مصدرًا",
+        "reviewed": false,
+        "notes": "CLDR plural category \"many\". {n} is the count."
+      },
+      "other": {
+        "en": "{n} sources",
+        "ar": "{n} مصدر",
+        "reviewed": false,
+        "notes": "CLDR plural category \"other\". {n} is the count."
+      }
+    }
+  },
+  "time": {
+    "ce": {
+      "en": "{n} CE",
+      "ar": "{n} م",
+      "reviewed": false,
+      "notes": "{n} is the year in Arabic-Indic digits, no grouping: ٦٣٢ م"
+    },
+    "bce": {
+      "en": "{n} BCE",
+      "ar": "{n} ق.م",
+      "reviewed": false,
+      "notes": "{n} is the year: ٥٠٠ ق.م"
+    },
+    "ah": {
+      "en": "{n} AH",
+      "ar": "{n} هـ",
+      "reviewed": false,
+      "notes": "Must be U+0647 U+0640 (heh, then tatweel). {n} is the Hijri year in Arabic-Indic digits."
+    },
+    "separator": {
+      "en": " · ",
+      "ar": " / ",
+      "reviewed": false,
+      "notes": "Between the Hijri and CE years; Hijri first in Islamic focus: ١١ هـ / ٦٣٢ م. A middle dot reads as ٠."
+    },
+    "yearsAgo": {
+      "en": "{n} years ago",
+      "ar": "قبل {n} سنة",
+      "reviewed": false
+    },
+    "millionYearsAgo": {
+      "zero": {
+        "en": "{n} million years ago",
+        "ar": "قبل {n} مليون سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"zero\" of the number of millions (few = 3–10)."
+      },
+      "one": {
+        "en": "{n} million years ago",
+        "ar": "قبل {n} مليون سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"one\" of the number of millions (few = 3–10)."
+      },
+      "two": {
+        "en": "{n} million years ago",
+        "ar": "قبل {n} مليون سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"two\" of the number of millions (few = 3–10)."
+      },
+      "few": {
+        "en": "{n} million years ago",
+        "ar": "قبل {n} ملايين سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"few\" of the number of millions (few = 3–10)."
+      },
+      "many": {
+        "en": "{n} million years ago",
+        "ar": "قبل {n} مليون سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"many\" of the number of millions (few = 3–10)."
+      },
+      "other": {
+        "en": "{n} million years ago",
+        "ar": "قبل {n} مليون سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"other\" of the number of millions (few = 3–10)."
+      }
+    },
+    "billionYearsAgo": {
+      "zero": {
+        "en": "{n} billion years ago",
+        "ar": "قبل {n} مليار سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"zero\" of the number of billions (few = 3–10)."
+      },
+      "one": {
+        "en": "{n} billion years ago",
+        "ar": "قبل {n} مليار سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"one\" of the number of billions (few = 3–10)."
+      },
+      "two": {
+        "en": "{n} billion years ago",
+        "ar": "قبل {n} مليار سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"two\" of the number of billions (few = 3–10)."
+      },
+      "few": {
+        "en": "{n} billion years ago",
+        "ar": "قبل {n} مليارات سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"few\" of the number of billions (few = 3–10)."
+      },
+      "many": {
+        "en": "{n} billion years ago",
+        "ar": "قبل {n} مليار سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"many\" of the number of billions (few = 3–10)."
+      },
+      "other": {
+        "en": "{n} billion years ago",
+        "ar": "قبل {n} مليار سنة",
+        "reviewed": false,
+        "notes": "CLDR plural category \"other\" of the number of billions (few = 3–10)."
+      }
+    },
+    "tickCe": {
+      "en": "{n}",
+      "ar": "{n}",
+      "reviewed": false
+    },
+    "tickBce": {
+      "en": "{n} BCE",
+      "ar": "{n} ق.م",
+      "reviewed": false
+    },
+    "tickKa": {
+      "zero": {
+        "en": "{n} ka",
+        "ar": "{n} ألف",
+        "reviewed": false,
+        "notes": "Short axis label, thousands of years ago: ٣٠٠ ألف CLDR plural category \"zero\" (few = 3–10)."
+      },
+      "one": {
+        "en": "{n} ka",
+        "ar": "{n} ألف",
+        "reviewed": false,
+        "notes": "Short axis label, thousands of years ago: ٣٠٠ ألف CLDR plural category \"one\" (few = 3–10)."
+      },
+      "two": {
+        "en": "{n} ka",
+        "ar": "{n} ألف",
+        "reviewed": false,
+        "notes": "Short axis label, thousands of years ago: ٣٠٠ ألف CLDR plural category \"two\" (few = 3–10)."
+      },
+      "few": {
+        "en": "{n} ka",
+        "ar": "{n} آلاف",
+        "reviewed": false,
+        "notes": "Short axis label, thousands of years ago: ٣٠٠ ألف CLDR plural category \"few\" (few = 3–10)."
+      },
+      "many": {
+        "en": "{n} ka",
+        "ar": "{n} ألف",
+        "reviewed": false,
+        "notes": "Short axis label, thousands of years ago: ٣٠٠ ألف CLDR plural category \"many\" (few = 3–10)."
+      },
+      "other": {
+        "en": "{n} ka",
+        "ar": "{n} ألف",
+        "reviewed": false,
+        "notes": "Short axis label, thousands of years ago: ٣٠٠ ألف CLDR plural category \"other\" (few = 3–10)."
+      }
+    },
+    "tickMa": {
+      "zero": {
+        "en": "{n} Ma",
+        "ar": "{n} مليون",
+        "reviewed": false,
+        "notes": "Short axis label, millions of years ago: ٦٦ مليون CLDR plural category \"zero\" (few = 3–10)."
+      },
+      "one": {
+        "en": "{n} Ma",
+        "ar": "{n} مليون",
+        "reviewed": false,
+        "notes": "Short axis label, millions of years ago: ٦٦ مليون CLDR plural category \"one\" (few = 3–10)."
+      },
+      "two": {
+        "en": "{n} Ma",
+        "ar": "{n} مليون",
+        "reviewed": false,
+        "notes": "Short axis label, millions of years ago: ٦٦ مليون CLDR plural category \"two\" (few = 3–10)."
+      },
+      "few": {
+        "en": "{n} Ma",
+        "ar": "{n} ملايين",
+        "reviewed": false,
+        "notes": "Short axis label, millions of years ago: ٦٦ مليون CLDR plural category \"few\" (few = 3–10)."
+      },
+      "many": {
+        "en": "{n} Ma",
+        "ar": "{n} مليون",
+        "reviewed": false,
+        "notes": "Short axis label, millions of years ago: ٦٦ مليون CLDR plural category \"many\" (few = 3–10)."
+      },
+      "other": {
+        "en": "{n} Ma",
+        "ar": "{n} مليون",
+        "reviewed": false,
+        "notes": "Short axis label, millions of years ago: ٦٦ مليون CLDR plural category \"other\" (few = 3–10)."
+      }
+    },
+    "tickGa": {
+      "zero": {
+        "en": "{n} Ga",
+        "ar": "{n} مليار",
+        "reviewed": false,
+        "notes": "Short axis label, billions of years ago: ٤ مليار CLDR plural category \"zero\" (few = 3–10)."
+      },
+      "one": {
+        "en": "{n} Ga",
+        "ar": "{n} مليار",
+        "reviewed": false,
+        "notes": "Short axis label, billions of years ago: ٤ مليار CLDR plural category \"one\" (few = 3–10)."
+      },
+      "two": {
+        "en": "{n} Ga",
+        "ar": "{n} مليار",
+        "reviewed": false,
+        "notes": "Short axis label, billions of years ago: ٤ مليار CLDR plural category \"two\" (few = 3–10)."
+      },
+      "few": {
+        "en": "{n} Ga",
+        "ar": "{n} مليارات",
+        "reviewed": false,
+        "notes": "Short axis label, billions of years ago: ٤ مليار CLDR plural category \"few\" (few = 3–10)."
+      },
+      "many": {
+        "en": "{n} Ga",
+        "ar": "{n} مليار",
+        "reviewed": false,
+        "notes": "Short axis label, billions of years ago: ٤ مليار CLDR plural category \"many\" (few = 3–10)."
+      },
+      "other": {
+        "en": "{n} Ga",
+        "ar": "{n} مليار",
+        "reviewed": false,
+        "notes": "Short axis label, billions of years ago: ٤ مليار CLDR plural category \"other\" (few = 3–10)."
+      }
+    }
+  },
+  "eras": {
+    "neolithic": {
+      "en": "Neolithic & Copper Age",
+      "ar": "العصر الحجري الحديث والنحاسي",
+      "reviewed": false
+    },
+    "bronze": {
+      "en": "Bronze Age",
+      "ar": "العصر البرونزي",
+      "reviewed": false
+    },
+    "iron": {
+      "en": "Iron Age",
+      "ar": "العصر الحديدي",
+      "reviewed": false
+    },
+    "classical": {
+      "en": "Classical antiquity",
+      "ar": "العصور الكلاسيكية",
+      "reviewed": false
+    },
+    "postClassical": {
+      "en": "Post-classical era",
+      "ar": "العصور الوسطى",
+      "reviewed": false
+    },
+    "earlyModern": {
+      "en": "Early modern era",
+      "ar": "مطلع العصر الحديث",
+      "reviewed": false
+    },
+    "modern": {
+      "en": "Modern era",
+      "ar": "العصر الحديث",
+      "reviewed": false
+    }
   }
 }

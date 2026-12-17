@@ -61,7 +61,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 | 0   | Setup: CLAUDE.md, tooling, .gitignore, .env.example                       | done   |
 | 1   | Scaffold: routes, Zustand + URL sync, shell, next-intl + RTL              | done   |
 | 2   | Design system + /styleguide                                               | done   |
-| 3   | Time scale + timeline (`/lib/time/scale.ts`, tests)                       | todo   |
+| 3   | Time scale + timeline (`/lib/time/scale.ts`, tests)                       | done   |
 | 4   | Data layer: Zod schemas, loaders, seed scripts, validation, first dataset | todo   |
 | 5   | World map: styles, polities, morphing, certainty, layers                  | todo   |
 | 6   | Chronicle sidebar                                                         | todo   |
@@ -79,7 +79,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 
 - `app/[locale]/…`: routes `/` (world), `/country/[iso]` (lowercase ISO alpha-3, the 10 deep-dive countries in `lib/countries.ts`), `/deep-time`. The `[locale]` layout is the root layout (sets `lang`/`dir`, fonts).
 - `i18n/`: next-intl routing (`en`, `ar`, always prefixed), request config, locale-aware `Link`/`usePathname`. `middleware.ts` redirects `/` to a locale.
-- `messages/{en,ar}.json`: UI strings. Data strings use `LocalizedText` (`lib/i18n/text.ts`).
+- `messages/en.json`: English UI source. `messages/ar.json`: **every Arabic UI string**, same keys, each leaf `{ en, ar, reviewed, notes? }`. No Arabic copy anywhere else in code (a unit test enforces it). Data strings use `LocalizedText` in `/data`.
 - `lib/time/types.ts`: `TimePoint` (`{kind:'year'}` or `{kind:'ago'}`), the no-year-0 `addYears`, range constants (recorded history runs 5000 BCE to 2026; deep time is > 7,025 years ago).
 - `lib/url/state.ts`: URL codec (format below). `lib/url/server.ts`: `initialStateFrom(searchParams)` for pages.
 - `lib/store/atlas.ts` + `lib/store/provider.tsx`: Zustand store **created per request** (`createAtlasStore`) and provided via context (`useAtlas(selector)`, `useStateQuery()`). Pages parse `searchParams` on the server and pass `initialState` to `AppShell`, so the first paint already shows the URL's moment. `UrlStateSync` keeps store and URL in step afterwards (`replaceState`, back/forward).
@@ -88,7 +88,13 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 - `lib/design/`: `tokens.ts` (colours, surfaces, every allowed contrast pairing; tested), `contrast.ts` (WCAG), `labels.ts` (built-in component strings).
 - `lib/figures/imagePolicy.ts`: `imageForFigure()` returns null for prophets.
 - `components/ui/`: Button, Chip/Tag, Panel, StatCard, EraBandTrack, CertaintyBadge, Medallion (no image prop by design), PictureFrame (credit + license required), icons.
-- `components/shell/`: Header (responsive), AppShell, TimeLabel, TimelineStepper (temporary), UrlStateSync.
+- `components/shell/`: Header (responsive), AppShell, TimeLabel + TimeText (each date part in `<bdi>`), UrlStateSync (URL writes debounced 150 ms; ignores its own echo).
+- `components/timeline/`: Timeline (zoom presets, ± zoom, overview strip with the zoom lens, axis, Eras lane, handle = `role=slider`), MarkerLane (deep-time markers; tooltip shows central value, range, certainty, sources), hooks (element width, canvas text measuring).
+- `lib/time/scale.ts`: `toPosition`/`fromPosition` (p 0 = 13.8 Ga … 1 = 2026; `SEAM` = 0.3 = 5000 BCE = 7,025 years ago), `stepAt`, `stepTime` (grid-snapped, skips year 0, crosses the seam), `snapForDrag`, re-exports `formatTime`. `lib/time/eras.ts`: recorded-history eras (weight = share of the 70%, keyboard step). `lib/time/view.ts`: zoom lens (`ZONE_VIEWS`, `zoomView`, `revealInView`). `lib/time/ticks.ts`: tick candidates + greedy non-overlapping placement. `lib/time/keys.ts`: slider keys (RTL swaps ←/→).
+- `lib/perf/rafThrottle.ts`: `rafThrottle` (drag → one store update per frame; `flush` on pointerup) and `debounce`.
+- `data/deep-time.json` + `lib/data/deepTime.ts`: deep-time eras and markers, Zod-validated at import; each record has `sources[]` (title, https URL, year accessed) and an optional `range {min,max}` in years ago.
+- `lib/i18n/catalog.ts`: `ui(key)` → `{en, ar}`, `uiText`, `countForms`; `arMessages` (the Arabic projection given to next-intl).
+- `scripts/i18n.mjs`: `npm run i18n` syncs `messages/ar.json` with `en.json` (new/changed English → `reviewed: false`) and writes `docs/arabic-review.md`; `--check` fails if either is stale.
 - `/[locale]/styleguide`: every token and component in EN + AR, on dark and parchment, with contrast ratios.
 - Scripts: `npm run dev | build | lint | typecheck | test | check`; `npm run test:e2e` (Playwright, needs `npm run build` first).
 
@@ -107,12 +113,21 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 - **Surfaces**: `.surface-dark` / `.surface-obsidian` (light on dark) and `.surface-parchment` (dark on parchment, paper grain). They set `--bg --fg --fg-muted --accent --accent-strong --on-accent --line --control-line`; components use only these variables, so one component works on both.
 - **Typography tokens** (`app/globals.css`): `t-display-xl|lg|md` (36/28/20px), `t-label`, `t-body`, `t-body-sm`, `t-caption`. Fonts switch on `:lang()` so a nested `lang="ar"` block switches too. **Reem Kufi only for display text 20px and up**; Arabic body and small labels use Amiri. English display text is uppercase and letter-spaced; Arabic never is.
 - **Colour rules**: `islamicGreen` is for fills and large text (3.85:1 on parchment); use `islamicGreenInk` for body text. `gold` is never text on parchment (use `terracotta` accent there).
-- **Year separator**: EN `632 CE · 11 AH`; AR `٦٣٢ م / ١١ هـ` (a middle dot next to Arabic-Indic digits reads as ٠).
+- **Year separator**: EN `11 AH · 632 CE`; AR `١١ هـ / ٦٣٢ م` (a middle dot next to Arabic-Indic digits reads as ٠). Hijri comes first in Islamic focus. `هـ` is U+0647 U+0640. Each part is rendered in its own `<bdi>`; the logical strings contain no bidi controls (tested code point by code point).
 - **Header**: one row at ≥1280px (EN and AR, tested); 900–1279px the search becomes an icon button; <900px nav + focus chips move into a menu (Escape closes and returns focus).
+
+## Timeline (phase 3)
+
+- Two zones: deep time 30% (log of years ago, 13.8 Ga → 7,025 years ago), recorded history 70% (piecewise linear per era, weights in `lib/time/eras.ts`). Calendar years go through the astronomical count, so there is no gap at year 0.
+- Keyboard: ←/→ step (swapped in RTL so the arrow towards the present moves later), ↑/↓ step, PageUp/PageDown 10 steps, Home = Big Bang, End = 2026. Steps: neolithic 50, bronze 25, iron/classical 10, post-classical 5, early modern/modern 1; deep time one unit of the second significant digit.
+- Drag: pointer events → `rafThrottle(setTime)`; deep-time drags round to 3 significant digits. Ctrl/⌘+wheel zooms around the pointer, horizontal wheel pans.
+- Marker hit areas are 44px, narrowed to the gap between neighbours (min 16px) so close markers stay reachable; zoom in to separate them.
 
 ## Known follow-ups
 
-- The Arabic UI copy (messages, certainty labels, plural forms) was written by Claude and needs a native-speaker review before launch.
+- The Arabic UI copy was written by Claude; the owner (a native speaker) reviews it via `docs/arabic-review.md` and sets `reviewed: true` in `messages/ar.json`.
+- Recorded-history era boundaries are conventional and Eurasia-centred (they only shape the scale); revisit with regional era lanes.
+- Client components that format time import the message catalog (both JSON files, ~10 kB gzipped); trim in phase 14.
 - `next build` lists `/[locale]` and `/deep-time` as SSG (●), but they read `searchParams` and render per request (verified: server HTML contains the URL's year).
 - Next 15's bundled postcss is pinned via `overrides` to clear advisories (`npm audit --omit=dev` is clean).
 

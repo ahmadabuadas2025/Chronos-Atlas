@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Design tokens, mirrored in app/globals.css (@theme). Keep the two in sync;
  * tokens.test.ts checks every documented text pairing meets its contrast target.
  */
@@ -81,6 +81,7 @@ export const contrastPairs: ContrastPair[] = [
   { fg: 'terracotta', bg: 'parchment', use: 'text' },
   { fg: 'lapis', bg: 'parchment', use: 'text' },
   { fg: 'islamicGreen', bg: 'parchment', use: 'large-text' },
+  { fg: 'parchment', bg: 'islamicGreen', use: 'large-text' },
   { fg: 'islamicGreenInk', bg: 'parchment', use: 'text' },
   { fg: 'porphyry', bg: 'parchment', use: 'text' },
   { fg: 'inkMuted', bg: 'parchment', use: 'non-text' },
