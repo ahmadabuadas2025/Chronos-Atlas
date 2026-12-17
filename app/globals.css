@@ -1,6 +1,9 @@
 @import 'tailwindcss';
 
-/* Base tokens. Phase 2 expands these into the full design system. */
+/*
+ * Chronos Atlas design tokens. Colour values mirror lib/design/tokens.ts,
+ * where every text pairing is contrast-tested.
+ */
 @theme {
   --color-obsidian: #14110d;
   --color-panel: #1a1611;
@@ -8,17 +11,40 @@
   --color-gold: #c9a24a;
   --color-gold-bright: #f0d48a;
   --color-parchment: #e9dcc0;
+  --color-parchment-muted: #b5a88c;
   --color-ink: #2b2116;
+  --color-ink-muted: #5a4a36;
   --color-terracotta: #9c3d26;
   --color-lapis: #2f5d8a;
   --color-jade: #4f7a5c;
   --color-porphyry: #6b4a7a;
   --color-islamic-green: #2f7a4f;
+  --color-islamic-green-ink: #245f3d;
   --color-ocean: #18232a;
   --color-land: #3a3125;
 
+  /* xl (80rem = 1280px) is Tailwind's default; nav = 900px. */
+  --breakpoint-nav: 56.25rem;
+
+  --ease-archive: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- Typography tokens ----------
+ * --font-display: headings 20px and up (Cinzel / Reem Kufi).
+ * --font-body:    running text (Cormorant Garamond / Amiri).
+ * --font-label:   small UI labels (Cinzel caps / Amiri bold). Reem Kufi is never used below 20px.
+ * Declared on :lang() so a nested lang="ar" block (the styleguide) switches fonts too.
+ */
+:lang(en) {
   --font-display: var(--font-cinzel), 'Times New Roman', serif;
   --font-body: var(--font-cormorant), Georgia, serif;
+  --font-label: var(--font-cinzel), 'Times New Roman', serif;
+}
+
+:lang(ar) {
+  --font-display: var(--font-reem-kufi), 'Noto Kufi Arabic', sans-serif;
+  --font-body: var(--font-amiri), 'Noto Naskh Arabic', serif;
+  --font-label: var(--font-amiri), 'Noto Naskh Arabic', serif;
 }
 
 :root {
@@ -30,34 +56,122 @@ html {
   color: var(--color-parchment);
 }
 
-body {
+[lang] {
   font-family: var(--font-body);
+}
+
+body {
   font-size: 1.125rem;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
-html[lang='ar'] {
-  --font-display: var(--font-reem-kufi), 'Noto Kufi Arabic', sans-serif;
-  --font-body: var(--font-amiri), 'Noto Naskh Arabic', serif;
-}
+@layer components {
+  .t-display-xl,
+  .t-display-lg,
+  .t-display-md {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.2;
+  }
+  .t-display-xl {
+    font-size: 2.25rem;
+  }
+  .t-display-lg {
+    font-size: 1.75rem;
+  }
+  /* 20px: the smallest size Reem Kufi is allowed at. */
+  .t-display-md {
+    font-size: 1.25rem;
+  }
+  .t-display-xl:lang(en) {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+  }
+  .t-display-lg:lang(en) {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+  }
+  .t-display-md:lang(en) {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
 
-.font-display {
-  font-family: var(--font-display);
-}
+  .t-label {
+    font-family: var(--font-label);
+    line-height: 1.3;
+  }
+  .t-label:lang(en) {
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  .t-label:lang(ar) {
+    font-size: 1rem;
+    font-weight: 700;
+  }
 
-/* English display type is engraved uppercase; Arabic has no case and must not be letter-spaced. */
-html[lang='en'] .engraved {
-  text-transform: uppercase;
-  letter-spacing: 3px;
-}
+  .t-body {
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+  .t-body-sm {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .t-caption {
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+  .t-caption:lang(ar) {
+    font-size: 0.9375rem;
+  }
 
-/* Reem Kufi is a geometric Kufi face and needs more size than Cinzel to stay legible. */
-html[lang='ar'] .engraved {
-  font-size: 1.15em;
+  /* ---------- Surfaces ----------
+   * Components read these variables, so one component works on both surfaces.
+   */
+  .surface-dark,
+  .surface-obsidian {
+    --bg: var(--color-panel);
+    --fg: var(--color-parchment);
+    --fg-muted: var(--color-parchment-muted);
+    --accent: var(--color-gold);
+    --accent-strong: var(--color-gold-bright);
+    --on-accent: var(--color-ink);
+    --line: var(--color-bronze);
+    --control-line: var(--color-parchment-muted);
+    background-color: var(--bg);
+    color: var(--fg);
+  }
+  .surface-obsidian {
+    --bg: var(--color-obsidian);
+  }
+  .surface-parchment {
+    --bg: var(--color-parchment);
+    --fg: var(--color-ink);
+    --fg-muted: var(--color-ink-muted);
+    --accent: var(--color-terracotta);
+    --accent-strong: var(--color-ink);
+    --on-accent: var(--color-parchment);
+    --line: var(--color-bronze);
+    --control-line: var(--color-ink-muted);
+    background-color: var(--bg);
+    color: var(--fg);
+    /* Paper grain: fractal noise, no gradients. */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .17 0 0 0 0 .13 0 0 0 0 .09 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Thin double-rule divider. */
+  .rule-double {
+    border: 0;
+    border-top: 3px double var(--line);
+  }
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-gold-bright);
+  outline: 2px solid var(--accent-strong, var(--color-gold-bright));
   outline-offset: 2px;
 }
 

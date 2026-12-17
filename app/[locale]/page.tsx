@@ -1,9 +1,16 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { AppShell } from '@/components/shell/AppShell';
+import { initialStateFrom, type SearchParamsRecord } from '@/lib/url/server';
 
-export default async function WorldPage({ params }: { params: Promise<{ locale: string }> }) {
+export default async function WorldPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<SearchParamsRecord>;
+}) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('nav');
-  return <AppShell title={t('world')} />;
+  return <AppShell initialState={await initialStateFrom(searchParams)} title={t('world')} />;
 }

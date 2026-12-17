@@ -3,9 +3,8 @@ import { Amiri, Cinzel, Cormorant_Garamond, Reem_Kufi } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { Suspense, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { dirFor, routing } from '@/i18n/routing';
-import { UrlStateSync } from '@/components/shell/UrlStateSync';
 import '../globals.css';
 
 const cinzel = Cinzel({ subsets: ['latin'], variable: '--font-cinzel', display: 'swap' });
@@ -53,12 +52,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={dirFor(locale)} className={fontVars}>
       <body className="min-h-dvh antialiased">
-        <NextIntlClientProvider>
-          <Suspense fallback={null}>
-            <UrlStateSync />
-          </Suspense>
-          {children}
-        </NextIntlClientProvider>
+        <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
     </html>
   );

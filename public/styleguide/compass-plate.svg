@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <!-- Chronos Atlas project artwork. Released under CC0 1.0. -->
+  <rect width="320" height="200" fill="#14110d"/>
+  <g fill="none" stroke="#c9a24a">
+    <circle cx="160" cy="100" r="80" stroke-width="1.5"/>
+    <circle cx="160" cy="100" r="68" stroke-width="0.7" stroke-dasharray="2 4"/>
+    <path d="M160 24 L172 100 L160 176 L148 100 Z" stroke-width="1.2" fill="#c9a24a" fill-opacity="0.2"/>
+    <path d="M84 100 L160 88 L236 100 L160 112 Z" stroke-width="1.2"/>
+    <path d="M106 46 L164 96 L214 154 L156 104 Z" stroke-width="0.6" opacity="0.6"/>
+    <path d="M214 46 L164 104 L106 154 L156 96 Z" stroke-width="0.6" opacity="0.6"/>
+  </g>
+  <path d="M160 24 L172 100 L148 100 Z" fill="#f0d48a"/>
+  <circle cx="160" cy="100" r="5" fill="#f0d48a"/>
+</svg>

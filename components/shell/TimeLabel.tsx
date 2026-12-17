@@ -2,11 +2,17 @@
 
 import { useLocale } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
-import { useAtlasStore } from '@/lib/store/atlas';
-import { formatTimeBasic } from '@/lib/time/format';
+import { useAtlas } from '@/lib/store/provider';
+import { formatTime } from '@/lib/time/format';
 
-export function TimeLabel({ className }: { className?: string }) {
+/** The selected moment; shows the Hijri year in Islamic focus. */
+export function TimeLabel({ className, testId }: { className?: string; testId?: string }) {
   const locale = useLocale() as Locale;
-  const time = useAtlasStore((s) => s.time);
-  return <span className={className}>{formatTimeBasic(time, locale)}</span>;
+  const time = useAtlas((s) => s.time);
+  const focus = useAtlas((s) => s.focus);
+  return (
+    <span className={className} data-testid={testId}>
+      {formatTime(time, locale, { hijri: focus === 'islam' })}
+    </span>
+  );
 }

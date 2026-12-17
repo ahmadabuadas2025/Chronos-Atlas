@@ -2,24 +2,26 @@ import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { AppShell } from '@/components/shell/AppShell';
 import type { Locale } from '@/i18n/routing';
-import { routing } from '@/i18n/routing';
 import { deepDiveCountries, isCountryIso } from '@/lib/countries';
-
-export function generateStaticParams() {
-  return routing.locales.flatMap((locale) =>
-    Object.keys(deepDiveCountries).map((iso) => ({ locale, iso })),
-  );
-}
+import { initialStateFrom, type SearchParamsRecord } from '@/lib/url/server';
 
 export default async function CountryPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ locale: string; iso: string }>;
+  searchParams: Promise<SearchParamsRecord>;
 }) {
   const { locale, iso } = await params;
   setRequestLocale(locale);
   const key = iso.toLowerCase();
   if (!isCountryIso(key)) notFound();
   const t = await getTranslations('country');
-  return <AppShell title={deepDiveCountries[key][locale as Locale]} subtitle={t('title')} />;
+  return (
+    <AppShell
+      initialState={await initialStateFrom(searchParams)}
+      title={deepDiveCountries[key][locale as Locale]}
+      subtitle={t('title')}
+    />
+  );
 }

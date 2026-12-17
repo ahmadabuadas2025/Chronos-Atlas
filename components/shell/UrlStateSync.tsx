@@ -2,30 +2,33 @@
 
 import { useSearchParams } from 'next/navigation';
 import { useEffect } from 'react';
-import { selectUrlState, useAtlasStore } from '@/lib/store/atlas';
+import { selectUrlState } from '@/lib/store/atlas';
+import { useAtlasStoreApi } from '@/lib/store/provider';
 import { parseUrlState, serializeUrlState } from '@/lib/url/state';
 
 /**
- * Two-way sync between the Zustand store and the query string (?t=…&focus=…).
- * URL -> store on load and on back/forward; store -> URL via replaceState (no navigation).
+ * Keeps the store and the query string (?t=…&focus=…) in step after the first render.
+ * The first render is already correct: the server seeds the store from searchParams.
+ * URL -> store on back/forward; store -> URL via replaceState (no navigation).
  */
 export function UrlStateSync() {
+  const store = useAtlasStoreApi();
   const searchParams = useSearchParams();
 
   useEffect(() => {
-    useAtlasStore.getState().hydrate(parseUrlState(new URLSearchParams(searchParams.toString())));
-  }, [searchParams]);
+    store.getState().hydrate(parseUrlState(new URLSearchParams(searchParams.toString())));
+  }, [store, searchParams]);
 
   useEffect(
     () =>
-      useAtlasStore.subscribe((state) => {
+      store.subscribe((state) => {
         const current = window.location.search.replace(/^\?/, '');
         const next = serializeUrlState(selectUrlState(state), new URLSearchParams(current));
         if (next === current) return;
         const url = `${window.location.pathname}${next ? `?${next}` : ''}${window.location.hash}`;
         window.history.replaceState(window.history.state, '', url);
       }),
-    [],
+    [store],
   );
 
   return null;

@@ -60,7 +60,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 | --- | ------------------------------------------------------------------------- | ------ |
 | 0   | Setup: CLAUDE.md, tooling, .gitignore, .env.example                       | done   |
 | 1   | Scaffold: routes, Zustand + URL sync, shell, next-intl + RTL              | done   |
-| 2   | Design system + /styleguide                                               | todo   |
+| 2   | Design system + /styleguide                                               | done   |
 | 3   | Time scale + timeline (`/lib/time/scale.ts`, tests)                       | todo   |
 | 4   | Data layer: Zod schemas, loaders, seed scripts, validation, first dataset | todo   |
 | 5   | World map: styles, polities, morphing, certainty, layers                  | todo   |
@@ -81,15 +81,39 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 - `i18n/`: next-intl routing (`en`, `ar`, always prefixed), request config, locale-aware `Link`/`usePathname`. `middleware.ts` redirects `/` to a locale.
 - `messages/{en,ar}.json`: UI strings. Data strings use `LocalizedText` (`lib/i18n/text.ts`).
 - `lib/time/types.ts`: `TimePoint` (`{kind:'year'}` or `{kind:'ago'}`), the no-year-0 `addYears`, range constants (recorded history runs 5000 BCE to 2026; deep time is > 7,025 years ago).
-- `lib/url/state.ts`: URL codec. `t=632`, `t=-500` (BCE), `t=66000000ya`; `focus=all|islam|prophets`. Defaults are omitted from URLs.
-- `lib/store/atlas.ts`: Zustand store. `components/shell/UrlStateSync.tsx` syncs store and URL both ways (`replaceState`).
-- `components/shell/`: Header, AppShell (map stage, top events, timeline placeholder, Chronicle aside), TimeLabel.
-- Scripts: `npm run dev | build | lint | typecheck | test | check`.
+- `lib/url/state.ts`: URL codec (format below). `lib/url/server.ts`: `initialStateFrom(searchParams)` for pages.
+- `lib/store/atlas.ts` + `lib/store/provider.tsx`: Zustand store **created per request** (`createAtlasStore`) and provided via context (`useAtlas(selector)`, `useStateQuery()`). Pages parse `searchParams` on the server and pass `initialState` to `AppShell`, so the first paint already shows the URL's moment. `UrlStateSync` keeps store and URL in step afterwards (`replaceState`, back/forward).
+- `lib/time/format.ts`: `formatTime(t, locale, { hijri })`. `lib/time/hijri.ts`: tabular Hijri year for a CE year (the year current on 1 July; 622 → 1 AH; none before 622).
+- `lib/i18n/text.ts`: `formatNumber` (Arabic-Indic digits, ٬ thousands, ٫ decimals), `formatCount` (CLDR plural forms, Arabic zero/one/two/few/many/other).
+- `lib/design/`: `tokens.ts` (colours, surfaces, every allowed contrast pairing; tested), `contrast.ts` (WCAG), `labels.ts` (built-in component strings).
+- `lib/figures/imagePolicy.ts`: `imageForFigure()` returns null for prophets.
+- `components/ui/`: Button, Chip/Tag, Panel, StatCard, EraBandTrack, CertaintyBadge, Medallion (no image prop by design), PictureFrame (credit + license required), icons.
+- `components/shell/`: Header (responsive), AppShell, TimeLabel, TimelineStepper (temporary), UrlStateSync.
+- `/[locale]/styleguide`: every token and component in EN + AR, on dark and parchment, with contrast ratios.
+- Scripts: `npm run dev | build | lint | typecheck | test | check`; `npm run test:e2e` (Playwright, needs `npm run build` first).
+
+## URL format
+
+| Param   | Example                      | Meaning                                                                                                            |
+| ------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| `t`     | `632`, `-500`                | Calendar year; negative = BCE; no year 0; range −5000 … 2026                                                       |
+| `t`     | `-13.8Ga`, `-66Ma`, `-300ka` | Years ago (deep time): Ga = 10⁹, Ma = 10⁶, ka = 10³; must be > 7,025 years ago (older than 5000 BCE) and ≤ 13.8 Ga |
+| `focus` | `all` · `islam` · `prophets` | Focus mode                                                                                                         |
+
+Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the default. Serialization picks the largest unit (`2,800,000` → `-2.8Ma`) and round-trips exactly for integer years-ago.
+
+## Design system
+
+- **Surfaces**: `.surface-dark` / `.surface-obsidian` (light on dark) and `.surface-parchment` (dark on parchment, paper grain). They set `--bg --fg --fg-muted --accent --accent-strong --on-accent --line --control-line`; components use only these variables, so one component works on both.
+- **Typography tokens** (`app/globals.css`): `t-display-xl|lg|md` (36/28/20px), `t-label`, `t-body`, `t-body-sm`, `t-caption`. Fonts switch on `:lang()` so a nested `lang="ar"` block switches too. **Reem Kufi only for display text 20px and up**; Arabic body and small labels use Amiri. English display text is uppercase and letter-spaced; Arabic never is.
+- **Colour rules**: `islamicGreen` is for fills and large text (3.85:1 on parchment); use `islamicGreenInk` for body text. `gold` is never text on parchment (use `terracotta` accent there).
+- **Year separator**: EN `632 CE · 11 AH`; AR `٦٣٢ م / ١١ هـ` (a middle dot next to Arabic-Indic digits reads as ٠).
+- **Header**: one row at ≥1280px (EN and AR, tested); 900–1279px the search becomes an icon button; <900px nav + focus chips move into a menu (Escape closes and returns focus).
 
 ## Known follow-ups
 
-- Pages render default state on the server, then hydrate from the URL on the client (brief flash). Revisit with OG images in phase 14.
-- The header wraps onto two rows at 1440px in EN. Tighten it in phase 2.
+- The Arabic UI copy (messages, certainty labels, plural forms) was written by Claude and needs a native-speaker review before launch.
+- `next build` lists `/[locale]` and `/deep-time` as SSG (●), but they read `searchParams` and render per request (verified: server HTML contains the URL's year).
 - Next 15's bundled postcss is pinned via `overrides` to clear advisories (`npm audit --omit=dev` is clean).
 
 ## Definition of done (summary)

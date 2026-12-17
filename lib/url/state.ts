@@ -11,26 +11,47 @@ export interface UrlState {
 export const DEFAULT_TIME: TimePoint = { kind: 'year', year: 1000 };
 export const DEFAULT_STATE: UrlState = { time: DEFAULT_TIME, focus: 'all' };
 
+/** Deep-time units for the `t` param. */
+const UNITS = [
+  { suffix: 'Ga', size: 1e9 },
+  { suffix: 'Ma', size: 1e6 },
+  { suffix: 'ka', size: 1e3 },
+] as const;
+
+const YEAR_RE = /^-?[1-9]\d*$/;
+const AGO_RE = /^-((?:0|[1-9]\d*)(?:\.\d+)?)(Ga|Ma|ka)$/;
+
 /**
  * `t` encoding:
- *   "632"        -> 632 CE
- *   "-500"       -> 500 BCE
- *   "66000000ya" -> 66 million years ago
+ *   "632"     -> 632 CE           (integer calendar year; negative = BCE; no year 0)
+ *   "-500"    -> 500 BCE
+ *   "-66Ma"   -> 66 million years ago
+ *   "-300ka"  -> 300,000 years ago
+ *   "-13.8Ga" -> 13.8 billion years ago
+ * Returns null for anything invalid or out of range.
  */
 export function parseTime(raw: string | null | undefined): TimePoint | null {
   if (!raw) return null;
   const s = raw.trim();
   let t: TimePoint | null = null;
-  if (/^\d+ya$/.test(s)) {
-    t = { kind: 'ago', yearsAgo: Number(s.slice(0, -2)) };
-  } else if (/^-?\d+$/.test(s)) {
+
+  const ago = AGO_RE.exec(s);
+  if (ago) {
+    const unit = UNITS.find((u) => u.suffix === ago[2]);
+    if (unit) t = { kind: 'ago', yearsAgo: Math.round(Number(ago[1]) * unit.size) };
+  } else if (YEAR_RE.test(s)) {
     t = { kind: 'year', year: Number(s) };
   }
   return t && isValidTimePoint(t) ? t : null;
 }
 
 export function serializeTime(t: TimePoint): string {
-  return t.kind === 'year' ? String(t.year) : `${Math.round(t.yearsAgo)}ya`;
+  if (t.kind === 'year') return String(t.year);
+  const yearsAgo = Math.round(t.yearsAgo);
+  const unit = UNITS.find((u) => yearsAgo >= u.size) ?? UNITS[2];
+  // toPrecision trims float noise (e.g. 4.539999999 -> 4.54); integers stay exact up to 15 digits.
+  const value = Number((yearsAgo / unit.size).toPrecision(15));
+  return `-${value}${unit.suffix}`;
 }
 
 export function parseFocus(raw: string | null | undefined): FocusMode | null {
@@ -42,6 +63,18 @@ export function parseUrlState(params: URLSearchParams): UrlState {
     time: parseTime(params.get('t')) ?? DEFAULT_STATE.time,
     focus: parseFocus(params.get('focus')) ?? DEFAULT_STATE.focus,
   };
+}
+
+/** Next.js `searchParams` record -> URLSearchParams (first value wins for repeated keys). */
+export function toSearchParams(
+  record: Record<string, string | string[] | undefined>,
+): URLSearchParams {
+  const params = new URLSearchParams();
+  for (const [key, value] of Object.entries(record)) {
+    const v = Array.isArray(value) ? value[0] : value;
+    if (v !== undefined) params.set(key, v);
+  }
+  return params;
 }
 
 /**
