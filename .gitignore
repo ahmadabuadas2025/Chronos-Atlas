@@ -1,0 +1,45 @@
+# deps
+node_modules/
+.pnp
+.pnp.js
+
+# next / build
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# testing
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# misc
+.DS_Store
+Thumbs.db
+.vercel
+.netlify
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.claude/settings.local.json
+
+# raw downloaded datasets (seed scripts fetch these; processed output lives in /data)
+scripts/.cache/
+data/raw/
