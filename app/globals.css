@@ -185,3 +185,38 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* World map polity labels (components/map/controller.ts): DOM, with a dark halo. */
+.map-label {
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+  white-space: nowrap;
+  color: var(--color-parchment);
+  text-shadow:
+    0 0 2px var(--color-obsidian),
+    0 0 4px var(--color-obsidian),
+    0 0 8px rgb(20 17 13 / 0.8);
+  font-size: 14px;
+  line-height: 1.3;
+  will-change: transform;
+}
+.map-label:lang(en) {
+  font-family: var(--font-cinzel), serif;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+.map-label:lang(ar) {
+  font-family: var(--font-amiri), serif;
+  line-height: 1.6;
+}
+.map-label[data-size='lg'] {
+  font-size: 20px;
+}
+/* Reem Kufi only at display sizes (20px and up). */
+.map-label[data-size='lg']:lang(ar) {
+  font-family: var(--font-reem-kufi), serif;
+}
+.map-label[data-selected='true'] {
+  color: var(--color-gold-bright);
+}

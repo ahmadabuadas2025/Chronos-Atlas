@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 174 reviewed
-- Data strings: 0 of 261 reviewed
+- UI strings: 0 of 262 reviewed
+- Data strings: 1 of 2921 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -37,7 +37,39 @@ sets the entry back to unreviewed.
 | `locale.endonym` | English | العربية | Accessible name of the language switch in the English UI. |
 | `map.label` | World map | خريطة العالم |  |
 | `map.placeholder` | The map arrives in phase 5. | تصل الخريطة في المرحلة الخامسة. |  |
+| `map.loading` | Loading borders… | جارٍ تحميل الحدود… |  |
+| `map.empty` | No polity borders are recorded for this moment. | لا توجد حدود دول مسجّلة لهذه اللحظة. |  |
+| `map.error` | The border files could not be loaded. | تعذّر تحميل ملفات الحدود. |  |
+| `map.layers` | Layers | الطبقات |  |
+| `map.empires` | Empires and states | الإمبراطوريات والدول |  |
+| `map.cities` | Capitals | العواصم |  |
+| `map.routes` | Trade routes | طرق التجارة |  |
+| `map.routesNoData` | No sourced trade-route data yet. | لا توجد بعد بيانات موثّقة لطرق التجارة. |  |
+| `map.zoomIn` | Zoom map in | تكبير الخريطة |  |
+| `map.zoomOut` | Zoom map out | تصغير الخريطة |  |
+| `map.ruler` | Ruler | الحاكم |  |
+| `map.capital` | Capital | العاصمة |  |
+| `map.borders` | Borders drawn for | الحدود المرسومة للفترة |  |
+| `map.certainty` | Certainty | درجة اليقين |  |
+| `map.credit` | Borders: Cliopatria (Seshat), CC BY 4.0 · Land: Natural Earth · Population: OWID, CC BY 4.0 | الحدود: كليوباتريا (سِشات)، CC BY 4.0 · اليابسة: Natural Earth · السكان: OWID، CC BY 4.0 |  |
+| `map.methodology` | Methodology | المنهجية |  |
+| `map.selected` | Selected polity | الدولة المختارة |  |
+| `map.clear` | Clear selection | إلغاء الاختيار |  |
+| `map.notInForce` | Not on the map at this moment. | غير ظاهرة على الخريطة في هذه اللحظة. |  |
+| `map.area` | Area | المساحة |  |
+| `map.areaValue` | {n} km² | {n} كم² |  |
+| `map.source` | Sources | المصادر |  |
+| `map.sourceBorders` | Borders and area: Cliopatria v0.2.2 (Seshat Global History Databank), CC BY 4.0 | الحدود والمساحة: كليوباتريا الإصدار 0.2.2 (قاعدة بيانات سِشات للتاريخ العالمي)، CC BY 4.0 |  |
+| `map.sourceWikidata` | Rulers and capitals: Wikidata (CC0) | الحكّام والعواصم: ويكي بيانات (CC0) |  |
+| `map.polityList` | Polities on the map | الدول على الخريطة |  |
+| `map.englishName` | Arabic name not yet available | الاسم العربي غير متوفر بعد |  |
 | `stats.label` | Key statistics | إحصاءات رئيسية |  |
+| `stats.population` | World population | سكان العالم |  |
+| `stats.millions` | ≈ {n} million | ≈ {n} مليون |  |
+| `stats.billions` | ≈ {n} billion | ≈ {n} مليار |  |
+| `stats.estimateFor` | Estimate for {year} · {source} | تقدير لعام {year} · {source} |  |
+| `stats.largest` | Largest polity | أكبر دولة |  |
+| `stats.count` | Polities shown | الدول المعروضة |  |
 | `chronicle.title` | Chronicle | السجل |  |
 | `chronicle.selectedYear` | Selected moment | اللحظة المختارة |  |
 | `chronicle.empty` | No sourced records for this moment yet. | لا توجد سجلات موثقة لهذه اللحظة بعد. |  |
@@ -188,6 +220,62 @@ sets the entry back to unreviewed.
 | `eras.postClassical` | Post-classical era | العصور الوسطى |  |
 | `eras.earlyModern` | Early modern era | مطلع العصر الحديث |  |
 | `eras.modern` | Modern era | العصر الحديث |  |
+| `review.title` | Review queue | قائمة المراجعة |  |
+| `review.intro` | Local only. Approve, reject or edit records; every change is validated and written to data/*.json. | للاستخدام المحلي فقط. اعتمد السجلات أو ارفضها أو عدّلها؛ يُتحقق من كل تغيير ثم يُكتب في ملفات data. |  |
+| `review.reviewer` | Reviewer name | اسم المراجع |  |
+| `review.saveReviewer` | Save name | حفظ الاسم |  |
+| `review.needReviewer` | Enter your name before approving or editing. | أدخل اسمك قبل الاعتماد أو التعديل. |  |
+| `review.filterPending` | Awaiting review | بانتظار المراجعة |  |
+| `review.filterArabic` | Unreviewed Arabic | عربية غير مراجعة |  |
+| `review.filterAll` | All records | كل السجلات |  |
+| `review.approve` | Approve | اعتماد |  |
+| `review.reject` | Reject | رفض |  |
+| `review.save` | Save text | حفظ النص |  |
+| `review.english` | English | الإنجليزية |  |
+| `review.arabic` | Arabic | العربية |  |
+| `review.arabicReviewed` | Arabic reviewed | العربية مراجعة |  |
+| `review.status` | Status | الحالة |  |
+| `review.createdBy` | Created by | أنشأه |  |
+| `review.religious` | Religious record | سجل ديني |  |
+| `review.sources` | Sources | المصادر |  |
+| `review.when` | Date | التاريخ |  |
+| `review.empty` | Nothing to review here. | لا شيء للمراجعة هنا. |  |
+| `review.saved` | Saved. | حُفظ. |  |
+| `review.refused` | Not saved: the change would make the data invalid. | لم يُحفظ: التغيير يجعل البيانات غير صالحة. |  |
+| `review.previous` | Previous | السابق |  |
+| `review.next` | Next | التالي |  |
+| `review.pageOf` | Page {page} of {pages} | صفحة {page} من {pages} |  |
+| `review.tables.events` | Events | الأحداث |  |
+| `review.tables.figures` | Figures | الشخصيات |  |
+| `review.tables.sacred_sequence` | Sacred lane | المسار المقدس |  |
+| `review.tables.documents` | Documents | الوثائق |  |
+| `review.tables.images` | Images | الصور |  |
+| `review.tables.polities` | Polities | الكيانات السياسية |  |
+| `review.tables.country_periods` | Country periods | فترات الدول |  |
+| `review.statuses.draft` | Draft | مسودة |  |
+| `review.statuses.verified` | Verified | متحقق منه |  |
+| `review.statuses.approved` | Approved | معتمد |  |
+| `review.statuses.rejected` | Rejected | مرفوض |  |
+| `methodology.title` | Methodology | المنهجية |  |
+| `methodology.back` | Back to the atlas | العودة إلى الأطلس |  |
+| `methodology.intro` | Every border, number and name on the map comes from a published dataset, listed here with its licence. Where no source exists the atlas shows [NO DATA] instead of a guess. | كل حدّ ورقم واسم على الخريطة مأخوذ من مجموعة بيانات منشورة، مذكورة هنا مع رخصتها. وحيث لا يوجد مصدر يعرض الأطلس [لا توجد بيانات] بدلاً من التخمين. |  |
+| `methodology.sourcesTitle` | Datasets | مجموعات البيانات |  |
+| `methodology.licence` | Licence | الرخصة |  |
+| `methodology.licenceUnknown` | Not stated | غير مذكورة |  |
+| `methodology.website` | Website | الموقع |  |
+| `methodology.use.cliopatria` | Polity borders, years and areas on the world map. | حدود الدول وسنواتها ومساحاتها على خريطة العالم. |  |
+| `methodology.use.wikidata` | Polity names, capitals (with the years they served) and rulers’ reigns. | أسماء الدول والعواصم (مع سنواتها) وفترات حكم الحكّام. |  |
+| `methodology.use.owid-population` | World population estimates (shown for the latest source year at or before the selected moment). | تقديرات سكان العالم (تُعرض لآخر سنة في المصدر عند اللحظة المختارة أو قبلها). |  |
+| `methodology.use.natural-earth` | Land and coastlines under the historical borders (modern outlines). | اليابسة والسواحل تحت الحدود التاريخية (بخطوطها الحديثة). |  |
+| `methodology.attributionTitle` | Attribution | الإسناد |  |
+| `methodology.cliopatria` | Borders: Cliopatria v0.2.2, Seshat Global History Databank, licensed under CC BY 4.0. Changes: shapes simplified for three zoom levels; rows starting or ending in "year 0" moved to 1 CE / 1 BCE, as our calendar has no year 0. | الحدود: كليوباتريا الإصدار 0.2.2، قاعدة بيانات سِشات للتاريخ العالمي، بترخيص CC BY 4.0. التعديلات: تبسيط الأشكال لثلاثة مستويات تكبير؛ ونقل الصفوف التي تبدأ أو تنتهي في «السنة صفر» إلى سنة 1 م / 1 ق.م، إذ لا سنة صفر في تقويمنا. |  |
+| `methodology.certaintyTitle` | How certainty is drawn | كيف تُرسم درجة اليقين |  |
+| `methodology.certaintyIntro` | Border lines encode certainty: solid for high, dashed for medium, dotted with hatching for low. Cliopatria shapes are rated by period: older borders are less certain. | تُظهر خطوط الحدود درجة اليقين: متصلة للعالية، متقطعة للمتوسطة، منقّطة مع تظليل للمنخفضة. تُقدَّر أشكال كليوباتريا حسب الحقبة: الحدود الأقدم أقل يقيناً. |  |
+| `methodology.gapsTitle` | Known gaps | ثغرات معروفة |  |
+| `methodology.gapRoutes` | Trade routes: no sourced dataset yet, so the layer shows [NO DATA]. | طرق التجارة: لا توجد بعد مجموعة بيانات موثّقة، لذا تعرض الطبقة [لا توجد بيانات]. |  |
+| `methodology.gapCities` | Cities: only capitals from Wikidata for now; a historical city-population dataset is pending. | المدن: العواصم من ويكي بيانات فقط حالياً؛ ومجموعة بيانات تاريخية لسكان المدن قيد الانتظار. |  |
+| `methodology.gapNames` | Some imported names have no Arabic yet; they are shown in English until a translator adds them. | بعض الأسماء المستوردة ليس لها اسم عربي بعد؛ وتُعرض بالإنجليزية حتى يضيفها مترجم. |  |
+| `methodology.gapYearZero` | Population sources use a "year 0"; we show that estimate as 1 CE. | تستخدم مصادر السكان «السنة صفر»؛ ونعرض ذلك التقدير على أنه سنة 1 م. |  |
 
 ## Data strings (data/*.json; key = table/id field)
 
@@ -231,6 +319,8 @@ sets the entry back to unreviewed.
 | `events/great-oxidation summary` | Oxygen first rose in the atmosphere about 2.43 billion years ago, then fluctuated for some 200 million years; permanent oxygenation came about 2.22 billion years ago (earlier estimates: 2.32 billion). | ارتفع الأكسجين في الغلاف الجوي أول مرة قبل نحو ٢٫٤٣ مليار سنة، ثم تذبذب نحو ٢٠٠ مليون سنة، واستقر نهائيًا قبل نحو ٢٫٢٢ مليار سنة (وتقديرات سابقة: ٢٫٣٢ مليار). |  |
 | `events/trajans-parthian-campaign title` | Trajan's Parthian campaign | حملة طريانوس الفرثية |  |
 | `events/trajans-parthian-campaign summary` | Trajan campaigns against Parthia and briefly takes Mesopotamia, the high-water mark of Roman expansion. | يشنّ تراجان حملة على الفرثيين ويستولي على بلاد الرافدين مؤقتًا، وهي ذروة التوسع الروماني. |  |
+| `events/kitos-war title` | Kitos War | حرب كيتوس | Reviewed. |
+| `events/kitos-war summary` | Jewish communities in the eastern Roman provinces revolt during Trajan’s Parthian campaign; the uprisings are crushed. | ثارت الجماعات اليهودية في الولايات الرومانية الشرقية أثناء حملة تراجان على الفرثيين، وقُمعت الثورات. |  |
 | `events/death-of-trajan title` | Death of Trajan; Hadrian becomes emperor | وفاة تراجان وتولّي هادريان الحكم |  |
 | `events/death-of-trajan summary` | Trajan dies in 117 and is succeeded by Hadrian, who gives up the new eastern provinces. | يتوفى تراجان سنة ١١٧ ويخلفه هادريان الذي يتخلى عن الولايات الشرقية الجديدة. |  |
 | `events/first-revelation title` | First revelation | نزول الوحي |  |
@@ -325,6 +415,8 @@ sets the entry back to unreviewed.
 | `figures/musa summary` | Prophet sent to Pharaoh and the Children of Israel. | نبي أُرسل إلى فرعون وبني إسرائيل. |  |
 | `figures/isa name` | Jesus (Isa) | عيسى |  |
 | `figures/isa summary` | Prophet, son of Maryam, in Islamic belief. | نبي، ابن مريم، في العقيدة الإسلامية. |  |
+| `figures/muawiya name` | Mu'awiya ibn Abi Sufyan | معاوية بن أبي سفيان |  |
+| `figures/muawiya summary` | Governor of Syria under the Rashidun caliphs and founder of the Umayyad Caliphate (661–680), ruling from Damascus. | والي الشام في عهد الخلفاء الراشدين ومؤسس الدولة الأموية (٦٦١–٦٨٠)، وحكم من دمشق. |  |
 | `sacred_sequence/sacred-adam title` | Adam | آدم |  |
 | `sacred_sequence/sacred-adam summary` | Creation of Adam and his descent to earth. | خلق آدم وهبوطه إلى الأرض. |  |
 | `sacred_sequence/sacred-nuh title` | Nuh | نوح |  |
@@ -348,56 +440,2712 @@ sets the entry back to unreviewed.
 | `documents/baladhuri-futuh title` | Futuh al-Buldan (al-Baladhuri) | فتوح البلدان (البلاذري) |  |
 | `documents/baladhuri-futuh summary` | Al-Baladhuri’s account of the early Muslim conquests, region by region. | رواية البلاذري للفتوح الإسلامية المبكرة إقليمًا إقليمًا. |  |
 | `polities/abbasid-caliphate name` | Abbasid Caliphate | الدولة العباسية |  |
+| `polities/abbasid-caliphate capitals.0.name` | Samarra | سامراء |  |
+| `polities/abbasid-caliphate capitals.1.name` | Baghdad | بغداد |  |
+| `polities/abbasid-caliphate capitals.2.name` | Baghdad | بغداد |  |
+| `polities/abbasid-caliphate-buyid-dynasty name` | Abbasid Caliphate/Buyid Dynasty | **MISSING** |  |
+| `polities/achaean-league name` | Achaean League | اتحاد آخاين |  |
+| `polities/achaean-league capitals.0.name` | Aigio | إيغيو |  |
 | `polities/achaemenid-empire name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
+| `polities/adal-sultanate name` | Adal Sultanate | سلطنة عدل |  |
+| `polities/adal-sultanate capitals.0.name` | Zeila | زيلع |  |
+| `polities/aetolian-league name` | Aetolian League | الاتحاد الأيتولي |  |
+| `polities/aetolian-league capitals.0.name` | Thermos | **MISSING** |  |
+| `polities/afghanistan name` | Afghanistan | أفغانستان |  |
+| `polities/afghanistan capitals.0.name` | Kabul | كابل |  |
+| `polities/afghanistan-mujahideen name` | Afghanistan Mujahideen | **MISSING** |  |
+| `polities/afsharid-iran name` | Afsharid Iran | الدولة الأفشارية |  |
+| `polities/afsharid-iran capitals.0.name` | Mashhad | مشهد |  |
+| `polities/aghlabid-dynasty name` | Aghlabid Dynasty | الدولة الأغلبية |  |
+| `polities/aghlabid-dynasty capitals.0.name` | Kairouan | القيروان |  |
+| `polities/ahi-republic name` | Ahi Republic | آخية |  |
+| `polities/ahmadnagar-sultanate name` | Ahmadnagar Sultanate | سلطنة أحمد نكر |  |
+| `polities/ahmadnagar-sultanate capitals.0.name` | Ahilyanagar | أحمد نكر |  |
+| `polities/ai-viet name` | Đại Việt | **MISSING** |  |
+| `polities/akkadian-empire name` | Akkadian Empire | الإمبراطورية الأكدية |  |
+| `polities/alans name` | Alans | ألانز |  |
+| `polities/albania name` | Albania | ألبانيا |  |
+| `polities/albania capitals.0.name` | Tirana | تيرانا |  |
+| `polities/albanian-principalities name` | Albanian Principalities | **MISSING** |  |
+| `polities/almohad-caliphate name` | Almohad Caliphate | الدولة الموحدية |  |
+| `polities/almoravid-dynasty name` | Almoravid Dynasty | الدولة المرابطية |  |
+| `polities/almoravid-dynasty capitals.0.name` | Aghmat | أغمات |  |
+| `polities/almoravid-dynasty capitals.1.name` | Marrakech | مراكش |  |
+| `polities/alodia name` | Alodia | مملكة علوة |  |
+| `polities/alodia capitals.0.name` | Soba | سوبا (مدينة) |  |
+| `polities/ambrosian-republic name` | Ambrosian Republic | الجمهورية الأمبروزية الذهبية |  |
+| `polities/ambrosian-republic capitals.0.name` | Milan | ميلانو |  |
+| `polities/angevin-empire name` | Angevin Empire | أنجيفن |  |
+| `polities/angevins name` | Angevins | ملوك إنجلترا الأنجويين |  |
+| `polities/anglo-saxon-england name` | Anglo-Saxon England | إنجلترا الأنجلوسكسونية |  |
+| `polities/ankhwennefer name` | Ankhwennefer | عنخوينيفر |  |
+| `polities/anti-kuomintang-coalition name` | Anti-Kuomintang Coalition | حرب السهول الوسطى |  |
+| `polities/antigonid-dynasty name` | Antigonid Dynasty | الأسرة الأنتيغونية |  |
+| `polities/antigonid-macedonia name` | Antigonid Macedonia | **MISSING** |  |
+| `polities/antigua-and-barbuda name` | Antigua and Barbuda | أنتيغوا وباربودا |  |
+| `polities/antigua-and-barbuda capitals.0.name` | St. John's | سانت جونز |  |
+| `polities/anuradhapura name` | Anurādhapura | أنرادبورة |  |
+| `polities/aq-qoyunlu name` | Aq Qoyunlu | آق قويونلو |  |
+| `polities/aq-qoyunlu capitals.0.name` | Diyarbakır | ديار بكر |  |
+| `polities/aq-qoyunlu capitals.1.name` | Tabriz | تبريز |  |
+| `polities/aq-qoyunlu capitals.2.name` | Baghdad | بغداد |  |
+| `polities/aquitaine name` | Aquitaine | أقطانية |  |
+| `polities/aquitaine capitals.0.name` | Bordeaux | بوردو |  |
+| `polities/arab-federation name` | Arab Federation | الاتحاد العربي |  |
+| `polities/arab-federation capitals.0.name` | Baghdad | بغداد |  |
 | `polities/arab-republic-of-egypt name` | Arab Republic of Egypt | جمهورية مصر العربية |  |
+| `polities/argentine-confederation name` | Argentine Confederation | الكونفدرالية الأرجنتينية |  |
+| `polities/argentine-confederation capitals.0.name` | Paraná | بارانا، انتري ريوس |  |
+| `polities/argentine-republic name` | Argentine Republic | الأرجنتين |  |
+| `polities/argentine-republic capitals.0.name` | Buenos Aires | بوينس آيرس |  |
+| `polities/armenia name` | Armenia | جمهورية أرمينيا الأولى |  |
+| `polities/armenia capitals.0.name` | Yerevan | يريفان |  |
+| `polities/armenian-kingdom-of-cilicia name` | Armenian Kingdom of Cilicia | مملكة أرمينيا الصغرى |  |
+| `polities/aruba name` | Aruba | أروبا |  |
+| `polities/aruba capitals.0.name` | Oranjestad | أورنجستاد |  |
+| `polities/ashanti-empire name` | Ashanti Empire | إمبراطورية آشانتي |  |
+| `polities/ashanti-empire capitals.0.name` | Kumasi | كوماسي |  |
+| `polities/ashikaga-shogunate name` | Ashikaga Shogunate | شوغونية أشيكاغا |  |
+| `polities/ashikaga-shogunate capitals.0.name` | Heian-kyō | **MISSING** |  |
+| `polities/assyria name` | Assyria | آشور |  |
 | `polities/assyrian-egypt name` | Assyrian Egypt | مصر تحت الحكم الآشوري |  |
+| `polities/astrakhan-khanate name` | Astrakhan Khanate | خانية أستراخان |  |
+| `polities/astrakhan-khanate capitals.0.name` | Xacitarxan | حاج ترخان |  |
+| `polities/asuka-japan name` | Asuka Japan | فترة أسوكا |  |
+| `polities/athenian-coalition name` | Athenian Coalition | أثينا الكلاسيكية |  |
+| `polities/athenian-coalition capitals.0.name` | Athens | أثينا |  |
+| `polities/atropatene name` | Atropatene | أتروباتين |  |
+| `polities/au-lac name` | Âu Lạc | **MISSING** |  |
+| `polities/au-lac capitals.0.name` | Co Loa Citadel | **MISSING** |  |
+| `polities/austria-hungary name` | Austria-Hungary | الإمبراطورية النمساوية المجرية |  |
+| `polities/austrian-empire name` | Austrian Empire | الإمبراطورية النمساوية |  |
+| `polities/austrian-empire capitals.0.name` | Vienna | فيينا |  |
+| `polities/ava-kingdom name` | Ava Kingdom | **MISSING** |  |
+| `polities/ava-kingdom capitals.0.name` | Inwa | **MISSING** |  |
+| `polities/avar-khaganate name` | Avar Khaganate | خاقانية الآفار |  |
+| `polities/ayutthaya-kingdom name` | Ayutthaya Kingdom | مملكة أيوثايا |  |
+| `polities/ayutthaya-kingdom capitals.0.name` | Historic City of Ayutthaya | **MISSING** |  |
 | `polities/ayyubid-sultanate name` | Ayyubid Sultanate | الدولة الأيوبية |  |
+| `polities/ayyubid-sultanate capitals.0.name` | Cairo | القاهرة |  |
+| `polities/azerbaijan-democratic-republic name` | Azerbaijan Democratic Republic | جمهورية أذربيجان الديمقراطية |  |
+| `polities/azerbaijan-democratic-republic capitals.0.name` | Ganja | كنجه |  |
+| `polities/azerbaijan-democratic-republic capitals.1.name` | Baku | باكو |  |
+| `polities/aztec-triple-alliance name` | Aztec Triple Alliance | إمبراطورية الآزتيك |  |
+| `polities/aztec-triple-alliance capitals.0.name` | Tenochtitlan | تينوتشتيتلان |  |
+| `polities/babylonia name` | Babylonia | بلاد بابل |  |
+| `polities/babylonia capitals.0.name` | Babylon | بابل |  |
+| `polities/baekje name` | Baekje | بايكجي |  |
+| `polities/baekje capitals.0.name` | Wiryeseong | **MISSING** |  |
+| `polities/bagratid-armenia name` | Bagratid Armenia | أرمينية البقرادونية |  |
+| `polities/bagratid-armenia capitals.0.name` | Ani | آني |  |
+| `polities/bahmani-sultanate name` | Bahmani Sultanate | السلطنة البهمنية |  |
+| `polities/bahmani-sultanate capitals.0.name` | Bidar | بيدر |  |
+| `polities/bahrain name` | Bahrain | البحرين وتوابعها |  |
+| `polities/bahrain capitals.0.name` | Al-Muharraq | المحرق |  |
+| `polities/bahrain capitals.1.name` | Manama | المنامة |  |
+| `polities/balasagan name` | Balasagan | بلاسجان |  |
+| `polities/balasagan capitals.0.name` | Paytakaran | **MISSING** |  |
+| `polities/balhae name` | Balhae | مملكة بالهاي |  |
+| `polities/balhae capitals.0.name` | Site of the Middle Capital of the Balhae Kingdom | **MISSING** |  |
+| `polities/balhae capitals.1.name` | Shangjing Longquanfu | **MISSING** |  |
+| `polities/balhae capitals.2.name` | Site of the Middle Capital of the Balhae Kingdom | **MISSING** |  |
+| `polities/balinese-kingdom name` | Balinese Kingdom | **MISSING** |  |
+| `polities/bamana-empire name` | Bamana Empire | **MISSING** |  |
+| `polities/bamana-empire capitals.0.name` | Ségou | سيغو |  |
+| `polities/banate-of-bosnia name` | Banate of Bosnia | بانية البوسنة |  |
+| `polities/bani-khalid-emirate name` | Bani Khalid Emirate | الإمارة الخالدية الأولى |  |
+| `polities/bani-khalid-emirate capitals.0.name` | Al-Mubarraz | المبرز |  |
+| `polities/barbados name` | Barbados | باربادوس |  |
+| `polities/barbados capitals.0.name` | Bridgetown | بريدج تاون |  |
+| `polities/barghawata-conference name` | Barghawata Conference | الدار البيضاء |  |
+| `polities/batavian-republic name` | Batavian Republic | الجمهورية الباتافية |  |
+| `polities/batavian-republic capitals.0.name` | The Hague | لاهاي |  |
+| `polities/bavarians name` | Bavarians | **MISSING** |  |
+| `polities/belgian-congo name` | Belgian Congo | الكونغو البلجيكية |  |
+| `polities/belize name` | Belize | بليز |  |
+| `polities/belize capitals.0.name` | Belmopan | بلموبان |  |
+| `polities/berar-sultanate name` | Berar Sultanate | سلطنة برار |  |
+| `polities/berar-sultanate capitals.0.name` | Achalpur | أجلبور |  |
+| `polities/bessarabia name` | Bessarabia | بيسارابيا |  |
+| `polities/beylik-of-aydin name` | Beylik of Aydin | بنو آيدين |  |
+| `polities/beylik-of-dulkadir name` | Beylik of Dulkadir | ذو القدر |  |
+| `polities/beylik-of-hamid name` | Beylik of Hamid | بنو حميد |  |
+| `polities/beylik-of-hamid capitals.0.name` | Uluborlu | **MISSING** |  |
+| `polities/beylik-of-isfendiyar name` | Beylik of Isfendiyar | **MISSING** |  |
+| `polities/beylik-of-karaman name` | Beylik of Karaman | إمارة قرمان |  |
+| `polities/beylik-of-karasi name` | Beylik of Karasi | بنو قرا صي |  |
+| `polities/beylik-of-karasi capitals.0.name` | Balıkesir | بالي قصر |  |
+| `polities/beylik-of-menteshe name` | Beylik of Menteshe | بنو منتشا |  |
+| `polities/beylik-of-menteshe capitals.0.name` | Menteşe district | منتشة |  |
+| `polities/beylik-of-saruhan name` | Beylik of Saruhan | بنو صاروخان |  |
+| `polities/beylik-of-saruhan capitals.0.name` | Manisa | مانيسا |  |
+| `polities/beylik-of-sinop name` | Beylik of Sinop | **MISSING** |  |
+| `polities/beylik-of-teke name` | Beylik of Teke | بنو تكة |  |
+| `polities/beylik-of-teke capitals.0.name` | Antalya Province | ولاية أنطالية |  |
+| `polities/beylik-of-tunis name` | Beylik of Tunis | بايلك تونس |  |
+| `polities/beylik-of-tunis capitals.0.name` | Tunis | تونس |  |
+| `polities/bidar-sultanate name` | Bidar Sultanate | سلطنة بيدر |  |
+| `polities/bidar-sultanate capitals.0.name` | Bidar | بيدر |  |
+| `polities/bijapur-sultanate name` | Bijapur Sultanate | عادلشاهيون |  |
+| `polities/blambangan-kingdom name` | Blambangan Kingdom | **MISSING** |  |
+| `polities/blue-horde name` | Blue Horde | **MISSING** |  |
+| `polities/boeotian-league name` | Boeotian League | **MISSING** |  |
+| `polities/bolivia name` | Bolivia | بوليفيا |  |
+| `polities/bolivia capitals.0.name` | La Paz | لاباز |  |
+| `polities/bornu-empire name` | Bornu Empire | **MISSING** |  |
+| `polities/bosnia-and-herzegovina name` | Bosnia and Herzegovina | البوسنة والهرسك |  |
+| `polities/bosnia-and-herzegovina capitals.0.name` | Sarajevo | سراييفو |  |
+| `polities/bourbon-kingdom-of-france name` | Bourbon Kingdom of France | استعراش آل بوربون |  |
+| `polities/bourbon-kingdom-of-france capitals.0.name` | Paris | باريس |  |
+| `polities/brandenburg-prussia name` | Brandenburg-Prussia | براندنبورغ بروسيا |  |
+| `polities/brazilian-republic name` | Brazilian Republic | **MISSING** |  |
+| `polities/breton-kingdoms name` | Breton Kingdoms | بريطون |  |
 | `polities/british-africa name` | British Africa | أفريقيا البريطانية |  |
+| `polities/british-cape-colony name` | British Cape Colony | مستعمرة كيب |  |
+| `polities/british-cape-colony capitals.0.name` | Cape Town | كيب تاون |  |
+| `polities/british-ceylon name` | British Ceylon | سيلان البريطانية |  |
+| `polities/british-ceylon capitals.0.name` | Colombo | كولمبو |  |
+| `polities/british-colonial-empire name` | British Colonial Empire | **MISSING** |  |
+| `polities/british-east-india-company name` | British East India Company | شركة الهند الشرقية |  |
+| `polities/british-empire name` | British Empire | الإمبراطورية البريطانية |  |
+| `polities/british-empire capitals.0.name` | London | لندن |  |
+| `polities/british-gold-coast name` | British Gold Coast | ساحل الذهب الإنجليزي |  |
+| `polities/british-gold-coast capitals.0.name` | Accra | أكرا |  |
+| `polities/british-overseas-territories name` | British Overseas Territories | إقليم ما وراء البحار البريطانية |  |
+| `polities/british-raj name` | British Raj | الراج البريطاني |  |
+| `polities/british-raj capitals.0.name` | Kolkata | كلكتا |  |
+| `polities/british-raj capitals.1.name` | New Delhi | نيو دلهي |  |
+| `polities/brythons name` | Brythons | بريطونيون كلتيون |  |
+| `polities/burgundian-kingdom name` | Burgundian Kingdom | **MISSING** |  |
+| `polities/burgundian-kingdom capitals.0.name` | Worms | فورمس |  |
+| `polities/burgundian-kingdom capitals.1.name` | Lyon | ليون |  |
+| `polities/burkina-faso name` | Burkina Faso | بوركينا فاسو |  |
+| `polities/burkina-faso capitals.0.name` | Ouagadougou | واغادوغو |  |
+| `polities/burma name` | Burma | **MISSING** |  |
+| `polities/buyid-dynasty name` | Buyid Dynasty | الدولة البويهية |  |
+| `polities/byeonhan-confederacy name` | Byeonhan confederacy | كونفدرالية بيونهان |  |
 | `polities/byzantine-empire name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
+| `polities/byzantine-empire capitals.0.name` | Constantinople | القسطنطينية |  |
+| `polities/cai name` | Cai | ولاية تساي |  |
+| `polities/california-republic name` | California Republic | جمهورية كاليفورنيا |  |
+| `polities/california-republic capitals.0.name` | Sonoma | سونوما |  |
+| `polities/caliphate-of-cordoba name` | Caliphate of Córdoba | خلافة قرطبة |  |
+| `polities/caliphate-of-cordoba capitals.0.name` | Córdoba | قرطبة |  |
+| `polities/cambodia name` | Cambodia | فترة ما بعد أنغكور |  |
+| `polities/canada name` | Canada | كندا |  |
+| `polities/canada capitals.0.name` | Ottawa | أوتاوا |  |
+| `polities/cao name` | Cao | ولاية تساو |  |
+| `polities/cao capitals.0.name` | Dingtao District | **MISSING** |  |
+| `polities/cao-wei name` | Cao Wei | مملكة تساو واي |  |
+| `polities/cao-wei capitals.0.name` | Luoyang | لويانغ |  |
+| `polities/capetian-house-of-anjou name` | Capetian House of Anjou | سلالة أنجو-صقلية |  |
+| `polities/carantania name` | Carantania | **MISSING** |  |
+| `polities/carantania capitals.0.name` | Maria Saal | **MISSING** |  |
+| `polities/carnatic-sultanate name` | Carnatic Sultanate | نواب كرناتيك |  |
+| `polities/carnatic-sultanate capitals.0.name` | Arcot | **MISSING** |  |
+| `polities/carolingian-empire name` | Carolingian Empire | **MISSING** |  |
+| `polities/carthage name` | Carthage | حضارة قرطاجية |  |
+| `polities/carthage capitals.0.name` | Carthage | قرطاج |  |
+| `polities/catalan-company name` | Catalan Company | الشركة القطلونية |  |
+| `polities/catalonia name` | Catalonia | الجمهورية الكتالانية (1641) |  |
+| `polities/catalonia capitals.0.name` | Barcelona | برشلونة |  |
+| `polities/caucasian-albania name` | Caucasian Albania | ألبانيا القوقازية |  |
+| `polities/caucasian-iberia name` | Caucasian Iberia | مملكة إيبيريا |  |
+| `polities/caucasian-imamate name` | Caucasian Imamate | إمامة القوقاز |  |
+| `polities/central-african-republic name` | Central African Republic | جمهورية إفريقيا الوسطى |  |
+| `polities/central-african-republic capitals.0.name` | Bangui | بنغي |  |
+| `polities/centralist-republic-of-mexico name` | Centralist Republic of Mexico | جمهورية المكسيك المركزية |  |
+| `polities/centralist-republic-of-mexico capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/ceylon-kingdoms name` | Ceylon kingdoms | **MISSING** |  |
+| `polities/chagatai-khanate name` | Chagatai Khanate | خانية جغتاي |  |
+| `polities/chalukya-dynasty name` | Chalukya Dynasty | سلالة تشالوكيا الحاكمة |  |
+| `polities/champa name` | Chámpa | تشامبا |  |
+| `polities/champa capitals.0.name` | Vijaya | **MISSING** |  |
+| `polities/chandela-kingdom name` | Chandela Kingdom | **MISSING** |  |
+| `polities/chandela-kingdom capitals.0.name` | Khajuraho | خاجوراهو |  |
+| `polities/chandra-dynasty name` | Chandra Dynasty | **MISSING** |  |
+| `polities/changshan name` | Changshan | **MISSING** |  |
+| `polities/chauhan-dynasty name` | Chauhan Dynasty | سلالة شوهان |  |
+| `polities/chaulukya-dynasty name` | Chaulukya Dynasty | سلالة تشولوكيا |  |
+| `polities/chechen-republic name` | Chechen Republic | الشيشان |  |
+| `polities/chechen-republic capitals.0.name` | Grozny | غروزني |  |
+| `polities/chen name` | Chen | تشن |  |
+| `polities/chen capitals.0.name` | Huaiyang District | **MISSING** |  |
+| `polities/chen-dynasty name` | Chen Dynasty | سلالة تشن الجنوبية |  |
+| `polities/chen-dynasty capitals.0.name` | Jiankang | **MISSING** |  |
+| `polities/cheng-han name` | Cheng Han | **MISSING** |  |
+| `polities/cheng-han capitals.0.name` | Chengdu | تشنغدو |  |
+| `polities/chenla name` | Chenla | **MISSING** |  |
+| `polities/chimor name` | Chimor | **MISSING** |  |
+| `polities/chimor capitals.0.name` | Chan Chan | تشان تشان |  |
+| `polities/chimu-empire name` | Chimu Empire | **MISSING** |  |
+| `polities/chinese-communists name` | Chinese Communists | **MISSING** |  |
+| `polities/chobanids name` | Chobanids | الدولة الجوبانية |  |
+| `polities/chobanids capitals.0.name` | Tabriz | تبريز |  |
+| `polities/chola-empire name` | Chola Empire | **MISSING** |  |
+| `polities/chola-empire capitals.0.name` | Gangaikonda Cholapuram | غانغايكوندا شولابورام |  |
+| `polities/chu name` | Chu | ولاية تشو |  |
+| `polities/chu capitals.0.name` | Danyang | **MISSING** |  |
+| `polities/chu capitals.1.name` | Ying | **MISSING** |  |
+| `polities/chuzan name` | Chüzan | **MISSING** |  |
+| `polities/chuzan capitals.0.name` | Urasoe | يوراسوي، أوكيناوا |  |
+| `polities/cimmerian-bosporus name` | Cimmerian Bosporus | مملكة بوسبوران |  |
+| `polities/cimmerian-bosporus capitals.0.name` | Panticapaeum | **MISSING** |  |
+| `polities/cisalpine-republic name` | Cisalpine Republic | الجمهورية الألبية |  |
+| `polities/cisalpine-republic capitals.0.name` | Milan | ميلانو |  |
+| `polities/cispadane-republic name` | Cispadane Republic | **MISSING** |  |
+| `polities/classic-veracruz-culture name` | Classic Veracruz Culture | **MISSING** |  |
+| `polities/colchis name` | Colchis | قلخيس |  |
+| `polities/colchis capitals.0.name` | Kutaisi | كوتايسي |  |
+| `polities/colony-of-natal name` | Colony of Natal | مستعمرة ناتال |  |
+| `polities/colony-of-natal capitals.0.name` | Pietermaritzburg | بيترماريتزبرغ |  |
+| `polities/commonwealth-of-australia name` | Commonwealth of Australia | أستراليا |  |
+| `polities/commonwealth-of-australia capitals.0.name` | Canberra | كانبرا |  |
+| `polities/commonwealth-of-australia capitals.1.name` | Melbourne | ملبورن |  |
+| `polities/commonwealth-of-dominica name` | Commonwealth of Dominica | دومينيكا |  |
+| `polities/commonwealth-of-dominica capitals.0.name` | Roseau | روسو |  |
+| `polities/commonwealth-of-england name` | Commonwealth of England | الكومنولث الإنجليزي |  |
+| `polities/commonwealth-of-england capitals.0.name` | London | لندن |  |
+| `polities/commonwealth-of-the-bahamas name` | Commonwealth of The Bahamas | جزر البهاما |  |
+| `polities/commonwealth-of-the-bahamas capitals.0.name` | Nassau | ناساو |  |
+| `polities/commune-of-the-zealots name` | Commune of the Zealots | **MISSING** |  |
+| `polities/communist-cuba name` | Communist Cuba | كوبا |  |
+| `polities/communist-cuba capitals.0.name` | Havana | هافانا |  |
+| `polities/communist-laos name` | Communist Laos | لاوس |  |
+| `polities/communist-laos capitals.0.name` | Vientiane | فيينتيان |  |
+| `polities/communist-party-of-china name` | Communist Party of China | **MISSING** |  |
+| `polities/comtat-venaissin name` | Comtat Venaissin | **MISSING** |  |
+| `polities/comtat-venaissin capitals.0.name` | Carpentras | كاربينتراس |  |
+| `polities/comtat-venaissin capitals.1.name` | Pernes-les-Fontaines | **MISSING** |  |
+| `polities/confederate-states-of-america name` | Confederate States of America | الولايات الكونفدرالية الأمريكية |  |
+| `polities/confederate-states-of-america capitals.0.name` | Montgomery | مونتغومري |  |
+| `polities/confederate-states-of-america capitals.1.name` | Richmond | ريتشموند |  |
+| `polities/confederation-of-the-rhine name` | Confederation of the Rhine | اتحاد الراين |  |
+| `polities/corsican-republic name` | Corsican Republic | جمهورية الكورسيكان |  |
+| `polities/corsican-republic capitals.0.name` | Corte | كورتي |  |
+| `polities/county-of-ampuria name` | County of Ampuria | **MISSING** |  |
+| `polities/county-of-ampuria capitals.0.name` | Sant Martí d'Empúries | **MISSING** |  |
+| `polities/county-of-ampuria capitals.1.name` | Castelló d'Empúries | كاستيون دي أمبورياس |  |
+| `polities/county-of-anjou name` | County of Anjou | **MISSING** |  |
+| `polities/county-of-aragon name` | County of Aragon | كونتية أراغون |  |
+| `polities/county-of-aragon capitals.0.name` | Jaca | خاجا |  |
+| `polities/county-of-armagnac name` | County of Armagnac | **MISSING** |  |
+| `polities/county-of-armagnac capitals.0.name` | Lectoure | **MISSING** |  |
+| `polities/county-of-artois name` | County of Artois | مقاطعة أرتوا |  |
+| `polities/county-of-artois capitals.0.name` | Arras | أراس |  |
+| `polities/county-of-auvergne name` | County of Auvergne | **MISSING** |  |
+| `polities/county-of-barcelona name` | County of Barcelona | كونتية برشلونة |  |
+| `polities/county-of-barcelona capitals.0.name` | Barcelona | برشلونة |  |
+| `polities/county-of-bearn name` | County of Béarn | بيارن |  |
+| `polities/county-of-bearn capitals.0.name` | Pau | بو |  |
+| `polities/county-of-berga name` | County of Berga | بيرغا |  |
+| `polities/county-of-berga capitals.0.name` | Berga | **MISSING** |  |
+| `polities/county-of-besalu name` | County of Besalú | **MISSING** |  |
+| `polities/county-of-besalu capitals.0.name` | Besalú | بيسالو |  |
+| `polities/county-of-blois name` | County of Blôis | **MISSING** |  |
+| `polities/county-of-blois capitals.0.name` | Blois | بلوة |  |
+| `polities/county-of-boulogne name` | County of Boulogne | **MISSING** |  |
+| `polities/county-of-brabant name` | County of Brabant | دوقية برابنت |  |
+| `polities/county-of-brabant capitals.0.name` | Coop of Brussels | **MISSING** |  |
+| `polities/county-of-champagne name` | County of Champagne | **MISSING** |  |
+| `polities/county-of-champagne capitals.0.name` | Troyes | تروا |  |
+| `polities/county-of-champagne capitals.1.name` | Provins | بروفين |  |
+| `polities/county-of-edessa name` | County of Edessa | كونتية الرها |  |
+| `polities/county-of-edessa capitals.0.name` | Edessa | الرها |  |
+| `polities/county-of-flanders name` | County of Flanders | كونتية فلانديرز |  |
+| `polities/county-of-flanders capitals.0.name` | Bruges | بروج |  |
+| `polities/county-of-foix name` | County of Foix | **MISSING** |  |
+| `polities/county-of-foix capitals.0.name` | Foix | فوا |  |
+| `polities/county-of-holland name` | County of Holland | كونتية هولندا |  |
+| `polities/county-of-holland capitals.0.name` | The Hague | لاهاي |  |
+| `polities/county-of-maine name` | County of Maine | مين |  |
+| `polities/county-of-maine capitals.0.name` | Le Mans | لو مان |  |
+| `polities/county-of-nevers name` | County of Nevers | **MISSING** |  |
+| `polities/county-of-nevers capitals.0.name` | Nevers | نيفير |  |
+| `polities/county-of-osona name` | County of Osona | كونتية أوسونا |  |
+| `polities/county-of-osona capitals.0.name` | Vic | فيتش |  |
+| `polities/county-of-pallars name` | County of Pallars | كونتية بليارش |  |
+| `polities/county-of-pallars capitals.0.name` | Sort | **MISSING** |  |
+| `polities/county-of-pallars-jussa name` | County of Pallars Jussà | **MISSING** |  |
+| `polities/county-of-pallars-jussa capitals.0.name` | Tremp | **MISSING** |  |
+| `polities/county-of-pallars-sobira name` | County of Pallars Sobirà | **MISSING** |  |
+| `polities/county-of-pallars-sobira capitals.0.name` | Sort | **MISSING** |  |
+| `polities/county-of-perigord name` | County of Périgord | **MISSING** |  |
+| `polities/county-of-poitou name` | County of Poitou | **MISSING** |  |
+| `polities/county-of-poitou capitals.0.name` | Poitiers | بواتييه |  |
+| `polities/county-of-portugal name` | County of Portugal | كونتية البرتغال |  |
+| `polities/county-of-portugal capitals.0.name` | Guimarães | غِمَرَيْش |  |
+| `polities/county-of-ribagorza name` | County of Ribagorza | **MISSING** |  |
+| `polities/county-of-rosellon name` | County of Rosellón | روسيون |  |
+| `polities/county-of-rosellon capitals.0.name` | Perpignan | بربنية |  |
+| `polities/county-of-rouergue name` | County of Rouergue | **MISSING** |  |
+| `polities/county-of-rouergue capitals.0.name` | Rodez | روديز |  |
+| `polities/county-of-savoy name` | County of Savoy | **MISSING** |  |
+| `polities/county-of-savoy capitals.0.name` | Chambéry | شامبيري |  |
+| `polities/county-of-toulouse name` | County of Toulouse | مقاطعة تولوز |  |
+| `polities/county-of-toulouse capitals.0.name` | Toulouse | تولوز |  |
+| `polities/county-of-touraine name` | County of Touraine | تورين |  |
+| `polities/county-of-tripoli name` | County of Tripoli | كونتية طرابلس |  |
+| `polities/county-of-tripoli capitals.0.name` | Tripoli | طرابلس |  |
+| `polities/county-of-urgell name` | County of Urgell | كونتية أورغل |  |
+| `polities/county-of-urgell capitals.0.name` | La Seu d'Urgell | لا سو دورجيل |  |
+| `polities/county-of-vermandois name` | County of Vermandois | فرماندوا |  |
+| `polities/county-of-vexin name` | County of Vexin | فيكسين |  |
+| `polities/cretan-state name` | Cretan State | دولة كريت |  |
+| `polities/cretan-state capitals.0.name` | Chania | خانية |  |
+| `polities/crimean-khanate name` | Crimean Khanate | خانية القرم |  |
+| `polities/crimean-khanate capitals.0.name` | Bakhchysarai | باغجه سراي |  |
+| `polities/crimean-khanate capitals.1.name` | Chufut-Kale | **MISSING** |  |
+| `polities/crown-of-aragon name` | Crown of Aragon | تاج أرغون |  |
+| `polities/crown-of-castile name` | Crown of Castile | تاج قشتالة |  |
+| `polities/cuban-nationalists name` | Cuban Nationalists | فيدل كاسترو |  |
+| `polities/cuman-kipchak-confederation name` | Cuman-Kipchak Confederation | قمانية |  |
+| `polities/cundinamarca name` | Cundinamarca | دولة كونديناماركا الحرة والمستقلة |  |
+| `polities/cundinamarca capitals.0.name` | Bogotá | بوغوتا |  |
+| `polities/curacao name` | Curaçao | كوراساو |  |
+| `polities/curacao capitals.0.name` | Willemstad | ويلمستاد |  |
+| `polities/cuzco name` | Cuzco | **MISSING** |  |
+| `polities/cuzco capitals.0.name` | Cusco | كوسكو |  |
+| `polities/cyprus-condominium name` | Cyprus Condominium | **MISSING** |  |
+| `polities/cyrenaica name` | Cyrenaica | برقة |  |
+| `polities/czech-republic name` | Czech Republic | جمهورية التشيك |  |
+| `polities/czech-republic capitals.0.name` | Prague | براغ |  |
+| `polities/czechoslovakia name` | Czechoslovakia | تشيكوسلوفاكيا |  |
+| `polities/czechoslovakia capitals.0.name` | Prague | براغ |  |
+| `polities/dabuyid-dynasty name` | Dabuyid Dynasty | السلالة الدابوية |  |
+| `polities/dai name` | Dai | **MISSING** |  |
+| `polities/dal-riata name` | Dál Riata | دالريادا |  |
+| `polities/danelaw name` | Danelaw | دانلو |  |
+| `polities/danish-gold-coast name` | Danish Gold Coast | ساحل الذهب الدنماركي |  |
+| `polities/danish-gold-coast capitals.0.name` | Osu | **MISSING** |  |
+| `polities/danish-india name` | Danish India | الهند الدنماركية |  |
+| `polities/danishmendids name` | Danishmendids | دانشمنديون |  |
+| `polities/danishmendids capitals.0.name` | Sivas | سيواس |  |
+| `polities/dauphine name` | Dauphiné | **MISSING** |  |
+| `polities/dauphine capitals.0.name` | Vienne | فيين |  |
+| `polities/dayuan name` | Dayuan | **MISSING** |  |
+| `polities/demak-sultanate name` | Demak Sultanate | سلطنة ديماك |  |
+| `polities/democratic-peoples-republic-of-korea name` | Democratic People's Republic of Korea | كوريا الشمالية |  |
+| `polities/democratic-peoples-republic-of-korea capitals.0.name` | Pyongyang | بيونغيانغ |  |
+| `polities/democratic-republic-of-the-congo name` | Democratic Republic of the Congo | جمهورية الكونغو الديمقراطية |  |
+| `polities/democratic-republic-of-the-congo capitals.0.name` | Kinshasa | كينشاسا |  |
+| `polities/democratic-republic-of-vietnam name` | Democratic Republic of Vietnam | شمال فيتنام |  |
+| `polities/democratic-republic-of-vietnam capitals.0.name` | Hanoi | هانوي |  |
+| `polities/denmark name` | Denmark | الدنمارك |  |
+| `polities/denmark capitals.0.name` | Copenhagen | كوبنهاغن |  |
+| `polities/denmark-england name` | Denmark-England | **MISSING** |  |
+| `polities/denmark-norway name` | Denmark-Norway | الدنمارك-النرويج |  |
+| `polities/despotate-of-arta name` | Despotate of Arta | **MISSING** |  |
+| `polities/despotate-of-dobruja name` | Despotate of Dobruja | **MISSING** |  |
+| `polities/despotate-of-dobruja capitals.0.name` | Kavarna | كافارنا |  |
+| `polities/despotate-of-epirus name` | Despotate of Epirus | ديسبوتية إبيروس |  |
+| `polities/despotate-of-epirus capitals.0.name` | Ioannina | يوانينا |  |
+| `polities/despotate-of-epirus capitals.1.name` | Vonitsa | فونيتسا |  |
+| `polities/despotate-of-vidin name` | Despotate of Vidin | **MISSING** |  |
+| `polities/despotate-of-vidin capitals.0.name` | Vidin | فيدين |  |
+| `polities/domain-of-rhodes name` | Domain of Rhodes | **MISSING** |  |
+| `polities/dominican-republic name` | Dominican Republic | جمهورية الدومينيكان |  |
+| `polities/dominican-republic capitals.0.name` | Santo Domingo | سانتو دومينغو |  |
+| `polities/don-cossacks name` | Don Cossacks | دون القوزاق |  |
+| `polities/dong-okjeo name` | Dong-okjeo | **MISSING** |  |
+| `polities/dongye name` | Dongye | **MISSING** |  |
+| `polities/duchies-of-poland name` | Duchies of Poland | **MISSING** |  |
+| `polities/duchy-of-anhalt name` | Duchy of Anhalt | **MISSING** |  |
+| `polities/duchy-of-anhalt capitals.0.name` | Dessau | ديساو |  |
+| `polities/duchy-of-aquitaine name` | Duchy of Aquitaine | دوقية آكيتاين |  |
+| `polities/duchy-of-aquitaine capitals.0.name` | Toulouse | تولوز |  |
+| `polities/duchy-of-athens name` | Duchy of Athens | دوقية أثينا |  |
+| `polities/duchy-of-athens capitals.0.name` | Athens | أثينا |  |
+| `polities/duchy-of-athens capitals.1.name` | Thebes | **MISSING** |  |
+| `polities/duchy-of-bavaria name` | Duchy of Bavaria | دوقية بافاريا |  |
+| `polities/duchy-of-bavaria capitals.0.name` | Munich | ميونخ |  |
+| `polities/duchy-of-benevento name` | Duchy of Benevento | دوقية بينيفينتو |  |
+| `polities/duchy-of-benevento capitals.0.name` | Benevento | بنبنت |  |
+| `polities/duchy-of-bohemia name` | Duchy of Bohemia | دوقية بوهيميا |  |
+| `polities/duchy-of-bohemia capitals.0.name` | Prague | براغ |  |
+| `polities/duchy-of-brittany name` | Duchy of Brittany | دوقية بريتاني |  |
+| `polities/duchy-of-brunswick name` | Duchy of Brunswick | دوقية براونشفايغ |  |
+| `polities/duchy-of-brunswick capitals.0.name` | Brunswick | براونشفايغ |  |
+| `polities/duchy-of-burgundy name` | Duchy of Burgundy | دوقية برغونية |  |
+| `polities/duchy-of-burgundy capitals.0.name` | Dijon | ديجون |  |
+| `polities/duchy-of-bytom name` | Duchy of Bytom | **MISSING** |  |
+| `polities/duchy-of-bytom capitals.0.name` | Bytom | بيطوم |  |
+| `polities/duchy-of-courland name` | Duchy of Courland | **MISSING** |  |
+| `polities/duchy-of-courland capitals.0.name` | Jelgava | يلغافا |  |
+| `polities/duchy-of-croatia name` | Duchy of Croatia | **MISSING** |  |
+| `polities/duchy-of-g-ogow name` | Duchy of Głogów | **MISSING** |  |
+| `polities/duchy-of-g-ogow capitals.0.name` | Głogów | غلوغو |  |
+| `polities/duchy-of-gascony name` | Duchy of Gascony | دوقية غاسكونيا |  |
+| `polities/duchy-of-gascony capitals.0.name` | Bordeaux | بوردو |  |
+| `polities/duchy-of-greater-poland name` | Duchy of Greater Poland | **MISSING** |  |
+| `polities/duchy-of-greater-poland capitals.0.name` | Poznań | بوزنان |  |
+| `polities/duchy-of-holstein name` | Duchy of Holstein | دوقية هولشتاين |  |
+| `polities/duchy-of-holstein capitals.0.name` | Glückstadt | غلوكشتات |  |
+| `polities/duchy-of-jawor name` | Duchy of Jawor | **MISSING** |  |
+| `polities/duchy-of-jawor capitals.0.name` | Jawor | بلدة جاور |  |
+| `polities/duchy-of-kalisz name` | Duchy of Kalisz | **MISSING** |  |
+| `polities/duchy-of-kalisz capitals.0.name` | Kalisz | كاليش |  |
+| `polities/duchy-of-kuyavia name` | Duchy of Kuyavia | **MISSING** |  |
+| `polities/duchy-of-kuyavia capitals.0.name` | Inowrocław | **MISSING** |  |
+| `polities/duchy-of-legnica name` | Duchy of Legnica | دوقية ليغنيتسا |  |
+| `polities/duchy-of-legnica capitals.0.name` | Legnica | لغنيتسا |  |
+| `polities/duchy-of-lorraine name` | Duchy of Lorraine | دوقية لورين |  |
+| `polities/duchy-of-lorraine capitals.0.name` | Nancy | نانسي |  |
+| `polities/duchy-of-luxembourg name` | Duchy of Luxembourg | دوقية لوكسمبورغ |  |
+| `polities/duchy-of-luxembourg capitals.0.name` | Luxembourg | مدينة لوكسمبورغ |  |
+| `polities/duchy-of-masovia name` | Duchy of Masovia | دوقية مازوفي |  |
+| `polities/duchy-of-masovia capitals.0.name` | Płock | بوتسك |  |
+| `polities/duchy-of-mecklenburg name` | Duchy of Mecklenburg | دوقية مكلنبورغ ستريليتس |  |
+| `polities/duchy-of-milan name` | Duchy of Milan | دوقية ميلانو |  |
+| `polities/duchy-of-milan capitals.0.name` | Milan | ميلانو |  |
+| `polities/duchy-of-modena-and-reggio name` | Duchy of Modena and Reggio | دوقية مودينا وريدجو |  |
+| `polities/duchy-of-modena-and-reggio capitals.0.name` | Modena | مُودِنة |  |
+| `polities/duchy-of-naples name` | Duchy of Naples | دوقية نابولي |  |
+| `polities/duchy-of-naples capitals.0.name` | Naples | نابولي |  |
+| `polities/duchy-of-nassau name` | Duchy of Nassau | دوقية ناساو |  |
+| `polities/duchy-of-nassau capitals.0.name` | Weilburg | فايلبورغ |  |
+| `polities/duchy-of-nassau capitals.1.name` | Wiesbaden | فيسبادن |  |
+| `polities/duchy-of-normandy name` | Duchy of Normandy | دوقية نرمندية |  |
+| `polities/duchy-of-normandy capitals.0.name` | Rouen | روان |  |
+| `polities/duchy-of-oldenburg name` | Duchy of Oldenburg | دوقية أولدنبورغ |  |
+| `polities/duchy-of-oldenburg capitals.0.name` | Oldenburg | أولدنبورغ |  |
+| `polities/duchy-of-opole name` | Duchy of Opole | **MISSING** |  |
+| `polities/duchy-of-opole capitals.0.name` | Opole | أوبولي |  |
+| `polities/duchy-of-parma-and-piacenza name` | Duchy of Parma and Piacenza | دوقية بارما |  |
+| `polities/duchy-of-pomerania name` | Duchy of Pomerania | دوقية بوميرانيا |  |
+| `polities/duchy-of-pomerania capitals.0.name` | Szczecin | شتشيتشين |  |
+| `polities/duchy-of-prussia name` | Duchy of Prussia | دوقية بروسيا |  |
+| `polities/duchy-of-raciborz name` | Duchy of Racibórz | **MISSING** |  |
+| `polities/duchy-of-raciborz capitals.0.name` | Racibórz | راسيبورز |  |
+| `polities/duchy-of-saint-sava name` | Duchy of Saint Sava | **MISSING** |  |
+| `polities/duchy-of-sandomierz name` | Duchy of Sandomierz | **MISSING** |  |
+| `polities/duchy-of-sandomierz capitals.0.name` | Sandomierz | سدمارة |  |
+| `polities/duchy-of-savoy name` | Duchy of Savoy | دوقية سافوي |  |
+| `polities/duchy-of-savoy capitals.0.name` | Chambéry | شامبيري |  |
+| `polities/duchy-of-silesia name` | Duchy of Silesia | **MISSING** |  |
+| `polities/duchy-of-silesia capitals.0.name` | Wrocław | فروتسواف |  |
+| `polities/duchy-of-spoleto name` | Duchy of Spoleto | دوقية سبوليتو |  |
+| `polities/duchy-of-spoleto capitals.0.name` | Spoleto | سبوليتو |  |
+| `polities/duchy-of-styria name` | Duchy of Styria | دوقية ستيريا |  |
+| `polities/duchy-of-styria capitals.0.name` | Graz | غراتس |  |
+| `polities/duchy-of-the-archipelago name` | Duchy of the Archipelago | دوقية الأرخبيل |  |
+| `polities/duchy-of-the-archipelago capitals.0.name` | Naxos | ناكسوس |  |
+| `polities/duchy-of-thuringia name` | Duchy of Thuringia | **MISSING** |  |
+| `polities/duchy-of-tuscia name` | Duchy of Tuscia | **MISSING** |  |
+| `polities/duchy-of-tuscia capitals.0.name` | Lucca | لكة |  |
+| `polities/duchy-of-warsaw name` | Duchy of Warsaw | دوقية وارسو |  |
+| `polities/duchy-of-warsaw capitals.0.name` | Warsaw | وارسو |  |
+| `polities/duchy-of-wroc-aw name` | Duchy of Wrocław | **MISSING** |  |
+| `polities/duchy-of-wroc-aw capitals.0.name` | Wrocław | فروتسواف |  |
+| `polities/durrani-dynasty name` | Durrani Dynasty | **MISSING** |  |
+| `polities/durrani-empire name` | Durrani Empire | الدولة الدرانية |  |
+| `polities/durrani-empire capitals.0.name` | Kandahar | قندهار |  |
+| `polities/durrani-empire capitals.1.name` | Kabul | كابل |  |
+| `polities/dutch-cape-colony name` | Dutch Cape Colony | مستعمرة كيب الهولندية |  |
+| `polities/dutch-ceylon name` | Dutch Ceylon | سيلان الهولندية |  |
+| `polities/dutch-east-india-company name` | Dutch East India Company | شركة الهند الشرقية الهولندية |  |
+| `polities/dutch-east-indies name` | Dutch East Indies | الهند الشرقية الهولندية |  |
+| `polities/dutch-east-indies capitals.0.name` | Batavia | باتافيا |  |
+| `polities/dutch-gold-coast name` | Dutch Gold Coast | الشاطئ الهولندي الذهبي |  |
+| `polities/dutch-gold-coast capitals.0.name` | Fort Nassau | **MISSING** |  |
+| `polities/dutch-republic name` | Dutch Republic | جمهورية هولندا |  |
+| `polities/dutch-republic capitals.0.name` | The Hague | لاهاي |  |
+| `polities/dzungar-khanate name` | Dzungar Khanate | خانية زونغار |  |
+| `polities/dzungar-khanate capitals.0.name` | Yining | ينينغ |  |
+| `polities/earldom-of-desmond name` | Earldom of Desmond | **MISSING** |  |
+| `polities/earldom-of-ulster name` | Earldom of Ulster | **MISSING** |  |
+| `polities/early-balinese-kingdoms name` | Early Balinese Kingdoms | **MISSING** |  |
+| `polities/early-cheras name` | Early Cheras | سلالة تشيرا الحاكمة |  |
+| `polities/early-cheras capitals.0.name` | Karur | كرور |  |
+| `polities/early-cholas name` | Early Cholas | **MISSING** |  |
 | `polities/early-dynastic-period-of-egypt name` | Early Dynastic Period of Egypt | عصر الأسر المصرية المبكرة |  |
+| `polities/early-ly-dynasty name` | Early Lý Dynasty | **MISSING** |  |
+| `polities/early-pandyas name` | Early Pandyas | **MISSING** |  |
+| `polities/east-africa-protectorate name` | East Africa Protectorate | محمية شرق إفريقيا |  |
+| `polities/east-franks name` | East Franks | مملكة الفرنجة الشرقية |  |
+| `polities/east-franks capitals.0.name` | Frankfurt | فرانكفورت |  |
+| `polities/east-timor name` | East Timor | تيمور الشرقية |  |
+| `polities/east-timor capitals.0.name` | Dili | ديلي |  |
+| `polities/east-turkestan-republic name` | East Turkestan Republic | جمهورية تركستان الشرقية الثانية |  |
+| `polities/east-turkestan-republic capitals.0.name` | Yining | ينينغ |  |
+| `polities/eastern-ganga-kingdom name` | Eastern Ganga Kingdom | **MISSING** |  |
+| `polities/eastern-gokturks name` | Eastern Göktürks | **MISSING** |  |
+| `polities/eastern-hungarian-kingdom name` | Eastern Hungarian Kingdom | المملكة المجرية الشرقية |  |
+| `polities/eastern-hungarian-kingdom capitals.0.name` | Alba Iulia | ألبا يوليا |  |
+| `polities/eastern-hungarian-kingdom capitals.1.name` | Lipova | **MISSING** |  |
+| `polities/eastern-hungarian-kingdom capitals.2.name` | Buda | بودا |  |
+| `polities/eastern-kara-khanids name` | Eastern Kara-Khanids | **MISSING** |  |
+| `polities/eastern-kushans name` | Eastern Kushans | **MISSING** |  |
+| `polities/eastern-moghulistan name` | Eastern Moghulistan | **MISSING** |  |
 | `polities/eastern-roman-empire name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
+| `polities/eastern-wei name` | Eastern Wei | سلالة وي الشرقية |  |
+| `polities/eastern-wei capitals.0.name` | Luoyang | لويانغ |  |
+| `polities/eastern-wu name` | Eastern Wu | مملكة وو الشرقية |  |
+| `polities/eastern-wu capitals.0.name` | Ezhou | ايتشو |  |
+| `polities/eastern-wu capitals.1.name` | Nanjing | نانجينغ |  |
+| `polities/eastern-zhou name` | Eastern Zhou | **MISSING** |  |
+| `polities/eastern-zhou capitals.0.name` | Luoyang | لويانغ |  |
+| `polities/eighteen-kingdoms name` | Eighteen Kingdoms | الممالك الثمانية عشر |  |
+| `polities/eire name` | Éire | أيرة |  |
+| `polities/elam name` | Elam | عيلام |  |
+| `polities/electorate-of-baden name` | Electorate of Baden | **MISSING** |  |
+| `polities/electorate-of-baden capitals.0.name` | Karlsruhe | كارلسروه |  |
+| `polities/electorate-of-brandenburg name` | Electorate of Brandenburg | **MISSING** |  |
+| `polities/electorate-of-hanover name` | Electorate of Hanover | إمارة هانوفر الناخبة |  |
+| `polities/electorate-of-hanover capitals.0.name` | Hanover | هانوفر |  |
+| `polities/electorate-of-hesse name` | Electorate of Hesse | انتخابية هسن |  |
+| `polities/electorate-of-hesse capitals.0.name` | Kassel | كاسل |  |
+| `polities/electorate-of-salzburg name` | Electorate of Salzburg | **MISSING** |  |
+| `polities/electorate-of-salzburg capitals.0.name` | Salzburg | سالزبورغ |  |
+| `polities/electorate-of-saxony name` | Electorate of Saxony | انتخابية سكسونيا |  |
+| `polities/electorate-of-saxony capitals.0.name` | Lutherstadt Wittenberg | فيتنبرغ |  |
+| `polities/electorate-of-saxony capitals.1.name` | Dresden | درسدن |  |
+| `polities/electorate-of-trier name` | Electorate of Trier | **MISSING** |  |
+| `polities/electorate-of-trier capitals.0.name` | Trier | ترير |  |
+| `polities/electorate-of-wurttemberg name` | Electorate of Württemberg | **MISSING** |  |
+| `polities/electorate-of-wurttemberg capitals.0.name` | Stuttgart | شتوتغارت |  |
+| `polities/emirate-of-afghanistan name` | Emirate of Afghanistan | إمارة أفغانستان |  |
+| `polities/emirate-of-afghanistan capitals.0.name` | Kabul | كابل |  |
+| `polities/emirate-of-asir name` | Emirate of Asir | إمارة عسير |  |
+| `polities/emirate-of-asir capitals.0.name` | Sabya | صبيا |  |
+| `polities/emirate-of-bukhara name` | Emirate of Bukhara | إمارة بخارى |  |
+| `polities/emirate-of-bukhara capitals.0.name` | Bukhara | بخارى |  |
+| `polities/emirate-of-cordoba name` | Emirate of Córdoba | إمارة قرطبة |  |
+| `polities/emirate-of-cordoba capitals.0.name` | Córdoba | قرطبة |  |
+| `polities/emirate-of-crete name` | Emirate of Crete | إمارة إقريطش |  |
+| `polities/emirate-of-crete capitals.0.name` | Heraklion | كاندية |  |
+| `polities/emirate-of-diriyah name` | Emirate of Diriyah | الدولة السعودية الأولى |  |
+| `polities/emirate-of-diriyah capitals.0.name` | Diriyah | الدرعية |  |
+| `polities/emirate-of-granada name` | Emirate of Granada | مملكة غرناطة |  |
+| `polities/emirate-of-granada capitals.0.name` | Granada | غرناطة |  |
+| `polities/emirate-of-jabal-shammar name` | Emirate of Jabal Shammar | إمارة آل رشيد |  |
+| `polities/emirate-of-jabal-shammar capitals.0.name` | Ha'il | حائل |  |
+| `polities/emirate-of-kuwait name` | Emirate of Kuwait | إمارة الكويت |  |
+| `polities/emirate-of-kuwait capitals.0.name` | Kuwait City | مدينة الكويت |  |
+| `polities/emirate-of-nejd name` | Emirate of Nejd | الدولة السعودية الثانية |  |
+| `polities/emirate-of-nejd capitals.0.name` | Riyadh | الرياض |  |
+| `polities/emirate-of-nekor name` | Emirate of Nekor | إمارة نكور |  |
+| `polities/emirate-of-nekor capitals.0.name` | Temsamane | تمسمان |  |
+| `polities/emirate-of-nekor capitals.1.name` | Nekor | نقور |  |
+| `polities/emirate-of-sicily name` | Emirate of Sicily | الإمارة الصقلية |  |
+| `polities/emirate-of-sicily capitals.0.name` | Palermo | باليرمو |  |
+| `polities/empire-of-brazil name` | Empire of Brazil | إمبراطورية البرازيل |  |
+| `polities/empire-of-brazil capitals.0.name` | Rio de Janeiro | ريو دي جانيرو |  |
+| `polities/empire-of-china name` | Empire of China | إمبراطورية الصين |  |
+| `polities/empire-of-china capitals.0.name` | Beijing | بكين |  |
+| `polities/empire-of-haiti name` | Empire of Haiti | إمبراطورية هايتي الأولى |  |
+| `polities/empire-of-haiti capitals.0.name` | Port-au-Prince | بورت أو برانس |  |
+| `polities/empire-of-japan name` | Empire of Japan | إمبراطورية اليابان |  |
+| `polities/empire-of-japan capitals.0.name` | Tokyo City | بلدة طوكيو |  |
+| `polities/empire-of-japan capitals.1.name` | Tokyo | طوكيو |  |
+| `polities/empire-of-kanem name` | Empire of Kanem | **MISSING** |  |
+| `polities/empire-of-thessalonica name` | Empire of Thessalonica | إمبراطورية ثيسالونيكة |  |
+| `polities/empire-of-thessalonica capitals.0.name` | Thessaloniki | سالونيك |  |
+| `polities/empire-of-trebizond name` | Empire of Trebizond | إمبراطورية طربزون |  |
+| `polities/empire-of-trebizond capitals.0.name` | Trabzon | طربزون |  |
+| `polities/english-colonial-empire name` | English Colonial Empire | ممتلكات إنجلترا ما وراء البحار |  |
+| `polities/equatorial-guinea name` | Equatorial Guinea | غينيا الاستوائية |  |
+| `polities/equatorial-guinea capitals.0.name` | Malabo | مالابو |  |
+| `polities/eshrefids name` | Eshrefids | بنو أشرف |  |
+| `polities/eshrefids capitals.0.name` | Beyşehir | بيشهر |  |
+| `polities/estado-novo name` | Estado Novo | إستادو نوفو |  |
+| `polities/estado-novo capitals.0.name` | Lisbon | لشبونة |  |
+| `polities/estonia name` | Estonia | إستونيا |  |
+| `polities/estonia capitals.0.name` | Tallinn | تالين |  |
+| `polities/eswatini name` | Eswatini | إسواتيني |  |
+| `polities/ethiopia name` | Ethiopia | إثيوبيا |  |
+| `polities/ethiopia capitals.0.name` | Addis Ababa | أديس أبابا |  |
+| `polities/ethiopian-empire name` | Ethiopian Empire | الإمبراطورية الإثيوبية |  |
+| `polities/ethiopian-empire capitals.0.name` | Addis Ababa | أديس أبابا |  |
+| `polities/ethiopian-empire capitals.1.name` | Gondar | غوندر |  |
+| `polities/etruscans name` | Etruscans | إترورية |  |
 | `polities/fatimid-caliphate name` | Fatimid Caliphate | الدولة الفاطمية |  |
+| `polities/fatimid-caliphate capitals.0.name` | Mahdia | المهدية |  |
+| `polities/fatimid-caliphate capitals.1.name` | Al-Mansuriya | المنصورية |  |
+| `polities/fatimid-caliphate capitals.2.name` | Cairo | القاهرة |  |
+| `polities/federal-league name` | Federal League | الرابطة الفيدرالية (1815-1820) |  |
+| `polities/federal-league capitals.0.name` | Montevideo | مونتفيدو |  |
+| `polities/federal-republic-of-germany name` | Federal Republic of Germany | ألمانيا الغربية |  |
+| `polities/federal-republic-of-germany capitals.0.name` | Bonn | بون |  |
+| `polities/federal-republic-of-nigeria name` | Federal Republic of Nigeria | نيجيريا |  |
+| `polities/federal-republic-of-nigeria capitals.0.name` | Abuja | أبوجا |  |
+| `polities/federal-republic-of-nigeria capitals.1.name` | Lagos | لاغوس |  |
+| `polities/federal-republic-of-somalia name` | Federal Republic of Somalia | الصومال |  |
+| `polities/federal-republic-of-somalia capitals.0.name` | Mogadishu | مقديشو |  |
+| `polities/federated-republic-of-brazil name` | Federated Republic of Brazil | **MISSING** |  |
+| `polities/federated-republic-of-germany name` | Federated Republic of Germany | ألمانيا |  |
+| `polities/federated-republic-of-germany capitals.0.name` | Berlin | برلين |  |
+| `polities/federated-republic-of-germany capitals.1.name` | Bonn | بون |  |
+| `polities/federated-republic-of-germany capitals.2.name` | Berlin | برلين |  |
+| `polities/federated-republic-of-germany capitals.3.name` | Berlin | برلين |  |
+| `polities/federated-republic-of-mexico name` | Federated Republic of Mexico | الجمهورية المكسيكية الأولى |  |
+| `polities/federated-republic-of-mexico capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/federation-of-malaya name` | Federation of Malaya | اتحاد مالايا |  |
+| `polities/federation-of-malaya capitals.0.name` | Kuala Lumpur | كوالالمبور |  |
+| `polities/fifteenth-dynasty-of-egypt name` | Fifteenth Dynasty of Egypt | الأسرة المصرية الخامسة عشر |  |
+| `polities/fihrids name` | Fihrids | الفهريون |  |
+| `polities/first-bulgarian-empire name` | First Bulgarian Empire | الإمبراطورية البلغارية الأولى |  |
+| `polities/first-french-colonial-empire name` | First French colonial empire | الإمبراطورية الاستعمارية الفرنسية |  |
+| `polities/first-french-colonial-empire capitals.0.name` | Paris | باريس |  |
+| `polities/first-french-empire name` | First French Empire | الإمبراطورية الفرنسية الأولى |  |
+| `polities/first-french-empire capitals.0.name` | Paris | باريس |  |
+| `polities/first-hellenic-republic name` | First Hellenic Republic | الجمهورية اليونانية الأولى |  |
+| `polities/first-hellenic-republic capitals.0.name` | Nafplio | نافبليو |  |
+| `polities/first-mexican-empire name` | First Mexican Empire | الإمبراطورية المكسيكية الأولى |  |
+| `polities/first-mexican-empire capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/first-sealand-dynasty name` | First Sealand Dynasty | سلالة القطر البحري |  |
+| `polities/first-spanish-republic name` | First Spanish Republic | الجمهورية الإسبانية الأولى |  |
+| `polities/first-spanish-republic capitals.0.name` | Madrid | مدريد |  |
+| `polities/former-jin name` | Former Jin | **MISSING** |  |
+| `polities/former-liang name` | Former Liang | **MISSING** |  |
+| `polities/former-qin name` | Former Qin | سلالة تشين السابقة |  |
+| `polities/former-qin capitals.0.name` | Chang'an | تشانغآن |  |
+| `polities/former-shu name` | Former Shu | **MISSING** |  |
+| `polities/former-shu capitals.0.name` | Chengdu | تشنغدو |  |
+| `polities/former-yan name` | Former Yan | سلالة يان السابقة |  |
+| `polities/former-yan capitals.0.name` | Ji | **MISSING** |  |
+| `polities/former-yugoslav-republic-of-macedonia name` | Former Yugoslav Republic of Macedonia | مقدونيا الشمالية |  |
+| `polities/former-yugoslav-republic-of-macedonia capitals.0.name` | Skopje | إسكوبية |  |
+| `polities/former-zhao name` | Former Zhao | هان تشاو |  |
+| `polities/former-zhao capitals.0.name` | Linfen | لينفن |  |
+| `polities/four-oirats name` | Four Oirats | **MISSING** |  |
+| `polities/france-antarctique name` | France Antarctique | فرنسا أنتاركتيكا |  |
+| `polities/francoist-spain name` | Francoist Spain | إسبانيا الفرانكوية |  |
+| `polities/francoist-spain capitals.0.name` | Madrid | مدريد |  |
+| `polities/francoist-spain capitals.1.name` | Salamanca | شلمنقة |  |
+| `polities/free-city-of-bremen name` | Free City of Bremen | **MISSING** |  |
+| `polities/free-city-of-danzig name` | Free City of Danzig | مدينة دانزيغ الحرة |  |
+| `polities/free-city-of-danzig capitals.0.name` | Gdańsk | غدانسك |  |
+| `polities/free-city-of-frankfurt name` | Free City of Frankfurt | مدينة فرانكفورت الحرة |  |
+| `polities/free-city-of-hamburg name` | Free City of Hamburg | هامبورغ |  |
+| `polities/free-city-of-krakow name` | Free City of Krakow | **MISSING** |  |
+| `polities/free-city-of-krakow capitals.0.name` | Kraków | كراكوف |  |
+| `polities/free-city-of-lubeck name` | Free City of Lübeck | **MISSING** |  |
+| `polities/free-city-of-lubeck capitals.0.name` | Lübeck | لوبيك |  |
+| `polities/free-county-of-burgundy name` | Free County of Burgundy | كونتية بورغندي الحرة |  |
+| `polities/free-county-of-burgundy capitals.0.name` | Dole | دولي (فرنسا) |  |
+| `polities/free-french name` | Free French | فرنسا الحرة |  |
+| `polities/free-orange-state name` | Free Orange State | أورانج فري ستيت |  |
+| `polities/free-orange-state capitals.0.name` | Bloemfontein | بلومفونتين |  |
+| `polities/freetown-colony name` | Freetown Colony | **MISSING** |  |
+| `polities/freetown-colony capitals.0.name` | Freetown | فريتاون |  |
+| `polities/french-africa name` | French Africa | **MISSING** |  |
+| `polities/french-algeria name` | French Algeria | الجزائر (المستعمرة الفرنسية) |  |
+| `polities/french-algeria capitals.0.name` | Algiers | الجزائر العاصمة |  |
+| `polities/french-colony-of-guiana name` | French Colony of Guiana | تاريخ جويانا الفرنسية |  |
 | `polities/french-consulate name` | French Consulate | حكومة القناصل الفرنسية 1799–1804 |  |
 | `polities/french-directory name` | French Directory | حكومة المديرين الفرنسية 1795 ـ 1799 |  |
+| `polities/french-fifth-republic name` | French Fifth Republic | الجمهورية الفرنسية الخامسة |  |
+| `polities/french-fifth-republic capitals.0.name` | Paris | باريس |  |
+| `polities/french-first-republic name` | French First Republic | الجمهورية الفرنسية الأولى |  |
+| `polities/french-first-republic capitals.0.name` | Paris | باريس |  |
+| `polities/french-fourth-republic name` | French Fourth Republic | الجمهورية الفرنسية الرابعة |  |
+| `polities/french-fourth-republic capitals.0.name` | Paris | باريس |  |
+| `polities/french-india name` | French India | الهند الفرنسية |  |
+| `polities/french-india capitals.0.name` | Pondicherry | بودوتشيري |  |
+| `polities/french-indochina name` | French Indochina | الهند الصينية الفرنسية |  |
+| `polities/french-indochina capitals.0.name` | Saigon | **MISSING** |  |
+| `polities/french-indochina capitals.1.name` | Hanoi | هانوي |  |
+| `polities/french-indochina capitals.2.name` | Saigon | **MISSING** |  |
+| `polities/french-louisiana name` | French Louisiana | لويزيانا الفرنسية |  |
+| `polities/french-mandate-for-syria-and-lebanon name` | French Mandate for Syria and Lebanon | الانتداب الفرنسي على سوريا ولبنان |  |
+| `polities/french-mandate-for-syria-and-lebanon capitals.0.name` | Aleppo | حلب |  |
+| `polities/french-mandate-for-syria-and-lebanon capitals.1.name` | Damascus | دمشق |  |
+| `polities/french-second-republic name` | French Second Republic | الجمهورية الفرنسية الثانية |  |
+| `polities/french-second-republic capitals.0.name` | Paris | باريس |  |
+| `polities/french-third-republic name` | French Third Republic | الجمهورية الفرنسية الثالثة |  |
+| `polities/french-third-republic capitals.0.name` | Paris | باريس |  |
+| `polities/frisians name` | Frisians | فريزيون |  |
+| `polities/funan name` | Funan | فونان |  |
+| `polities/funj-sultanate name` | Funj Sultanate | سلطنة سنار |  |
+| `polities/gabon name` | Gabon | الغابون |  |
+| `polities/gabon capitals.0.name` | Libreville | ليبرفيل |  |
+| `polities/gahadavala-dynasty name` | Gahadavala Dynasty | **MISSING** |  |
+| `polities/galatia name` | Galatia | غلاطية |  |
+| `polities/galatia capitals.0.name` | Ancyra | **MISSING** |  |
+| `polities/gallic-empire name` | Gallic Empire | إمبراطورية الغال |  |
+| `polities/gallic-empire capitals.0.name` | Cologne | كولونيا |  |
+| `polities/galuh-kingdom name` | Galuh Kingdom | مملكة غالوه |  |
+| `polities/ganzhou-kingdom name` | Ganzhou Kingdom | **MISSING** |  |
+| `polities/gao-kaidao name` | Gao Kaidao | **MISSING** |  |
+| `polities/gauda-kingdom name` | Gauda Kingdom | **MISSING** |  |
+| `polities/gauda-kingdom capitals.0.name` | Karnasuvarna | **MISSING** |  |
+| `polities/gaza-hamas name` | Gaza/Hamas | حكومة حماس في قطاع غزة |  |
+| `polities/georgia name` | Georgia | جورجيا |  |
+| `polities/georgia capitals.0.name` | Tbilisi | تبليسي |  |
+| `polities/georgia capitals.1.name` | Kutaisi | كوتايسي |  |
+| `polities/german-africa name` | German Africa | الاستعمار الألماني لإفريقيا |  |
+| `polities/german-confederation name` | German Confederation | الاتحاد الألماني |  |
+| `polities/german-confederation capitals.0.name` | Free City of Frankfurt | مدينة فرانكفورت الحرة |  |
+| `polities/german-democratic-republic name` | German Democratic Republic | ألمانيا الشرقية |  |
+| `polities/german-democratic-republic capitals.0.name` | East Berlin | برلين الشرقية |  |
+| `polities/german-empire name` | German Empire | الإمبراطورية الألمانية |  |
+| `polities/german-empire capitals.0.name` | Berlin | برلين |  |
+| `polities/germiyanids name` | Germiyanids | كرمايان |  |
+| `polities/germiyanids capitals.0.name` | Kütahya | كوتاهية |  |
+| `polities/ghana name` | Ghana | غانا |  |
+| `polities/ghana-empire name` | Ghana Empire | مملكة غانا |  |
+| `polities/ghana-empire capitals.0.name` | Koumbi Saleh | كمبي صالح |  |
 | `polities/ghassanids name` | Ghassanids | غساسنة |  |
+| `polities/ghassanids capitals.0.name` | Jabiyah | الجابية |  |
+| `polities/ghaznavid-empire name` | Ghaznavid Empire | الدولة الغزنوية |  |
+| `polities/ghaznavid-empire capitals.0.name` | Ghazni | غزنة |  |
+| `polities/ghurid-dynasty name` | Ghurid Dynasty | غوريون |  |
+| `polities/giudicato-of-arborea name` | Giudicato of Arborea | جوديكاتو دي أربوريا |  |
+| `polities/giudicato-of-cagliari name` | Giudicato of Cagliari | جيوديكاتو كلياري |  |
+| `polities/giudicato-of-cagliari capitals.0.name` | Cagliari | كلياري |  |
+| `polities/giudicato-of-gallura name` | Giudicato of Gallura | جيوديكاتو غالورا |  |
+| `polities/giudicato-of-gallura capitals.0.name` | Olbia | أولبيا |  |
+| `polities/giudicato-of-logudoro name` | Giudicato of Logudoro | **MISSING** |  |
+| `polities/giudicato-of-logudoro capitals.0.name` | Porto Torres | بورتو توريس |  |
+| `polities/goguryeo name` | Goguryeo | مملكة غوغوريو |  |
+| `polities/goguryeo capitals.0.name` | Jolbon | **MISSING** |  |
+| `polities/goguryeo capitals.1.name` | Gungnae | **MISSING** |  |
+| `polities/goguryeo capitals.2.name` | Pyongyang | بيونغيانغ |  |
+| `polities/gojoseon name` | Gojoseon | غوجوسون |  |
+| `polities/gokturk-khaganate name` | Göktürk Khaganate | خاقانية الترك الأولى |  |
+| `polities/gokturk-khaganate capitals.0.name` | Suyab | **MISSING** |  |
+| `polities/golconda-sultanate name` | Golconda Sultanate | سلطنة قلقندة |  |
+| `polities/golconda-sultanate capitals.0.name` | Golconda | كلكندة |  |
+| `polities/golconda-sultanate capitals.1.name` | Hyderabad | حيدر آباد |  |
+| `polities/golden-horde name` | Golden Horde | خانية القبيلة الذهبية |  |
+| `polities/gorkha-kingdom name` | Gorkha Kingdom | **MISSING** |  |
+| `polities/goryeo name` | Goryeo | مملكة غوريو |  |
+| `polities/goryeo capitals.0.name` | Ganghwa Island | جزيرة غانغهوا |  |
+| `polities/gothia name` | Gothia | داقية |  |
+| `polities/gothia capitals.0.name` | Sarmizegetusa Regia | **MISSING** |  |
+| `polities/goths name` | Goths | قوط |  |
+| `polities/gran-colombia name` | Gran Colombia | كولومبيا الكبرى |  |
+| `polities/gran-colombia capitals.0.name` | Bogotá | بوغوتا |  |
+| `polities/granadine-confederation name` | Granadine Confederation | الاتحاد الكنفدرالي الغرناطي |  |
+| `polities/grand-duchy-of-baden name` | Grand Duchy of Baden | دوقية بادن الكبرى |  |
+| `polities/grand-duchy-of-baden capitals.0.name` | Karlsruhe | كارلسروه |  |
+| `polities/grand-duchy-of-berg name` | Grand Duchy of Berg | دوقية بيرغ الكبرى |  |
+| `polities/grand-duchy-of-berg capitals.0.name` | Düsseldorf | دوسلدورف |  |
+| `polities/grand-duchy-of-hesse name` | Grand Duchy of Hesse | دوقية هسن الكبرى |  |
+| `polities/grand-duchy-of-hesse capitals.0.name` | Darmstadt | دارمشتات |  |
+| `polities/grand-duchy-of-krakow name` | Grand Duchy of Kraków | **MISSING** |  |
+| `polities/grand-duchy-of-krakow capitals.0.name` | Kraków | كراكوف |  |
+| `polities/grand-duchy-of-lithuania name` | Grand Duchy of Lithuania | دوقية ليتوانيا الكبرى |  |
+| `polities/grand-duchy-of-lithuania capitals.0.name` | Vilnius | فيلنيوس |  |
+| `polities/grand-duchy-of-lithuania capitals.1.name` | Kernavė | **MISSING** |  |
+| `polities/grand-duchy-of-lithuania capitals.2.name` | Trakai | تراكي |  |
+| `polities/grand-duchy-of-saxe-weimar-eisenach name` | Grand Duchy of Saxe-Weimar-Eisenach | دوقية ساكسونيا فايمر أيزيناخ الكبرى |  |
+| `polities/grand-duchy-of-saxe-weimar-eisenach capitals.0.name` | Weimar | فايمار |  |
+| `polities/grand-duchy-of-tuscany name` | Grand Duchy of Tuscany | دوقية تسكانة الكبرى |  |
+| `polities/grand-duchy-of-tuscany capitals.0.name` | Florence | فلورنسا |  |
+| `polities/grand-duchy-of-wurzburg name` | Grand Duchy of Würzburg | دوقية فورتسبورغ الكبرى |  |
+| `polities/grand-duchy-of-wurzburg capitals.0.name` | Würzburg | فورتسبورغ |  |
+| `polities/grand-principality-of-moscow name` | Grand Principality of Moscow | دوقية موسكو الكبرى |  |
+| `polities/grand-principality-of-moscow capitals.0.name` | Moscow | موسكو |  |
+| `polities/grand-principality-of-serbia name` | Grand Principality of Serbia | إمارة صربيا الكبرى |  |
+| `polities/grand-principality-of-serbia capitals.0.name` | Stari Ras | **MISSING** |  |
+| `polities/great-jin name` | Great Jin | سلالة جين الحاكمة |  |
+| `polities/great-jin capitals.0.name` | Huining | **MISSING** |  |
+| `polities/great-jin capitals.1.name` | Zhongdu | **MISSING** |  |
+| `polities/great-jin capitals.2.name` | Kaifeng Fu | **MISSING** |  |
+| `polities/great-mongol-state name` | Great Mongol State | بوغد خانات منغوليا |  |
+| `polities/great-mongol-state capitals.0.name` | Ulaanbaatar | أولان باتور |  |
+| `polities/great-moravia name` | Great Moravia | مورافيا العظمى |  |
+| `polities/great-principality-of-duklja name` | Great Principality of Duklja | **MISSING** |  |
+| `polities/great-seljuk-empire name` | Great Seljuk Empire | الدولة السلجوقية |  |
+| `polities/great-socialist-peoples-libyan-arab-jamahiriya name` | Great Socialist People's Libyan Arab Jamahiriya | الجماهيرية العربية الليبية الشعبية الاشتراكية العظمى |  |
+| `polities/great-socialist-peoples-libyan-arab-jamahiriya capitals.0.name` | Tripoli | طرابلس |  |
+| `polities/greco-bactrian-kingdom name` | Greco-Bactrian Kingdom | مملكة إغريقية بخترية |  |
+| `polities/greek-city-states name` | Greek City-States | بوليس |  |
+| `polities/greek-colonies name` | Greek Colonies | استعمار إغريقي |  |
+| `polities/greek-dark-ages name` | Greek Dark Ages | العصور المظلمة اليونانية |  |
+| `polities/greek-junta name` | Greek junta | المجلس العسكري اليوناني |  |
+| `polities/greek-junta capitals.0.name` | Athens | أثينا |  |
+| `polities/greenland name` | Greenland | جرينلاند |  |
+| `polities/greenland capitals.0.name` | Nuuk | نوك |  |
+| `polities/grenada name` | Grenada | غرنادة |  |
+| `polities/grenada capitals.0.name` | St. George's | سانت جورجز |  |
+| `polities/guatemala name` | Guatemala | غواتيمالا |  |
+| `polities/guatemala capitals.0.name` | Guatemala City | غواتيمالا العاصمة |  |
+| `polities/guayaquil-junta name` | Guayaquil Junta | حرب الاستقلال الإكوادورية |  |
+| `polities/guinea name` | Guinea | غينيا |  |
+| `polities/guinea capitals.0.name` | Conakry | كوناكري |  |
+| `polities/gupta-empire name` | Gupta Empire | إمبراطورية جوبتا |  |
+| `polities/gupta-empire capitals.0.name` | Pataliputra | باتاليبوترا |  |
+| `polities/gurjara-pratihara-dynasty name` | Gurjara-Pratihara Dynasty | سلالة غورجارا براتيهارا |  |
+| `polities/gurjara-pratihara-dynasty capitals.0.name` | Kannauj | قنوج |  |
+| `polities/gutian-dynasty name` | Gutian Dynasty | سلالة الجوتيين في سومر |  |
+| `polities/guyana name` | Guyana | غيانا |  |
+| `polities/guyana capitals.0.name` | Georgetown | جورج تاون |  |
+| `polities/habsburg-monarchy name` | Habsburg Monarchy | ملكية هابسبورغ |  |
+| `polities/habsburg-monarchy capitals.0.name` | Vienna | فيينا |  |
+| `polities/hadhramaut name` | Hadhramaut | مملكة حضرموت |  |
+| `polities/hafsid-dynasty name` | Hafsid Dynasty | الدولة الحفصية |  |
+| `polities/hafsid-dynasty capitals.0.name` | Tunis | تونس |  |
+| `polities/halych-volhynia-occupation name` | Halych-Volhynia occupation | **MISSING** |  |
+| `polities/hamdanid-emirates name` | Hamdanid Emirates | الدولة الحمدانية |  |
+| `polities/hamdanid-emirates capitals.0.name` | Aleppo | حلب |  |
+| `polities/hammadid-dynasty name` | Hammadid Dynasty | بنو حماد |  |
+| `polities/han name` | Han | **MISSING** |  |
+| `polities/han capitals.0.name` | Site of Capital of Kingdom Zheng and Han | **MISSING** |  |
 | `polities/han-dynasty name` | Han Dynasty | سلالة هان الحاكمة |  |
+| `polities/han-dynasty capitals.0.name` | Chang'an | تشانغآن |  |
+| `polities/han-dynasty capitals.1.name` | Chang'an | تشانغآن |  |
+| `polities/han-dynasty capitals.2.name` | Luoyang | لويانغ |  |
+| `polities/han-dynasty capitals.3.name` | Luoyang | لويانغ |  |
+| `polities/han-dynasty capitals.4.name` | Xuchang | تشوتشانغ |  |
+| `polities/han-q17030053 name` | Hán | **MISSING** |  |
+| `polities/hanthawaddy-kingdom name` | Hanthawaddy Kingdom | مملكة هنثوادي |  |
+| `polities/hanthawaddy-kingdom capitals.0.name` | Mottama | **MISSING** |  |
+| `polities/hanthawaddy-kingdom capitals.1.name` | Donwun | **MISSING** |  |
+| `polities/hanthawaddy-kingdom capitals.2.name` | Bago | باغو |  |
+| `polities/hanthawaddy-kingdom capitals.3.name` | Mottama | **MISSING** |  |
+| `polities/haripunjaya name` | Haripuñjaya | **MISSING** |  |
+| `polities/haripunjaya capitals.0.name` | Lamphun | **MISSING** |  |
 | `polities/harshas-empire name` | Harsha's Empire | إمبراطورية هارشا |  |
+| `polities/haudenosaunee name` | Haudenosaunee | إيراكوي |  |
+| `polities/heian-japan name` | Heian Japan | فترة هييآن |  |
+| `polities/helvetic-republic name` | Helvetic Republic | الجمهورية الهيلفيتية |  |
+| `polities/helvetic-republic capitals.0.name` | Lucerne | لوسرن |  |
+| `polities/helvetic-republic capitals.1.name` | Bern | برن |  |
+| `polities/hephthalites name` | Hephthalites | الهياطلة |  |
+| `polities/himyarite-kingdom name` | Himyarite Kingdom | مملكة حمير |  |
+| `polities/himyarite-kingdom capitals.0.name` | Zafar | ظفار يريم |  |
+| `polities/hittites name` | Hittites | حيثيون |  |
+| `polities/hokuzan name` | Hokuzan | **MISSING** |  |
+| `polities/hokuzan capitals.0.name` | Nakijin | ناكيجين |  |
+| `polities/holy-roman-empire name` | Holy Roman Empire | الإمبراطورية الرومانية المقدسة |  |
+| `polities/holy-roman-empire capitals.0.name` | Aachen | آخن |  |
+| `polities/holy-roman-empire capitals.1.name` | Prague | براغ |  |
+| `polities/holy-roman-empire capitals.2.name` | Prague | براغ |  |
+| `polities/holy-roman-empire capitals.3.name` | Vienna | فيينا |  |
+| `polities/holy-roman-empire capitals.4.name` | Regensburg | ريغنسبورغ |  |
+| `polities/holy-roman-empire-minor-states name` | Holy Roman Empire Minor States | **MISSING** |  |
+| `polities/honduras name` | Honduras | هندوراس |  |
+| `polities/honduras capitals.0.name` | Tegucigalpa | تيغوسيغالبا |  |
+| `polities/hotaki-dynasty name` | Hotaki Dynasty | الدولة الهوتكية |  |
+| `polities/hotaki-dynasty capitals.0.name` | Kandahar | قندهار |  |
+| `polities/house-of-anjou-sicily name` | House of Anjou-Sicily | **MISSING** |  |
+| `polities/house-of-ascania name` | House of Ascania | أسرة أسكانيا |  |
+| `polities/house-of-bourbon name` | House of Bourbon | آل بوربون |  |
+| `polities/house-of-habsburg name` | House of Habsburg | هابسبورغ |  |
+| `polities/house-of-hohenstaufen name` | House of Hohenstaufen | هوهنشتاوفن |  |
+| `polities/house-of-jagiellon name` | House of Jagiellon | سلالة ياغيلون |  |
+| `polities/house-of-khalifa name` | House of Khalifa | آل خليفة |  |
+| `polities/house-of-luxembourg name` | House of Luxembourg | آل لوكسمبورغ |  |
+| `polities/house-of-oldenburg name` | House of Oldenburg | آل أولدنبورغ |  |
+| `polities/house-of-savoy name` | House of Savoy | آل سافوي |  |
+| `polities/house-of-tocco name` | House of Tocco | **MISSING** |  |
+| `polities/house-of-valois-anjou name` | House of Valois-Anjou | آل فالوا أنجو |  |
+| `polities/house-of-wittelsbach name` | House of Wittelsbach | فيتلسباخ |  |
+| `polities/hoysala-kingdom name` | Hoysala Kingdom | هويسالا |  |
+| `polities/hoysala-kingdom capitals.0.name` | Halebidu | **MISSING** |  |
+| `polities/hubaekje name` | Hubaekje | بايكتشي اللاحقة |  |
+| `polities/hubaekje capitals.0.name` | Jeonju | جونجو |  |
+| `polities/huguenots name` | Huguenots | هوغونوتيون |  |
+| `polities/hungarian-nationalists name` | Hungarian Nationalists | **MISSING** |  |
+| `polities/hungarian-nationalists capitals.0.name` | Debrecen | دبرتسن |  |
+| `polities/hungarian-peoples-republic name` | Hungarian People's Republic | جمهورية المجر الشعبية |  |
+| `polities/hungarian-peoples-republic capitals.0.name` | Budapest | بودابست |  |
+| `polities/hungary name` | Hungary | المجر |  |
+| `polities/hungary capitals.0.name` | Budapest | بودابست |  |
+| `polities/hunnic-empire name` | Hunnic Empire | **MISSING** |  |
+| `polities/huns name` | Huns | الهون |  |
+| `polities/hussain-shahi-dynasty name` | Hussain Shahi Dynasty | سلالة الحسيني |  |
+| `polities/hwicce name` | Hwicce | ويكا |  |
+| `polities/hwicce capitals.0.name` | Worcester | ورسستر |  |
+| `polities/hyderabad-state name` | Hyderabad State | دولة حيدر آباد |  |
+| `polities/hyderabad-state capitals.0.name` | Hyderabad | حيدر آباد |  |
+| `polities/hyderabad-state capitals.1.name` | Aurangabad | أورنك آباد |  |
 | `polities/hyksos name` | Hyksos | هكسوس |  |
+| `polities/iberian-union name` | Iberian Union | الاتحاد الإيبيري |  |
+| `polities/icelandic-commonwealth name` | Icelandic Commonwealth | كومنولث آيسلندي |  |
+| `polities/icelandic-commonwealth capitals.0.name` | Thingvellir National Park | ثينغفيلير |  |
+| `polities/idrisids name` | Idrisids | الأدارسة |  |
+| `polities/idrisids capitals.0.name` | Volubilis | وليلي |  |
+| `polities/ifat-sultanate name` | Ifat Sultanate | سلطنة عفت |  |
+| `polities/ifat-sultanate capitals.0.name` | Zeila | زيلع |  |
+| `polities/ilkhanate name` | Ilkhanate | الدولة الإلخانية |  |
+| `polities/illyrian-kingdom name` | Illyrian Kingdom | **MISSING** |  |
+| `polities/illyrian-kingdom capitals.0.name` | Scodra | **MISSING** |  |
+| `polities/imamate-of-oman name` | Imamate of Oman | إمامة عمان |  |
+| `polities/imamate-of-oman capitals.0.name` | Nizwa | ولاية نزوى |  |
+| `polities/imamate-of-yemen name` | Imamate of Yemen | الدولة القاسمية |  |
+| `polities/inca-empire name` | Inca Empire | إنكا |  |
+| `polities/inca-empire capitals.0.name` | Cusco | كوسكو |  |
+| `polities/independent-state-of-croatia name` | Independent State of Croatia | دولة كرواتيا المستقلة |  |
+| `polities/independent-state-of-croatia capitals.0.name` | Zagreb | زغرب |  |
+| `polities/indo-greeks name` | Indo-Greeks | المملكة الهندية الإغريقية |  |
+| `polities/indo-greeks capitals.0.name` | Alexandria on the Caucasus | **MISSING** |  |
+| `polities/indo-parthians name` | Indo-Parthians | المملكة الهندو بارثية |  |
+| `polities/indo-parthians capitals.0.name` | Taxila | تاكسيلا |  |
+| `polities/indo-sasanian-empire name` | Indo-Sasanian Empire | مملكة كوشانو-الساسانية |  |
+| `polities/indo-sasanian-empire capitals.0.name` | Balkh | بلخ |  |
+| `polities/indo-scythians name` | Indo-Scythians | الهنود الإصقوثيون |  |
+| `polities/indus-valley-civilization name` | Indus Valley Civilization | حضارة وادي السند |  |
+| `polities/injuids name` | Injuids | إنجيون |  |
+| `polities/injuids capitals.0.name` | Shiraz | شيراز |  |
+| `polities/iraqi-republic name` | Iraqi Republic | **MISSING** |  |
+| `polities/irish-catholic-confederation name` | Irish Catholic Confederation | الحلف الإيرلندي الكاثوليكي |  |
+| `polities/irish-catholic-confederation capitals.0.name` | Kilkenny | كيلكيني |  |
+| `polities/irish-free-state name` | Irish Free State | الدولة الأيرلندية الحرة |  |
+| `polities/irish-free-state capitals.0.name` | Dublin | دبلن |  |
+| `polities/islamic-republic-of-iran name` | Islamic Republic of Iran | إيران |  |
+| `polities/islamic-republic-of-iran capitals.0.name` | Tehran | طهران |  |
+| `polities/islamic-republic-of-pakistan name` | Islamic Republic of Pakistan | باكستان |  |
+| `polities/islamic-republic-of-pakistan capitals.0.name` | Rawalpindi | راولبندي |  |
+| `polities/isle-of-man name` | Isle of Man | جزيرة مان |  |
+| `polities/isle-of-man capitals.0.name` | Douglas | دوغلاس، جزيرة مان |  |
+| `polities/italian-africa name` | Italian Africa | الإمبراطورية الاستعمارية الإيطالية |  |
+| `polities/italian-africa capitals.0.name` | Rome | روما |  |
+| `polities/italian-city-states name` | Italian City-States | دول-مدن إيطالية |  |
+| `polities/italian-nationalists name` | Italian Nationalists | القومية الإيطالية |  |
+| `polities/italian-republic-napoleonic name` | Italian Republic (Napoleonic) | جمهورية إيطاليا النابوليونية |  |
+| `polities/italian-republic-napoleonic capitals.0.name` | Milan | ميلانو |  |
+| `polities/itza-mayans name` | Itza Mayans | شعب الإيتزا |  |
+| `polities/jabrids name` | Jabrids | الدولة الجبرية |  |
+| `polities/jaemtland name` | Jaemtland | يمتلاند |  |
+| `polities/jaffna-kingdom name` | Jaffna kingdom | مملكة جفنا |  |
+| `polities/jaffna-kingdom capitals.0.name` | Nallur | **MISSING** |  |
+| `polities/jalayirid-sultanate name` | Jalayirid Sultanate | الدولة الجلائرية |  |
+| `polities/jalayirid-sultanate capitals.0.name` | Tabriz | تبريز |  |
+| `polities/jalayirid-sultanate capitals.1.name` | Basra | البصرة |  |
+| `polities/jamaica name` | Jamaica | جامايكا |  |
+| `polities/jamaica capitals.0.name` | Kingston | كينغستون |  |
+| `polities/janapada-of-anga name` | Janapada of Anga | **MISSING** |  |
+| `polities/janapada-of-anga capitals.0.name` | Champapuri | **MISSING** |  |
+| `polities/janapada-of-asmaka name` | Janapada of Aśmaka | **MISSING** |  |
+| `polities/janapada-of-avanti name` | Janapada of Avanti | **MISSING** |  |
+| `polities/janapada-of-avanti capitals.0.name` | Ujjain | أوجاين |  |
+| `polities/janapada-of-cedi name` | Janapada of Cedī | **MISSING** |  |
+| `polities/janapada-of-gandhara name` | Janapada of Gandhāra | غاندارا |  |
+| `polities/janapada-of-kamboja name` | Janapada of Kamboja | **MISSING** |  |
+| `polities/janapada-of-kasi name` | Janapada of Kāśī | **MISSING** |  |
+| `polities/janapada-of-kasi capitals.0.name` | Varanasi | فاراناسي |  |
+| `polities/janapada-of-kosala name` | Janapada of Kosala | كوسالا |  |
+| `polities/janapada-of-kosala capitals.0.name` | Shravasti | **MISSING** |  |
+| `polities/janapada-of-kuru name` | Janapada of Kuru | **MISSING** |  |
+| `polities/janapada-of-kuru capitals.0.name` | Assandh | **MISSING** |  |
+| `polities/janapada-of-magadha name` | Janapada of Magadha | مملكة ماجادها |  |
+| `polities/janapada-of-magadha capitals.0.name` | Rajgir | راجغير |  |
+| `polities/janapada-of-malla name` | Janapada of Malla | **MISSING** |  |
+| `polities/janapada-of-malla capitals.0.name` | Kushinagar | كوشينجار |  |
+| `polities/janapada-of-matsya name` | Janapada of Matsya | **MISSING** |  |
+| `polities/janapada-of-matsya capitals.0.name` | Viratnagar | **MISSING** |  |
+| `polities/janapada-of-pancala name` | Janapada of Pañcāla | **MISSING** |  |
+| `polities/janapada-of-surasena name` | Janapada of Surasena | **MISSING** |  |
+| `polities/janapada-of-surasena capitals.0.name` | Mathura | ماثورا |  |
+| `polities/janapada-of-vajji name` | Janapada of Vajji | **MISSING** |  |
+| `polities/janapada-of-vajji capitals.0.name` | Vaishali | ويشالي |  |
+| `polities/janapada-of-vatsa name` | Janapada of Vatsa | **MISSING** |  |
+| `polities/janapada-of-vatsa capitals.0.name` | Kauśāmbī | **MISSING** |  |
+| `polities/japan name` | Japan | اليابان |  |
+| `polities/japan capitals.0.name` | Tokyo | طوكيو |  |
+| `polities/jarwanid-dynasty name` | Jarwanid Dynasty | الدولة الجروانية |  |
+| `polities/jaunpur-sultanate name` | Jaunpur Sultanate | سلطنة جونبور |  |
+| `polities/jaunpur-sultanate capitals.0.name` | Jaunpur | جونبور |  |
+| `polities/jesuit-reducciones name` | Jesuit Reducciones | البعثات اليسوعية في غوارانيس |  |
+| `polities/jiaodong-kingdom name` | Jiaodong Kingdom | **MISSING** |  |
+| `polities/jin name` | Jin | جين |  |
+| `polities/jin capitals.0.name` | Taiyuan | تاي يوان |  |
+| `polities/jingnan name` | Jingnan | **MISSING** |  |
+| `polities/jingnan capitals.0.name` | Jiangling County | **MISSING** |  |
+| `polities/jinhan name` | Jinhan | كونفدرالية جنهان |  |
+| `polities/jiujiang name` | Jiujiang | **MISSING** |  |
+| `polities/joseon name` | Joseon | مملكة جوسون |  |
+| `polities/joseon capitals.0.name` | Hanseongbu | هانسونغ بو |  |
+| `polities/judea name` | Judea | يهودية |  |
+| `polities/kadamba-empire name` | Kadamba Empire | سلالة كادامبا الحاكمة |  |
+| `polities/kadamba-empire capitals.0.name` | Banavasi | **MISSING** |  |
+| `polities/kahuripan name` | Kahuripan | **MISSING** |  |
+| `polities/kakatiya-dynasty name` | Kakatiya Dynasty | سلالة كاكاتيا |  |
+| `polities/kakatiya-dynasty capitals.0.name` | Warangal | ورنجل |  |
+| `polities/kalabhra-dynasty name` | Kalabhra Dynasty | كلبرائيون |  |
+| `polities/kalabhra-dynasty capitals.0.name` | Puhar | بهار |  |
+| `polities/kalinga name` | Kalinga | كالينغا |  |
+| `polities/kalmar-union name` | Kalmar Union | اتحاد كالمار |  |
+| `polities/kalmar-union capitals.0.name` | Copenhagen | كوبنهاغن |  |
+| `polities/kalmar-union capitals.1.name` | Roskilde | روسكيلدا |  |
+| `polities/kalmar-union capitals.2.name` | Stockholm | ستوكهولم |  |
+| `polities/kalmar-union capitals.3.name` | Uppsala | أبسالة |  |
+| `polities/kalmar-union capitals.4.name` | Oslo | أوسلو |  |
+| `polities/kalmyk-khanate name` | Kalmyk Khanate | **MISSING** |  |
+| `polities/kamakura-shogunate name` | Kamakura Shogunate | **MISSING** |  |
+| `polities/kamakura-shogunate capitals.0.name` | Kamakura | **MISSING** |  |
+| `polities/kamarupa-kingdom name` | Kamarupa Kingdom | كاماروبا |  |
+| `polities/kamarupa-kingdom capitals.0.name` | Guwahati | غواهاتي |  |
+| `polities/kamerun name` | Kamerun | الكاميرون الألمانية |  |
+| `polities/kampili-kingdom name` | Kampili Kingdom | **MISSING** |  |
+| `polities/kampili-kingdom capitals.0.name` | Kammatadurga | **MISSING** |  |
+| `polities/kannauj-varman-dynasty name` | Kannauj-Varman Dynasty | **MISSING** |  |
+| `polities/kanva-dynasty name` | Kanva Dynasty | **MISSING** |  |
+| `polities/kapisa name` | Kapisa | **MISSING** |  |
+| `polities/kara-khanids name` | Kara-Khanids | **MISSING** |  |
+| `polities/kara-khitans name` | Kara-Khitans | الدولة القراخطائية |  |
+| `polities/kara-khitans capitals.0.name` | Balasagun | بلاساغون |  |
+| `polities/karamanli-dynasty name` | Karamanli Dynasty | الدولة القرمانية |  |
+| `polities/karkota-dynasty name` | Karkota Dynasty | الدولة الكاركوتية |  |
+| `polities/karkota-dynasty capitals.0.name` | Srinagar | سري نكر |  |
+| `polities/kartids name` | Kartids | آل كرت |  |
+| `polities/kartids capitals.0.name` | Herat | هراة |  |
+| `polities/kashmir name` | Kashmir | كشمير |  |
+| `polities/kashmir-and-jammu name` | Kashmir and Jammu | جامو وكشمير |  |
+| `polities/kashmir-and-jammu capitals.0.name` | Srinagar | سري نكر |  |
+| `polities/kashmiri-sultanate name` | Kashmiri Sultanate | سلطنة كشمير |  |
+| `polities/kashmiri-sultanate capitals.0.name` | Srinagar | سري نكر |  |
+| `polities/kashmiri-sultanate capitals.1.name` | Baramulla | بارامولا |  |
+| `polities/kashmiri-sultanate capitals.2.name` | Nowhatta | **MISSING** |  |
+| `polities/kashmiri-sultanate capitals.3.name` | Nowshera | **MISSING** |  |
+| `polities/kashmiri-sultanate capitals.4.name` | Baramulla | بارامولا |  |
+| `polities/kashmiri-sultanate capitals.5.name` | Sopore | سوبور |  |
+| `polities/kastamonu name` | Kastamonu | **MISSING** |  |
+| `polities/kathmandu name` | Kathmandu | كتمندو |  |
+| `polities/kaya-confederacy name` | Kaya confederacy | كونفدرالية غايا |  |
+| `polities/kazakh-khanate name` | Kazakh Khanate | خانية القازاق |  |
+| `polities/kazakh-khanate capitals.0.name` | Sozak | **MISSING** |  |
+| `polities/kazakh-khanate capitals.1.name` | Sighnaq | سغناق |  |
+| `polities/kazakh-khanate capitals.2.name` | Saray-Jük | ساراي جوك |  |
+| `polities/kazakh-khanate capitals.3.name` | Turkistan | تركستان |  |
+| `polities/kazakh-khanate capitals.4.name` | Tashkent | طشقند |  |
+| `polities/kazakh-khanate capitals.5.name` | Sighnaq | سغناق |  |
+| `polities/kazakhstan name` | Kazakhstan | كازاخستان |  |
+| `polities/kazakhstan capitals.0.name` | Astana | أستانة |  |
+| `polities/kazakhstan capitals.1.name` | Almaty | ألماطة |  |
+| `polities/kedah-perlis-district name` | Kedah-Perlis District | برليس |  |
+| `polities/kedah-perlis-district capitals.0.name` | Kangar | كانجار |  |
+| `polities/kediri-kingdom name` | Kediri Kingdom | **MISSING** |  |
+| `polities/kediri-kingdom capitals.0.name` | Kediri | كديري |  |
+| `polities/kelantan name` | Kelantan | كلنتن |  |
+| `polities/kelantan capitals.0.name` | Kota Bharu | كوتا بهارو |  |
+| `polities/kenmu-restoration name` | Kenmu Restoration | حركة كينمو الإصلاحية |  |
+| `polities/kenmu-restoration capitals.0.name` | Heian-kyō | **MISSING** |  |
+| `polities/khadga-dynasty name` | Khadga Dynasty | **MISSING** |  |
+| `polities/khalji-dynasty name` | Khalji Dynasty | الدولة الخلجية |  |
+| `polities/khalji-dynasty capitals.0.name` | Delhi | دلهي |  |
+| `polities/khalkha-mongols name` | Khalkha Mongols | **MISSING** |  |
+| `polities/khanate-of-bukhara name` | Khanate of Bukhara | خانية بخارى |  |
+| `polities/khanate-of-bukhara capitals.0.name` | Bukhara | بخارى |  |
+| `polities/khanate-of-kazan name` | Khanate of Kazan | خانية قازان |  |
+| `polities/khanate-of-kazan capitals.0.name` | Kazan | قازان |  |
+| `polities/khanate-of-khiva name` | Khanate of Khiva | خانية خيوة |  |
+| `polities/khanate-of-kokand name` | Khanate of Kokand | خانية خوقند |  |
+| `polities/khanate-of-kokand capitals.0.name` | Qoʻqon | قوقند |  |
+| `polities/khanate-of-sibir name` | Khanate of Sibir | خانية سيبير |  |
+| `polities/khanates-of-the-caucasus name` | Khanates of the Caucasus | خانيات القوقاز |  |
+| `polities/kharijites name` | Kharijites | خوارج |  |
+| `polities/khazaria name` | Khazaria | خزر |  |
 | `polities/khedivate-of-egypt name` | Khedivate of Egypt | الخديوية المصرية |  |
+| `polities/khedivate-of-egypt capitals.0.name` | Cairo | القاهرة |  |
+| `polities/khmer-empire name` | Khmer Empire | إمبراطورية الخمير |  |
+| `polities/khmer-empire capitals.0.name` | Koh Ker | **MISSING** |  |
+| `polities/khmer-rouge name` | Khmer Rouge | الخمير الحمر |  |
+| `polities/khoshut-khanate name` | Khoshut Khanate | خانية خوشوت |  |
+| `polities/khoshut-khanate capitals.0.name` | Lhasa | لاسا |  |
+| `polities/khwarezmid-dynasty name` | Khwarezmid Dynasty | سلالة أنوشتكين |  |
+| `polities/khwarezmid-empire name` | Khwarezmid Empire | الدولة الخوارزمية |  |
+| `polities/kidarites name` | Kidarites | كيداريون |  |
+| `polities/kievan-rus name` | Kievan Rus' | روسيا الكييفية |  |
+| `polities/kievan-rus capitals.0.name` | Kyiv | كييف |  |
+| `polities/kimek-kipchak-confederation name` | Kimek-Kipchak confederation | **MISSING** |  |
+| `polities/kingdom-of-adiabene name` | Kingdom of Adiabene | حدياب |  |
+| `polities/kingdom-of-adiabene capitals.0.name` | Erbil | أربيل |  |
+| `polities/kingdom-of-afghanistan name` | Kingdom of Afghanistan | مملكة أفغانستان |  |
+| `polities/kingdom-of-afghanistan capitals.0.name` | Kabul | كابل |  |
+| `polities/kingdom-of-africa name` | Kingdom of Africa | مملكة إفريقيا |  |
+| `polities/kingdom-of-africa capitals.0.name` | Mahdia | المهدية |  |
+| `polities/kingdom-of-alamannia name` | Kingdom of Alamannia | ألامانيا |  |
+| `polities/kingdom-of-alba name` | Kingdom of Alba | **MISSING** |  |
+| `polities/kingdom-of-aragon name` | Kingdom of Aragon | مملكة أرغون |  |
+| `polities/kingdom-of-aragon capitals.0.name` | Jaca City | **MISSING** |  |
+| `polities/kingdom-of-aragon capitals.1.name` | Huesca | **MISSING** |  |
+| `polities/kingdom-of-aragon capitals.2.name` | Zaragoza | سرقسطة |  |
+| `polities/kingdom-of-arles name` | Kingdom of Arles | **MISSING** |  |
+| `polities/kingdom-of-arles capitals.0.name` | Arles | آرل |  |
+| `polities/kingdom-of-armenia name` | Kingdom of Armenia | مملكة أرمينيا |  |
+| `polities/kingdom-of-asturias name` | Kingdom of Asturias | مملكة أشتوريش |  |
 | `polities/kingdom-of-axum name` | Kingdom of Axum | مملكة أكسوم |  |
+| `polities/kingdom-of-axum capitals.0.name` | Axum | أكسوم |  |
+| `polities/kingdom-of-bahrain name` | Kingdom of Bahrain | البحرين |  |
+| `polities/kingdom-of-bahrain capitals.0.name` | Manama | المنامة |  |
+| `polities/kingdom-of-bavaria name` | Kingdom of Bavaria | مملكة بافاريا |  |
+| `polities/kingdom-of-bavaria capitals.0.name` | Munich | ميونخ |  |
+| `polities/kingdom-of-belgium name` | Kingdom of Belgium | بلجيكا |  |
+| `polities/kingdom-of-belgium capitals.0.name` | Brussels | مدينة بروكسل |  |
+| `polities/kingdom-of-bernicia name` | Kingdom of Bernicia | برنيسيا |  |
+| `polities/kingdom-of-bernicia capitals.0.name` | Bamburgh | **MISSING** |  |
+| `polities/kingdom-of-bhutan name` | Kingdom of Bhutan | بوتان |  |
+| `polities/kingdom-of-bhutan capitals.0.name` | Thimphu | تيمفو |  |
+| `polities/kingdom-of-bithynia name` | Kingdom of Bithynia | **MISSING** |  |
+| `polities/kingdom-of-bohemia name` | Kingdom of Bohemia | مملكة بوهيميا |  |
+| `polities/kingdom-of-bohemia capitals.0.name` | Prague | براغ |  |
+| `polities/kingdom-of-bosnia name` | Kingdom of Bosnia | مملكة البوسنة |  |
+| `polities/kingdom-of-bosnia capitals.0.name` | Bobovac | **MISSING** |  |
+| `polities/kingdom-of-bosnia capitals.1.name` | Jajce | يائجة |  |
+| `polities/kingdom-of-brittany name` | Kingdom of Brittany | **MISSING** |  |
+| `polities/kingdom-of-brycheiniog name` | Kingdom of Brycheiniog | **MISSING** |  |
+| `polities/kingdom-of-brycheiniog capitals.0.name` | Talgarth | **MISSING** |  |
+| `polities/kingdom-of-bulgaria name` | Kingdom of Bulgaria | قيصرية بلغاريا |  |
+| `polities/kingdom-of-bulgaria capitals.0.name` | Sofia | صوفيا |  |
+| `polities/kingdom-of-bulungan name` | Kingdom of Bulungan | سلطنة بولونغان |  |
+| `polities/kingdom-of-bulungan capitals.0.name` | Bulungan | **MISSING** |  |
+| `polities/kingdom-of-cambodia name` | Kingdom of Cambodia | مملكة كمبوديا |  |
+| `polities/kingdom-of-cambodia capitals.0.name` | Phnom Penh | بنوم بنه |  |
+| `polities/kingdom-of-cappadocia name` | Kingdom of Cappadocia | مملكة قبادوقية |  |
+| `polities/kingdom-of-cappadocia capitals.0.name` | Caesarea of Cappadocia | قيصرية (مزاكا) |  |
+| `polities/kingdom-of-castile name` | Kingdom of Castile | مملكة قشتالة |  |
+| `polities/kingdom-of-castile capitals.0.name` | Burgos | برغش |  |
+| `polities/kingdom-of-champasak name` | Kingdom of Champasak | مملكة شامباساك |  |
+| `polities/kingdom-of-champasak capitals.0.name` | Champasak | تشامباساك |  |
+| `polities/kingdom-of-commagene name` | Kingdom of Commagene | مملكة قوماجينة |  |
+| `polities/kingdom-of-commagene capitals.0.name` | Samosata | سميساط |  |
+| `polities/kingdom-of-croatia name` | Kingdom of Croatia | مملكة كرواتيا (925–1102) |  |
+| `polities/kingdom-of-cyprus name` | Kingdom of Cyprus | مملكة قبرص |  |
+| `polities/kingdom-of-cyprus capitals.0.name` | Nicosia | نيقوسيا |  |
+| `polities/kingdom-of-dali name` | Kingdom of Dali | مملكة دالي |  |
+| `polities/kingdom-of-dali capitals.0.name` | Dali | دالي |  |
+| `polities/kingdom-of-dambadeniya name` | Kingdom of Dambadeniya | **MISSING** |  |
+| `polities/kingdom-of-dambadeniya capitals.0.name` | Dambadeniya | دنبدانية |  |
+| `polities/kingdom-of-deheubarth name` | Kingdom of Deheubarth | **MISSING** |  |
+| `polities/kingdom-of-deheubarth capitals.0.name` | Dinefwr | **MISSING** |  |
+| `polities/kingdom-of-deira name` | Kingdom of Deira | ديرا |  |
+| `polities/kingdom-of-deira capitals.0.name` | York | يورك |  |
+| `polities/kingdom-of-denmark name` | Kingdom of Denmark | مملكة الدنمارك |  |
+| `polities/kingdom-of-denmark capitals.0.name` | Copenhagen | كوبنهاغن |  |
+| `polities/kingdom-of-duklja name` | Kingdom of Duklja | **MISSING** |  |
+| `polities/kingdom-of-dumnonia name` | Kingdom of Dumnonia | **MISSING** |  |
+| `polities/kingdom-of-dumnonia capitals.0.name` | Isca Dumnoniorum | **MISSING** |  |
+| `polities/kingdom-of-dunoting name` | Kingdom of Dunoting | **MISSING** |  |
+| `polities/kingdom-of-dunoting capitals.0.name` | Criccieth | **MISSING** |  |
+| `polities/kingdom-of-east-anglia name` | Kingdom of East Anglia | مملكة أنجليا الشرقية |  |
 | `polities/kingdom-of-egypt name` | Kingdom of Egypt | المملكة المصرية |  |
+| `polities/kingdom-of-egypt capitals.0.name` | Cairo | القاهرة |  |
+| `polities/kingdom-of-england name` | Kingdom of England | مملكة إنجلترا |  |
+| `polities/kingdom-of-england capitals.0.name` | Winchester | ونشستر |  |
+| `polities/kingdom-of-england capitals.1.name` | London | لندن |  |
+| `polities/kingdom-of-england capitals.2.name` | Westminster | وستمنستر |  |
+| `polities/kingdom-of-england capitals.3.name` | City of London | مدينة لندن |  |
+| `polities/kingdom-of-essex name` | Kingdom of Essex | مملكة إسكس |  |
+| `polities/kingdom-of-essex capitals.0.name` | London | لندن |  |
+| `polities/kingdom-of-etruria name` | Kingdom of Etruria | مملكة إتروريا |  |
+| `polities/kingdom-of-etruria capitals.0.name` | Florence | فلورنسا |  |
+| `polities/kingdom-of-fiji name` | Kingdom of Fiji | **MISSING** |  |
+| `polities/kingdom-of-fiji capitals.0.name` | Levuka | **MISSING** |  |
+| `polities/kingdom-of-france name` | Kingdom of France | مملكة فرنسا |  |
+| `polities/kingdom-of-france capitals.0.name` | Paris | باريس |  |
+| `polities/kingdom-of-france capitals.1.name` | Versailles | فرساي |  |
+| `polities/kingdom-of-france capitals.2.name` | Paris | باريس |  |
+| `polities/kingdom-of-galicia name` | Kingdom of Galicia | مملكة جليقية |  |
+| `polities/kingdom-of-galicia capitals.0.name` | Santiago de Compostela | شنت ياقُب |  |
+| `polities/kingdom-of-galicia capitals.1.name` | Braga | براقرة |  |
+| `polities/kingdom-of-galicia capitals.2.name` | Tui | توي، بونتيفيدرا |  |
+| `polities/kingdom-of-galicia capitals.3.name` | Oviedo | أبيط |  |
+| `polities/kingdom-of-galicia capitals.4.name` | León | ليون |  |
+| `polities/kingdom-of-galicia-volhynia name` | Kingdom of Galicia-Volhynia | **MISSING** |  |
+| `polities/kingdom-of-gampola name` | Kingdom of Gampola | **MISSING** |  |
+| `polities/kingdom-of-gampola capitals.0.name` | Gampola | كنبلة |  |
+| `polities/kingdom-of-georgia name` | Kingdom of Georgia | مملكة جورجيا |  |
+| `polities/kingdom-of-georgia capitals.0.name` | Kutaisi | كوتايسي |  |
+| `polities/kingdom-of-georgia capitals.1.name` | Tbilisi | تبليسي |  |
+| `polities/kingdom-of-germany name` | Kingdom of Germany | مملكة ألمانيا |  |
+| `polities/kingdom-of-germany capitals.0.name` | Regensburg | ريغنسبورغ |  |
+| `polities/kingdom-of-gordyene name` | Kingdom of Gordyene | باقردا |  |
+| `polities/kingdom-of-great-britain name` | Kingdom of Great Britain | مملكة بريطانيا العظمى |  |
+| `polities/kingdom-of-great-britain capitals.0.name` | London | لندن |  |
+| `polities/kingdom-of-greece name` | Kingdom of Greece | مملكة اليونان |  |
+| `polities/kingdom-of-greece capitals.0.name` | Athens | أثينا |  |
+| `polities/kingdom-of-greece capitals.1.name` | Nafplio | نافبليو |  |
+| `polities/kingdom-of-gwent name` | Kingdom of Gwent | **MISSING** |  |
+| `polities/kingdom-of-gwynedd name` | Kingdom of Gwynedd | مملكة غوينيد |  |
+| `polities/kingdom-of-hanover name` | Kingdom of Hanover | مملكة هانوفر |  |
+| `polities/kingdom-of-hanover capitals.0.name` | Hanover | هانوفر |  |
+| `polities/kingdom-of-hawaii name` | Kingdom of Hawaï'i | مملكة هاواي |  |
+| `polities/kingdom-of-hawaii capitals.0.name` | Honolulu | هونولولو |  |
+| `polities/kingdom-of-hawaii capitals.1.name` | Kailua-Kona | كايلوا-كونا |  |
+| `polities/kingdom-of-hawaii capitals.2.name` | Q254861 | وايكيكي |  |
+| `polities/kingdom-of-hawaii capitals.3.name` | Hilo | هيلو |  |
+| `polities/kingdom-of-hawaii capitals.4.name` | Lahaina | لاهاينا |  |
+| `polities/kingdom-of-hawaii capitals.5.name` | Lahaina | لاهاينا |  |
+| `polities/kingdom-of-hejaz name` | Kingdom of Hejaz | مملكة الحجاز |  |
+| `polities/kingdom-of-hejaz capitals.0.name` | Mecca | مكة المكرمة |  |
+| `polities/kingdom-of-hejaz-and-nejd name` | Kingdom of Hejaz and Nejd | **MISSING** |  |
+| `polities/kingdom-of-henan name` | Kingdom of Henan | **MISSING** |  |
+| `polities/kingdom-of-hungary name` | Kingdom of Hungary | مملكة المجر |  |
+| `polities/kingdom-of-hungary capitals.0.name` | Budapest | بودابست |  |
+| `polities/kingdom-of-hungary capitals.1.name` | Bratislava | براتيسلافا |  |
+| `polities/kingdom-of-hungary capitals.2.name` | Buda | بودا |  |
+| `polities/kingdom-of-hungary capitals.3.name` | Visegrád | فيشغراد |  |
+| `polities/kingdom-of-hungary capitals.4.name` | Timișoara | تيميشوارا |  |
+| `polities/kingdom-of-hungary capitals.5.name` | Esztergom | ازترغوم |  |
+| `polities/kingdom-of-hungary capitals.6.name` | Székesfehérvár | سيكشفهيرفار |  |
+| `polities/kingdom-of-iceland name` | Kingdom of Iceland | مملكة آيسلندا |  |
+| `polities/kingdom-of-iceland capitals.0.name` | Reykjavík | ريكيافيك |  |
+| `polities/kingdom-of-imereti name` | Kingdom of Imereti | مملكة إيميريتي |  |
+| `polities/kingdom-of-imereti capitals.0.name` | Kutaisi | كوتايسي |  |
+| `polities/kingdom-of-iraq name` | Kingdom of Iraq | المملكة العراقية |  |
+| `polities/kingdom-of-iraq capitals.0.name` | Baghdad | بغداد |  |
+| `polities/kingdom-of-israel name` | Kingdom of Israel | مملكة إسرائيل |  |
+| `polities/kingdom-of-italy name` | Kingdom of Italy | مملكة إيطاليا |  |
+| `polities/kingdom-of-italy capitals.0.name` | Turin | تورينو |  |
+| `polities/kingdom-of-italy capitals.1.name` | Florence | فلورنسا |  |
+| `polities/kingdom-of-italy capitals.2.name` | Rome | روما |  |
+| `polities/kingdom-of-italy-napoleonic name` | Kingdom of Italy (Napoleonic) | مملكة إيطاليا النابوليونية |  |
+| `polities/kingdom-of-italy-napoleonic capitals.0.name` | Milan | ميلانو |  |
+| `polities/kingdom-of-janggala name` | Kingdom of Janggala | **MISSING** |  |
+| `polities/kingdom-of-jerusalem name` | Kingdom of Jerusalem | مملكة بيت المقدس |  |
+| `polities/kingdom-of-jerusalem capitals.0.name` | Jerusalem | القدس |  |
+| `polities/kingdom-of-jordan name` | Kingdom of Jordan | الأردن |  |
+| `polities/kingdom-of-jordan capitals.0.name` | Amman | عَمَّان |  |
+| `polities/kingdom-of-judah name` | Kingdom of Judah | مملكة يهوذا |  |
+| `polities/kingdom-of-judah capitals.0.name` | Jerusalem | القدس |  |
+| `polities/kingdom-of-kakheti name` | Kingdom of Kakheti | مملكة كاخيتي |  |
+| `polities/kingdom-of-kakheti capitals.0.name` | Gremi | **MISSING** |  |
+| `polities/kingdom-of-kartli name` | Kingdom of Kartli | مملكة كارتلي |  |
+| `polities/kingdom-of-kartli capitals.0.name` | Tbilisi | تبليسي |  |
+| `polities/kingdom-of-kartli-kakheti name` | Kingdom of Kartli-Kakheti | مملكة كارتلي-كاخيتي |  |
+| `polities/kingdom-of-kent name` | Kingdom of Kent | مملكة كنت |  |
+| `polities/kingdom-of-kent capitals.0.name` | Canterbury | كانتربيري |  |
+| `polities/kingdom-of-khotan name` | Kingdom of Khotan | مملكة خوتان |  |
+| `polities/kingdom-of-khotan capitals.0.name` | Hotan | خوتان |  |
+| `polities/kingdom-of-kongo name` | Kingdom of Kongo | مملكة الكونغو |  |
+| `polities/kingdom-of-kongo capitals.0.name` | M'banza-Kongo | مبانزا كونغو |  |
+| `polities/kingdom-of-kotte name` | Kingdom of Kotte | **MISSING** |  |
+| `polities/kingdom-of-kotte capitals.0.name` | Sri Jayawardenepura Kotte | سري جاياواردنابورا كوتي |  |
 | `polities/kingdom-of-kush name` | Kingdom of Kush | مملكة كوش |  |
+| `polities/kingdom-of-laos name` | Kingdom of Laos | مملكة لاوس |  |
+| `polities/kingdom-of-lazica name` | Kingdom of Lazica | **MISSING** |  |
+| `polities/kingdom-of-leon name` | Kingdom of León | مملكة ليون |  |
+| `polities/kingdom-of-leon capitals.0.name` | León | ليون |  |
+| `polities/kingdom-of-libya name` | Kingdom of Libya | المملكة الليبية |  |
+| `polities/kingdom-of-lindsey name` | Kingdom of Lindsey | مملكة ليندسي |  |
+| `polities/kingdom-of-lindsey capitals.0.name` | Lincoln | لينكن |  |
+| `polities/kingdom-of-lower-burgundy name` | Kingdom of Lower Burgundy | **MISSING** |  |
+| `polities/kingdom-of-luang-phrabang name` | Kingdom of Luang Phrabang | مملكة لوانغ فرابانغ |  |
+| `polities/kingdom-of-luang-phrabang capitals.0.name` | Luang Prabang | لوانغ برابانغ |  |
+| `polities/kingdom-of-lunda name` | Kingdom of Lunda | **MISSING** |  |
+| `polities/kingdom-of-lysimachus name` | Kingdom of Lysimachus | ليسيماخوس |  |
+| `polities/kingdom-of-majorca name` | Kingdom of Majorca | مملكة مايوركا |  |
+| `polities/kingdom-of-majorca capitals.0.name` | Perpignan | بربنية |  |
+| `polities/kingdom-of-mann name` | Kingdom of Mann | **MISSING** |  |
+| `polities/kingdom-of-mercia name` | Kingdom of Mercia | مرسيا |  |
+| `polities/kingdom-of-mercia capitals.0.name` | Tamworth | **MISSING** |  |
+| `polities/kingdom-of-monaco name` | Kingdom of Monaco | **MISSING** |  |
+| `polities/kingdom-of-montenegro name` | Kingdom of Montenegro | مملكة الجبل الأسود |  |
+| `polities/kingdom-of-montenegro capitals.0.name` | Cetinje | ستنيي |  |
+| `polities/kingdom-of-morgannwg name` | Kingdom of Morgannwg | **MISSING** |  |
+| `polities/kingdom-of-mrauk-u name` | Kingdom of Mrauk U | مملكة مروق يو |  |
+| `polities/kingdom-of-mrauk-u capitals.0.name` | Mrauk U | **MISSING** |  |
+| `polities/kingdom-of-mrauk-u capitals.1.name` | Launggyet | **MISSING** |  |
+| `polities/kingdom-of-mysore name` | Kingdom of Mysore | مملكة ميسور |  |
+| `polities/kingdom-of-mysore capitals.0.name` | Mysore | ميسور |  |
+| `polities/kingdom-of-mysore capitals.1.name` | Mysore | ميسور |  |
+| `polities/kingdom-of-mysore capitals.2.name` | Srirangapatna | **MISSING** |  |
+| `polities/kingdom-of-naples name` | Kingdom of Naples | مملكة نابولي |  |
+| `polities/kingdom-of-naples capitals.0.name` | Naples | نابولي |  |
+| `polities/kingdom-of-naples-napoleonic name` | Kingdom of Naples (Napoleonic) | مملكة نابولي (1805-1815) |  |
+| `polities/kingdom-of-naples-napoleonic capitals.0.name` | Naples | نابولي |  |
+| `polities/kingdom-of-navarre name` | Kingdom of Navarre | مملكة نبرة |  |
+| `polities/kingdom-of-navarre capitals.0.name` | Pamplona | بنبلونة |  |
+| `polities/kingdom-of-nepal name` | Kingdom of Nepal | مملكة نيبال |  |
+| `polities/kingdom-of-nepal capitals.0.name` | Kathmandu | كتمندو |  |
+| `polities/kingdom-of-neustria name` | Kingdom of Neustria | نيوستريا |  |
+| `polities/kingdom-of-neustria capitals.0.name` | Soissons | سواسون |  |
+| `polities/kingdom-of-northumbria name` | Kingdom of Northumbria | نورثمبريا |  |
+| `polities/kingdom-of-norway name` | Kingdom of Norway | **MISSING** |  |
+| `polities/kingdom-of-numidia name` | Kingdom of Numidia | يوغرطة |  |
+| `polities/kingdom-of-osroene name` | Kingdom of Osroene | مملكة الرها |  |
+| `polities/kingdom-of-osroene capitals.0.name` | Edessa | الرها |  |
+| `polities/kingdom-of-pajang name` | Kingdom of Pajang | سلطنة باجانج |  |
+| `polities/kingdom-of-pamplona name` | Kingdom of Pamplona | **MISSING** |  |
+| `polities/kingdom-of-pergamon name` | Kingdom of Pergamon | **MISSING** |  |
+| `polities/kingdom-of-pergamon capitals.0.name` | Pergamon | فرغامس |  |
+| `polities/kingdom-of-pinya name` | Kingdom of Pinya | **MISSING** |  |
+| `polities/kingdom-of-poland name` | Kingdom of Poland | مملكة بولندا |  |
+| `polities/kingdom-of-poland capitals.0.name` | Gniezno | جنازنة |  |
+| `polities/kingdom-of-polonnaruwa name` | Kingdom of Polonnaruwa | مملكة بلناروة |  |
+| `polities/kingdom-of-polonnaruwa capitals.0.name` | Polonnaruwa | بلناروة |  |
+| `polities/kingdom-of-pontus name` | Kingdom of Pontus | مملكة البنطس |  |
+| `polities/kingdom-of-pontus capitals.0.name` | Amasya | أماسية |  |
+| `polities/kingdom-of-pontus capitals.1.name` | Sinop | سينوب |  |
+| `polities/kingdom-of-portugal name` | Kingdom of Portugal | مملكة البرتغال |  |
+| `polities/kingdom-of-portugal capitals.0.name` | Coimbra | قلمرية |  |
+| `polities/kingdom-of-portugal capitals.1.name` | Lisbon | لشبونة |  |
+| `polities/kingdom-of-portugal capitals.2.name` | Rio de Janeiro | ريو دي جانيرو |  |
+| `polities/kingdom-of-portugal capitals.3.name` | Lisbon | لشبونة |  |
+| `polities/kingdom-of-powys name` | Kingdom of Powys | مملكة بويز |  |
+| `polities/kingdom-of-powys capitals.0.name` | Wroxeter | **MISSING** |  |
+| `polities/kingdom-of-powys-fadog name` | Kingdom of Powys Fadog | **MISSING** |  |
+| `polities/kingdom-of-powys-fadog capitals.0.name` | Castell Dinas Brân | **MISSING** |  |
+| `polities/kingdom-of-powys-wenwynwyn name` | Kingdom of Powys Wenwynwyn | **MISSING** |  |
+| `polities/kingdom-of-powys-wenwynwyn capitals.0.name` | Welshpool | **MISSING** |  |
+| `polities/kingdom-of-prussia name` | Kingdom of Prussia | مملكة بروسيا |  |
+| `polities/kingdom-of-prussia capitals.0.name` | Klaipėda | كلايبيدا |  |
+| `polities/kingdom-of-rheged name` | Kingdom of Rheged | **MISSING** |  |
+| `polities/kingdom-of-rheged capitals.0.name` | Carlisle | كارلايل، كمبريا |  |
+| `polities/kingdom-of-romania name` | Kingdom of Romania | مملكة رومانيا |  |
+| `polities/kingdom-of-romania capitals.0.name` | Bucharest | بوخارست |  |
+| `polities/kingdom-of-romania capitals.1.name` | Iași | ياش |  |
+| `polities/kingdom-of-romania capitals.2.name` | Bucharest | بوخارست |  |
+| `polities/kingdom-of-sarawak name` | Kingdom of Sarawak | مملكة سراوق |  |
+| `polities/kingdom-of-sarawak capitals.0.name` | Kuching | كوتشينغ |  |
+| `polities/kingdom-of-sardinia name` | Kingdom of Sardinia | مملكة سردينيا (1720 - 1861) |  |
+| `polities/kingdom-of-saudi-arabia name` | Kingdom of Saudi Arabia | السعودية |  |
+| `polities/kingdom-of-saudi-arabia capitals.0.name` | Riyadh | الرياض |  |
+| `polities/kingdom-of-saxony name` | Kingdom of Saxony | مملكة سكسونيا |  |
+| `polities/kingdom-of-saxony capitals.0.name` | Dresden | درسدن |  |
+| `polities/kingdom-of-scotland name` | Kingdom of Scotland | مملكة إسكتلندا |  |
+| `polities/kingdom-of-scotland capitals.0.name` | Scone | سكون |  |
+| `polities/kingdom-of-scotland capitals.1.name` | Edinburgh | إدنبرة |  |
+| `polities/kingdom-of-seisyllwg name` | Kingdom of Seisyllwg | **MISSING** |  |
+| `polities/kingdom-of-serbia name` | Kingdom of Serbia | مملكة صربيا (العصور الوسطى) |  |
+| `polities/kingdom-of-sicily name` | Kingdom of Sicily | مملكة صقلية |  |
+| `polities/kingdom-of-sicily capitals.0.name` | Palermo | باليرمو |  |
+| `polities/kingdom-of-sicily capitals.1.name` | Naples | نابولي |  |
+| `polities/kingdom-of-sicily capitals.2.name` | Catania | قطانية |  |
+| `polities/kingdom-of-singapura name` | Kingdom of Singapura | مملكة سنغابورا |  |
+| `polities/kingdom-of-sobrarbe name` | Kingdom of Sobrarbe | **MISSING** |  |
+| `polities/kingdom-of-sobrarbe capitals.0.name` | Aínsa | **MISSING** |  |
+| `polities/kingdom-of-soissons name` | Kingdom of Soissons | مملكة سواسون |  |
+| `polities/kingdom-of-soissons capitals.0.name` | Soissons | سواسون |  |
+| `polities/kingdom-of-sophene name` | Kingdom of Sophene | مملكة سوفين |  |
+| `polities/kingdom-of-spain name` | Kingdom of Spain | إسبانيا |  |
+| `polities/kingdom-of-spain capitals.0.name` | Toledo city | **MISSING** |  |
+| `polities/kingdom-of-spain capitals.1.name` | Madrid city | مجريط |  |
+| `polities/kingdom-of-spain capitals.2.name` | Valladolid city | **MISSING** |  |
+| `polities/kingdom-of-sussex name` | Kingdom of Sussex | مملكة ساسكس |  |
+| `polities/kingdom-of-sweden name` | Kingdom of Sweden | تاريخ السويد (800 – 1521) |  |
+| `polities/kingdom-of-syrmia name` | Kingdom of Syrmia | **MISSING** |  |
+| `polities/kingdom-of-thailand name` | Kingdom of Thailand | تايلاند |  |
+| `polities/kingdom-of-thailand capitals.0.name` | Bangkok | بانكوك |  |
+| `polities/kingdom-of-the-franks name` | Kingdom of the Franks | **MISSING** |  |
+| `polities/kingdom-of-the-gepids name` | Kingdom of the Gepids | غبيديون |  |
+| `polities/kingdom-of-the-iberians name` | Kingdom of the Iberians | مملكة الأيبيريين |  |
+| `polities/kingdom-of-the-isles name` | Kingdom of the Isles | مملكة الجزر |  |
+| `polities/kingdom-of-the-lombards name` | Kingdom of the Lombards | مملكة لومبارديا |  |
+| `polities/kingdom-of-the-lombards capitals.0.name` | Pavia | بابية |  |
+| `polities/kingdom-of-the-suebi name` | Kingdom of the Suebi | مملكة السويبيين |  |
+| `polities/kingdom-of-the-suebi capitals.0.name` | Braga | براقرة |  |
+| `polities/kingdom-of-the-two-sicilies name` | Kingdom of the Two Sicilies | مملكة الصقليتين |  |
+| `polities/kingdom-of-thessalonica name` | Kingdom of Thessalonica | مملكة سالونيك |  |
+| `polities/kingdom-of-thessalonica capitals.0.name` | Thessaloniki | سالونيك |  |
+| `polities/kingdom-of-thuringia name` | Kingdom of Thuringia | باسينا تورينغن |  |
+| `polities/kingdom-of-urartu name` | Kingdom of Urartu | أورارتو |  |
+| `polities/kingdom-of-vaspurakan name` | Kingdom of Vaspurakan | **MISSING** |  |
+| `polities/kingdom-of-vaspurakan capitals.0.name` | Van | وان |  |
+| `polities/kingdom-of-vientiane name` | Kingdom of Vientiane | مملكة فيانتيان |  |
+| `polities/kingdom-of-vientiane capitals.0.name` | Vientiane | فيينتيان |  |
+| `polities/kingdom-of-wessex name` | Kingdom of Wessex | مملكة وسكس |  |
+| `polities/kingdom-of-wessex capitals.0.name` | Winchester | ونشستر |  |
+| `polities/kingdom-of-westphalia name` | Kingdom of Westphalia | مملكة فستفالن |  |
+| `polities/kingdom-of-westphalia capitals.0.name` | Kassel | كاسل |  |
+| `polities/kingdom-of-wurttemberg name` | Kingdom of Württemberg | مملكة فورتمبيرغ |  |
+| `polities/kingdom-of-wurttemberg capitals.0.name` | Stuttgart | شتوتغارت |  |
+| `polities/kingdom-of-yemen name` | Kingdom of Yemen | المملكة المتوكلية اليمنية |  |
+| `polities/kingdom-of-yemen capitals.0.name` | Old City of Taiz | تعز القديمة |  |
+| `polities/kingdom-of-yemen capitals.1.name` | Sanaa | صنعاء |  |
+| `polities/kingdom-of-yugoslavia name` | Kingdom of Yugoslavia | مملكة يوغسلافيا |  |
+| `polities/kingdom-of-yugoslavia capitals.0.name` | Belgrade | بلغراد |  |
+| `polities/kingdoms-of-the-lombards name` | Kingdoms of the Lombards | مملكة الفرنجة الوسطى |  |
+| `polities/kingdoms-of-the-lombards capitals.0.name` | Aachen | آخن |  |
+| `polities/konbaung-dynasty name` | Konbaung Dynasty | أسرة كونباونغ |  |
+| `polities/korean-empire name` | Korean Empire | إمبراطورية كوريا |  |
+| `polities/korean-empire capitals.0.name` | Hanseongbu | هانسونغ بو |  |
+| `polities/korean-jin name` | Korean Jin | مملكة جن |  |
+| `polities/kosovo name` | Kosovo | كوسوفو |  |
+| `polities/kosovo capitals.0.name` | Pristina | برشتينة |  |
+| `polities/kuomintang name` | Kuomintang | الكومينتانغ |  |
 | `polities/kushan-empire name` | Kushan Empire | الإمبراطورية الكوشانية |  |
+| `polities/kushan-empire capitals.0.name` | Bagram | بكرام |  |
+| `polities/kutai-kingdom name` | Kutai Kingdom | **MISSING** |  |
+| `polities/kyrgyzstan name` | Kyrgyzstan | قرغيزستان |  |
+| `polities/kyrgyzstan capitals.0.name` | Bishkek | بيشكك |  |
 | `polities/lakhmid-kingdom name` | Lakhmid Kingdom | مناذرة |  |
+| `polities/lakhmid-kingdom capitals.0.name` | Al-Hirah | الحيرة |  |
+| `polities/lan-na name` | Lan Na | **MISSING** |  |
+| `polities/lan-na-kingdom name` | Lan Na Kingdom | **MISSING** |  |
+| `polities/lan-xang name` | Lan Xang | مملكة لان سانغ |  |
+| `polities/lan-xang capitals.0.name` | Luang Prabang | لوانغ برابانغ |  |
+| `polities/lan-xang capitals.1.name` | Vientiane | فيينتيان |  |
+| `polities/land-chenla name` | Land Chenla | **MISSING** |  |
+| `polities/laomedon name` | Laomedon | **MISSING** |  |
+| `polities/late-pallava-empire name` | Late Pallava Empire | سلالة بالافا |  |
+| `polities/late-pallava-empire capitals.0.name` | Kanchipuram | كانتشيبورام |  |
+| `polities/later-han name` | Later Han | سلالة هان المتأخرة الحاكمة |  |
+| `polities/later-jin name` | Later Jin | سلالة جين المتأخرة الحاكمة |  |
+| `polities/later-jin capitals.0.name` | Taiyuan | تاي يوان |  |
+| `polities/later-jin-dynasty name` | Later Jin Dynasty | جين المتأخرة (1616-1636) |  |
+| `polities/later-jin-dynasty capitals.0.name` | Shenyang | شنيانغ |  |
+| `polities/later-liang name` | Later Liang | **MISSING** |  |
+| `polities/later-liang-dynasty name` | Later Liang Dynasty | سلالة ليانغ المتأخرة الحاكمة |  |
+| `polities/later-liang-dynasty capitals.0.name` | Luoyang | لويانغ |  |
+| `polities/later-mayan-city-states name` | Later Mayan City-States | **MISSING** |  |
+| `polities/later-qin name` | Later Qin | **MISSING** |  |
+| `polities/later-qin capitals.0.name` | Chang'an | تشانغآن |  |
+| `polities/later-shu name` | Later Shu | **MISSING** |  |
+| `polities/later-shu capitals.0.name` | Chengdu | تشنغدو |  |
+| `polities/later-tang name` | Later Tang | سلالة تانغ المتأخرة الحاكمة |  |
+| `polities/later-tang capitals.0.name` | Daming County | **MISSING** |  |
+| `polities/later-western-liang name` | Later Western Liang | **MISSING** |  |
+| `polities/later-western-liang capitals.0.name` | Jiangling County | **MISSING** |  |
+| `polities/later-yan name` | Later Yan | سلالة يان المتأخرة |  |
+| `polities/later-zhao name` | Later Zhao | سلالة تشاو المتأخرة |  |
+| `polities/later-zhao capitals.0.name` | Ye | **MISSING** |  |
+| `polities/later-zhou name` | Later Zhou | **MISSING** |  |
+| `polities/later-zhou capitals.0.name` | Kaifeng | كايفنغ |  |
+| `polities/latin-empire name` | Latin Empire | الإمبراطورية اللاتينية |  |
+| `polities/latin-empire capitals.0.name` | Constantinople | القسطنطينية |  |
+| `polities/lavo-kingdom name` | Lavo Kingdom | **MISSING** |  |
+| `polities/lazica name` | Lazica | لازيكا |  |
+| `polities/lazica capitals.0.name` | Nokalakevi | **MISSING** |  |
+| `polities/le-dynasty name` | Lê Dynasty | أسرة لي |  |
+| `polities/lebanon name` | Lebanon | لبنان |  |
+| `polities/lebanon capitals.0.name` | Beirut | بيروت |  |
+| `polities/lesotho name` | Lesotho | ليسوتو |  |
+| `polities/lesotho capitals.0.name` | Maseru | ماسيرو |  |
+| `polities/liang-dynasty name` | Liang Dynasty | سلالة ليانغ |  |
+| `polities/liang-dynasty capitals.0.name` | Jiankang | **MISSING** |  |
+| `polities/liang-dynasty capitals.1.name` | Nanjing | نانجينغ |  |
+| `polities/liao-dynasty name` | Liao Dynasty | مملكة لياو |  |
+| `polities/liao-dynasty capitals.0.name` | Lindong Town | **MISSING** |  |
+| `polities/liaodong name` | Liaodong | **MISSING** |  |
+| `polities/libyan-arab-republic name` | Libyan Arab Republic | الجمهورية العربية الليبية |  |
+| `polities/libyan-arab-republic capitals.0.name` | Tripoli | طرابلس |  |
+| `polities/ligurian-republic name` | Ligurian Republic | الجمهورية الليغورية |  |
+| `polities/ligurian-republic capitals.0.name` | Genoa | جنوة |  |
+| `polities/linjiang name` | Linjiang | **MISSING** |  |
+| `polities/liu-song-dynasty name` | Liu Song Dynasty | سلالة ليو سونغ الحاكمة |  |
+| `polities/liu-song-dynasty capitals.0.name` | Jiankang | **MISSING** |  |
+| `polities/livonian-brothers-of-the-sword name` | Livonian Brothers of the Sword | أخوة السيف الليفونيون |  |
+| `polities/livonian-conference name` | Livonian Conference | الليفونية |  |
+| `polities/lodi-dynasty name` | Lodi Dynasty | لودهيون |  |
+| `polities/lodi-dynasty capitals.0.name` | Delhi | دلهي |  |
+| `polities/lohara-dynasty name` | Lohara Dynasty | سلالة لوهارا |  |
+| `polities/lombards name` | Lombards | لومبارديون |  |
+| `polities/los-altos name` | Los Altos | لوس ألتوس |  |
+| `polities/los-altos capitals.0.name` | Quetzaltenango | كويتزالتنانغو |  |
+| `polities/lotharingia name` | Lotharingia | لوثارينجيا |  |
+| `polities/lotharingia capitals.0.name` | Aachen | آخن |  |
+| `polities/lower-burgundy name` | Lower Burgundy | **MISSING** |  |
 | `polities/lower-egypt name` | Lower Egypt | مصر السفلى |  |
+| `polities/lu name` | Lu | ليو |  |
+| `polities/lu capitals.0.name` | Qufu | تشيوفو |  |
+| `polities/luxembourg name` | Luxembourg | لوكسمبورغ |  |
+| `polities/luxembourg capitals.0.name` | Luxembourg | مدينة لوكسمبورغ |  |
+| `polities/lydia name` | Lydia | لوذية |  |
+| `polities/lydia capitals.0.name` | Sardis | سارد |  |
+| `polities/mac-dynasty name` | Mạc Dynasty | **MISSING** |  |
 | `polities/macedonian-empire name` | Macedonian Empire | مملكة مقدونيا |  |
+| `polities/madagascar name` | Madagascar | مدغشقر |  |
+| `polities/madagascar capitals.0.name` | Antananarivo | أنتانانريفو |  |
+| `polities/magadha-haryanka-dynasty name` | Magadha - Haryanka Dynasty | **MISSING** |  |
+| `polities/magadha-shaishunaga-dynasty name` | Magadha - Shaishunaga Dynasty | **MISSING** |  |
+| `polities/magadha-shaishunaga-dynasty capitals.0.name` | Rajgir | راجغير |  |
+| `polities/magna-frisia name` | Magna Frisia | المملكة الفريزية |  |
+| `polities/magna-frisia capitals.0.name` | Utrecht | **MISSING** |  |
+| `polities/magyars name` | Magyars | مجريون |  |
+| `polities/mahajanapadas name` | Mahajanapadas | ماهاجانابادا |  |
+| `polities/mahameghavahana-dynasty name` | Mahameghavahana Dynasty | **MISSING** |  |
+| `polities/mahan-confederacy name` | Mahan confederacy | كونفدرالية ماهان |  |
+| `polities/mahdids name` | Mahdids | بني مهدي |  |
+| `polities/mahdist-state name` | Mahdist State | الدولة المهدية |  |
+| `polities/mahdist-state capitals.0.name` | Omdurman | أم درمان |  |
+| `polities/maitraka-dynasty name` | Maitraka Dynasty | **MISSING** |  |
+| `polities/maitraka-dynasty capitals.0.name` | Vallabhi | **MISSING** |  |
+| `polities/majapahit name` | Majapahit | ماجاباهيت |  |
+| `polities/majapahit capitals.0.name` | Trowulan Temple | ترولان |  |
+| `polities/majeerteen-sultanate name` | Majeerteen Sultanate | سلطنة مجرتين |  |
+| `polities/majeerteen-sultanate capitals.0.name` | Ras Hafun | رأس حافون‎ |  |
+| `polities/makuria name` | Makuria | **MISSING** |  |
+| `polities/makuria-kingdom name` | Makuria Kingdom | **MISSING** |  |
+| `polities/malawi name` | Malawi | ملاوي |  |
+| `polities/malawi capitals.0.name` | Lilongwe | ليلونغوي |  |
+| `polities/malawi capitals.1.name` | Zomba | زومبا |  |
+| `polities/malaya name` | Malaya | لانغكاسوكا |  |
+| `polities/malaysia name` | Malaysia | ماليزيا |  |
+| `polities/mali-empire name` | Mali Empire | مملكة مالي |  |
+| `polities/mali-empire capitals.0.name` | Kangaba | كانجابا |  |
+| `polities/mali-federation name` | Mali Federation | اتحاد مالي |  |
+| `polities/mali-federation capitals.0.name` | Dakar | دكار |  |
+| `polities/malta name` | Malta | مالطا |  |
+| `polities/malta capitals.0.name` | Valletta | البلد |  |
+| `polities/mamertines name` | Mamertines | **MISSING** |  |
+| `polities/mamluk-dynasty name` | Mamluk Dynasty | مماليك الهند |  |
+| `polities/mamluk-dynasty capitals.0.name` | Delhi | دلهي |  |
 | `polities/mamluk-sultanate name` | Mamluk Sultanate | الدولة المملوكية |  |
+| `polities/mamluk-sultanate capitals.0.name` | Cairo | القاهرة |  |
+| `polities/maratha-empire name` | Maratha Empire | إمبراطورية ماراثا |  |
+| `polities/maratha-empire capitals.0.name` | Raigad Fort | **MISSING** |  |
+| `polities/margraviate-of-brandenburg name` | Margraviate of Brandenburg | مرغريفية براندنبورغ |  |
+| `polities/margraviate-of-moravia name` | Margraviate of Moravia | مارغريفية مورافيا |  |
+| `polities/margraviate-of-moravia capitals.0.name` | Olomouc | أولوموتس |  |
+| `polities/marinid-sultanate name` | Marinid Sultanate | الدولة المرينية |  |
+| `polities/marinid-sultanate capitals.0.name` | Fez | فاس |  |
+| `polities/massina-empire name` | Massina Empire | إمبراطورية المسينة |  |
+| `polities/mataram-kingdom name` | Mataram Kingdom | مملكة ماتارام |  |
+| `polities/mataram-sultanate name` | Mataram Sultanate | سلطنة ماتارام |  |
+| `polities/mataram-sultanate capitals.0.name` | Kotagede | **MISSING** |  |
+| `polities/mataram-sultanate capitals.1.name` | Kerto | **MISSING** |  |
+| `polities/mataram-sultanate capitals.2.name` | Pleret | **MISSING** |  |
+| `polities/mataram-sultanate capitals.3.name` | Kartasura | **MISSING** |  |
+| `polities/maukhari-dynasty name` | Maukhari Dynasty | **MISSING** |  |
+| `polities/maukhari-dynasty capitals.0.name` | Kannauj | قنوج |  |
+| `polities/mauretania name` | Mauretania | موريطنية |  |
+| `polities/mauritania name` | Mauritania | موريتانيا |  |
+| `polities/mauritania capitals.0.name` | Nouakchott | نواكشوط |  |
+| `polities/mauritius name` | Mauritius | موريشيوس |  |
+| `polities/mauritius capitals.0.name` | Port Louis | بورت لويس |  |
+| `polities/maurya-empire name` | Maurya Empire | الإمبراطورية الماورية |  |
 | `polities/mayan-city-states name` | Mayan City-States | دويلات المايا |  |
+| `polities/maynila name` | Maynila | کوتا سلودوڠ |  |
+| `polities/median-kingdom name` | Median Kingdom | المملكة الميدية |  |
+| `polities/median-kingdom capitals.0.name` | Ecbatana | إكباتان |  |
+| `polities/merina-kingdom name` | Merina Kingdom | مملكة ميرينا |  |
+| `polities/merina-kingdom capitals.0.name` | Antananarivo | أنتانانريفو |  |
+| `polities/merovingian-empire name` | Merovingian Empire | **MISSING** |  |
+| `polities/mexicans name` | Mexicans | مكسيكيون |  |
+| `polities/mexico name` | Mexico | المكسيك |  |
+| `polities/mexico capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/michoacan name` | Michoacán | دولة تاراسكان |  |
+| `polities/michoacan capitals.0.name` | Tzintzuntzan | **MISSING** |  |
+| `polities/micronesia name` | Micronesia | ولايات ميكرونيسيا المتحدة |  |
+| `polities/micronesia capitals.0.name` | Palikir | باليكير |  |
+| `polities/micronesia capitals.1.name` | Kolonia | **MISSING** |  |
 | `polities/middle-kingdom-of-egypt name` | Middle Kingdom of Egypt | المملكة المصرية الوسطى |  |
+| `polities/min name` | Min | **MISSING** |  |
+| `polities/min capitals.0.name` | Fuzhou | فوزهو |  |
+| `polities/minaeans name` | Minaeans | مملكة معين |  |
+| `polities/minaeans capitals.0.name` | Qarnawu | قرناو |  |
+| `polities/ming-dynasty name` | Ming Dynasty | سلالة مينغ الحاكمة |  |
+| `polities/ming-dynasty capitals.0.name` | Yingtian Fu | **MISSING** |  |
+| `polities/ming-dynasty capitals.1.name` | Yingtian Fu | **MISSING** |  |
+| `polities/ming-dynasty capitals.2.name` | Shuntian Fu | **MISSING** |  |
+| `polities/ming-dynasty capitals.3.name` | Shuntian Fu | **MISSING** |  |
+| `polities/minoan-civilization name` | Minoan civilization | حضارة مينوسية |  |
+| `polities/minyue name` | Minyue | **MISSING** |  |
+| `polities/mitanni name` | Mitanni | ميتاني |  |
+| `polities/mitanni capitals.0.name` | Tell el Fakhariya | تل الفخيرية |  |
+| `polities/moghulistan name` | Moghulistan | مغولستان |  |
+| `polities/molossians name` | Molossians | **MISSING** |  |
+| `polities/mongol-empire name` | Mongol Empire | إمبراطورية المغول |  |
+| `polities/mongol-empire capitals.0.name` | Avarga | أفارجا |  |
+| `polities/mongol-empire capitals.1.name` | Karakorum | قراقورم |  |
+| `polities/mongol-empire capitals.2.name` | Khanbaliq | خانباليق |  |
+| `polities/mongolia name` | Mongolia | منغوليا |  |
+| `polities/mongolia capitals.0.name` | Ulaanbaatar | أولان باتور |  |
+| `polities/mongolian-peoples-republic name` | Mongolian People's Republic | الجمهورية الشعبية المنغولية |  |
+| `polities/mongolian-peoples-republic capitals.0.name` | Ulaanbaatar | أولان باتور |  |
+| `polities/montenegro name` | Montenegro | الجبل الأسود |  |
+| `polities/montenegro capitals.0.name` | Podgorica | بودغوريتسا |  |
+| `polities/moravian-serbia name` | Moravian Serbia | صربيا المورافية |  |
+| `polities/moravian-serbia capitals.0.name` | Kruševac | كروشيفاتس |  |
+| `polities/morocco name` | Morocco | المغرب |  |
+| `polities/morocco capitals.0.name` | Rabat | الرباط |  |
+| `polities/mosquito-kingdom name` | Mosquito Kingdom | ساحل البعوض |  |
+| `polities/mosquito-kingdom capitals.0.name` | Bluefields | بلوفيلدز |  |
+| `polities/mozambique name` | Mozambique | موزمبيق |  |
+| `polities/mozambique capitals.0.name` | Maputo | مابوتو |  |
+| `polities/mughal-empire name` | Mughal Empire | سلطنة مغول الهند |  |
+| `polities/mughal-empire capitals.0.name` | Agra | أغرة |  |
+| `polities/mughal-empire capitals.1.name` | Fatehpur Sikri | فتحبور سيكري |  |
+| `polities/mughal-empire capitals.2.name` | Old Delhi | دلهي القديمة |  |
 | `polities/muhammad-ali-dynasty name` | Muhammad Ali Dynasty | الأسرة العلوية |  |
+| `polities/muzaffarids name` | Muzaffarids | آل مظفر |  |
+| `polities/mycenaean-greece name` | Mycenaean Greece | يونان الموكيانية |  |
+| `polities/myinsaing-kingdom name` | Myinsaing Kingdom | مملكة مينساينج |  |
+| `polities/nabataeans name` | Nabataeans | الأنباط |  |
+| `polities/nabhani-dynasty name` | Nabhani Dynasty | السلالة النبهانية |  |
+| `polities/najahid-dynasty name` | Najahid Dynasty | نجاحيون |  |
+| `polities/nakhon-chiang-mai name` | Nakhon Chiang Mai | **MISSING** |  |
+| `polities/nakhon-chiang-mai capitals.0.name` | Chiang Mai | تشيانغ مي |  |
+| `polities/nalyvaiko-uprising name` | Nalyvaiko Uprising | **MISSING** |  |
+| `polities/namayan name` | Namayan | **MISSING** |  |
+| `polities/namibia name` | Namibia | ناميبيا |  |
+| `polities/namibia capitals.0.name` | Windhoek | ويندهوك |  |
+| `polities/nanda-empire name` | Nanda Empire | إمبراطورية ناندا |  |
+| `polities/nanda-empire capitals.0.name` | Pataliputra | باتاليبوترا |  |
+| `polities/nanyue name` | Nanyue | نانياو |  |
+| `polities/nanzan name` | Nanzan | **MISSING** |  |
+| `polities/nanzhao name` | Nanzhao | **MISSING** |  |
+| `polities/nanzhao capitals.0.name` | Dali | دالي |  |
+| `polities/napoleonic-batavia-republic name` | Napoleonic Batavia Republic | **MISSING** |  |
+| `polities/nara-japan name` | Nara Japan | فترة نارا |  |
+| `polities/natalia-republic name` | Natalia Republic | جمهورية ناتاليا |  |
+| `polities/natalia-republic capitals.0.name` | Pietermaritzburg | بيترماريتزبرغ |  |
+| `polities/nawab-of-awadh name` | Nawab of Awadh | نواب أوده |  |
+| `polities/nawabs-of-bengal name` | Nawabs of Bengal | صوبة البنغال |  |
+| `polities/nawabs-of-bengal capitals.0.name` | Murshidabad | مرشد أباد |  |
+| `polities/nayaks-of-madurai name` | Nayaks of Madurai | سلالة مادوراي ناياك |  |
+| `polities/nayaks-of-thanjavur name` | Nayaks of Thanjavur | **MISSING** |  |
+| `polities/nayaks-of-thanjavur capitals.0.name` | Thanjavur | ثنجفور |  |
+| `polities/nazi-germany name` | Nazi Germany | ألمانيا النازية |  |
+| `polities/nazi-germany capitals.0.name` | Berlin | برلين |  |
+| `polities/negeri-sembilan name` | Negeri Sembilan | نكري سمبيلن |  |
+| `polities/negeri-sembilan capitals.0.name` | Seremban | سرمبن |  |
+| `polities/negroponte name` | Negroponte | **MISSING** |  |
+| `polities/negroponte capitals.0.name` | Chalcis | خلقيس |  |
 | `polities/neo-assyrian-empire name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
+| `polities/neo-assyrian-empire capitals.0.name` | Assur | آشور |  |
+| `polities/neo-babylonian-empire name` | Neo-Babylonian Empire | الإمبراطورية البابلية الحديثة |  |
+| `polities/neo-babylonian-empire capitals.0.name` | Babylon | بابل |  |
+| `polities/neo-hittite-states name` | Neo-Hittite states | سور-حيثية |  |
+| `polities/nepal name` | Nepal | نيبال |  |
+| `polities/nepal capitals.0.name` | Kathmandu | كتمندو |  |
+| `polities/netherlands name` | Netherlands | هولندا |  |
+| `polities/netherlands capitals.0.name` | Amsterdam | أمستردام |  |
+| `polities/netherlands-antilles name` | Netherlands Antilles | جزر الأنتيل الهولندية |  |
+| `polities/netherlands-antilles capitals.0.name` | Willemstad | ويلمستاد |  |
+| `polities/new-caledonia name` | New Caledonia | كاليدونيا الجديدة |  |
+| `polities/new-caledonia capitals.0.name` | Nouméa | نوميا |  |
+| `polities/new-france name` | New France | فرنسا الجديدة |  |
+| `polities/new-france capitals.0.name` | Quebec City | مدينة كبك |  |
+| `polities/new-granada name` | New Granada | مقاطعات غرناطة الجديدة المتحدة |  |
+| `polities/new-hebrides name` | New Hebrides | هيبريدس الجديدة |  |
+| `polities/new-hebrides capitals.0.name` | Port Vila | بورت فيلا |  |
 | `polities/new-kingdom-of-egypt name` | New Kingdom of Egypt | الإمبراطورية المصرية |  |
+| `polities/new-kingdom-of-egypt capitals.0.name` | Memphis | منف |  |
+| `polities/new-kingdom-of-egypt capitals.1.name` | Pi-Ramesses | بر-رمسيس |  |
+| `polities/new-kingdom-of-egypt capitals.2.name` | Thebes | طيبة |  |
+| `polities/new-kingdom-of-egypt capitals.3.name` | Amarna | تل العمارنة |  |
+| `polities/new-kingdom-of-egypt capitals.4.name` | Thebes | طيبة |  |
+| `polities/new-netherland name` | New Netherland | هولندا الجديدة |  |
+| `polities/new-netherland capitals.0.name` | New Amsterdam | نيو أمستردام |  |
+| `polities/new-sweden name` | New Sweden | السويد الجديدة |  |
+| `polities/new-sweden capitals.0.name` | Fort Christina | **MISSING** |  |
+| `polities/new-zealand name` | New Zealand | نيوزيلندا |  |
+| `polities/new-zealand capitals.0.name` | Wellington | ويلينغتون |  |
+| `polities/ngo-dynasty name` | Ngô Dynasty | **MISSING** |  |
+| `polities/ngo-dynasty capitals.0.name` | Co Loa Citadel | **MISSING** |  |
+| `polities/nguyen-dynasty name` | Nguyễn Dynasty | سلالة نغوين |  |
+| `polities/nguyen-dynasty capitals.0.name` | Huế | هوي |  |
+| `polities/nguyen-lords name` | Nguyễn lords | **MISSING** |  |
+| `polities/nguyen-lords capitals.0.name` | Huế | هوي |  |
+| `polities/nicaean-empire name` | Nicaean Empire | إمبراطورية نيقية |  |
+| `polities/nicaean-empire capitals.0.name` | Nicaea | نيقية |  |
+| `polities/nieuwe-republiek name` | Nieuwe Republiek | جمهورية نيوي |  |
+| `polities/nieuwe-republiek capitals.0.name` | Vryheid | فرايهيد |  |
+| `polities/nitra name` | Nitra | **MISSING** |  |
+| `polities/nizhny-novgorod name` | Nizhny Novgorod | نيجني نوفغورود |  |
+| `polities/nobatia name` | Nobatia | نوباتيا |  |
+| `polities/nobatia capitals.0.name` | Faras | فرس |  |
+| `polities/nogai-horde name` | Nogai Horde | **MISSING** |  |
+| `polities/nogai-horde capitals.0.name` | Saray-Jük | ساراي جوك |  |
+| `polities/norman-england name` | Norman England | **MISSING** |  |
+| `polities/norman-italy name` | Norman Italy | دوقية بوليا وكلابريا |  |
+| `polities/norman-italy capitals.0.name` | Melfi | ملفي |  |
+| `polities/norman-italy capitals.1.name` | Salerno | سلرنو |  |
+| `polities/norse name` | Norse | شماليون |  |
+| `polities/norse-greenland name` | Norse Greenland | استيطان الشماليين في أمريكا الشمالية |  |
+| `polities/north-german-confederation name` | North German Confederation | الاتحاد الألماني الشمالي |  |
+| `polities/north-german-confederation capitals.0.name` | Berlin | برلين |  |
+| `polities/north-sea-empire name` | North Sea Empire | إمبراطورية بحر الشمال |  |
+| `polities/north-sea-empire capitals.0.name` | Ribe | **MISSING** |  |
+| `polities/north-west-company name` | North West Company | شركة الشمال الغربي |  |
+| `polities/northern-fujiwara name` | Northern Fujiwara | فوجيوارا الشمالية |  |
+| `polities/northern-han name` | Northern Han | هان الشمالية |  |
+| `polities/northern-han capitals.0.name` | Taiyuan | تاي يوان |  |
+| `polities/northern-liang name` | Northern Liang | **MISSING** |  |
+| `polities/northern-liang capitals.0.name` | Zhangye | زهانغي |  |
+| `polities/northern-qi name` | Northern Qi | تشي الشمالية |  |
+| `polities/northern-qi capitals.0.name` | Ye | **MISSING** |  |
+| `polities/northern-song name` | Northern Song | **MISSING** |  |
+| `polities/northern-wei name` | Northern Wei | وي الشمالية |  |
+| `polities/northern-wei capitals.0.name` | Pingcheng District | **MISSING** |  |
+| `polities/northern-yan name` | Northern Yan | **MISSING** |  |
+| `polities/northern-yuan name` | Northern Yuan | سلالة يوان الشمالية |  |
+| `polities/northern-yuan capitals.0.name` | Shangdu | زانادو |  |
+| `polities/northern-zhou name` | Northern Zhou | زو الشمالية |  |
+| `polities/northern-zhou capitals.0.name` | Chang'an | تشانغآن |  |
+| `polities/novgorod-republic name` | Novgorod Republic | جمهورية نوفغورود |  |
+| `polities/novgorod-republic capitals.0.name` | Veliky Novgorod | فيليكي نوفغورود |  |
+| `polities/obotrites name` | Obotrites | **MISSING** |  |
+| `polities/odrysian-kingdom name` | Odrysian Kingdom | المملكة الأودراسية |  |
+| `polities/odrysian-kingdom capitals.0.name` | Seuthopolis | **MISSING** |  |
+| `polities/oghuz-turks name` | Oghuz Turks | أوغوز خاقان |  |
+| `polities/oirat-confederation name` | Oirat Confederation | **MISSING** |  |
+| `polities/old-great-bulgaria name` | Old Great Bulgaria | بلغاريا العظمى القديمة |  |
 | `polities/old-kingdom-of-egypt name` | Old Kingdom of Egypt | المملكة المصرية القديمة |  |
+| `polities/old-kingdom-of-norway name` | Old Kingdom of Norway | **MISSING** |  |
+| `polities/olmec-civilization name` | Olmec Civilization | أولمك |  |
+| `polities/omani-slave-coast name` | Omani Slave Coast | الإمبراطورية العمانية |  |
+| `polities/omani-slave-coast capitals.0.name` | Muscat | مسقط |  |
+| `polities/omani-slave-coast capitals.1.name` | Stone Town | مدينة زنجبار الحجرية |  |
+| `polities/oriental-republic-of-uruguay name` | Oriental Republic of Uruguay | الأوروغواي |  |
+| `polities/oriental-republic-of-uruguay capitals.0.name` | Montevideo | مونتفيدو |  |
+| `polities/ostrogothic-kingdom name` | Ostrogothic Kingdom | مملكة القوط الشرقيين |  |
+| `polities/ostrogoths name` | Ostrogoths | قوط شرقيون |  |
 | `polities/ottoman-empire name` | Ottoman Empire | الدولة العثمانية |  |
+| `polities/ottoman-empire capitals.0.name` | Söğüt | سكود |  |
+| `polities/ottoman-empire capitals.1.name` | Bursa | بورصة |  |
+| `polities/ottoman-empire capitals.2.name` | Edirne | أدرنة |  |
+| `polities/ottoman-empire capitals.3.name` | Constantinople | القسطنطينية |  |
+| `polities/ottoman-empire capitals.4.name` | Didymoteicho | ديموتيقة |  |
+| `polities/ottoman-tripolitania name` | Ottoman Tripolitania | ولاية طرابلس الغرب |  |
+| `polities/ottoman-tripolitania capitals.0.name` | Tripoli | طرابلس |  |
+| `polities/oyo-empire name` | Oyo Empire | إمبراطورية الأويو |  |
+| `polities/oyo-empire capitals.0.name` | Oyo-Ile | **MISSING** |  |
+| `polities/pagan-kingdom name` | Pagan Kingdom | مملكة باغان |  |
+| `polities/pagan-kingdom capitals.0.name` | Bagan | باغان |  |
+| `polities/pahang-kingdom name` | Pahang Kingdom | **MISSING** |  |
+| `polities/pahlavi-dynasty name` | Pahlavi Dynasty | السلالة البهلوية |  |
+| `polities/pahlavi-dynasty capitals.0.name` | Tehran | طهران |  |
+| `polities/pala-empire name` | Pala Empire | إمبراطورية بالا |  |
+| `polities/pala-empire capitals.0.name` | Pataliputra | باتاليبوترا |  |
+| `polities/palau name` | Palau | بالاو |  |
+| `polities/palau capitals.0.name` | Ngerulmud | نغيرولمود |  |
+| `polities/palau capitals.1.name` | Koror | كورور |  |
+| `polities/palestinians name` | Palestinians | فلسطينيون |  |
 | `polities/palmyrene-empire name` | Palmyrene Empire | مملكة تدمر |  |
+| `polities/palmyrene-empire capitals.0.name` | Palmyra | تدمر |  |
+| `polities/pandya-dynasty name` | Pandya Dynasty | المادوريون |  |
+| `polities/pandya-dynasty capitals.0.name` | Madurai | مادوراي |  |
+| `polities/pandya-empire name` | Pandya Empire | **MISSING** |  |
+| `polities/panthay-rebellion name` | Panthay Rebellion | تمرد بانثاي |  |
+| `polities/papal-states name` | Papal States | الدولة البابوية |  |
+| `polities/papal-states capitals.0.name` | Rome | روما |  |
+| `polities/paphlagonia name` | Paphlagonia | بفلاغونيا |  |
+| `polities/papua-new-guinea name` | Papua New Guinea | بابوا غينيا الجديدة |  |
+| `polities/papua-new-guinea capitals.0.name` | Port Moresby | بورت مورسبي |  |
+| `polities/paraguay name` | Paraguay | باراغواي |  |
+| `polities/paraguay capitals.0.name` | Asunción | أسونسيون |  |
+| `polities/paramara-dynasty name` | Paramara Dynasty | دولة برمار |  |
 | `polities/parthian-empire name` | Parthian Empire | الإمبراطورية الفرثية |  |
+| `polities/patani-kingdom name` | Patani Kingdom | مملكة فطاني |  |
+| `polities/patriarchate-of-aquileia name` | Patriarchate of Aquileia | **MISSING** |  |
+| `polities/peloponnesian-league name` | Peloponnesian League | الاتحاد البيلوبونيزي |  |
+| `polities/peoples-democratic-republic-of-algeria name` | People's Democratic Republic of Algeria | الجزائر |  |
+| `polities/peoples-democratic-republic-of-algeria capitals.0.name` | Algiers | الجزائر العاصمة |  |
+| `polities/peoples-democratic-republic-of-yemen name` | People's Democratic Republic of Yemen | اليمن الديمقراطي |  |
+| `polities/peoples-democratic-republic-of-yemen capitals.0.name` | Aden | عدن |  |
+| `polities/peoples-republic-of-angola name` | People's Republic of Angola | جمهورية أنغولا الشعبية |  |
+| `polities/peoples-republic-of-angola capitals.0.name` | Luanda | لواندا |  |
+| `polities/peoples-republic-of-bangladesh name` | People's Republic of Bangladesh | بنغلاديش |  |
+| `polities/peoples-republic-of-bangladesh capitals.0.name` | Dhaka | دكا |  |
+| `polities/peoples-republic-of-bulgaria name` | People's Republic of Bulgaria | جمهورية بلغاريا الشعبية |  |
+| `polities/peoples-republic-of-bulgaria capitals.0.name` | Sofia | صوفيا |  |
+| `polities/peoples-republic-of-china name` | People's Republic of China | الصين |  |
+| `polities/peoples-republic-of-china capitals.0.name` | Beijing | بكين |  |
+| `polities/peoples-republic-of-kampuchea name` | People's Republic of Kampuchea | جمهورية كمبوتشيا الشعبية |  |
+| `polities/peoples-republic-of-kampuchea capitals.0.name` | Phnom Penh | بنوم بنه |  |
+| `polities/peoples-republic-of-zanzibar name` | People's Republic of Zanzibar | جمهورية زنجبار الشعبية |  |
+| `polities/peoples-republic-of-zanzibar capitals.0.name` | Zanzibar City | مدينة زنجبار |  |
+| `polities/peoples-socialist-republic-of-albania name` | People's Socialist Republic of Albania | جمهورية ألبانيا الشعبية الاشتراكية |  |
+| `polities/peoples-socialist-republic-of-albania capitals.0.name` | Tirana | تيرانا |  |
+| `polities/perdiccas name` | Perdiccas | بيرديكاس |  |
+| `polities/peru-bolivian-confederation name` | Peru-Bolivian Confederation | كونفدرالية بيرو وبوليفيا |  |
+| `polities/peru-bolivian-confederation capitals.0.name` | Tacna | تاكنا |  |
+| `polities/phayao-kingdom name` | Phayao Kingdom | **MISSING** |  |
+| `polities/philistia name` | Philistia | فلسطين |  |
+| `polities/phoenicia name` | Phoenicia | فينيقيا |  |
+| `polities/phoenician-colonies name` | Phoenician Colonies | المستعمرات في العصور القديمة |  |
+| `polities/phrygia name` | Phrygia | فريجيا |  |
+| `polities/poles name` | Poles | بولنديون |  |
+| `polities/polish-armed-forces name` | Polish Armed Forces | القوات البرية البولندية |  |
+| `polities/polish-lithuanian-commonwealth name` | Polish-Lithuanian Commonwealth | الكومنولث البولندي الليتواني |  |
+| `polities/polish-lithuanian-commonwealth capitals.0.name` | Kraków | كراكوف |  |
+| `polities/polish-lithuanian-commonwealth capitals.1.name` | Warsaw | وارسو |  |
+| `polities/polish-lithuanian-commonwealth capitals.2.name` | Vilnius | فيلنيوس |  |
+| `polities/polyperchon name` | Polyperchon | بوليبيرخون |  |
+| `polities/pontianak-kadriyah-sultanate name` | Pontianak Kadriyah Sultanate | سلطنة بونتياناك |  |
+| `polities/pontianak-kadriyah-sultanate capitals.0.name` | Pontianak | بونتياناك |  |
+| `polities/portugal name` | Portugal | البرتغال |  |
+| `polities/portugal capitals.0.name` | Lisbon | لشبونة |  |
+| `polities/portuguese-africa name` | Portuguese Africa | الرأس الأخضر البرتغالي |  |
+| `polities/portuguese-ceylon name` | Portuguese Ceylon | **MISSING** |  |
+| `polities/portuguese-colonies name` | Portuguese Colonies | **MISSING** |  |
+| `polities/portuguese-empire name` | Portuguese Empire | الإمبراطورية البرتغالية |  |
+| `polities/portuguese-empire capitals.0.name` | Lisbon | لشبونة |  |
+| `polities/portuguese-empire capitals.1.name` | Rio de Janeiro | ريو دي جانيرو |  |
+| `polities/portuguese-empire capitals.2.name` | Lisbon | لشبونة |  |
+| `polities/portuguese-republic name` | Portuguese Republic | جمهورية البرتغال الأولى |  |
+| `polities/portuguese-republic capitals.0.name` | Lisbon | لشبونة |  |
+| `polities/principality-of-abkhazia name` | Principality of Abkhazia | **MISSING** |  |
+| `polities/principality-of-abkhazia capitals.0.name` | Sokhumi | سوخومي |  |
+| `polities/principality-of-achaea name` | Principality of Achaea | إمارة أخايا |  |
+| `polities/principality-of-achaea capitals.0.name` | Andravida | أندرافيدا |  |
+| `polities/principality-of-andorra name` | Principality of Andorra | أندورا |  |
+| `polities/principality-of-andorra capitals.0.name` | Andorra la Vella | أندورا لا فيلا |  |
+| `polities/principality-of-antioch name` | Principality of Antioch | إمارة أنطاكية |  |
+| `polities/principality-of-antioch capitals.0.name` | Antioch | أنطاكية العاصي |  |
+| `polities/principality-of-beloozero name` | Principality of Beloozero | **MISSING** |  |
+| `polities/principality-of-beloozero capitals.0.name` | Belozersk | بيلوزيرسك |  |
+| `polities/principality-of-bulgaria name` | Principality of Bulgaria | إمارة بلغاريا |  |
+| `polities/principality-of-bulgaria capitals.0.name` | Sofia | صوفيا |  |
+| `polities/principality-of-capua name` | Principality of Capua | إمارة كابوا |  |
+| `polities/principality-of-chernigov name` | Principality of Chernigov | إمارة تشيرنيغوف |  |
+| `polities/principality-of-chernigov capitals.0.name` | Chernihiv | تشرنيغوف |  |
+| `polities/principality-of-drutsk name` | Principality of Drutsk | **MISSING** |  |
+| `polities/principality-of-drutsk capitals.0.name` | Drutsk | **MISSING** |  |
+| `polities/principality-of-galicia-volhynia name` | Principality of Galicia-Volhynia | **MISSING** |  |
+| `polities/principality-of-guria name` | Principality of Guria | **MISSING** |  |
+| `polities/principality-of-guria capitals.0.name` | Ozurgeti | أوزورجيتي |  |
+| `polities/principality-of-halych name` | Principality of Halych | **MISSING** |  |
+| `polities/principality-of-halych capitals.0.name` | Halych | هاليتش |  |
+| `polities/principality-of-hohenzollern-sigmaringen name` | Principality of Hohenzollern-Sigmaringen | هوهنتسولرن زيغمارينغن |  |
+| `polities/principality-of-hohenzollern-sigmaringen capitals.0.name` | Sigmaringen | زيغمارينغن |  |
+| `polities/principality-of-hungary name` | Principality of Hungary | **MISSING** |  |
+| `polities/principality-of-iberia name` | Principality of Iberia | **MISSING** |  |
+| `polities/principality-of-jersika name` | Principality of Jersika | **MISSING** |  |
+| `polities/principality-of-jersika capitals.0.name` | Jersika | **MISSING** |  |
+| `polities/principality-of-kiev name` | Principality of Kiev | **MISSING** |  |
+| `polities/principality-of-kiev capitals.0.name` | Kyiv | كييف |  |
+| `polities/principality-of-koknese name` | Principality of Koknese | **MISSING** |  |
+| `polities/principality-of-koknese capitals.0.name` | Koknese | **MISSING** |  |
+| `polities/principality-of-lichtenberg name` | Principality of Lichtenberg | **MISSING** |  |
+| `polities/principality-of-lichtenberg capitals.0.name` | Sankt Wendel | زانكت فندل |  |
+| `polities/principality-of-liechtenstein name` | Principality of Liechtenstein | ليختنشتاين |  |
+| `polities/principality-of-liechtenstein capitals.0.name` | Vaduz | فادوتس |  |
+| `polities/principality-of-lippe name` | Principality of Lippe | **MISSING** |  |
+| `polities/principality-of-lippe capitals.0.name` | Detmold | دتمولد |  |
+| `polities/principality-of-mingrelia name` | Principality of Mingrelia | **MISSING** |  |
+| `polities/principality-of-mingrelia capitals.0.name` | Zugdidi | زوغديدي |  |
+| `polities/principality-of-minsk name` | Principality of Minsk | **MISSING** |  |
+| `polities/principality-of-minsk capitals.0.name` | Minsk | مينسك |  |
+| `polities/principality-of-moldavia name` | Principality of Moldavia | إمارة ملداوة |  |
+| `polities/principality-of-moldavia capitals.0.name` | Iași | ياش |  |
+| `polities/principality-of-moldavia capitals.1.name` | Suceava | سجاوة |  |
+| `polities/principality-of-moldavia capitals.2.name` | Siret | سرات |  |
+| `polities/principality-of-monaco name` | Principality of Monaco | **MISSING** |  |
+| `polities/principality-of-montenegro name` | Principality of Montenegro | إمارة الجبل الأسود |  |
+| `polities/principality-of-montenegro capitals.0.name` | Cetinje | ستنيي |  |
+| `polities/principality-of-nitra name` | Principality of Nitra | **MISSING** |  |
+| `polities/principality-of-nitra capitals.0.name` | Nitra | نيترا |  |
+| `polities/principality-of-orange name` | Principality of Orange | إمارة أورانج |  |
+| `polities/principality-of-orange capitals.0.name` | Orange | أورانج |  |
+| `polities/principality-of-peremyshl name` | Principality of Peremyshl | **MISSING** |  |
+| `polities/principality-of-pereyaslavl name` | Principality of Pereyaslavl | **MISSING** |  |
+| `polities/principality-of-pereyaslavl capitals.0.name` | Pereiaslav | بيرياسلاف |  |
+| `polities/principality-of-pinsk name` | Principality of Pinsk | **MISSING** |  |
+| `polities/principality-of-polotsky name` | Principality of Polotsky | **MISSING** |  |
+| `polities/principality-of-regensberg name` | Principality of Regensberg | إمارة ريغنسبورغ |  |
+| `polities/principality-of-regensberg capitals.0.name` | Regensburg | ريغنسبورغ |  |
+| `polities/principality-of-reuss-gera name` | Principality of Reuss-Gera | **MISSING** |  |
+| `polities/principality-of-reuss-gera capitals.0.name` | Gera | غيرا |  |
+| `polities/principality-of-rostov-suzdal name` | Principality of Rostov-Suzdal | **MISSING** |  |
+| `polities/principality-of-ryazan name` | Principality of Ryazan | **MISSING** |  |
+| `polities/principality-of-salerno name` | Principality of Salerno | إمارة ساليرنو |  |
+| `polities/principality-of-serbia name` | Principality of Serbia | إمارة صربيا (العصور الوسطى الباكرة) |  |
+| `polities/principality-of-serbia capitals.0.name` | Stari Ras | **MISSING** |  |
+| `polities/principality-of-smolensk name` | Principality of Smolensk | **MISSING** |  |
+| `polities/principality-of-smolensk capitals.0.name` | Smolensk | سمولينسك |  |
+| `polities/principality-of-svaneti name` | Principality of Svaneti | **MISSING** |  |
+| `polities/principality-of-terebovlia name` | Principality of Terebovlia | **MISSING** |  |
+| `polities/principality-of-theodoro name` | Principality of Theodoro | إمارة ثيودورو |  |
+| `polities/principality-of-transylvania name` | Principality of Transylvania | إمارة ترنسلفانيا |  |
+| `polities/principality-of-transylvania capitals.0.name` | Sibiu | سيبيو |  |
+| `polities/principality-of-transylvania capitals.1.name` | Alba Iulia | ألبا يوليا |  |
+| `polities/principality-of-turov name` | Principality of Turov | **MISSING** |  |
+| `polities/principality-of-turov-and-pinsk name` | Principality of Turov and Pinsk | **MISSING** |  |
+| `polities/principality-of-turov-and-pinsk capitals.0.name` | Turov | توروف |  |
+| `polities/principality-of-tver name` | Principality of Tver | **MISSING** |  |
+| `polities/principality-of-tver capitals.0.name` | Tver | تفير |  |
+| `polities/principality-of-upper-hungary name` | Principality of Upper Hungary | **MISSING** |  |
+| `polities/principality-of-upper-hungary capitals.0.name` | Košice | كوشيتسه |  |
+| `polities/principality-of-valona name` | Principality of Valona | **MISSING** |  |
+| `polities/principality-of-valona-and-kanina name` | Principality of Valona and Kanina | **MISSING** |  |
+| `polities/principality-of-vitebsk name` | Principality of Vitebsk | **MISSING** |  |
+| `polities/principality-of-vitebsk capitals.0.name` | Vitebsk | فيتيبسك |  |
+| `polities/principality-of-vladimir-suzdal name` | Principality of Vladimir-Suzdal | **MISSING** |  |
+| `polities/principality-of-volhynia name` | Principality of Volhynia | **MISSING** |  |
+| `polities/principality-of-volhynia capitals.0.name` | Volodymyr | فولوديمير-فولينسكيي |  |
+| `polities/principality-of-waldeck-and-pyrmont name` | Principality of Waldeck and Pyrmont | فالدك |  |
+| `polities/principality-of-waldeck-and-pyrmont capitals.0.name` | Bad Arolsen | باد آرولزن |  |
+| `polities/principality-of-wallachia name` | Principality of Wallachia | الأفلاق |  |
+| `polities/principality-of-wallachia capitals.0.name` | Curtea de Argeș | كورتا دي أرجيش |  |
+| `polities/principality-of-wallachia capitals.1.name` | Bucharest | بوخارست |  |
+| `polities/pro-habsburg-spain name` | Pro-Habsburg Spain | إسبانيا هابسبورغ |  |
+| `polities/pro-swedish-poland name` | Pro-Swedish Poland | **MISSING** |  |
+| `polities/prome-kingdom name` | Prome Kingdom | **MISSING** |  |
+| `polities/protectorate-of-the-western-regions name` | Protectorate of the Western Regions | **MISSING** |  |
+| `polities/provisional-priamurye-government name` | Provisional Priamurye Government | **MISSING** |  |
+| `polities/provisional-priamurye-government capitals.0.name` | Vladivostok | فلاديفوستوك |  |
+| `polities/pskov-republic name` | Pskov Republic | **MISSING** |  |
+| `polities/pskov-republic capitals.0.name` | Pskov | بسكوف |  |
 | `polities/ptolemaic-kingdom name` | Ptolemaic Kingdom | المملكة البطلمية |  |
+| `polities/ptolemaic-kingdom capitals.0.name` | Alexandria | الإسكندرية |  |
+| `polities/puebloans-aztec-regional-system name` | Puebloans - Aztec Regional System | **MISSING** |  |
+| `polities/puebloans-chaco-regional-system name` | Puebloans - Chaco Regional System | **MISSING** |  |
+| `polities/pyu-city-states name` | Pyu City-States | دول مدينة بيو |  |
+| `polities/qajar-dynasty name` | Qajar Dynasty | القاجاريون |  |
+| `polities/qara-qoyunlu name` | Qara Qoyunlu | قره قويونلو |  |
+| `polities/qarmatians name` | Qarmatians | القرامطة |  |
+| `polities/qasim-khanate name` | Qasim Khanate | خانية قاسم |  |
+| `polities/qasim-khanate capitals.0.name` | Kasimov | كاسيموف |  |
+| `polities/qasimids name` | Qasimids | بنو الرسي |  |
+| `polities/qataban name` | Qataban | مملكة قتبان |  |
+| `polities/qataban capitals.0.name` | Timna | تمنع |  |
+| `polities/qatar name` | Qatar | قطر |  |
+| `polities/qatar capitals.0.name` | Doha | الدوحة |  |
+| `polities/qatar-dynasty name` | Qatar Dynasty | **MISSING** |  |
+| `polities/qi name` | Qi | ولاية تشي |  |
+| `polities/qi capitals.0.name` | Ancient Linzi | **MISSING** |  |
+| `polities/qi-kingdom name` | Qi Kingdom | **MISSING** |  |
+| `polities/qin name` | Qin | تشين |  |
+| `polities/qin capitals.0.name` | Xianyang | **MISSING** |  |
+| `polities/qin-dynasty name` | Qin Dynasty | سلالة تشين الحاكمة |  |
+| `polities/qin-dynasty capitals.0.name` | Xianyang | **MISSING** |  |
+| `polities/qing-dynasty name` | Qing Dynasty | سلالة تشينغ الحاكمة |  |
+| `polities/qing-dynasty capitals.0.name` | Shuntian Fu | **MISSING** |  |
+| `polities/qing-dynasty capitals.1.name` | Fengtian Fu | **MISSING** |  |
+| `polities/qocho-kingdom name` | Qocho Kingdom | **MISSING** |  |
+| `polities/qocho-kingdom capitals.0.name` | Beiting | بشباليق |  |
+| `polities/rajahnate-of-cebu name` | Rajahnate of Cebu | **MISSING** |  |
+| `polities/ramadanid-emirate name` | Ramadanid Emirate | بنو رمضان |  |
+| `polities/ramadanid-emirate capitals.0.name` | Adana | أضنة |  |
 | `polities/rashidun-caliphate name` | Rashidun Caliphate | الخلافة الراشدة |  |
+| `polities/rashidun-caliphate capitals.0.name` | Medina | المدينة المنورة |  |
+| `polities/rashidun-caliphate capitals.1.name` | Kufa | الكوفة |  |
+| `polities/rashtrakuta-dynasty name` | Rashtrakuta Dynasty | سلالة راشتراكوتا |  |
+| `polities/rashtrakuta-dynasty capitals.0.name` | Manyakheta | **MISSING** |  |
+| `polities/rasulid-dynasty name` | Rasulid Dynasty | الدولة الرسولية |  |
+| `polities/rasulid-dynasty capitals.0.name` | Old City of Taiz | تعز القديمة |  |
+| `polities/rattanakosin-kingdom name` | Rattanakosin Kingdom | مملكة راتاناكوسين (1782–1932) |  |
+| `polities/rattanakosin-kingdom capitals.0.name` | Bangkok | بانكوك |  |
+| `polities/regency-of-algiers name` | Regency of Algiers | إيالة الجزائر |  |
+| `polities/regency-of-algiers capitals.0.name` | Algiers | الجزائر العاصمة |  |
+| `polities/republic-of-afghanistan name` | Republic of Afghanistan | جمهورية أفغانستان |  |
+| `polities/republic-of-afghanistan capitals.0.name` | Kabul | كابل |  |
+| `polities/republic-of-albania name` | Republic of Albania | **MISSING** |  |
+| `polities/republic-of-amalfi name` | Republic of Amalfi | دوقية أمالفي |  |
+| `polities/republic-of-amalfi capitals.0.name` | Amalfi | أمالفي |  |
+| `polities/republic-of-armenia name` | Republic of Armenia | أرمينيا |  |
+| `polities/republic-of-armenia capitals.0.name` | Yerevan | يريفان |  |
+| `polities/republic-of-austria name` | Republic of Austria | الجمهورية النمساوية الأولى |  |
+| `polities/republic-of-austria capitals.0.name` | Vienna | فيينا |  |
+| `polities/republic-of-azerbaijan name` | Republic of Azerbaijan | أذربيجان |  |
+| `polities/republic-of-azerbaijan capitals.0.name` | Baku | باكو |  |
+| `polities/republic-of-baja-california name` | Republic of Baja California | جمهورية باخا كاليفورنيا |  |
+| `polities/republic-of-baja-california capitals.0.name` | La Paz | لا باز |  |
+| `polities/republic-of-belarus name` | Republic of Belarus | بيلاروس |  |
+| `polities/republic-of-belarus capitals.0.name` | Minsk | مينسك |  |
+| `polities/republic-of-benin name` | Republic of Benin | بنين |  |
+| `polities/republic-of-botswana name` | Republic of Botswana | بوتسوانا |  |
+| `polities/republic-of-botswana capitals.0.name` | Gaborone | غابورون |  |
+| `polities/republic-of-brazil name` | Republic of Brazil | **MISSING** |  |
+| `polities/republic-of-bulgaria name` | Republic of Bulgaria | بلغاريا |  |
+| `polities/republic-of-bulgaria capitals.0.name` | Sofia | صوفيا |  |
+| `polities/republic-of-burundi name` | Republic of Burundi | بوروندي |  |
+| `polities/republic-of-burundi capitals.0.name` | Bujumbura | بوجومبورا |  |
+| `polities/republic-of-burundi capitals.1.name` | Gitega | غيتيغا |  |
+| `polities/republic-of-cabo-verde name` | Republic of Cabo Verde | الرأس الأخضر |  |
+| `polities/republic-of-cabo-verde capitals.0.name` | Praia | برايا |  |
+| `polities/republic-of-cameroon name` | Republic of Cameroon | الكاميرون |  |
+| `polities/republic-of-cameroon capitals.0.name` | Yaoundé | ياوندي |  |
+| `polities/republic-of-chad name` | Republic of Chad | تشاد |  |
+| `polities/republic-of-chad capitals.0.name` | N'Djamena | انجمينا |  |
+| `polities/republic-of-chile name` | Republic of Chile | تشيلي |  |
+| `polities/republic-of-chile capitals.0.name` | Santiago | سانتياغو |  |
+| `polities/republic-of-china name` | Republic of China | جمهورية الصين |  |
+| `polities/republic-of-china capitals.0.name` | Shuntian Fu | **MISSING** |  |
+| `polities/republic-of-china capitals.1.name` | Nan-ching | **MISSING** |  |
+| `polities/republic-of-china capitals.2.name` | Ch'ung-ch'ing | **MISSING** |  |
+| `polities/republic-of-china capitals.3.name` | Jingzhao | **MISSING** |  |
+| `polities/republic-of-china capitals.4.name` | Ch'ung-ch'ing | **MISSING** |  |
+| `polities/republic-of-china capitals.5.name` | Nan-ching | **MISSING** |  |
+| `polities/republic-of-china capitals.6.name` | Kuang-chou | **MISSING** |  |
+| `polities/republic-of-china capitals.7.name` | Beijing | بكين |  |
+| `polities/republic-of-china capitals.8.name` | Nan-ching | **MISSING** |  |
+| `polities/republic-of-colombia name` | Republic of Colombia | كولومبيا |  |
+| `polities/republic-of-colombia capitals.0.name` | Bogotá | بوغوتا |  |
+| `polities/republic-of-costa-rica name` | Republic of Costa Rica | كوستاريكا |  |
+| `polities/republic-of-costa-rica capitals.0.name` | San José | سان خوسيه |  |
+| `polities/republic-of-cote-divoire name` | Republic of Côte d'Ivoire | ساحل العاج |  |
+| `polities/republic-of-cote-divoire capitals.0.name` | Yamoussoukro | ياموسوكرو |  |
+| `polities/republic-of-cote-divoire capitals.1.name` | Abidjan | أبيدجان |  |
+| `polities/republic-of-croatia name` | Republic of Croatia | كرواتيا |  |
+| `polities/republic-of-croatia capitals.0.name` | Zagreb | زغرب |  |
+| `polities/republic-of-cuba name` | Republic of Cuba | جمهورية كوبا |  |
+| `polities/republic-of-cuba capitals.0.name` | Havana | هافانا |  |
+| `polities/republic-of-cyprus name` | Republic of Cyprus | **MISSING** |  |
+| `polities/republic-of-djibouti name` | Republic of Djibouti | جيبوتي |  |
+| `polities/republic-of-djibouti capitals.0.name` | Djibouti | جيبوتي |  |
+| `polities/republic-of-ecuador name` | Republic of Ecuador | الإكوادور |  |
+| `polities/republic-of-ecuador capitals.0.name` | Quito | كيتو |  |
 | `polities/republic-of-egypt name` | Republic of Egypt | جمهورية مصر |  |
+| `polities/republic-of-egypt capitals.0.name` | Cairo | القاهرة |  |
+| `polities/republic-of-el-salvador name` | Republic of El Salvador | السلفادور |  |
+| `polities/republic-of-el-salvador capitals.0.name` | San Salvador | سان سلفادور |  |
+| `polities/republic-of-estonia name` | Republic of Estonia | **MISSING** |  |
+| `polities/republic-of-fiji name` | Republic of Fiji | فيجي |  |
+| `polities/republic-of-fiji capitals.0.name` | Suva | سوفا |  |
+| `polities/republic-of-finland name` | Republic of Finland | فنلندا |  |
+| `polities/republic-of-finland capitals.0.name` | Helsinki | هلسنكي |  |
+| `polities/republic-of-florence name` | Republic of Florence | جمهورية فلورنسا |  |
+| `polities/republic-of-florence capitals.0.name` | Florence | فلورنسا |  |
+| `polities/republic-of-genoa name` | Republic of Genoa | جمهورية جنوة |  |
+| `polities/republic-of-genoa capitals.0.name` | Genoa | جنوة |  |
+| `polities/republic-of-guinea-bissau name` | Republic of Guinea-Bissau | غينيا بيساو |  |
+| `polities/republic-of-guinea-bissau capitals.0.name` | Bissau | بيساو |  |
+| `polities/republic-of-haiti name` | Republic of Haiti | جمهورية هايتي (1859–1957) |  |
+| `polities/republic-of-hawaii name` | Republic of Hawai'i | جمهورية هاواي |  |
+| `polities/republic-of-hawaii capitals.0.name` | Honolulu | هونولولو |  |
+| `polities/republic-of-iceland name` | Republic of Iceland | آيسلندا |  |
+| `polities/republic-of-iceland capitals.0.name` | Reykjavík | ريكيافيك |  |
+| `polities/republic-of-india name` | Republic of India | الهند |  |
+| `polities/republic-of-india capitals.0.name` | New Delhi | نيو دلهي |  |
+| `polities/republic-of-indonesia name` | Republic of Indonesia | إندونيسيا |  |
+| `polities/republic-of-indonesia capitals.0.name` | Jakarta | جاكرتا |  |
+| `polities/republic-of-indonesia capitals.1.name` | Bukittinggi | بوكيتنغي |  |
+| `polities/republic-of-indonesia capitals.2.name` | Yogyakarta | يوغياكارتا |  |
+| `polities/republic-of-indonesia capitals.3.name` | Jakarta | جاكرتا |  |
+| `polities/republic-of-iraq name` | Republic of Iraq | **MISSING** |  |
+| `polities/republic-of-italy name` | Republic of Italy | إيطاليا |  |
+| `polities/republic-of-italy capitals.0.name` | Rome | روما |  |
+| `polities/republic-of-kenya name` | Republic of Kenya | كينيا |  |
+| `polities/republic-of-kenya capitals.0.name` | Nairobi | نيروبي |  |
+| `polities/republic-of-korea name` | Republic of Korea | كوريا الجنوبية |  |
+| `polities/republic-of-korea capitals.0.name` | Seoul | سول |  |
+| `polities/republic-of-latvia name` | Republic of Latvia | لاتفيا |  |
+| `polities/republic-of-latvia capitals.0.name` | Riga | ريغا |  |
+| `polities/republic-of-liberia name` | Republic of Liberia | ليبيريا |  |
+| `polities/republic-of-liberia capitals.0.name` | Monrovia | مونروفيا |  |
+| `polities/republic-of-lithuania name` | Republic of Lithuania | **MISSING** |  |
+| `polities/republic-of-mali name` | Republic of Mali | مالي |  |
+| `polities/republic-of-mali capitals.0.name` | Bamako | باماكو |  |
+| `polities/republic-of-moldova name` | Republic of Moldova | مولدوفا |  |
+| `polities/republic-of-moldova capitals.0.name` | Chișinău | كيشيناو |  |
+| `polities/republic-of-new-granada name` | Republic of New Granada | جمهورية غرناطة الجديدة |  |
+| `polities/republic-of-new-granada capitals.0.name` | Bogotá | بوغوتا |  |
+| `polities/republic-of-nicaragua name` | Republic of Nicaragua | نيكاراغوا |  |
+| `polities/republic-of-nicaragua capitals.0.name` | Managua | ماناغوا |  |
+| `polities/republic-of-panama name` | Republic of Panama | بنما |  |
+| `polities/republic-of-panama capitals.0.name` | Panama City | مدينة بنما |  |
+| `polities/republic-of-peru name` | Republic of Peru | بيرو |  |
+| `polities/republic-of-peru capitals.0.name` | Lima | ليما |  |
+| `polities/republic-of-pisa name` | Republic of Pisa | جمهورية بيزا |  |
+| `polities/republic-of-pisa capitals.0.name` | Pisa | بيزا |  |
+| `polities/republic-of-poland name` | Republic of Poland | بولندا |  |
+| `polities/republic-of-poland capitals.0.name` | Warsaw | وارسو |  |
+| `polities/republic-of-ragusa name` | Republic of Ragusa | جمهورية راغوزا |  |
+| `polities/republic-of-ragusa capitals.0.name` | Dubrovnik | دوبروفنيك |  |
+| `polities/republic-of-rwanda name` | Republic of Rwanda | رواندا |  |
+| `polities/republic-of-rwanda capitals.0.name` | Kigali | كيغالي |  |
+| `polities/republic-of-san-marino name` | Republic of San Marino | سان مارينو |  |
+| `polities/republic-of-san-marino capitals.0.name` | San Marino | مدينة سان مارينو |  |
+| `polities/republic-of-senegal name` | Republic of Senegal | السنغال |  |
+| `polities/republic-of-senegal capitals.0.name` | Dakar | دكار |  |
+| `polities/republic-of-serbia name` | Republic of Serbia | صربيا |  |
+| `polities/republic-of-serbia capitals.0.name` | Belgrade | بلغراد |  |
+| `polities/republic-of-singapore name` | Republic of Singapore | سنغافورة |  |
+| `polities/republic-of-singapore capitals.0.name` | Singapore | سنغافورة |  |
+| `polities/republic-of-slovenia name` | Republic of Slovenia | سلوفينيا |  |
+| `polities/republic-of-slovenia capitals.0.name` | Ljubljana | لبلانة |  |
+| `polities/republic-of-sudan name` | Republic of Sudan | جمهورية السودان |  |
+| `polities/republic-of-suriname name` | Republic of Suriname | سورينام |  |
+| `polities/republic-of-suriname capitals.0.name` | Paramaribo | باراماريبو |  |
+| `polities/republic-of-syria name` | Republic of Syria | سوريا |  |
+| `polities/republic-of-syria capitals.0.name` | Damascus | دمشق |  |
+| `polities/republic-of-tajikistan name` | Republic of Tajikistan | طاجيكستان |  |
+| `polities/republic-of-tajikistan capitals.0.name` | Dushanbe | دوشنبة |  |
+| `polities/republic-of-texas name` | Republic of Texas | جمهورية تكساس |  |
+| `polities/republic-of-texas capitals.0.name` | Houston | هيوستن |  |
+| `polities/republic-of-texas capitals.1.name` | Austin | أوستن |  |
+| `polities/republic-of-the-congo name` | Republic of the Congo | جمهورية الكونغو |  |
+| `polities/republic-of-the-congo capitals.0.name` | Brazzaville | برازافيل |  |
+| `polities/republic-of-the-gambia name` | Republic of The Gambia | غامبيا |  |
+| `polities/republic-of-the-gambia capitals.0.name` | Banjul | بانجول |  |
+| `polities/republic-of-the-niger name` | Republic of the Niger | النيجر |  |
+| `polities/republic-of-the-niger capitals.0.name` | Niamey | نيامي |  |
+| `polities/republic-of-the-philippines name` | Republic of the Philippines | الفلبين |  |
+| `polities/republic-of-the-philippines capitals.0.name` | Manila | مانيلا |  |
+| `polities/republic-of-the-rif name` | Republic of the Rif | جمهورية الريف |  |
+| `polities/republic-of-the-rif capitals.0.name` | Ajdir | أجدير |  |
+| `polities/republic-of-the-rio-grande name` | Republic of the Rio Grande | جمهورية ريو غراندي |  |
+| `polities/republic-of-the-rio-grande capitals.0.name` | Laredo | لاريدو |  |
+| `polities/republic-of-trinidad-and-tobago name` | Republic of Trinidad and Tobago | ترينيداد وتوباغو |  |
+| `polities/republic-of-trinidad-and-tobago capitals.0.name` | Port of Spain | بورت أوف سبين |  |
+| `polities/republic-of-tunisia name` | Republic of Tunisia | تونس |  |
+| `polities/republic-of-tunisia capitals.0.name` | Tunis | تونس |  |
+| `polities/republic-of-turkey name` | Republic of Turkey | تركيا |  |
+| `polities/republic-of-turkey capitals.0.name` | Ankara | أنقرة |  |
+| `polities/republic-of-uganda name` | Republic of Uganda | أوغندا |  |
+| `polities/republic-of-uganda capitals.0.name` | Kampala | كامبالا |  |
+| `polities/republic-of-uryankhay name` | Republic of Uryankhay | **MISSING** |  |
+| `polities/republic-of-uryankhay capitals.0.name` | Kyzyl | كيزيل |  |
+| `polities/republic-of-uzbekistan name` | Republic of Uzbekistan | أوزبكستان |  |
+| `polities/republic-of-uzbekistan capitals.0.name` | Tashkent | طشقند |  |
+| `polities/republic-of-venezuela name` | Republic of Venezuela | جمهورية فنزويلا الأولى |  |
+| `polities/republic-of-venezuela capitals.0.name` | Valencia | بلنسية |  |
+| `polities/republic-of-venice name` | Republic of Venice | جمهورية البندقية |  |
+| `polities/republic-of-venice capitals.0.name` | Venice | البندقية |  |
+| `polities/republic-of-venice capitals.1.name` | Eraclea | إراكليا |  |
+| `polities/republic-of-venice capitals.2.name` | Malamocco | **MISSING** |  |
+| `polities/republic-of-vietnam name` | Republic of Vietnam | فيتنام الجنوبية |  |
+| `polities/republic-of-vietnam capitals.0.name` | Saigon | **MISSING** |  |
+| `polities/republic-of-yemen name` | Republic of Yemen | اليمن |  |
+| `polities/republic-of-yemen capitals.0.name` | Sanaa | صنعاء |  |
+| `polities/republic-of-zimbabwe name` | Republic of Zimbabwe | زيمبابوي |  |
+| `polities/republic-of-zimbabwe capitals.0.name` | Harare | هراري |  |
+| `polities/republics-of-the-soviet-union name` | Republics of the Soviet Union | جمهوريات الاتحاد السوفيتي |  |
+| `polities/revolutionary-roman-republic name` | Revolutionary Roman Republic | الجمهورية الرومانية |  |
+| `polities/revolutionary-roman-republic capitals.0.name` | Rome | روما |  |
+| `polities/rhodes name` | Rhodes | رودس |  |
+| `polities/rhodesia name` | Rhodesia | رودسيا |  |
+| `polities/rhodesia capitals.0.name` | Harare | هراري |  |
+| `polities/riau-lingga-sultanate name` | Riau-Lingga Sultanate | سلطنة رياو-لينجا |  |
+| `polities/rio-de-la-plata name` | Río de la Plata | اتحاد مقاطعات ريو دي لا بلاتا |  |
+| `polities/rio-de-la-plata capitals.0.name` | Buenos Aires | بوينس آيرس |  |
+| `polities/riograndense-republic name` | Riograndense Republic | **MISSING** |  |
+| `polities/ripuarian-franks name` | Ripuarian Franks | **MISSING** |  |
 | `polities/roman-empire name` | Roman Empire | الإمبراطورية الرومانية |  |
+| `polities/roman-empire capitals.0.name` | Rome | روما |  |
+| `polities/roman-empire capitals.1.name` | ancient Roma | **MISSING** |  |
+| `polities/roman-kingdom name` | Roman Kingdom | المملكة الرومانية |  |
+| `polities/roman-republic name` | Roman Republic | الجمهورية الرومانية |  |
+| `polities/romania name` | Romania | رومانيا |  |
+| `polities/romania capitals.0.name` | Bucharest | بوخارست |  |
+| `polities/rouran-khaganate name` | Rouran Khaganate | خاقانية روران |  |
+| `polities/rugiland name` | Rugiland | **MISSING** |  |
+| `polities/russian-empire name` | Russian Empire | الإمبراطورية الروسية |  |
+| `polities/russian-empire capitals.0.name` | Saint Petersburg | سانت بطرسبرغ |  |
+| `polities/russian-empire capitals.1.name` | Moscow | موسكو |  |
+| `polities/russian-empire capitals.2.name` | Saint Petersburg | سانت بطرسبرغ |  |
+| `polities/russian-empire capitals.3.name` | Moscow | موسكو |  |
+| `polities/russian-federation name` | Russian Federation | روسيا |  |
+| `polities/russian-federation capitals.0.name` | Moscow | موسكو |  |
+| `polities/russian-occupied-territories name` | Russian-occupied territories | الأراضي التي تحتلها روسيا |  |
+| `polities/russian-republic name` | Russian Republic | الجمهورية الروسية |  |
+| `polities/russian-republic capitals.0.name` | Saint Petersburg | سانت بطرسبرغ |  |
+| `polities/russian-state name` | Russian State | الدولة الروسية (1918-1920) |  |
+| `polities/russian-state capitals.0.name` | Omsk | أومسك |  |
+| `polities/russian-state capitals.1.name` | Ufa | أوفا |  |
+| `polities/rustamid-dynasty name` | Rustamid Dynasty | رستميون |  |
+| `polities/rustamid-dynasty capitals.0.name` | Tiaret | تيارت |  |
+| `polities/ryazan name` | Ryazan | **MISSING** |  |
+| `polities/ryukyu-kingdom name` | Ryukyu Kingdom | مملكة ريوكيو |  |
+| `polities/ryukyu-kingdom capitals.0.name` | Shuri | شوري (أوكيناوا) |  |
+| `polities/saadi-sultanate name` | Saadi Sultanate | الدولة السعدية |  |
+| `polities/saadi-sultanate capitals.0.name` | Fez | فاس |  |
+| `polities/sabaeans name` | Sabaeans | مملكة سبأ |  |
+| `polities/safavid-dynasty name` | Safavid Dynasty | السلالة الصفوية |  |
+| `polities/saffarid-dynasty name` | Saffarid Dynasty | الدولة الصفارية |  |
+| `polities/saffarid-dynasty capitals.0.name` | Zaranj | زرنج |  |
+| `polities/sagaing-kingdom name` | Sagaing Kingdom | مملكة ساجينغ |  |
+| `polities/sagaing-kingdom capitals.0.name` | Sagaing | ساجينغ |  |
+| `polities/sai name` | Sai | **MISSING** |  |
+| `polities/saint-domingue name` | Saint-Domingue | سانتو دومينغو |  |
+| `polities/saint-domingue capitals.0.name` | Port-au-Prince | بورت أو برانس |  |
+| `polities/saint-kitts name` | Saint Kitts | سانت كيتس |  |
+| `polities/saint-kitts capitals.0.name` | Basseterre | باستير |  |
+| `polities/saint-lucia name` | Saint Lucia | سانت لوسيا |  |
+| `polities/saint-lucia capitals.0.name` | Castries | كاستريس |  |
+| `polities/saint-vincent name` | Saint Vincent | سانت فينسنت والغرينادين |  |
+| `polities/saint-vincent capitals.0.name` | Kingstown | كينغستاون |  |
+| `polities/sajid-dynasty name` | Sajid Dynasty | بنو الساج |  |
+| `polities/sajid-dynasty capitals.0.name` | Maragheh | مراغة |  |
+| `polities/salian-franks name` | Salian Franks | الفرنجة الساليون |  |
+| `polities/samanid-empire name` | Samanid Empire | الدولة السامانية |  |
+| `polities/samanid-empire capitals.0.name` | Bukhara | بخارى |  |
+| `polities/samanid-empire capitals.1.name` | Samarkand | سمرقند |  |
+| `polities/samos-empire name` | Samo's Empire | **MISSING** |  |
+| `polities/samos-empire capitals.0.name` | Devín | ديفين |  |
+| `polities/samtskhe-saatabago name` | Samtskhe-Saatabago | أتابكية صامتسيخه |  |
+| `polities/samtskhe-saatabago capitals.0.name` | Akhaltsikhe | آخالتسيخه |  |
+| `polities/samudera-pasai-sultanate name` | Samudera Pasai Sultanate | سلطنة ساموديرا باساي |  |
+| `polities/sao-tome-and-principe name` | São Tomé and Príncipe | ساو تومي وبرينسيب |  |
+| `polities/sao-tome-and-principe capitals.0.name` | São Tomé | ساو تومي |  |
+| `polities/sarbadars name` | Sarbadars | سربداريون |  |
 | `polities/sasanian-empire name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `polities/satavahana-dynasty name` | Satavahana Dynasty | ساتافاهانا |  |
+| `polities/satavahana-dynasty capitals.0.name` | Amaravathi | أمراوتي |  |
+| `polities/saxe-altenburg name` | Saxe-Altenburg | دوقية سكسونيا ألتنبورغ |  |
+| `polities/saxe-altenburg capitals.0.name` | Altenburg | آلتنبورغ |  |
+| `polities/saxe-coburg-and-gotha name` | Saxe-Coburg and Gotha | دوقية سكسونيا كوبرج وغوتا |  |
+| `polities/sayyid-dynasty name` | Sayyid Dynasty | بنو سيد |  |
+| `polities/sayyid-dynasty capitals.0.name` | Delhi | دلهي |  |
+| `polities/scandinavian-minor-kingdoms name` | Scandinavian minor kingdoms | عصر الفايكنج |  |
+| `polities/schwarzburg-rudolstadt name` | Schwarzburg-Rudolstadt | إمارة شفارتسبورغ رودولشتات |  |
+| `polities/schwarzburg-rudolstadt capitals.0.name` | Rudolstadt | رودولشتات |  |
+| `polities/scythia name` | Scythia | إصقوث |  |
+| `polities/second-athenian-league name` | Second Athenian League | الإمبراطورية الأثينية الثانية |  |
+| `polities/second-bulgarian-empire name` | Second Bulgarian Empire | الإمبراطورية البلغارية الثانية |  |
+| `polities/second-bulgarian-empire capitals.0.name` | Veliko Tarnovo | ترنوة |  |
+| `polities/second-empire-of-haiti name` | Second Empire of Haiti | إمبراطورية هايتي الثانية |  |
+| `polities/second-empire-of-haiti capitals.0.name` | Port-au-Prince | بورت أو برانس |  |
+| `polities/second-federal-republic-of-mexico name` | Second Federal Republic of Mexico | جمهورية المكسيك الاتحادية الثانية |  |
+| `polities/second-federal-republic-of-mexico capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/second-french-empire name` | Second French Empire | الإمبراطورية الفرنسية الثانية |  |
+| `polities/second-french-empire capitals.0.name` | Paris | باريس |  |
+| `polities/second-hellenic-republic name` | Second Hellenic Republic | الجمهورية اليونانية الثانية |  |
+| `polities/second-hellenic-republic capitals.0.name` | Athens | أثينا |  |
+| `polities/second-mexican-empire name` | Second Mexican Empire | الإمبراطورية المكسيكية الثانية |  |
+| `polities/second-mexican-empire capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/second-polish-republic name` | Second Polish Republic | الجمهورية البولندية الثانية |  |
+| `polities/second-polish-republic capitals.0.name` | Warsaw | وارسو |  |
+| `polities/second-republic-of-austria name` | Second Republic of Austria | تاريخ النمسا |  |
+| `polities/second-spanish-republic name` | Second Spanish Republic | الجمهورية الإسبانية الثانية |  |
+| `polities/second-syrian-republic name` | Second Syrian Republic | الجمهورية السورية الثانية |  |
+| `polities/second-syrian-republic capitals.0.name` | Damascus | دمشق |  |
 | `polities/seleucid-empire name` | Seleucid Empire | الإمبراطورية السلوقية |  |
+| `polities/seleucid-empire capitals.0.name` | Seleucia | سلوقية |  |
+| `polities/seleucid-empire capitals.1.name` | Babylon | بابل |  |
+| `polities/seleucid-empire capitals.2.name` | Antioch | أنطاكية العاصي |  |
+| `polities/seljuk-dynasty name` | Seljuk Dynasty | السلالة السلجوقية |  |
+| `polities/sena-dynasty name` | Sena Dynasty | سلالة سينا |  |
+| `polities/sena-dynasty capitals.0.name` | Nabadwip | **MISSING** |  |
+| `polities/septinsular-republic name` | Septinsular Republic | جمهورية الجزر السبع الموحدة |  |
+| `polities/septinsular-republic capitals.0.name` | Corfu | قرفس |  |
+| `polities/serbia-montenegro name` | Serbia-Montenegro | صربيا والجبل الأسود |  |
+| `polities/serbia-montenegro capitals.0.name` | Belgrade | بلغراد |  |
+| `polities/serbian-despots name` | Serbian Despots | ديسبوتية الصرب |  |
+| `polities/serbian-despots capitals.0.name` | Belgrade | بلغراد |  |
+| `polities/serbian-empire name` | Serbian Empire | الإمبراطورية الصربية |  |
+| `polities/seventeenth-dynasty-of-egypt name` | Seventeenth Dynasty of Egypt | الأسرة المصرية السابعة عشر |  |
+| `polities/seychelles name` | Seychelles | سيشل |  |
+| `polities/seychelles capitals.0.name` | Victoria | فكتوريا |  |
+| `polities/shan-states name` | Shan States | دول شان |  |
+| `polities/shang-dynasty name` | Shang Dynasty | سلالة شانغ |  |
+| `polities/sharifian-empire name` | Sharifian Empire | السلطنة الشريفة |  |
+| `polities/shaybanids name` | Shaybanids | شيبانيون |  |
+| `polities/shirvan name` | Shirvan | شروان |  |
+| `polities/shu-han name` | Shu Han | مملكة شو هان |  |
+| `polities/shu-han capitals.0.name` | Chengdu | تشنغدو |  |
+| `polities/shun-dynasty name` | Shun Dynasty | سلالة شون الحاكمة |  |
+| `polities/shun-dynasty capitals.0.name` | Xi'an | شيان |  |
+| `polities/shunga-empire name` | Shunga Empire | إمبراطورية شونغا |  |
+| `polities/shunga-empire capitals.0.name` | Pataliputra | باتاليبوترا |  |
+| `polities/shunten-dynasty name` | Shunten Dynasty | **MISSING** |  |
+| `polities/sierra-leone name` | Sierra Leone | سيراليون |  |
+| `polities/sierra-leone capitals.0.name` | Freetown | فريتاون |  |
+| `polities/sikh-confederacy name` | Sikh Confederacy | كونفدرالية سيخية |  |
+| `polities/sikh-confederacy capitals.0.name` | Amritsar | أمرتسر |  |
+| `polities/sikh-empire name` | Sikh Empire | إمبراطورية السيخ |  |
+| `polities/sikhs name` | Sikhs | سيخ |  |
+| `polities/silla name` | Silla | مملكة شلا |  |
+| `polities/silla capitals.0.name` | Gyeongju | غيونغجو |  |
+| `polities/sind-habbari-dynasty name` | Sind-Habbari Dynasty | الإمارة الهبارية |  |
+| `polities/sind-samma-dynasty name` | Sind-Samma Dynasty | إمبراطورية سما |  |
+| `polities/sind-samma-dynasty capitals.0.name` | Thatta | تتا |  |
+| `polities/singhasari name` | Singhasari | سينغاساري |  |
+| `polities/singhasari capitals.0.name` | Malang | مالانغ |  |
+| `polities/sint-maarten name` | Sint Maarten | سينت مارتن |  |
+| `polities/sint-maarten capitals.0.name` | Philipsburg | فيليبسبورغ |  |
+| `polities/sixteenth-dynasty-of-egypt name` | Sixteenth Dynasty of Egypt | الأسرة المصرية السادسة عشر |  |
+| `polities/sloboda-ukraine name` | Sloboda Ukraine | سلوبودا أوكرانيا |  |
+| `polities/slovakia name` | Slovakia | سلوفاكيا |  |
+| `polities/slovakia capitals.0.name` | Bratislava | براتيسلافا |  |
+| `polities/socialist-federal-republic-of-yugoslavia name` | Socialist Federal Republic of Yugoslavia | جمهورية يوغسلافيا الاشتراكية الاتحادية |  |
+| `polities/socialist-federal-republic-of-yugoslavia capitals.0.name` | Belgrade | بلغراد |  |
+| `polities/socialist-republic-of-romania name` | Socialist Republic of Romania | جمهورية رومانيا الاشتراكية |  |
+| `polities/socialist-republic-of-romania capitals.0.name` | Bucharest | بوخارست |  |
+| `polities/socialist-republic-of-vietnam name` | Socialist Republic of Vietnam | فيتنام |  |
+| `polities/socialist-republic-of-vietnam capitals.0.name` | Hanoi | هانوي |  |
+| `polities/sokoto-caliphate name` | Sokoto Caliphate | خلافة صكتو |  |
+| `polities/solomon-islands name` | Solomon Islands | جزر سليمان |  |
+| `polities/solomon-islands capitals.0.name` | Honiara | هونيارا |  |
+| `polities/song name` | Song | **MISSING** |  |
+| `polities/song capitals.0.name` | Suiyang District | **MISSING** |  |
+| `polities/songhai-empire name` | Songhai Empire | سلطنة صنغاي |  |
+| `polities/songhai-empire capitals.0.name` | Gao | كاغو |  |
+| `polities/sosso-empire name` | Sosso Empire | إمبراطورية سوسو |  |
+| `polities/sosso-empire capitals.0.name` | Koulikoro | كوليكورو |  |
+| `polities/south-africa name` | South Africa | جنوب إفريقيا |  |
+| `polities/south-african-republic name` | South African Republic | جمهورية إفريقيا الجنوبية |  |
+| `polities/south-african-republic capitals.0.name` | Pretoria | بريتوريا |  |
+| `polities/south-sudan name` | South Sudan | جنوب السودان |  |
+| `polities/south-sudan capitals.0.name` | Juba | جوبا |  |
+| `polities/southern-chu name` | Southern Chu | **MISSING** |  |
+| `polities/southern-chu capitals.0.name` | Changsha | تشانغشا |  |
+| `polities/southern-han name` | Southern Han | **MISSING** |  |
+| `polities/southern-han capitals.0.name` | Guangzhou | غوانزو |  |
+| `polities/southern-liang name` | Southern Liang | **MISSING** |  |
+| `polities/southern-ming name` | Southern Ming | مينغ الجنوبية |  |
+| `polities/southern-ming capitals.0.name` | Nanjing | نانجينغ |  |
+| `polities/southern-qi name` | Southern Qi | سلالة تشي الجنوبية |  |
+| `polities/southern-qi capitals.0.name` | Jiankang | **MISSING** |  |
+| `polities/southern-song name` | Southern Song | **MISSING** |  |
+| `polities/southern-tang name` | Southern Tang | أسرة تانغ الجنوبية |  |
+| `polities/southern-tang capitals.0.name` | Nanjing | نانجينغ |  |
+| `polities/southern-wu name` | Southern Wu | مملكة يانغ وو |  |
+| `polities/southern-wu capitals.0.name` | Yangzhou | يانغتشو |  |
+| `polities/southern-wu capitals.1.name` | Nanjing | نانجينغ |  |
+| `polities/southern-xiongnu name` | Southern Xiongnu | **MISSING** |  |
+| `polities/southern-yan name` | Southern Yan | **MISSING** |  |
+| `polities/sovereign-principality-of-the-united-netherlands name` | Sovereign Principality of the United Netherlands | الإمارة السيادية للأراضي المنخفضة المتحدة |  |
+| `polities/sovereign-principality-of-the-united-netherlands capitals.0.name` | Amsterdam | أمستردام |  |
+| `polities/spanish-empire name` | Spanish Empire | الإمبراطورية الإسبانية |  |
+| `polities/spanish-empire capitals.0.name` | Madrid city | مجريط |  |
+| `polities/spanish-nationalists name` | Spanish Nationalists | الجبهة القومية |  |
+| `polities/sri-lanka name` | Sri Lanka | سريلانكا |  |
+| `polities/srivijaya name` | Srivijaya | سريفيجايا |  |
+| `polities/srivijaya capitals.0.name` | Palembang | فلمبان |  |
+| `polities/state-of-buenos-aires name` | State of Buenos Aires | **MISSING** |  |
+| `polities/state-of-buenos-aires capitals.0.name` | Buenos Aires | بوينس آيرس |  |
+| `polities/state-of-eritrea name` | State of Eritrea | إرتريا |  |
+| `polities/state-of-eritrea capitals.0.name` | Asmara | أسمرة |  |
+| `polities/state-of-israel name` | State of Israel | إسرائيل |  |
+| `polities/state-of-israel capitals.0.name` | Jerusalem | القدس |  |
+| `polities/state-of-kuwait name` | State of Kuwait | الكويت |  |
+| `polities/state-of-kuwait capitals.0.name` | Kuwait City | مدينة الكويت |  |
+| `polities/state-of-libya name` | State of Libya | ليبيا |  |
+| `polities/state-of-libya capitals.0.name` | Tripoli | طرابلس |  |
+| `polities/state-of-qatar name` | State of Qatar | **MISSING** |  |
+| `polities/strathclyde name` | Strathclyde | مملكة ستراثكلايد |  |
+| `polities/strathclyde capitals.0.name` | Dumbarton | دمبارتون |  |
 | `polities/sui-dynasty name` | Sui Dynasty | مملكة سوي |  |
+| `polities/sui-dynasty capitals.0.name` | Chang'an | تشانغآن |  |
+| `polities/sukhothai-kingdom name` | Sukhothai Kingdom | مملكة سوكوتاي |  |
+| `polities/sulayhid-dynasty name` | Sulayhid Dynasty | الدولة الصليحية |  |
+| `polities/sultan-of-yogyakarta name` | Sultan of Yogyakarta | سلطنة يوجياكرتا |  |
+| `polities/sultan-of-yogyakarta capitals.0.name` | Yogyakarta | يوغياكارتا |  |
+| `polities/sultanate-of-aceh name` | Sultanate of Aceh | سلطنة آتشيه |  |
+| `polities/sultanate-of-aceh capitals.0.name` | Banda Aceh | بندة آجة |  |
+| `polities/sultanate-of-banjar name` | Sultanate of Banjar | سلطنة بنجر |  |
+| `polities/sultanate-of-banten name` | Sultanate of Banten | سلطنة بنتن |  |
+| `polities/sultanate-of-bengal name` | Sultanate of Bengal | سلطنة البنغال |  |
+| `polities/sultanate-of-bima name` | Sultanate of Bima | سلطنة بيما |  |
+| `polities/sultanate-of-bone name` | Sultanate of Bone | سلطنة بوني |  |
+| `polities/sultanate-of-brunei name` | Sultanate of Brunei | إمبراطورية بروناي |  |
+| `polities/sultanate-of-brunei capitals.0.name` | Mukim Kota Batu | **MISSING** |  |
+| `polities/sultanate-of-cirebon name` | Sultanate of Cirebon | سلطنة سيربون |  |
+| `polities/sultanate-of-cirebon capitals.0.name` | Cirebon | سيربون |  |
+| `polities/sultanate-of-darfur name` | Sultanate of Darfur | سلطنة دارفور |  |
+| `polities/sultanate-of-darfur capitals.0.name` | Al-Fashir | الفاشر |  |
+| `polities/sultanate-of-gowa name` | Sultanate of Gowa | سلطنة جوا |  |
+| `polities/sultanate-of-gowa capitals.0.name` | Sungguminasa | سونجوميناسا |  |
+| `polities/sultanate-of-hobyo name` | Sultanate of Hobyo | سلطنة هوبيو |  |
+| `polities/sultanate-of-hobyo capitals.0.name` | Hobyow | هبيا |  |
+| `polities/sultanate-of-jambi name` | Sultanate of Jambi | سلطنة جمبي |  |
+| `polities/sultanate-of-jambi capitals.0.name` | Jambi | جمبي |  |
+| `polities/sultanate-of-johor name` | Sultanate of Johor | سلطنة جوهر |  |
+| `polities/sultanate-of-kedah name` | Sultanate of Kedah | سلطنة قدح |  |
+| `polities/sultanate-of-kutai-kartanegara name` | Sultanate of Kutai Kartanegara | **MISSING** |  |
+| `polities/sultanate-of-maguindanao name` | Sultanate of Maguindanao | سلطنة ماغويندناو |  |
+| `polities/sultanate-of-maguindanao capitals.0.name` | Cotabato City | مدينة كوتاباتو |  |
+| `polities/sultanate-of-malacca name` | Sultanate of Malacca | سلطنة ملقا |  |
+| `polities/sultanate-of-malacca capitals.0.name` | Malacca City | مدينة ملقا |  |
+| `polities/sultanate-of-mempawah name` | Sultanate of Mempawah | **MISSING** |  |
+| `polities/sultanate-of-muscat-and-oman name` | Sultanate of Muscat and Oman | سلطنة مسقط وعمان |  |
+| `polities/sultanate-of-muscat-and-oman capitals.0.name` | Muscat | مسقط |  |
+| `polities/sultanate-of-oman name` | Sultanate of Oman | سلطنة عمان |  |
+| `polities/sultanate-of-oman capitals.0.name` | Muscat | مسقط |  |
+| `polities/sultanate-of-palembang name` | Sultanate of Palembang | سلطنة فاليمبانغ |  |
+| `polities/sultanate-of-perak name` | Sultanate of Perak | سلطان فيرق |  |
+| `polities/sultanate-of-rum name` | Sultanate of Rum | دولة سلاجقة الروم |  |
+| `polities/sultanate-of-rum capitals.0.name` | Konya | قونية |  |
+| `polities/sultanate-of-rum capitals.1.name` | Nicaea | نيقية |  |
+| `polities/sultanate-of-sambaliung name` | Sultanate of Sambaliung | **MISSING** |  |
+| `polities/sultanate-of-sambas name` | Sultanate of Sambas | سلطنة سمباس |  |
+| `polities/sultanate-of-sambas capitals.0.name` | Sambas | **MISSING** |  |
+| `polities/sultanate-of-selangor name` | Sultanate of Selangor | سلطان سلاغور |  |
+| `polities/sultanate-of-sukadana name` | Sultanate of Sukadana | **MISSING** |  |
+| `polities/sultanate-of-sulu name` | Sultanate of Sulu | سلطنة سولك |  |
+| `polities/sultanate-of-sulu capitals.0.name` | Maimbung | **MISSING** |  |
+| `polities/sultanate-of-terengganu name` | Sultanate of Terengganu | سلطان ترغكانو |  |
+| `polities/sultanate-of-zanzibar name` | Sultanate of Zanzibar | سلطنة زنجبار |  |
+| `polities/sultanate-of-zanzibar capitals.0.name` | Zanzibar City | مدينة زنجبار |  |
+| `polities/sumerian-city-states name` | Sumerian City-States | سومر |  |
+| `polities/sunda-kingdom name` | Sunda Kingdom | مملكة سوندا |  |
+| `polities/sur-empire name` | Sur Empire | صوريون |  |
+| `polities/sur-empire capitals.0.name` | Delhi | دلهي |  |
+| `polities/surakarta-sunanate name` | Surakarta Sunanate | سلطنة سوراكارتا |  |
+| `polities/surakarta-sunanate capitals.0.name` | Surakarta | سوراكارتا |  |
+| `polities/swaziland name` | Swaziland | **MISSING** |  |
+| `polities/swedish-empire name` | Swedish Empire | الإمبراطورية السويدية |  |
+| `polities/swedish-empire capitals.0.name` | Stockholm | ستوكهولم |  |
+| `polities/swiss-confederation name` | Swiss Confederation | سويسرا |  |
+| `polities/swiss-confederation capitals.0.name` | Bern | برن |  |
+| `polities/syrian-arab-republic name` | Syrian Arab Republic | سوريا البعثية |  |
+| `polities/syrian-arab-republic capitals.0.name` | Damascus | دمشق |  |
+| `polities/syrian-mujahideen name` | Syrian Mujahideen | **MISSING** |  |
+| `polities/tabal-kingdom name` | Tabal Kingdom | تابال |  |
+| `polities/taebong name` | Taebong | **MISSING** |  |
+| `polities/taebong capitals.0.name` | Kaesong | كايسونغ |  |
+| `polities/tahirid-sultanate name` | Tahirid Sultanate | الدولة الطاهرية |  |
+| `polities/taifa-of-albarracin name` | Taifa of Albarracín | طائفة شنتمرية الشرق |  |
+| `polities/taifa-of-albarracin capitals.0.name` | Albarracín | بني الرزين |  |
+| `polities/taifa-of-algeciras name` | Taifa of Algeciras | طائفة الجزيرة الخضراء |  |
+| `polities/taifa-of-algeciras capitals.0.name` | Algeciras | الجزيرة الخضراء |  |
+| `polities/taifa-of-almeria name` | Taifa of Almería | طائفة المرية |  |
+| `polities/taifa-of-almeria capitals.0.name` | Almería | المرية |  |
+| `polities/taifa-of-alpuente name` | Taifa of Alpuente | طائفة ألبونت |  |
+| `polities/taifa-of-alpuente capitals.0.name` | Alpuente | البونت |  |
+| `polities/taifa-of-arcos name` | Taifa of Arcos | طائفة أركش |  |
+| `polities/taifa-of-arcos capitals.0.name` | Arcos de la Frontera | أركش الفرنتيرة |  |
+| `polities/taifa-of-badajoz name` | Taifa of Badajoz | طائفة بطليوس |  |
+| `polities/taifa-of-badajoz capitals.0.name` | Badajoz | بطليوس |  |
+| `polities/taifa-of-carmona name` | Taifa of Carmona | طائفة قرمونة |  |
+| `polities/taifa-of-carmona capitals.0.name` | Carmona | قرمونة |  |
+| `polities/taifa-of-ceuta name` | Taifa of Ceuta | طائفة سبتة |  |
+| `polities/taifa-of-ceuta capitals.0.name` | Ceuta under Muslim rule | **MISSING** |  |
+| `polities/taifa-of-cordoba name` | Taifa of Córdoba | طائفة قرطبة |  |
+| `polities/taifa-of-cordoba capitals.0.name` | Córdoba | قرطبة |  |
+| `polities/taifa-of-denia name` | Taifa of Dénia | طائفة دانية والجزائر الشرقية |  |
+| `polities/taifa-of-denia capitals.0.name` | Dénia | دانية |  |
+| `polities/taifa-of-granada name` | Taifa of Granada | طائفة غرناطة |  |
+| `polities/taifa-of-granada capitals.0.name` | Granada | غرناطة |  |
+| `polities/taifa-of-moron name` | Taifa of Morón | طائفة مورور |  |
+| `polities/taifa-of-moron capitals.0.name` | Morón de la Frontera | مورور |  |
+| `polities/taifa-of-murcia name` | Taifa of Murcia | طائفة مرسية |  |
+| `polities/taifa-of-murcia capitals.0.name` | Murcia | مرسية |  |
+| `polities/taifa-of-niebla name` | Taifa of Niebla | طائفة لبلة |  |
+| `polities/taifa-of-niebla capitals.0.name` | Niebla | لبلة |  |
+| `polities/taifa-of-ronda name` | Taifa of Ronda | طائفة رندة |  |
+| `polities/taifa-of-ronda capitals.0.name` | Ronda | رندة |  |
+| `polities/taifa-of-saltes-and-huelva name` | Taifa of Saltés and Huelva | طائفة ولبة وجزيرة شلطيش |  |
+| `polities/taifa-of-saltes-and-huelva capitals.0.name` | Huelva | ولبة |  |
+| `polities/taifa-of-santa-maria-do-algarve name` | Taifa of Santa Maria do Algarve | طائفة شنتمرية الغرب |  |
+| `polities/taifa-of-santa-maria-do-algarve capitals.0.name` | Faro | فارو |  |
+| `polities/taifa-of-seville name` | Taifa of Seville | طائفة إشبيلية |  |
+| `polities/taifa-of-silves name` | Taifa of Silves | طائفة شلب |  |
+| `polities/taifa-of-silves capitals.0.name` | Silves | شلب |  |
+| `polities/taifa-of-tejada name` | Taifa of Tejada | طائفة تيجادة |  |
+| `polities/taifa-of-tejada capitals.0.name` | Paterna del Campo | باتيرنا ديل كامبو |  |
+| `polities/taifa-of-toledo name` | Taifa of Toledo | طائفة طليطلة |  |
+| `polities/taifa-of-toledo capitals.0.name` | Toledo | طليطلة |  |
+| `polities/taifa-of-tortosa name` | Taifa of Tortosa | طائفة طرطوشة |  |
+| `polities/taifa-of-tortosa capitals.0.name` | Tortosa | طرطوشة |  |
+| `polities/taifa-of-valencia name` | Taifa of Valencia | طائفة بلنسية |  |
+| `polities/taifa-of-valencia capitals.0.name` | Balansiya | بلنسية |  |
+| `polities/taifa-of-zaragoza name` | Taifa of Zaragoza | طائفة سرقسطة |  |
+| `polities/taifa-of-zaragoza capitals.0.name` | Sarakusta | سرقسطة |  |
+| `polities/taiping-heavenly-kingdom name` | Taiping Heavenly Kingdom | **MISSING** |  |
+| `polities/taiping-heavenly-kingdom capitals.0.name` | Nanjing | نانجينغ |  |
+| `polities/takrur name` | Takrur | تكرور |  |
+| `polities/takrur capitals.0.name` | Morfil | جزيرة عظم الفيل |  |
+| `polities/taliban name` | Taliban | طالبان |  |
+| `polities/talpur-dynasty name` | Talpur Dynasty | سلالة تالبور |  |
+| `polities/tamna name` | Tamna | **MISSING** |  |
+| `polities/tamna capitals.0.name` | Jeju | جيجو |  |
 | `polities/tang-dynasty name` | Tang Dynasty | سلالة تانغ الحاكمة |  |
+| `polities/tang-dynasty capitals.0.name` | Chang'an, Tang Empire | **MISSING** |  |
+| `polities/tangier-international-zone name` | Tangier International Zone | منطقة طنجة الدولية |  |
+| `polities/tangier-international-zone capitals.0.name` | Tangier | طنجة |  |
+| `polities/tanzania name` | Tanzania | تنزانيا |  |
+| `polities/tanzania capitals.0.name` | Dodoma | دودوما |  |
+| `polities/tanzania capitals.1.name` | Dar es Salaam | دار السلام |  |
+| `polities/tarumanagara name` | Tarumanagara | تاروماناجارا |  |
+| `polities/tay-son-dynasty name` | Tây Sơn Dynasty | **MISSING** |  |
+| `polities/tay-son-dynasty capitals.0.name` | Quy Nhon | كوي نهون |  |
+| `polities/tay-son-dynasty capitals.1.name` | Huế | هوي |  |
+| `polities/teng name` | Teng | **MISSING** |  |
+| `polities/teng capitals.0.name` | Tengzhou | تينغتشو |  |
+| `polities/tenochtitlan name` | Tenochtitlan | تينوتشتيتلان |  |
+| `polities/teotihuacan name` | Teotihuacan | تيوتيهواكان |  |
+| `polities/territory-of-papua-and-new-guinea name` | Territory of Papua and New Guinea | **MISSING** |  |
+| `polities/territory-of-papua-and-new-guinea capitals.0.name` | Port Moresby | بورت مورسبي |  |
+| `polities/teutonic-order name` | Teutonic Order | فرسان تيوتون |  |
+| `polities/texcoco name` | Texcoco | تشكوكو |  |
+| `polities/thanjavur-maratha-kingdom name` | Thanjavur Maratha Kingdom | مملكة ثانجافور المراثية |  |
+| `polities/thanjavur-maratha-kingdom capitals.0.name` | Thanjavur | ثنجفور |  |
+| `polities/theban-hegemony name` | Theban Hegemony | **MISSING** |  |
+| `polities/thessaly name` | Thessaly | **MISSING** |  |
+| `polities/third-hellenic-republic name` | Third Hellenic Republic | **MISSING** |  |
+| `polities/third-hellenic-republic capitals.0.name` | Athens | أثينا |  |
+| `polities/third-saudi-state name` | Third Saudi State | الدولة السعودية الثالثة |  |
 | `polities/thirtieth-dynasty-of-egypt name` | Thirtieth Dynasty of Egypt | الأسرة المصرية الثلاثون |  |
+| `polities/thonburi-kingdom name` | Thonburi Kingdom | مملكة ثونبوري |  |
+| `polities/thonburi-kingdom capitals.0.name` | Thonburi Province | **MISSING** |  |
+| `polities/thracian-kingdom name` | Thracian Kingdom | **MISSING** |  |
+| `polities/thuringian-states name` | Thuringian states | **MISSING** |  |
+| `polities/tibet name` | Tibet | تاريخ التبت |  |
+| `polities/tibetan-empire name` | Tibetan Empire | الإمبراطورية التبتية |  |
+| `polities/tibetan-empire capitals.0.name` | Lhasa | لاسا |  |
+| `polities/tibetans name` | Tibetans | شعب التبت |  |
+| `polities/timurid-empire name` | Timurid Empire | الدولة التيمورية |  |
+| `polities/timurid-empire capitals.0.name` | Herat | هراة |  |
+| `polities/togo name` | Togo | توغو |  |
+| `polities/togo capitals.0.name` | Lomé | لومي |  |
+| `polities/tokugawa-shogunate name` | Tokugawa Shogunate | شوغونية توكوغاوا |  |
+| `polities/tokugawa-shogunate capitals.0.name` | Edo | إيدو |  |
+| `polities/toltec name` | Toltec | تولتك |  |
+| `polities/tondo name` | Tondo | **MISSING** |  |
+| `polities/tondo capitals.0.name` | Tondo | توندو |  |
+| `polities/toungoo-dynasty name` | Toungoo Dynasty | سلالة تاونغو |  |
+| `polities/toungoo-dynasty capitals.0.name` | Taungoo | تاونغو |  |
+| `polities/toungoo-dynasty capitals.1.name` | Bago | باغو |  |
+| `polities/toungoo-dynasty capitals.2.name` | Inwa | **MISSING** |  |
+| `polities/toungoo-dynasty capitals.3.name` | Bago | باغو |  |
+| `polities/toungoo-dynasty capitals.4.name` | Inwa | **MISSING** |  |
+| `polities/trinh-lords name` | Trịnh lords | **MISSING** |  |
+| `polities/trucial-states name` | Trucial States | إمارات الساحل المتصالح |  |
+| `polities/trung-sisters name` | Trưng sisters | **MISSING** |  |
+| `polities/tsardom-of-russia name` | Tsardom of Russia | روسيا القيصرية |  |
+| `polities/tsardom-of-russia capitals.0.name` | Moscow | موسكو |  |
+| `polities/tsardom-of-russia capitals.1.name` | Saint Petersburg | سانت بطرسبرغ |  |
+| `polities/tughlaq-dynasty name` | Tughlaq Dynasty | الدولة التغلقية |  |
 | `polities/tulunids name` | Tulunids | السلالة الطولونية |  |
+| `polities/tulunids capitals.0.name` | Al-Qatta'i | القطائع |  |
+| `polities/tumed name` | Tümed | **MISSING** |  |
+| `polities/turgesh name` | Türgesh | تورجش |  |
+| `polities/turgesh capitals.0.name` | Suyab | **MISSING** |  |
+| `polities/turk-shahis name` | Turk Shahis | سلالة الشاهيين الأتراك |  |
+| `polities/turkish-republic-of-northern-cyprus name` | Turkish Republic of Northern Cyprus | قبرص الشمالية |  |
+| `polities/turkish-republic-of-northern-cyprus capitals.0.name` | North Nicosia | شمال نيقوسيا |  |
+| `polities/turkmenistan name` | Turkmenistan | تركمانستان |  |
+| `polities/turkmenistan capitals.0.name` | Ashgabat | عشق آباد |  |
+| `polities/tuyuhun name` | Tuyuhun | **MISSING** |  |
+| `polities/tuyuhun capitals.0.name` | Fuqi | **MISSING** |  |
 | `polities/twenty-first-dynasty-of-egypt name` | Twenty-first Dynasty of Egypt | الأسرة المصرية الحادية والعشرون |  |
 | `polities/twenty-second-dynasty-of-egypt name` | Twenty-second Dynasty of Egypt | الأسرة المصرية الثانية والعشرون |  |
 | `polities/twenty-sixth-dynasty-of-egypt name` | Twenty-sixth Dynasty of Egypt | الأسرة المصرية السادسة والعشرون |  |
 | `polities/twenty-third-dynasty-of-egypt name` | Twenty-third Dynasty of Egypt | الأسرة المصرية الثالثة والعشرون |  |
+| `polities/ukraine name` | Ukraine | أوكرانيا |  |
+| `polities/ukraine capitals.0.name` | Kyiv | كييف |  |
+| `polities/ukrainian-peoples-republic name` | Ukrainian People's Republic | الدولة الأوكرانية |  |
+| `polities/ukrainian-peoples-republic capitals.0.name` | Kyiv | كييف |  |
 | `polities/umayyad-caliphate name` | Umayyad Caliphate | الدولة الأموية |  |
+| `polities/umayyad-caliphate capitals.0.name` | Damascus | دمشق |  |
+| `polities/umayyad-caliphate capitals.1.name` | Harran | حران |  |
+| `polities/unified-silla name` | Unified Silla | مملكة شلا اللاحقة |  |
+| `polities/unified-silla capitals.0.name` | Gyeongju | غيونغجو |  |
+| `polities/union-of-myanmar name` | Union of Myanmar | **MISSING** |  |
+| `polities/union-of-soviet-socialist-republics name` | Union of Soviet Socialist Republics | الاتحاد السوفيتي |  |
+| `polities/union-of-soviet-socialist-republics capitals.0.name` | Moscow | موسكو |  |
+| `polities/union-of-utrecht name` | Union of Utrecht | اتحاد أوترخت |  |
+| `polities/unitary-state-of-brazil name` | Unitary State of Brazil | **MISSING** |  |
+| `polities/united-arab-emirates name` | United Arab Emirates | الإمارات العربية المتحدة |  |
+| `polities/united-arab-emirates capitals.0.name` | Abu Dhabi | أبو ظبي |  |
 | `polities/united-arab-republic name` | United Arab Republic | الجمهورية العربية المتحدة |  |
+| `polities/united-arab-republic capitals.0.name` | Cairo | القاهرة |  |
+| `polities/united-kingdom name` | United Kingdom | المملكة المتحدة |  |
+| `polities/united-kingdom capitals.0.name` | London | لندن |  |
+| `polities/united-kingdoms-of-sweden-and-norway name` | United Kingdoms of Sweden and Norway | الاتحاد بين السويد والنرويج |  |
+| `polities/united-principalities-of-moldavia-and-wallachia name` | United Principalities of Moldavia and Wallachia | الممالك المتحدة |  |
+| `polities/united-principalities-of-moldavia-and-wallachia capitals.0.name` | Bucharest | بوخارست |  |
+| `polities/united-principalities-of-moldavia-and-wallachia capitals.1.name` | Iași | ياش |  |
+| `polities/united-provinces-of-central-america name` | United Provinces of Central America | جمهورية أمريكا الوسطى الاتحادية |  |
+| `polities/united-provinces-of-central-america capitals.0.name` | Guatemala City | غواتيمالا العاصمة |  |
+| `polities/united-provinces-of-central-america capitals.1.name` | San Salvador | سان سلفادور |  |
+| `polities/united-provinces-of-central-america capitals.2.name` | Sonsonate | سونسوناتي، السلفادور |  |
+| `polities/united-states-of-america name` | United States of America | الولايات المتحدة |  |
+| `polities/united-states-of-america capitals.0.name` | Washington, D.C. | واشنطن العاصمة |  |
+| `polities/united-states-of-america capitals.1.name` | Philadelphia | فيلادلفيا |  |
+| `polities/united-states-of-america capitals.2.name` | New York City | نيويورك |  |
+| `polities/united-states-of-colombia name` | United States of Colombia | الولايات المتحدة الكولومبية |  |
+| `polities/united-states-of-colombia capitals.0.name` | Bogotá | بوغوتا |  |
+| `polities/upper-burgundy name` | Upper Burgundy | **MISSING** |  |
+| `polities/upper-egypt name` | Upper Egypt | صعيد مصر |  |
+| `polities/uqaylid-dynasty name` | Uqaylid Dynasty | الدولة العقيلية |  |
+| `polities/usfurids name` | Usfurids | الدولة العصفورية |  |
+| `polities/utpala-dynasty name` | Utpala Dynasty | **MISSING** |  |
+| `polities/utpala-dynasty capitals.0.name` | Awantipora | **MISSING** |  |
+| `polities/uyghur-khaganate name` | Uyghur Khaganate | خاقانية الأويغور |  |
+| `polities/uyghur-khaganate capitals.0.name` | Ordu-Baliq | أردو باليق |  |
+| `polities/uyunid-emirate name` | Uyunid Emirate | الدولة العيونية |  |
+| `polities/uyunid-emirate capitals.0.name` | Qatif | القطيف |  |
+| `polities/vakataka-kingdom name` | Vakataka Kingdom | **MISSING** |  |
+| `polities/vakataka-kingdom capitals.0.name` | Washim | **MISSING** |  |
+| `polities/vandal-kingdom name` | Vandal Kingdom | المملكة الوندالية |  |
+| `polities/vandal-kingdom capitals.0.name` | Hippo Regius | هيبون |  |
+| `polities/vandal-kingdom capitals.1.name` | Carthage | قرطاج |  |
+| `polities/vandals name` | Vandals | وندال |  |
+| `polities/vandals capitals.0.name` | Carthage | قرطاج |  |
+| `polities/vanuatu name` | Vanuatu | فانواتو |  |
+| `polities/vanuatu capitals.0.name` | Port Vila | بورت فيلا |  |
+| `polities/venezuela name` | Venezuela | فنزويلا |  |
+| `polities/venezuela capitals.0.name` | Caracas | كاراكاس |  |
+| `polities/vermont-republic name` | Vermont Republic | جمهورية فيرمونت |  |
+| `polities/vichy-france name` | Vichy France | فرنسا الفيشية |  |
+| `polities/vijayanagara-empire name` | Vijayanagara Empire | إمبراطورية فيجاياناغارا |  |
+| `polities/viking-settlements name` | Viking settlements | فايكنج |  |
+| `polities/visigothic-kingdom name` | Visigothic Kingdom | مملكة القوط الغربيين |  |
+| `polities/visigothic-kingdom capitals.0.name` | Toulouse | تولوز |  |
+| `polities/visigothic-kingdom capitals.1.name` | Toledo | طليطلة |  |
+| `polities/visigothic-kingdom capitals.2.name` | Barcelona | برشلونة |  |
+| `polities/visigoths name` | Visigoths | قوط غربيون |  |
+| `polities/volga-bulgaria name` | Volga Bulgaria | بلغار الفولغا |  |
+| `polities/wadai-empire name` | Wadai Empire | سلطنة وداي |  |
+| `polities/wadai-empire capitals.0.name` | Abéché | أبشي |  |
+| `polities/warring-states-japan name` | Warring States Japan | فترة سينغوكو |  |
+| `polities/water-chenla name` | Water Chenla | **MISSING** |  |
+| `polities/wattasid-dynasty name` | Wattasid Dynasty | الدولة الوطاسية |  |
+| `polities/wattasid-dynasty capitals.0.name` | Fez | فاس |  |
+| `polities/wei name` | Wei | **MISSING** |  |
+| `polities/wei capitals.0.name` | Daliang | **MISSING** |  |
+| `polities/weimar-republic name` | Weimar Republic | جمهورية فايمار |  |
+| `polities/weimar-republic capitals.0.name` | Berlin | برلين |  |
+| `polities/west-franks name` | West Franks | مملكة الفرنجة الغربية |  |
+| `polities/west-franks capitals.0.name` | Paris | باريس |  |
+| `polities/western-chalukya-empire name` | Western Chalukya Empire | إمبراطورية تشالوكيا الغربية |  |
+| `polities/western-chalukya-empire capitals.0.name` | Manyakheta | **MISSING** |  |
+| `polities/western-chu name` | Western Chu | **MISSING** |  |
+| `polities/western-gokturks name` | Western Göktürks | **MISSING** |  |
+| `polities/western-jin name` | Western Jin | أسرة جين |  |
+| `polities/western-jin capitals.0.name` | Luoyang | لويانغ |  |
+| `polities/western-karakhanid-khanate name` | Western Karakhanid Khanate | **MISSING** |  |
+| `polities/western-kushans name` | Western Kushans | **MISSING** |  |
+| `polities/western-liang name` | Western Liang | **MISSING** |  |
+| `polities/western-liang capitals.0.name` | Dunhuang | دونهوانغ |  |
+| `polities/western-moghulistan name` | Western Moghulistan | خانات يرقند |  |
+| `polities/western-moghulistan capitals.0.name` | Kashgar | كاشغر |  |
+| `polities/western-qin name` | Western Qin | **MISSING** |  |
+| `polities/western-qin capitals.0.name` | Lanzhou | لانتشو |  |
+| `polities/western-roman-empire name` | Western Roman Empire | الإمبراطورية الرومانية الغربية |  |
+| `polities/western-roman-empire capitals.0.name` | Mediolanum | ميديولانوم |  |
+| `polities/western-roman-empire capitals.1.name` | Ravenna | **MISSING** |  |
+| `polities/western-satraps name` | Western Satraps | **MISSING** |  |
+| `polities/western-satraps capitals.0.name` | Ujjain | أوجاين |  |
+| `polities/western-wei name` | Western Wei | **MISSING** |  |
+| `polities/western-wei capitals.0.name` | Chang'an | تشانغآن |  |
+| `polities/western-xia name` | Western Xia | أسرة سيا الغربية |  |
+| `polities/western-xia capitals.0.name` | Yinchuan | ينشوان |  |
+| `polities/western-yan name` | Western Yan | يان الغربية |  |
+| `polities/western-yan capitals.0.name` | Chang'an | تشانغآن |  |
+| `polities/wey name` | Wey | **MISSING** |  |
+| `polities/wey capitals.0.name` | Zhaoge | زاوغ |  |
+| `polities/white-horde name` | White Horde | **MISSING** |  |
+| `polities/wihtgar name` | Wihtgar | **MISSING** |  |
+| `polities/wihtgar capitals.0.name` | Carisbrooke | **MISSING** |  |
+| `polities/wu name` | Wu | وو |  |
+| `polities/wu capitals.0.name` | Wu County | **MISSING** |  |
+| `polities/wusun name` | Wusun | **MISSING** |  |
+| `polities/wuyue name` | Wuyue | **MISSING** |  |
+| `polities/wuyue capitals.0.name` | Hangzhou | هانغتشو |  |
+| `polities/xia name` | Xia | **MISSING** |  |
+| `polities/xia capitals.0.name` | Tongwan | **MISSING** |  |
+| `polities/xia-dynasty name` | Xia Dynasty | سلالة شيا الحاكمة |  |
+| `polities/xia-dynasty capitals.0.name` | Dengfeng | دنغفنغ |  |
+| `polities/xianbei name` | Xianbei | شعب شيانبي |  |
+| `polities/xin-dynasty name` | Xin Dynasty | سلالة شين الحاكمة |  |
+| `polities/xin-dynasty capitals.0.name` | Chang'an | تشانغآن |  |
+| `polities/xiongnu name` | Xiongnu | شيونغنو |  |
+| `polities/xionites name` | Xionites | **MISSING** |  |
+| `polities/xu name` | Xu | **MISSING** |  |
+| `polities/yadava-dynasty name` | Yadava Dynasty | سلالة سيونا |  |
+| `polities/yan name` | Yan | يان |  |
+| `polities/yan capitals.0.name` | Western Zhou Yan State Capital Museum | **MISSING** |  |
+| `polities/yan capitals.1.name` | Ji | **MISSING** |  |
+| `polities/yan capitals.2.name` | Doudian City Walls | **MISSING** |  |
+| `polities/yan-kingdom name` | Yan Kingdom | **MISSING** |  |
+| `polities/yan-kingdom capitals.0.name` | Beijing | بكين |  |
+| `polities/yarubid-dynasty name` | Yarubid Dynasty | دولة اليعاربة |  |
+| `polities/yaudheya-republic name` | Yaudheya Republic | **MISSING** |  |
+| `polities/yemen-arab-republic name` | Yemen Arab Republic | الجمهورية العربية اليمنية |  |
+| `polities/yemen-arab-republic capitals.0.name` | Sanaa | صنعاء |  |
+| `polities/yenisei-kyrgyz name` | Yenisei Kyrgyz | **MISSING** |  |
+| `polities/yin name` | Yin | **MISSING** |  |
+| `polities/yong name` | Yong | **MISSING** |  |
+| `polities/yuan-dynasty name` | Yuan Dynasty | سلالة يوان الحاكمة |  |
+| `polities/yuan-dynasty capitals.0.name` | Khanbaliq | خانباليق |  |
+| `polities/yue name` | Yue | يوي |  |
+| `polities/yue capitals.0.name` | Shaoxing | شاوكسينج |  |
+| `polities/yuezhi name` | Yuezhi | يوجيون |  |
+| `polities/yugoslav-partisans name` | Yugoslav Partisans | بارتيزان يوغسلاف |  |
+| `polities/zagwe-dynasty name` | Zagwe Dynasty | سلالة زاغو |  |
+| `polities/zagwe-dynasty capitals.0.name` | Lalibela | لاليبيلا |  |
+| `polities/zaire name` | Zaire | زائير |  |
+| `polities/zaire capitals.0.name` | Kinshasa | كينشاسا |  |
+| `polities/zambia name` | Zambia | زامبيا |  |
+| `polities/zambia capitals.0.name` | Lusaka | لوساكا |  |
+| `polities/zand-dynasty name` | Zand Dynasty | الدولة الزندية |  |
+| `polities/zand-dynasty capitals.0.name` | Shiraz | شيراز |  |
+| `polities/zaporozhian-cossacks name` | Zaporozhian Cossacks | قوزاق زاباروجيون |  |
+| `polities/zapotec-civilization name` | Zapotec Civilization | حضارة الزابوتيك |  |
+| `polities/zaydi-alid-dynasties name` | Zaydi Alid dynasties | علويو مزندران |  |
+| `polities/zaydi-alid-dynasties capitals.0.name` | Amol | آمل |  |
+| `polities/zayyanid-dynasty name` | Zayyanid Dynasty | بنو زيان |  |
+| `polities/zayyanid-dynasty capitals.0.name` | Tlemcen | تلمسان |  |
 | `polities/zengid-dynasty name` | Zengid Dynasty | الدولة الزنكية |  |
+| `polities/zhao name` | Zhao | تشاو |  |
+| `polities/zheng name` | Zheng | **MISSING** |  |
+| `polities/zheng capitals.0.name` | Huazhou District | مقاطعة هواجو |  |
+| `polities/zhongshan name` | Zhongshan | **MISSING** |  |
+| `polities/zhou-dynasty name` | Zhou Dynasty | سلالة تشو |  |
+| `polities/zhu name` | Zhu | **MISSING** |  |
+| `polities/zimbabwe-rhodesia name` | Zimbabwe Rhodesia | **MISSING** |  |
+| `polities/zimbabwe-rhodesia capitals.0.name` | Harare | هراري |  |
+| `polities/zirid-dynasty name` | Zirid Dynasty | زيريون |  |
+| `polities/zirid-dynasty capitals.0.name` | Kairouan | القيروان |  |
+| `polities/zirid-dynasty capitals.1.name` | Mahdia | المهدية |  |
+| `polities/ziyadid-dynasty name` | Ziyadid Dynasty | زياديون |  |
+| `polities/ziyarid-dynasty name` | Ziyarid Dynasty | الدولة الزيارية |  |
+| `polities/zululand name` | Zululand | مملكة الزولو |  |
+| `polities/zurayid-dynasty name` | Zurayid Dynasty | الدولة الزريعية |  |
 | `country_periods/egy-early-dynastic-period-of-egypt-3000bce name` | Early Dynastic Period of Egypt | عصر الأسر المصرية المبكرة |  |
 | `country_periods/egy-old-kingdom-of-egypt-2500bce name` | Old Kingdom of Egypt | المملكة المصرية القديمة |  |
 | `country_periods/egy-lower-egypt-2200bce name` | Lower Egypt | مصر السفلى |  |

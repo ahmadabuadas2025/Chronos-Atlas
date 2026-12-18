@@ -44,3 +44,6 @@ Thumbs.db
 # raw downloaded datasets (seed scripts fetch these; processed output lives in /data)
 scripts/.cache/
 data/raw/
+
+# Map border files: built from the pinned Cliopatria release by npm run geo:build
+public/data/geo/

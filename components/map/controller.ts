@@ -1,0 +1,933 @@
+/**
+ * World map controller: MapLibre plus the geo worker, outside React so timeline drags never
+ * re-render the map. Each moment's polities live in one of two GeoJSON sources ("slots");
+ * which snapshots show is feature state (v = 0…1), so a year change only repaints and a new
+ * file never blocks the main thread (MapLibre parses it in its worker). Changes cross-fade
+ * (300 ms) or, for one polity changing shape, morph; both are skipped while scrubbing and
+ * under reduced motion.
+ */
+import maplibregl, {
+  type ExpressionSpecification,
+  type FilterSpecification,
+  type GeoJSONSource,
+  type LayerSpecification,
+  type Map as MLMap,
+  type MapMouseEvent,
+  type StyleSpecification,
+} from 'maplibre-gl';
+import { colors } from '@/lib/design/tokens';
+import { DURATION, ease } from '@/lib/motion';
+import type { PolityProps } from '@/lib/map/geoCodec';
+import {
+  bucketIndex,
+  bucketUrl,
+  centuryOf,
+  GEO_BASE,
+  indexUrl,
+  lodForZoom,
+  neighbourBucket,
+  snapshotUrl,
+  snapshotsAt,
+  type Bounds,
+  type IndexEntry,
+  type Manifest,
+} from '@/lib/map/geoIndex';
+import type { WorkerRequest, WorkerResponse } from '@/lib/map/geo.worker';
+import { placeLabels, type LabelCandidate } from '@/lib/map/labels';
+import { capitalsAt, type CapitalTuple, type MapMeta } from '@/lib/map/meta';
+import type { MapStatus, MapView } from '@/lib/map/view';
+
+type SlotName = 'pa' | 'pb';
+type DistributiveOmit<T, K extends PropertyKey> = T extends unknown ? Omit<T, K> : never;
+interface Slot {
+  name: SlotName;
+  key: string | null;
+  lod: number;
+  props: Map<string, PolityProps>;
+  visible: Set<string>;
+  url: string | null;
+  /** Years this slot's data is complete for (outside it, newer files are needed). */
+  range: [number, number] | null;
+}
+
+export type MapHover =
+  | { kind: 'polity'; x: number; y: number; props: PolityProps }
+  | { kind: 'capital'; x: number; y: number; polity: string; capital: CapitalTuple };
+
+export interface ControllerOptions {
+  container: HTMLElement;
+  labels: HTMLElement;
+  meta: MapMeta;
+  locale: 'en' | 'ar';
+  reducedMotion: boolean;
+  onView: (v: MapView) => void;
+  onHover: (h: MapHover | null) => void;
+  onSelect: (polity: string | null) => void;
+}
+
+const EMPTY: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
+const SCRUB_MS = 180;
+const MORPH_POINTS = 160;
+
+const vis: ExpressionSpecification = ['coalesce', ['feature-state', 'v'], 0];
+
+function graticule(step = 15) {
+  const features = [];
+  for (let lon = -180; lon <= 180; lon += step)
+    features.push({
+      type: 'Feature',
+      properties: {},
+      geometry: {
+        type: 'LineString',
+        coordinates: Array.from({ length: 35 }, (_, k) => [lon, -85 + k * 5]),
+      },
+    });
+  for (let lat = -75; lat <= 75; lat += step)
+    features.push({
+      type: 'Feature',
+      properties: {},
+      geometry: {
+        type: 'LineString',
+        coordinates: Array.from({ length: 73 }, (_, k) => [-180 + k * 5, lat]),
+      },
+    });
+  return { type: 'FeatureCollection', features } as GeoJSON.FeatureCollection;
+}
+
+function slotLayers(s: SlotName): LayerSpecification[] {
+  const width: ExpressionSpecification = ['interpolate', ['linear'], ['zoom'], 1, 0.6, 6, 1.6];
+  const wide: ExpressionSpecification = ['interpolate', ['linear'], ['zoom'], 1, 0.9, 6, 2.4];
+  const line = (c: 0 | 1 | 2, extra: Record<string, unknown>): LayerSpecification =>
+    ({
+      id: `${s}-line-${c}`,
+      type: 'line',
+      source: s,
+      filter: ['==', ['get', 'c'], c],
+      layout: { 'line-join': 'round', ...(c === 0 ? { 'line-cap': 'round' } : {}) },
+      paint: {
+        'line-color': colors.parchment,
+        'line-opacity': ['*', 0.6, vis],
+        'line-width': c === 0 ? wide : width,
+        ...extra,
+      },
+    }) as LayerSpecification;
+  return [
+    {
+      id: `${s}-fill`,
+      type: 'fill',
+      source: s,
+      paint: { 'fill-color': ['get', 'k'], 'fill-opacity': ['*', 0.7, vis] },
+    },
+    {
+      id: `${s}-hatch`,
+      type: 'fill',
+      source: s,
+      filter: ['==', ['get', 'c'], 0],
+      paint: { 'fill-pattern': 'hatch', 'fill-opacity': ['*', 0.5, vis] },
+    },
+    line(2, {}),
+    line(1, { 'line-dasharray': [4, 3] }),
+    line(0, { 'line-dasharray': [0.2, 2.4] }),
+    {
+      id: `${s}-sel`,
+      type: 'line',
+      source: s,
+      filter: ['==', ['get', 'p'], ''],
+      paint: { 'line-color': colors.goldBright, 'line-width': 2.4, 'line-opacity': vis },
+    },
+  ];
+}
+
+const EMPIRE_LAYERS = (['pa', 'pb'] as const).flatMap((s) =>
+  ['fill', 'hatch', 'line-2', 'line-1', 'line-0', 'sel'].map((l) => `${s}-${l}`),
+);
+
+function style(): StyleSpecification {
+  const coast = (id: string, source: string, zoom: Record<string, number>): LayerSpecification =>
+    ({
+      id,
+      type: 'line',
+      source,
+      ...zoom,
+      paint: { 'line-color': colors.gold, 'line-opacity': 0.45, 'line-width': 0.8 },
+    }) as LayerSpecification;
+  return {
+    version: 8,
+    sources: {
+      graticule: { type: 'geojson', data: graticule() },
+      land110: { type: 'geojson', data: '/data/base/land-110m.json' },
+      land50: { type: 'geojson', data: '/data/base/land-50m.json' },
+      pa: { type: 'geojson', data: EMPTY, promoteId: 'id' },
+      pb: { type: 'geojson', data: EMPTY, promoteId: 'id' },
+      morph: { type: 'geojson', data: EMPTY },
+      capitals: { type: 'geojson', data: EMPTY },
+      routes: { type: 'geojson', data: EMPTY },
+    },
+    layers: [
+      { id: 'ocean', type: 'background', paint: { 'background-color': colors.ocean } },
+      {
+        id: 'graticule',
+        type: 'line',
+        source: 'graticule',
+        paint: { 'line-color': colors.parchment, 'line-opacity': 0.07, 'line-width': 0.6 },
+      },
+      {
+        id: 'land110',
+        type: 'fill',
+        source: 'land110',
+        maxzoom: 3,
+        paint: { 'fill-color': colors.land },
+      },
+      {
+        id: 'land50',
+        type: 'fill',
+        source: 'land50',
+        minzoom: 3,
+        paint: { 'fill-color': colors.land },
+      },
+      ...slotLayers('pa'),
+      ...slotLayers('pb'),
+      {
+        id: 'morph-fill',
+        type: 'fill',
+        source: 'morph',
+        paint: { 'fill-color': ['get', 'k'], 'fill-opacity': 0.7 },
+      },
+      {
+        id: 'morph-line',
+        type: 'line',
+        source: 'morph',
+        paint: { 'line-color': colors.parchment, 'line-opacity': 0.6, 'line-width': 0.8 },
+      },
+      coast('coast110', 'land110', { maxzoom: 3 }),
+      coast('coast50', 'land50', { minzoom: 3 }),
+      {
+        id: 'routes-line',
+        type: 'line',
+        source: 'routes',
+        paint: { 'line-color': colors.goldBright, 'line-width': 1.2 },
+      },
+      {
+        id: 'capitals-dot',
+        type: 'circle',
+        source: 'capitals',
+        paint: {
+          'circle-radius': ['interpolate', ['linear'], ['zoom'], 1, 2.5, 6, 5],
+          'circle-color': colors.goldBright,
+          'circle-stroke-color': colors.obsidian,
+          'circle-stroke-width': 1.2,
+        },
+      },
+    ],
+  };
+}
+
+/** Diagonal hatching for low-certainty borders. */
+function hatchImage(): ImageData {
+  const n = 8;
+  const c = document.createElement('canvas');
+  c.width = c.height = n;
+  const ctx = c.getContext('2d')!;
+  ctx.strokeStyle = colors.parchment;
+  ctx.globalAlpha = 0.55;
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(0, n);
+  ctx.lineTo(n, 0);
+  ctx.moveTo(-1, 1);
+  ctx.lineTo(1, -1);
+  ctx.moveTo(n - 1, n + 1);
+  ctx.lineTo(n + 1, n - 1);
+  ctx.stroke();
+  return ctx.getImageData(0, 0, n, n);
+}
+
+const near = (a: CapitalTuple, b: CapitalTuple) =>
+  Math.abs(a[2] - b[2]) < 0.1 && Math.abs(a[3] - b[3]) < 0.1;
+
+export class MapController {
+  private map: MLMap;
+  private worker: Worker;
+  private reqId = 0;
+  private pending = new Map<number, (r: WorkerResponse) => void>();
+  private manifest: Manifest | null = null;
+  private indexes = new Map<string, Promise<IndexEntry[]>>();
+  private slots: Record<SlotName, Slot> = {
+    pa: {
+      name: 'pa',
+      key: null,
+      lod: 0,
+      props: new Map(),
+      visible: new Set(),
+      url: null,
+      range: null,
+    },
+    pb: {
+      name: 'pb',
+      key: null,
+      lod: 0,
+      props: new Map(),
+      visible: new Set(),
+      url: null,
+      range: null,
+    },
+  };
+  private active: SlotName = 'pa';
+  private ready = false;
+  private year: number | null = null;
+  private lastChange = 0;
+  private direction: 1 | -1 = 1;
+  private applySeq = 0;
+  private loadingKey: string | null = null;
+  private status: MapStatus = 'loading';
+  private tweens: { slot: SlotName; id: string; from: number; to: number }[] = [];
+  private morphs: { to: string; a: Float64Array; b: Float64Array; k: string }[] = [];
+  private animStart = 0;
+  private raf = 0;
+  private labelRaf = 0;
+  private labelEls = new Map<string, HTMLSpanElement>();
+  private measure = document.createElement('canvas').getContext('2d')!;
+  private textWidths = new Map<string, number>();
+  private selected: string | null = null;
+  private capitalsKey = '';
+  private destroyed = false;
+
+  constructor(private o: ControllerOptions) {
+    this.worker = new Worker(new URL('../../lib/map/geo.worker.ts', import.meta.url), {
+      type: 'module',
+    });
+    this.worker.onmessage = (e: MessageEvent<WorkerResponse>) => {
+      this.pending.get(e.data.id)?.(e.data);
+      this.pending.delete(e.data.id);
+    };
+    const hex = Object.fromEntries(
+      Object.entries(o.meta.polities).map(([id, p]) => [id, colors[p[2]]]),
+    );
+    void this.ask({ type: 'colors', colors: hex });
+
+    this.map = new maplibregl.Map({
+      container: o.container,
+      style: style(),
+      center: [45, 32],
+      zoom: 1.4,
+      minZoom: 0.8,
+      maxZoom: 7,
+      renderWorldCopies: false,
+      attributionControl: false,
+      dragRotate: false,
+      pitchWithRotate: false,
+      touchPitch: false,
+      fadeDuration: 0,
+    });
+    this.map.touchZoomRotate.disableRotation();
+    this.map.keyboard.disableRotation();
+    this.map.on('load', () => {
+      this.map.addImage('hatch', hatchImage());
+      this.ready = true;
+      this.setSelected(this.selected);
+      this.applyLayers();
+      void this.apply();
+    });
+    this.map.on('move', () => this.scheduleLabels());
+    this.map.on('moveend', () => void this.apply());
+    this.map.on('mousemove', (e) => this.hover(e));
+    this.map.on('mouseout', () => {
+      this.map.getCanvas().style.cursor = '';
+      o.onHover(null);
+    });
+    this.map.on('click', (e) => this.click(e));
+
+    fetch(`${GEO_BASE}/manifest.json`)
+      .then((r) =>
+        r.ok ? (r.json() as Promise<Manifest>) : Promise.reject(new Error(String(r.status))),
+      )
+      .then((m) => {
+        this.manifest = m;
+        void this.apply();
+      })
+      .catch(() => {
+        this.status = 'error';
+        this.emit();
+      });
+  }
+
+  /* ---------- public ---------- */
+
+  setYear(year: number | null) {
+    if (year === this.year) return;
+    const now = performance.now();
+    if (year !== null && this.year !== null) {
+      this.direction = year >= this.year ? 1 : -1;
+      this.moving = true;
+    }
+    this.scrubbing = now - this.lastChange < SCRUB_MS;
+    this.lastChange = now;
+    this.year = year;
+    void this.apply();
+  }
+
+  setSelected(polity: string | null) {
+    this.selected = polity;
+    if (!this.ready) return;
+    for (const s of ['pa', 'pb'] as const)
+      this.map.setFilter(`${s}-sel`, ['==', ['get', 'p'], polity ?? ''] as FilterSpecification);
+    this.scheduleLabels();
+  }
+
+  private layers: Record<'empires' | 'cities' | 'routes', boolean> = {
+    empires: true,
+    cities: true,
+    routes: false,
+  };
+
+  setLayer(layer: 'empires' | 'cities' | 'routes', on: boolean) {
+    this.layers[layer] = on;
+    if (this.ready) this.applyLayers();
+  }
+
+  private applyLayers() {
+    const ids = {
+      empires: [...EMPIRE_LAYERS, 'morph-fill', 'morph-line'],
+      cities: ['capitals-dot'],
+      routes: ['routes-line'],
+    } as const;
+    for (const [layer, on] of Object.entries(this.layers) as [
+      'empires' | 'cities' | 'routes',
+      boolean,
+    ][]) {
+      for (const id of ids[layer])
+        this.map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+    }
+    this.o.labels.style.display = this.layers.empires ? '' : 'none';
+    this.o.onHover(null);
+  }
+
+  setReducedMotion(on: boolean) {
+    this.o.reducedMotion = on;
+  }
+
+  zoomBy(delta: number) {
+    this.map.easeTo({ zoom: this.map.getZoom() + delta, duration: this.o.reducedMotion ? 0 : 250 });
+  }
+
+  destroy() {
+    this.destroyed = true;
+    cancelAnimationFrame(this.raf);
+    cancelAnimationFrame(this.labelRaf);
+    this.worker.terminate();
+    for (const s of Object.values(this.slots)) if (s.url) URL.revokeObjectURL(s.url);
+    this.map.remove();
+    this.o.labels.replaceChildren();
+  }
+
+  /* ---------- loading ---------- */
+
+  private scrubbing = false;
+  private moving = false;
+
+  private ask(req: DistributiveOmit<WorkerRequest, 'id'>): Promise<WorkerResponse> {
+    const id = ++this.reqId;
+    return new Promise((resolve) => {
+      this.pending.set(id, resolve);
+      this.worker.postMessage({ ...req, id } as WorkerRequest);
+    });
+  }
+
+  private index(lod: number, century: number): Promise<IndexEntry[]> {
+    const url = indexUrl(lod, century);
+    let p = this.indexes.get(url);
+    if (!p) {
+      p = fetch(url).then((r) => (r.ok ? (r.json() as Promise<IndexEntry[]>) : []));
+      this.indexes.set(url, p);
+    }
+    return p;
+  }
+
+  private viewBounds(): Bounds {
+    const b = this.map.getBounds();
+    return [
+      Math.max(-180, b.getWest()),
+      Math.max(-90, b.getSouth()),
+      Math.min(180, b.getEast()),
+      Math.min(90, b.getNorth()),
+    ];
+  }
+
+  /** What the current year, zoom and view need: a key and the files. */
+  private async need(year: number): Promise<{
+    key: string;
+    lod: number;
+    urls: string[];
+    range: [number, number];
+    ids?: string[];
+  } | null> {
+    const m = this.manifest!;
+    const lod = lodForZoom(m, this.map.getZoom());
+    if (lod === 0) {
+      const i = bucketIndex(m, year);
+      if (i < 0) return null;
+      const n = neighbourBucket(m, i, this.direction);
+      // Prefetch only once the timeline has moved (there is a play direction).
+      if (n >= 0 && this.moving) void this.ask({ type: 'prefetch', urls: [bucketUrl(m.lod0[n]!)] });
+      const b = m.lod0[i]!;
+      return { key: `0:${i}`, lod, urls: [bucketUrl(b)], range: [b[0], b[1]] };
+    }
+    const entries = await this.index(lod, centuryOf(year));
+    if (this.moving) void this.index(lod, centuryOf(year) + this.direction);
+    const ids = snapshotsAt(entries, year, this.viewBounds()).map((e) => e[0]);
+    if (!ids.length) return null;
+    return {
+      key: `${lod}:${[...ids].sort().join(',')}`,
+      lod,
+      urls: ids.map((id) => snapshotUrl(lod, id)),
+      range: [year, year],
+      ids,
+    };
+  }
+
+  private async apply() {
+    if (!this.ready || !this.manifest || this.destroyed) return;
+    const seq = ++this.applySeq;
+    const year = this.year;
+    const active = this.slots[this.active];
+    const animate = !this.o.reducedMotion && !this.scrubbing;
+
+    // Show what is already loaded at once (smooth scrubbing), then load what is missing.
+    if (year === null) {
+      this.showYear(active, null, false);
+      return;
+    }
+    // Within the loaded files' years, show the change now; beyond them, keep the current
+    // borders on screen until the next file is ready (no blank map while scrubbing).
+    const inRange = !!active.range && active.range[0] <= year && year <= active.range[1];
+    if (inRange) this.showYear(active, year, animate);
+
+    const need = await this.need(year);
+    if (seq !== this.applySeq || this.destroyed) return;
+    if (!need) {
+      this.showYear(active, year, false);
+      if (!active.visible.size) this.setStatus('empty');
+      return;
+    }
+    const covered =
+      need.key === active.key ||
+      (need.ids && active.lod === need.lod && need.ids.every((id) => active.props.has(id)));
+    if (covered) {
+      if (active.range && !(active.range[0] <= year && year <= active.range[1])) {
+        active.range = [Math.min(active.range[0], year), Math.max(active.range[1], year)];
+        this.showYear(active, year, animate);
+      }
+      this.setStatus('ready');
+      return;
+    }
+    if (this.loadingKey === need.key) return;
+    this.loadingKey = need.key;
+    if (!active.key) this.setStatus('loading');
+
+    const res = await this.ask({ type: 'load', urls: need.urls });
+    if (this.loadingKey === need.key) this.loadingKey = null;
+    if (this.destroyed || res.type !== 'loaded') {
+      if (res.type === 'error') this.setStatus('error');
+      return;
+    }
+    // A newer moment may need other files; keep this result only if it still helps.
+    if (seq !== this.applySeq) {
+      const latest = this.year === null ? null : await this.need(this.year);
+      if (!latest || latest.key !== need.key) return;
+    }
+    await this.swapIn(need.key, need.lod, need.range, res.props, res.blob);
+  }
+
+  private async swapIn(
+    key: string,
+    lod: number,
+    range: [number, number],
+    props: PolityProps[],
+    blob: Blob,
+  ) {
+    const next = this.slots[this.active === 'pa' ? 'pb' : 'pa'];
+    const prev = this.slots[this.active];
+    this.finishAnimation();
+    this.map.removeFeatureState({ source: next.name });
+    if (next.url) URL.revokeObjectURL(next.url);
+    next.url = URL.createObjectURL(blob);
+    next.key = key;
+    next.lod = lod;
+    next.range = range;
+    next.props = new Map(props.map((p) => [p.id, p]));
+    next.visible = new Set();
+    (this.map.getSource(next.name) as GeoJSONSource).setData(next.url);
+    await this.sourceReady(next.name);
+    if (this.destroyed || next.key !== key) return;
+
+    const year = this.year;
+    const want = year === null ? new Set<string>() : this.idsAt(next, year);
+    const animate = !this.o.reducedMotion && !this.scrubbing && prev.key !== null;
+    // Snapshots in both sets switch source in the same frame (no flicker); the rest fade.
+    for (const id of want) {
+      if (prev.visible.has(id) || !animate) this.state(next.name, id, 1);
+    }
+    for (const id of prev.visible) if (want.has(id) || !animate) this.state(prev.name, id, 0);
+    const entering = [...want].filter((id) => !prev.visible.has(id));
+    const exiting = [...prev.visible].filter((id) => !want.has(id));
+    next.visible = want;
+    this.active = next.name;
+    if (animate) await this.transition(next, entering, prev, exiting);
+    prev.visible = new Set();
+    this.setStatus(want.size ? 'ready' : 'empty');
+    this.emit();
+  }
+
+  /** Resolves when MapLibre has parsed the new data and loaded its tiles. */
+  private sourceReady(name: SlotName): Promise<void> {
+    return new Promise((resolve) => {
+      let gotContent = false;
+      const done = () => {
+        this.map.off('sourcedata', onData);
+        this.map.off('idle', onIdle);
+        clearTimeout(timer);
+        resolve();
+      };
+      const onData = (e: maplibregl.MapSourceDataEvent) => {
+        if (e.sourceId !== name) return;
+        if (e.sourceDataType === 'content' || e.sourceDataType === 'metadata') gotContent = true;
+        if (gotContent && this.map.isSourceLoaded(name)) done();
+      };
+      const onIdle = () => {
+        if (gotContent) done();
+      };
+      const timer = setTimeout(done, 4000);
+      this.map.on('sourcedata', onData);
+      this.map.on('idle', onIdle);
+    });
+  }
+
+  /* ---------- showing a year ---------- */
+
+  private idsAt(slot: Slot, year: number): Set<string> {
+    const out = new Set<string>();
+    for (const p of slot.props.values()) if (p.s <= year && year <= p.e) out.add(p.id);
+    return out;
+  }
+
+  private state(source: SlotName, id: string, v: number) {
+    this.map.setFeatureState({ source, id }, { v });
+  }
+
+  private showYear(slot: Slot, year: number | null, animate: boolean) {
+    if (!slot.key) return;
+    const want = year === null ? new Set<string>() : this.idsAt(slot, year);
+    const entering = [...want].filter((id) => !slot.visible.has(id));
+    const exiting = [...slot.visible].filter((id) => !want.has(id));
+    if (!entering.length && !exiting.length) {
+      this.emit();
+      return;
+    }
+    this.finishAnimation();
+    slot.visible = want;
+    if (animate) void this.transition(slot, entering, slot, exiting);
+    else {
+      for (const id of entering) this.state(slot.name, id, 1);
+      for (const id of exiting) this.state(slot.name, id, 0);
+    }
+    if (want.size) this.setStatus('ready');
+    this.emit();
+  }
+
+  /** Cross-fade (and morph where simple) entering and exiting snapshots over 300 ms. */
+  private async transition(into: Slot, entering: string[], from: Slot, exiting: string[]) {
+    // Pair one exiting and one entering snapshot of the same polity: candidates to morph.
+    const byPolity = (slot: Slot, ids: string[]) => {
+      const m = new Map<string, string[]>();
+      for (const id of ids) {
+        const p = slot.props.get(id)?.p;
+        if (p) (m.get(p) ?? m.set(p, []).get(p))!.push(id);
+      }
+      return m;
+    };
+    const ins = byPolity(into, entering);
+    const outs = byPolity(from, exiting);
+    const pairs: [string, string][] = [];
+    for (const [p, a] of outs) {
+      const b = ins.get(p);
+      if (a.length === 1 && b?.length === 1) pairs.push([a[0]!, b[0]!]);
+    }
+    const morphs: typeof this.morphs = [];
+    if (pairs.length) {
+      const res = await Promise.race([
+        this.ask({ type: 'morph', pairs, points: MORPH_POINTS }),
+        new Promise<null>((r) => setTimeout(() => r(null), 80)),
+      ]);
+      if (res?.type === 'morph')
+        for (const [a, b, ra, rb] of res.rings) {
+          const p = into.props.get(b)!.p;
+          morphs.push({ to: b, a: ra, b: rb, k: colors[this.o.meta.polities[p]?.[2] ?? 'bronze'] });
+          this.state(from.name, a, 0);
+          exiting.splice(exiting.indexOf(a), 1);
+          entering.splice(entering.indexOf(b), 1);
+          this.state(into.name, b, 0);
+        }
+    }
+    this.finishAnimation();
+    this.tweens = [
+      ...entering.map((id) => ({ slot: into.name, id, from: 0, to: 1 })),
+      ...exiting.map((id) => ({ slot: from.name, id, from: 1, to: 0 })),
+    ];
+    this.morphs = morphs;
+    for (const m of morphs) this.tweens.push({ slot: into.name, id: m.to, from: 0, to: 0 });
+    this.animStart = performance.now();
+    return new Promise<void>((resolve) => {
+      const step = (now: number) => {
+        const t = Math.min(1, (now - this.animStart) / DURATION.base);
+        this.frame(ease(t), t === 1);
+        if (t < 1 && this.tweens.length) this.raf = requestAnimationFrame(step);
+        else resolve();
+      };
+      this.raf = requestAnimationFrame(step);
+      this.resolveAnim = resolve;
+    });
+  }
+
+  private resolveAnim: (() => void) | null = null;
+
+  private frame(t: number, last: boolean) {
+    for (const tw of this.tweens) this.state(tw.slot, tw.id, tw.from + (tw.to - tw.from) * t);
+    const src = this.map.getSource('morph') as GeoJSONSource | undefined;
+    if (this.morphs.length && src) {
+      if (last) {
+        for (const m of this.morphs) this.state(this.active, m.to, 1);
+        src.setData(EMPTY);
+      } else
+        src.setData({
+          type: 'FeatureCollection',
+          features: this.morphs.map((m) => {
+            const ring: number[][] = [];
+            for (let k = 0; k < m.a.length; k += 2)
+              ring.push([
+                m.a[k]! + (m.b[k]! - m.a[k]!) * t,
+                m.a[k + 1]! + (m.b[k + 1]! - m.a[k + 1]!) * t,
+              ]);
+            ring.push(ring[0]!);
+            return {
+              type: 'Feature',
+              properties: { k: m.k },
+              geometry: { type: 'Polygon', coordinates: [ring] },
+            };
+          }),
+        });
+    }
+    if (last) {
+      this.tweens = [];
+      this.morphs = [];
+    }
+  }
+
+  private finishAnimation() {
+    if (!this.tweens.length && !this.morphs.length) return;
+    cancelAnimationFrame(this.raf);
+    this.frame(1, true);
+    this.resolveAnim?.();
+    this.resolveAnim = null;
+  }
+
+  /* ---------- view, labels, hover ---------- */
+
+  private setStatus(s: MapStatus) {
+    if (this.status === s) return;
+    this.status = s;
+    this.emit();
+  }
+
+  private shown(): PolityProps[] {
+    const slot = this.slots[this.active];
+    const best = new Map<string, PolityProps>();
+    for (const id of slot.visible) {
+      const p = slot.props.get(id);
+      if (p && (best.get(p.p)?.a ?? -1) < p.a) best.set(p.p, p);
+    }
+    return [...best.values()].sort((a, b) => b.a - a.a);
+  }
+
+  private emitQueued = false;
+  private lastViewKey = '';
+
+  /**
+   * Publish the view once per task, after the current store update has finished (the year
+   * arrives from a store listener; updating React state inside it would nest updates).
+   */
+  private emit() {
+    if (this.emitQueued || this.destroyed) return;
+    this.emitQueued = true;
+    setTimeout(() => {
+      this.emitQueued = false;
+      if (this.destroyed) return;
+      const shown = this.shown();
+      this.updateCapitals(shown);
+      this.scheduleLabels();
+      const status = this.year === null ? 'empty' : this.status;
+      const key = `${this.year}|${status}|${shown.map((p) => p.id).join(',')}`;
+      if (key === this.lastViewKey) return;
+      this.lastViewKey = key;
+      this.o.onView({
+        year: this.year,
+        status,
+        shown,
+        firstYear: this.manifest?.lod0[0]?.[0] ?? null,
+      });
+    }, 0);
+  }
+
+  private updateCapitals(shown: PolityProps[]) {
+    const year = this.year;
+    const feats: GeoJSON.Feature[] = [];
+    if (year !== null)
+      for (const p of shown) {
+        const meta = this.o.meta.polities[p.p];
+        if (!meta) continue;
+        const caps: CapitalTuple[] = [];
+        for (const c of capitalsAt(meta, year)) if (!caps.some((d) => near(c, d))) caps.push(c);
+        caps.forEach((c, i) =>
+          feats.push({
+            type: 'Feature',
+            properties: { polity: p.p, i },
+            geometry: { type: 'Point', coordinates: [c[2], c[3]] },
+          }),
+        );
+      }
+    const key = feats.map((f) => `${f.properties!.polity}${f.properties!.i}`).join('|') + year;
+    if (key === this.capitalsKey || !this.ready) return;
+    this.capitalsKey = key;
+    (this.map.getSource('capitals') as GeoJSONSource).setData({
+      type: 'FeatureCollection',
+      features: feats,
+    });
+  }
+
+  private scheduleLabels() {
+    if (this.labelRaf) return;
+    this.labelRaf = requestAnimationFrame(() => {
+      this.labelRaf = 0;
+      this.layoutLabels();
+    });
+  }
+
+  private font(lang: 'en' | 'ar', size: number) {
+    const css = getComputedStyle(document.documentElement);
+    const fam =
+      lang === 'en'
+        ? css.getPropertyValue('--font-cinzel')
+        : size >= 20
+          ? css.getPropertyValue('--font-reem-kufi')
+          : css.getPropertyValue('--font-amiri');
+    return `${lang === 'en' ? 600 : 400} ${size}px ${fam || 'serif'}`;
+  }
+
+  private textWidth(text: string, lang: 'en' | 'ar', size: number) {
+    const k = `${lang}${size}${text}`;
+    let w = this.textWidths.get(k);
+    if (w === undefined) {
+      this.measure.font = this.font(lang, size);
+      w = this.measure.measureText(text).width + (lang === 'en' ? 0.08 * size * text.length : 0);
+      this.textWidths.set(k, w);
+    }
+    return w;
+  }
+
+  private layoutLabels() {
+    if (!this.ready || this.destroyed) return;
+    const { clientWidth: width, clientHeight: height } = this.o.container;
+    const zoom = this.map.getZoom();
+    const pxPerDeg = (512 * 2 ** zoom) / 360;
+    const cands: (LabelCandidate & { text: string; lang: 'en' | 'ar'; size: number })[] = [];
+    for (const p of this.shown()) {
+      if (p.lx === null || p.ly === null) continue;
+      const extent = (Math.sqrt(p.a) / 111) * pxPerDeg;
+      if (extent < 28 && p.p !== this.selected) continue;
+      const meta = this.o.meta.polities[p.p];
+      if (!meta) continue;
+      const ar = this.o.locale === 'ar' ? meta[1] : null;
+      const lang = ar ? 'ar' : 'en';
+      const text = ar ?? meta[0].toUpperCase();
+      const size = extent > 140 ? 20 : 14;
+      const pt = this.map.project([p.lx, p.ly]);
+      cands.push({
+        id: p.p,
+        x: pt.x,
+        y: pt.y,
+        width: this.textWidth(text, lang, size) + 4,
+        height: size * (lang === 'ar' ? 1.6 : 1.3),
+        priority: p.p === this.selected ? Infinity : p.a,
+        text,
+        lang,
+        size,
+      });
+    }
+    const placed = placeLabels(cands, { width, height });
+    const keep = new Set<string>();
+    for (const l of placed) {
+      const c = l as (typeof cands)[number] & typeof l;
+      keep.add(l.id);
+      let el = this.labelEls.get(l.id);
+      if (!el) {
+        el = document.createElement('span');
+        el.className = 'map-label';
+        el.setAttribute('aria-hidden', 'true');
+        this.o.labels.appendChild(el);
+        this.labelEls.set(l.id, el);
+      }
+      if (el.textContent !== c.text) el.textContent = c.text;
+      el.lang = c.lang;
+      el.dataset.size = c.size >= 20 ? 'lg' : 'sm';
+      el.dataset.selected = l.id === this.selected ? 'true' : 'false';
+      el.style.transform = `translate(${Math.round(l.left)}px, ${Math.round(l.top)}px)`;
+    }
+    for (const [id, el] of this.labelEls)
+      if (!keep.has(id)) {
+        el.remove();
+        this.labelEls.delete(id);
+      }
+  }
+
+  private hit(e: MapMouseEvent): MapHover | null {
+    const { x, y } = e.point;
+    const capLayer = this.map.getLayoutProperty('capitals-dot', 'visibility') !== 'none';
+    if (capLayer && this.year !== null) {
+      const c = this.map.queryRenderedFeatures(
+        [
+          [x - 4, y - 4],
+          [x + 4, y + 4],
+        ],
+        { layers: ['capitals-dot'] },
+      )[0];
+      if (c) {
+        const polity = String(c.properties.polity);
+        const meta = this.o.meta.polities[polity];
+        const caps = meta ? capitalsAt(meta, this.year) : [];
+        const cap = caps.filter((a, i) => !caps.slice(0, i).some((b) => near(a, b)))[
+          Number(c.properties.i)
+        ];
+        if (cap) return { kind: 'capital', x, y, polity, capital: cap };
+      }
+    }
+    const slot = this.slots[this.active];
+    if (this.map.getLayoutProperty(`${slot.name}-fill`, 'visibility') === 'none') return null;
+    const feats = this.map.queryRenderedFeatures(e.point, { layers: [`${slot.name}-fill`] });
+    for (const f of feats) {
+      const p = slot.props.get(String(f.properties.id));
+      if (p && slot.visible.has(p.id)) return { kind: 'polity', x, y, props: p };
+    }
+    return null;
+  }
+
+  private hover(e: MapMouseEvent) {
+    const h = this.hit(e);
+    this.map.getCanvas().style.cursor = h ? 'pointer' : '';
+    this.o.onHover(h);
+  }
+
+  private click(e: MapMouseEvent) {
+    const h = this.hit(e);
+    const p = h?.kind === 'polity' ? h.props.p : h?.kind === 'capital' ? h.polity : null;
+    this.o.onSelect(p && p === this.selected ? null : p);
+  }
+}

@@ -1,0 +1,364 @@
+'use client';
+
+import 'maplibre-gl/dist/maplibre-gl.css';
+import { useLocale, useTranslations } from 'next-intl';
+import { useEffect, useRef, useState } from 'react';
+import type { Locale } from '@/i18n/routing';
+import { Link } from '@/i18n/navigation';
+import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
+import { formatList, formatNumber } from '@/lib/i18n/text';
+import { capitalsAt, populationAt, rulersAt, type MapMeta } from '@/lib/map/meta';
+import { useMapMeta } from '@/lib/map/useMapMeta';
+import { certaintyOf, type MapView } from '@/lib/map/view';
+import { prefersReducedMotion, useReducedMotion } from '@/lib/motion';
+import { useAtlasStoreApi } from '@/lib/store/provider';
+import { formatTime } from '@/lib/time/format';
+import type { TimePoint } from '@/lib/time/types';
+import { MapController, type MapHover } from './controller';
+
+type LayerKey = 'empires' | 'cities' | 'routes';
+const yearOf = (t: TimePoint) => (t.kind === 'year' ? t.year : null);
+const yearText = (y: number, locale: Locale) => formatTime({ kind: 'year', year: y }, locale);
+
+/** A polity or place name: Arabic when we have it, otherwise the English, marked as such. */
+export function PlaceName({
+  en,
+  ar,
+  locale,
+  className,
+}: {
+  en: string;
+  ar: string | null;
+  locale: Locale;
+  className?: string;
+}) {
+  const t = useTranslations('map');
+  if (locale === 'ar' && ar) return <span className={className}>{ar}</span>;
+  return (
+    <span className={className} lang="en" title={locale === 'ar' ? t('englishName') : undefined}>
+      {en}
+    </span>
+  );
+}
+
+export function formatPopulation(
+  n: number,
+  locale: Locale,
+  t: (k: 'billions' | 'millions', v: { n: string }) => string,
+) {
+  return n >= 1e9
+    ? t('billions', { n: formatNumber(n / 1e9, locale, { maxFractionDigits: 2 }) })
+    : t('millions', {
+        n: formatNumber(n / 1e6, locale, { maxFractionDigits: n < 1e7 ? 1 : 0 }),
+      });
+}
+
+function Stats({ view, meta, locale }: { view: MapView; meta: MapMeta; locale: Locale }) {
+  const t = useTranslations('stats');
+  const tm = useTranslations('map');
+  const tRoot = useTranslations();
+  const store = useAtlasStoreApi();
+  const [open, setOpen] = useState(false);
+  const pop = view.year === null ? null : populationAt(meta.population, view.year);
+  const largest = view.shown[0];
+  const lp = largest ? meta.polities[largest.p] : undefined;
+  const item = 'border border-(--line) bg-panel/90 px-3 py-2';
+  return (
+    <ul
+      aria-label={t('label')}
+      className="pointer-events-auto absolute start-3 top-3 flex max-w-[calc(100%-1.5rem)] flex-wrap gap-2"
+      data-testid="map-stats"
+    >
+      <li className={item}>
+        <p className="t-caption text-(--fg-muted)">{t('population')}</p>
+        {pop ? (
+          <>
+            <p className="t-body text-(--fg)">{formatPopulation(pop[1], locale, t)}</p>
+            <p className="t-caption text-(--fg-muted)">
+              {t('estimateFor', {
+                year: yearText(pop[0], locale),
+                source:
+                  pop[0] < 1800
+                    ? 'HYDE 3.3 / OWID'
+                    : pop[0] < 1950
+                      ? 'Gapminder / OWID'
+                      : 'UN WPP / OWID',
+              })}
+            </p>
+          </>
+        ) : (
+          <p className="t-body text-(--fg-muted)">{tRoot('noData')}</p>
+        )}
+      </li>
+      <li className={item}>
+        <p className="t-caption text-(--fg-muted)">{t('largest')}</p>
+        {largest && lp ? (
+          <>
+            <PlaceName en={lp[0]} ar={lp[1]} locale={locale} className="t-body block text-(--fg)" />
+            <p className="t-caption text-(--fg-muted)">
+              {tm('areaValue', { n: formatNumber(Math.round(largest.a), locale) })} · Cliopatria
+            </p>
+          </>
+        ) : (
+          <p className="t-body text-(--fg-muted)">{tRoot('noData')}</p>
+        )}
+      </li>
+      <li className={item}>
+        <button
+          type="button"
+          aria-expanded={open}
+          onClick={() => setOpen((o) => !o)}
+          className="flex min-h-11 flex-col items-start text-start"
+          data-testid="map-count"
+        >
+          <span className="t-caption text-(--fg-muted)">{t('count')}</span>
+          <span className="t-body text-(--fg)">{formatNumber(view.shown.length, locale)}</span>
+        </button>
+        {open ? (
+          <ul aria-label={tm('polityList')} className="mt-2 max-h-64 overflow-y-auto">
+            {view.shown.map((p) => {
+              const m = meta.polities[p.p];
+              return m ? (
+                <li key={p.p}>
+                  <button
+                    type="button"
+                    className="t-body-sm min-h-11 w-full text-start text-(--fg) hover:text-(--accent-strong)"
+                    onClick={() => store.getState().setPolity(p.p)}
+                  >
+                    <PlaceName en={m[0]} ar={m[1]} locale={locale} />
+                  </button>
+                </li>
+              ) : null;
+            })}
+          </ul>
+        ) : null}
+      </li>
+    </ul>
+  );
+}
+
+function Tooltip({
+  hover,
+  meta,
+  year,
+  locale,
+  width,
+}: {
+  hover: MapHover;
+  meta: MapMeta;
+  year: number;
+  locale: Locale;
+  width: number;
+}) {
+  const t = useTranslations('map');
+  const tRoot = useTranslations();
+  const polityId = hover.kind === 'polity' ? hover.props.p : hover.polity;
+  const p = meta.polities[polityId];
+  if (!p) return null;
+  const flip = hover.x > width - 300;
+  const style = {
+    transform: `translate(${hover.x + (flip ? -14 : 14)}px, ${hover.y + 14}px)${flip ? ' translateX(-100%)' : ''}`,
+  };
+  const rulers = rulersAt(meta.reigns, polityId, year);
+  const caps = capitalsAt(p, year);
+  return (
+    <div
+      role="tooltip"
+      dir={locale === 'ar' ? 'rtl' : 'ltr'}
+      style={style}
+      className="surface-dark pointer-events-none absolute start-0 top-0 z-20 w-72 border border-(--line) p-3 shadow-lg"
+      data-testid="map-tooltip"
+    >
+      {hover.kind === 'capital' ? (
+        <>
+          <p className="t-caption text-(--fg-muted)">{t('capital')}</p>
+          <PlaceName
+            en={hover.capital[0]}
+            ar={hover.capital[1]}
+            locale={locale}
+            className="t-body block"
+          />
+          <PlaceName
+            en={p[0]}
+            ar={p[1]}
+            locale={locale}
+            className="t-caption block text-(--fg-muted)"
+          />
+        </>
+      ) : (
+        <>
+          <PlaceName
+            en={p[0]}
+            ar={p[1]}
+            locale={locale}
+            className="t-body block font-semibold text-(--accent-strong)"
+          />
+          <dl className="t-caption mt-1 grid grid-cols-[auto_1fr] gap-x-2 gap-y-0.5">
+            <dt className="text-(--fg-muted)">{t('ruler')}</dt>
+            <dd>
+              {rulers.length
+                ? formatList(
+                    rulers.map((r) => (locale === 'ar' ? r[1] : r[0])),
+                    locale,
+                  )
+                : tRoot('noData')}
+            </dd>
+            <dt className="text-(--fg-muted)">{t('capital')}</dt>
+            <dd>
+              {caps.length ? (
+                <PlaceName en={caps[0]![0]} ar={caps[0]![1]} locale={locale} />
+              ) : (
+                tRoot('noData')
+              )}
+            </dd>
+            <dt className="text-(--fg-muted)">{t('borders')}</dt>
+            <dd>
+              <bdi>{yearText(hover.props.s, locale)}</bdi> –{' '}
+              <bdi>{yearText(hover.props.e, locale)}</bdi>
+            </dd>
+          </dl>
+          <div className="mt-2">
+            <CertaintyBadge level={certaintyOf(hover.props.c)} locale={locale} />
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+export function WorldMap() {
+  const locale = useLocale() as Locale;
+  const t = useTranslations('map');
+  const tRoot = useTranslations();
+  const store = useAtlasStoreApi();
+  const meta = useMapMeta();
+  const reduced = useReducedMotion();
+  const box = useRef<HTMLDivElement>(null);
+  const labels = useRef<HTMLDivElement>(null);
+  const ctl = useRef<MapController | null>(null);
+  const [view, setView] = useState<MapView | null>(null);
+  const [hover, setHover] = useState<MapHover | null>(null);
+  const [layers, setLayers] = useState<Record<LayerKey, boolean>>({
+    empires: true,
+    cities: true,
+    routes: false,
+  });
+
+  useEffect(() => {
+    if (!meta || !box.current || !labels.current) return;
+    const c = new MapController({
+      container: box.current,
+      labels: labels.current,
+      meta,
+      locale,
+      reducedMotion: prefersReducedMotion(),
+      onView: (v) => {
+        setView(v);
+        store.getState().setMapView(v);
+      },
+      onHover: setHover,
+      onSelect: (p) => store.getState().setPolity(p),
+    });
+    ctl.current = c;
+    c.setSelected(store.getState().polity);
+    c.setYear(yearOf(store.getState().time));
+    const unsubscribe = store.subscribe((s, prev) => {
+      if (s.time !== prev.time) c.setYear(yearOf(s.time));
+      if (s.polity !== prev.polity) c.setSelected(s.polity);
+    });
+    return () => {
+      unsubscribe();
+      c.destroy();
+      ctl.current = null;
+    };
+  }, [meta, locale, store]);
+
+  useEffect(() => ctl.current?.setReducedMotion(reduced), [reduced]);
+  useEffect(() => {
+    for (const k of Object.keys(layers) as LayerKey[]) ctl.current?.setLayer(k, layers[k]);
+  }, [layers, meta]);
+
+  const status = !meta ? 'loading' : (view?.status ?? 'loading');
+  const width = box.current?.clientWidth ?? 0;
+  const control =
+    'grid min-h-11 min-w-11 place-items-center border border-(--line) bg-panel/90 text-(--fg) hover:text-(--accent-strong)';
+
+  return (
+    <div className="absolute inset-0" data-testid="world-map" data-status={status}>
+      <div className="absolute inset-0">
+        <div ref={box} className="h-full w-full" />
+      </div>
+      <div ref={labels} dir="ltr" className="map-labels pointer-events-none absolute inset-0" />
+      <div className="pointer-events-none absolute inset-0">
+        {meta && view ? <Stats view={view} meta={meta} locale={locale} /> : null}
+
+        <fieldset className="pointer-events-auto absolute end-3 top-3 border border-(--line) bg-panel/90 px-3 py-1">
+          <legend className="t-caption px-1 text-(--fg-muted)">{t('layers')}</legend>
+          {(['empires', 'cities', 'routes'] as const).map((k) => (
+            <label key={k} className="t-body-sm flex min-h-11 cursor-pointer items-center gap-2">
+              <input
+                type="checkbox"
+                className="size-4 accent-(--accent)"
+                checked={layers[k]}
+                onChange={(e) => setLayers((l) => ({ ...l, [k]: e.target.checked }))}
+              />
+              {t(k)}
+            </label>
+          ))}
+          {layers.routes ? (
+            <p className="t-caption max-w-48 pb-2 text-(--fg-muted)" data-testid="routes-no-data">
+              {tRoot('noData')} {t('routesNoData')}
+            </p>
+          ) : null}
+        </fieldset>
+
+        {status !== 'ready' ? (
+          <p
+            role="status"
+            className="t-body-sm absolute bottom-14 start-1/2 -translate-x-1/2 border border-(--line) bg-panel/90 px-3 py-1 text-(--fg-muted) rtl:translate-x-1/2"
+          >
+            {status === 'loading'
+              ? t('loading')
+              : status === 'error'
+                ? t('error')
+                : `${tRoot('noData')} ${t('empty')}`}
+          </p>
+        ) : null}
+
+        <div className="pointer-events-auto absolute end-3 bottom-10 flex flex-col gap-1">
+          <button
+            type="button"
+            aria-label={t('zoomIn')}
+            className={control}
+            onClick={() => ctl.current?.zoomBy(1)}
+          >
+            +
+          </button>
+          <button
+            type="button"
+            aria-label={t('zoomOut')}
+            className={control}
+            onClick={() => ctl.current?.zoomBy(-1)}
+          >
+            −
+          </button>
+        </div>
+
+        <p
+          className="t-caption pointer-events-auto absolute start-0 bottom-0 end-0 bg-obsidian/80 px-2 py-0.5 text-(--fg-muted)"
+          data-testid="map-credit"
+        >
+          {t('credit')} ·{' '}
+          <Link href="/methodology" className="underline hover:text-(--accent-strong)">
+            {t('methodology')}
+          </Link>
+        </p>
+      </div>
+      {hover && meta && view?.year != null ? (
+        <div dir="ltr" className="pointer-events-none absolute inset-0 z-20">
+          <Tooltip hover={hover} meta={meta} year={view.year} locale={locale} width={width} />
+        </div>
+      ) : null}
+    </div>
+  );
+}

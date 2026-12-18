@@ -7,11 +7,11 @@
       "ar_reviewed": false
     },
     "kind": "prophet",
+    "is_companion": false,
     "roles": [
       "prophet"
     ],
     "gender": "male",
-    "honorific": "pbuh",
     "born": {
       "year": 570,
       "latest": 571
@@ -20,6 +20,7 @@
       "year": 632
     },
     "polity_ids": [],
+    "reigns": [],
     "tags": [
       "islam",
       "prophets"
@@ -51,17 +52,18 @@
       "ar": "خديجة بنت خويلد",
       "ar_reviewed": false
     },
-    "kind": "companion",
+    "kind": "other",
+    "is_companion": true,
     "roles": [
       "merchant"
     ],
     "gender": "female",
-    "honorific": "ra_f",
     "born": null,
     "died": {
       "year": 619
     },
     "polity_ids": [],
+    "reigns": [],
     "tags": [
       "islam"
     ],
@@ -92,12 +94,12 @@
       "ar": "أبو بكر الصديق",
       "ar_reviewed": false
     },
-    "kind": "companion",
+    "kind": "ruler",
+    "is_companion": true,
     "roles": [
       "caliph"
     ],
     "gender": "male",
-    "honorific": "ra",
     "born": {
       "year": 573
     },
@@ -106,6 +108,16 @@
     },
     "polity_ids": [
       "rashidun-caliphate"
+    ],
+    "reigns": [
+      {
+        "polity_id": "rashidun-caliphate",
+        "valid": {
+          "start": 632,
+          "end": 634
+        },
+        "title_qid": "Q180465"
+      }
     ],
     "tags": [
       "islam"
@@ -137,12 +149,12 @@
       "ar": "عمر بن الخطاب",
       "ar_reviewed": false
     },
-    "kind": "companion",
+    "kind": "ruler",
+    "is_companion": true,
     "roles": [
       "caliph"
     ],
     "gender": "male",
-    "honorific": "ra",
     "born": {
       "year": 583
     },
@@ -151,6 +163,16 @@
     },
     "polity_ids": [
       "rashidun-caliphate"
+    ],
+    "reigns": [
+      {
+        "polity_id": "rashidun-caliphate",
+        "valid": {
+          "start": 634,
+          "end": 644
+        },
+        "title_qid": "Q180465"
+      }
     ],
     "tags": [
       "islam"
@@ -182,12 +204,12 @@
       "ar": "عثمان بن عفان",
       "ar_reviewed": false
     },
-    "kind": "companion",
+    "kind": "ruler",
+    "is_companion": true,
     "roles": [
       "caliph"
     ],
     "gender": "male",
-    "honorific": "ra",
     "born": {
       "year": 574,
       "latest": 575
@@ -197,6 +219,16 @@
     },
     "polity_ids": [
       "rashidun-caliphate"
+    ],
+    "reigns": [
+      {
+        "polity_id": "rashidun-caliphate",
+        "valid": {
+          "start": 644,
+          "end": 656
+        },
+        "title_qid": "Q180465"
+      }
     ],
     "tags": [
       "islam"
@@ -228,12 +260,12 @@
       "ar": "علي بن أبي طالب",
       "ar_reviewed": false
     },
-    "kind": "companion",
+    "kind": "ruler",
+    "is_companion": true,
     "roles": [
       "caliph"
     ],
     "gender": "male",
-    "honorific": "ra",
     "born": {
       "year": 599
     },
@@ -242,6 +274,16 @@
     },
     "polity_ids": [
       "rashidun-caliphate"
+    ],
+    "reigns": [
+      {
+        "polity_id": "rashidun-caliphate",
+        "valid": {
+          "start": 656,
+          "end": 661
+        },
+        "title_qid": "Q180465"
+      }
     ],
     "tags": [
       "islam"
@@ -273,18 +315,19 @@
       "ar": "عائشة بنت أبي بكر",
       "ar_reviewed": false
     },
-    "kind": "companion",
+    "kind": "scholar",
+    "is_companion": true,
     "roles": [
       "scholar"
     ],
     "gender": "female",
-    "honorific": "ra_f",
     "born": null,
     "died": {
       "year": 678,
       "earliest": 677
     },
     "polity_ids": [],
+    "reigns": [],
     "tags": [
       "islam"
     ],
@@ -315,12 +358,12 @@
       "ar": "خالد بن الوليد",
       "ar_reviewed": false
     },
-    "kind": "companion",
+    "kind": "military",
+    "is_companion": true,
     "roles": [
       "general"
     ],
     "gender": "male",
-    "honorific": "ra",
     "born": {
       "year": 582
     },
@@ -330,6 +373,7 @@
     "polity_ids": [
       "rashidun-caliphate"
     ],
+    "reigns": [],
     "tags": [
       "islam"
     ],
@@ -361,11 +405,11 @@
       "ar_reviewed": false
     },
     "kind": "ruler",
+    "is_companion": false,
     "roles": [
       "emperor"
     ],
     "gender": "male",
-    "honorific": null,
     "born": {
       "year": 575
     },
@@ -374,6 +418,24 @@
     },
     "polity_ids": [
       "eastern-roman-empire"
+    ],
+    "reigns": [
+      {
+        "polity_id": "eastern-roman-empire",
+        "valid": {
+          "start": 610,
+          "end": 632
+        },
+        "title_qid": "Q18577504"
+      },
+      {
+        "polity_id": "byzantine-empire",
+        "valid": {
+          "start": 633,
+          "end": 641
+        },
+        "title_qid": "Q18577504"
+      }
     ],
     "tags": [],
     "image_id": "img-heraclius",
@@ -404,11 +466,11 @@
       "ar_reviewed": false
     },
     "kind": "ruler",
+    "is_companion": false,
     "roles": [
       "shahanshah"
     ],
     "gender": "male",
-    "honorific": null,
     "born": {
       "year": 570
     },
@@ -417,6 +479,16 @@
     },
     "polity_ids": [
       "sasanian-empire"
+    ],
+    "reigns": [
+      {
+        "polity_id": "sasanian-empire",
+        "valid": {
+          "start": 591,
+          "end": 628
+        },
+        "title_qid": "Q28108903"
+      }
     ],
     "tags": [],
     "image_id": "img-khosrow-ii",
@@ -447,11 +519,11 @@
       "ar_reviewed": false
     },
     "kind": "ruler",
+    "is_companion": false,
     "roles": [
       "shahanshah"
     ],
     "gender": "male",
-    "honorific": null,
     "born": {
       "year": 624
     },
@@ -460,6 +532,16 @@
     },
     "polity_ids": [
       "sasanian-empire"
+    ],
+    "reigns": [
+      {
+        "polity_id": "sasanian-empire",
+        "valid": {
+          "start": 632,
+          "end": 651
+        },
+        "title_qid": "Q28108903"
+      }
     ],
     "tags": [],
     "image_id": "img-yazdegerd-iii",
@@ -490,11 +572,11 @@
       "ar_reviewed": false
     },
     "kind": "ruler",
+    "is_companion": false,
     "roles": [
       "emperor"
     ],
     "gender": "male",
-    "honorific": null,
     "born": {
       "year": 598
     },
@@ -503,6 +585,16 @@
     },
     "polity_ids": [
       "tang-dynasty"
+    ],
+    "reigns": [
+      {
+        "polity_id": "tang-dynasty",
+        "valid": {
+          "start": 626,
+          "end": 649
+        },
+        "title_qid": "Q268218"
+      }
     ],
     "tags": [],
     "image_id": "img-taizong",
@@ -533,11 +625,11 @@
       "ar_reviewed": false
     },
     "kind": "ruler",
+    "is_companion": false,
     "roles": [
       "king"
     ],
     "gender": "male",
-    "honorific": null,
     "born": {
       "year": 590
     },
@@ -547,6 +639,7 @@
     "polity_ids": [
       "harshas-empire"
     ],
+    "reigns": [],
     "tags": [],
     "image_id": "img-harsha",
     "religious": false,
@@ -576,11 +669,11 @@
       "ar_reviewed": false
     },
     "kind": "ruler",
+    "is_companion": false,
     "roles": [
       "emperor"
     ],
     "gender": "male",
-    "honorific": null,
     "born": {
       "year": 53
     },
@@ -589,6 +682,16 @@
     },
     "polity_ids": [
       "roman-empire"
+    ],
+    "reigns": [
+      {
+        "polity_id": "roman-empire",
+        "valid": {
+          "start": 98,
+          "end": 117
+        },
+        "title_qid": "Q842606"
+      }
     ],
     "tags": [],
     "image_id": "img-trajan",
@@ -619,11 +722,11 @@
       "ar_reviewed": false
     },
     "kind": "ruler",
+    "is_companion": false,
     "roles": [
       "emperor"
     ],
     "gender": "male",
-    "honorific": null,
     "born": {
       "year": 76
     },
@@ -632,6 +735,16 @@
     },
     "polity_ids": [
       "roman-empire"
+    ],
+    "reigns": [
+      {
+        "polity_id": "roman-empire",
+        "valid": {
+          "start": 117,
+          "end": 138
+        },
+        "title_qid": "Q842606"
+      }
     ],
     "tags": [],
     "image_id": "img-hadrian",
@@ -662,11 +775,11 @@
       "ar_reviewed": false
     },
     "kind": "ruler",
+    "is_companion": false,
     "roles": [
       "emperor"
     ],
     "gender": "male",
-    "honorific": null,
     "born": {
       "year": 94
     },
@@ -675,6 +788,16 @@
     },
     "polity_ids": [
       "han-dynasty"
+    ],
+    "reigns": [
+      {
+        "polity_id": "han-dynasty",
+        "valid": {
+          "start": 106,
+          "end": 125
+        },
+        "title_qid": "Q268218"
+      }
     ],
     "tags": [],
     "image_id": null,
@@ -705,14 +828,15 @@
       "ar_reviewed": false
     },
     "kind": "prophet",
+    "is_companion": false,
     "roles": [
       "prophet"
     ],
     "gender": "male",
-    "honorific": "as",
     "born": null,
     "died": null,
     "polity_ids": [],
+    "reigns": [],
     "tags": [
       "prophets"
     ],
@@ -745,14 +869,15 @@
       "ar_reviewed": false
     },
     "kind": "prophet",
+    "is_companion": false,
     "roles": [
       "prophet"
     ],
     "gender": "male",
-    "honorific": "as",
     "born": null,
     "died": null,
     "polity_ids": [],
+    "reigns": [],
     "tags": [
       "prophets"
     ],
@@ -785,14 +910,15 @@
       "ar_reviewed": false
     },
     "kind": "prophet",
+    "is_companion": false,
     "roles": [
       "prophet"
     ],
     "gender": "male",
-    "honorific": "as",
     "born": null,
     "died": null,
     "polity_ids": [],
+    "reigns": [],
     "tags": [
       "prophets"
     ],
@@ -825,14 +951,15 @@
       "ar_reviewed": false
     },
     "kind": "prophet",
+    "is_companion": false,
     "roles": [
       "prophet"
     ],
     "gender": "male",
-    "honorific": "as",
     "born": null,
     "died": null,
     "polity_ids": [],
+    "reigns": [],
     "tags": [
       "prophets"
     ],
@@ -865,14 +992,15 @@
       "ar_reviewed": false
     },
     "kind": "prophet",
+    "is_companion": false,
     "roles": [
       "prophet"
     ],
     "gender": "male",
-    "honorific": "as",
     "born": null,
     "died": null,
     "polity_ids": [],
+    "reigns": [],
     "tags": [
       "prophets"
     ],
@@ -895,6 +1023,61 @@
     "source_ids": [
       "wikidata",
       "quran"
+    ]
+  },
+  {
+    "id": "muawiya",
+    "name": {
+      "en": "Mu'awiya ibn Abi Sufyan",
+      "ar": "معاوية بن أبي سفيان",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "is_companion": true,
+    "roles": [
+      "caliph"
+    ],
+    "gender": "male",
+    "born": {
+      "year": 603
+    },
+    "died": {
+      "year": 680
+    },
+    "polity_ids": [
+      "umayyad-caliphate"
+    ],
+    "reigns": [
+      {
+        "polity_id": "umayyad-caliphate",
+        "valid": {
+          "start": 661,
+          "end": 680
+        },
+        "title_qid": "Q67497236"
+      }
+    ],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q181154",
+    "openiti_id": null,
+    "summary": {
+      "en": "Governor of Syria under the Rashidun caliphs and founder of the Umayyad Caliphate (661–680), ruling from Damascus.",
+      "ar": "والي الشام في عهد الخلفاء الراشدين ومؤسس الدولة الأموية (٦٦١–٦٨٠)، وحكم من دمشق.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
     ]
   }
 ]

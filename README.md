@@ -22,15 +22,17 @@ cp .env.example .env.local
 npm run dev        # http://localhost:3000 -> /en
 ```
 
-| Script                           | What it does                                                                                      |
-| -------------------------------- | ------------------------------------------------------------------------------------------------- |
-| `npm run dev`                    | Dev server                                                                                        |
-| `npm run build`                  | Production build                                                                                  |
-| `npm run check`                  | Lint + type-check + Arabic catalog check + data validation + unit tests                           |
-| `npm run validate:data`          | Validate every table in `data/` and the border files                                              |
-| `npm run data:import:cliopatria` | Rebuild polities, borders, areas and Egypt periods from Cliopatria (needs `data/raw/cliopatria/`) |
-| `npm run i18n`                   | Sync `messages/ar.json` and regenerate the review sheet                                           |
-| `npm run test:e2e`               | Playwright end-to-end tests (run `npm run build` first)                                           |
+| Script                           | What it does                                                                                                                     |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`                    | Dev server                                                                                                                       |
+| `npm run build`                  | Production build                                                                                                                 |
+| `npm run check`                  | Lint + type-check + Arabic catalog check + data validation + unit tests                                                          |
+| `npm run validate:data`          | Validate every table in `data/` and the border files                                                                             |
+| `npm run data:import:cliopatria` | Rebuild polities (names, capitals), snapshots, areas and Egypt periods from Cliopatria v0.2.2 (downloaded and checksum-verified) |
+| `npm run geo:build`              | Build the map's border files in `public/data/geo/` (runs automatically before `dev` and `build` when missing or stale)           |
+| `npm run data:import:population` | World population estimates from Our World in Data                                                                                |
+| `npm run i18n`                   | Sync `messages/ar.json` and regenerate the review sheet                                                                          |
+| `npm run test:e2e`               | Playwright end-to-end tests (run `npm run build` first)                                                                          |
 
 ## Routes and shareable URLs
 
@@ -38,10 +40,12 @@ npm run dev        # http://localhost:3000 -> /en
 - `/{locale}/country/{iso}`: country view (`egy`, `irq`, `irn`, `sau`, `syr`, `tur`, `chn`, `ind`, `ita`, `mex`)
 - `/{locale}/deep-time`: deep time
 
+- `/{locale}/methodology`: datasets, licences and attribution, certainty legend
+- `/{locale}/review`: local review queue (only with `ATLAS_SHOW_DRAFTS=1`, never on Vercel)
 - `/{locale}/styleguide`: design system reference
 
 Query params: `t` = time (`632` = 632 CE, `-500` = 500 BCE; deep time as `-13.8Ga`, `-66Ma`, `-300ka`; there is no year 0),
-`focus` = `all` | `islam` | `prophets`. Example: `/ar/country/egy?t=632&focus=islam`.
+`focus` = `all` | `islam` | `prophets`, `p` = selected polity id (e.g. `roman-empire`). Example: `/ar/country/egy?t=632&focus=islam`.
 
 ## Arabic review
 
@@ -52,15 +56,23 @@ every Arabic string in `data/` carries its own `ar_reviewed` flag.
 ## Data
 
 Tables live in `data/*.json` (sources, polities, border_snapshots, events, figures, documents, images,
-stats, country_periods, sacred_sequence); simplified borders at three zoom levels in
-`public/data/geo/borders-lod{0,1,2}.geojson`. Every record names its sources, certainty and who created
+stats, country_periods, sacred_sequence). Map borders are a build artefact (`npm run geo:build`,
+gitignored): `public/data/geo/` holds world-zoom time buckets (one file per moment, each under 300 KB)
+and one file per snapshot for closer zooms, with per-century indexes. Land: Natural Earth
+(`public/data/base/`, public domain). World population: Our World in Data (CC BY 4.0). Every record names its sources, certainty and who created
 it (human or agent) with its review status. Licences: polygons from
 [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) (CC BY 4.0, v0.2.2),
 facts and labels from Wikidata (CC0), images from Wikimedia Commons (licence per image).
 What is missing or disputed is listed in [docs/data-gaps.md](./docs/data-gaps.md); the retrieval
 design is in [docs/rag-plan.md](./docs/rag-plan.md). Religious records stay hidden until a person
-approves them (`ATLAS_SHOW_DRAFTS=1` shows drafts locally).
+approves them (`ATLAS_SHOW_DRAFTS=1` shows drafts locally). With that flag, `/en/review` lists drafts
+and unreviewed Arabic with their sources; Approve / Reject / Edit write back to `data/*.json`
+(validated first) and refresh the Arabic review sheet.
 
-## Timeline screenshots
+## Screenshots
+
+`docs/screenshots/map-{en,ar}-{117ce,632ce,1259bce}.png` and `map-en-117ce-tooltip.png` are written by
+the Playwright map tests. Frame-time tests (`e2e/*-perf.spec.ts`) run alone after the others and need a
+hardware GPU (skipped on software GL).
 
 `docs/screenshots/timeline-{en,ar}-{all,deep,history,goe-band,goe-tooltip}.png` are written by the Playwright timeline tests.

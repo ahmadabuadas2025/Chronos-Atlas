@@ -67,3 +67,8 @@ export function formatCount(count: number, forms: CountForms, locale: Locale): s
   const category = arPlural.select(count) as keyof CountForms['ar'];
   return (forms.ar[category] ?? forms.ar.other).replace('{n}', n);
 }
+
+/** "A, B and C" in the locale's own words and punctuation (Intl.ListFormat). */
+export function formatList(items: readonly string[], locale: Locale): string {
+  return new Intl.ListFormat(locale, { style: 'long', type: 'conjunction' }).format(items);
+}

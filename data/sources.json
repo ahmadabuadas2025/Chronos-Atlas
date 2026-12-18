@@ -379,5 +379,54 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-17"
+  },
+  {
+    "id": "owid-population",
+    "kind": "dataset",
+    "title": "Population (historical estimates), Our World in Data, based on HYDE 3.3, Gapminder and UN World Population Prospects",
+    "authors": [
+      "Our World in Data",
+      "Klein Goldewijk, K. (HYDE)",
+      "Gapminder",
+      "United Nations, DESA, Population Division"
+    ],
+    "year": 2024,
+    "publisher": "Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population",
+    "doi": null,
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "version": "HYDE 3.3 (2023); Gapminder v7 (2022); UN WPP 2024",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18"
+  },
+  {
+    "id": "natural-earth",
+    "kind": "dataset",
+    "title": "Natural Earth: land polygons (1:110m and 1:50m)",
+    "authors": [
+      "Natural Earth"
+    ],
+    "year": null,
+    "publisher": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/",
+    "doi": null,
+    "license": {
+      "name": "Public domain",
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    "version": "5.1",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18"
   }
 ]

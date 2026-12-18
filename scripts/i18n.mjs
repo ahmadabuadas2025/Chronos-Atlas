@@ -109,7 +109,7 @@ export const DATA_TABLES = [
   'images',
 ];
 
-/** @typedef {{ en: string; ar: string; ar_reviewed: boolean }} DataText */
+/** @typedef {{ en: string; ar: string | null; ar_reviewed: boolean }} DataText */
 
 /** @param {unknown} v @returns {v is DataText} */
 const isDataText = (v) =>
@@ -117,7 +117,7 @@ const isDataText = (v) =>
   v !== null &&
   typeof (/** @type {any} */ (v).ar_reviewed) === 'boolean' &&
   typeof (/** @type {any} */ (v).en) === 'string' &&
-  typeof (/** @type {any} */ (v).ar) === 'string';
+  (typeof (/** @type {any} */ (v).ar) === 'string' || (/** @type {any} */ (v).ar) === null);
 
 /**
  * Every localized field of every record, keyed "table/id field.path".
@@ -174,7 +174,7 @@ export function renderReviewSheet(ar, data) {
     '| --- | --- | --- | --- |',
     ...data.map(
       ([key, v]) =>
-        `| \`${key}\` | ${cell(v.en)} | ${cell(v.ar)} | ${cell(
+        `| \`${key}\` | ${cell(v.en)} | ${cell(v.ar ?? '') || '**MISSING**'} | ${cell(
           v.ar_reviewed ? 'Reviewed.' : '',
         )} |`,
     ),

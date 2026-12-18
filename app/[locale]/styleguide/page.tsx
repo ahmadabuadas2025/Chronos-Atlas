@@ -55,8 +55,20 @@ const greenSpecimens: {
   use: ContrastPair['use'];
   className: string;
 }[] = [
-  { key: 'greenFill', fg: 'parchment', bg: 'islamicGreen', use: 'large-text', className: 't-display-lg' },
-  { key: 'greenLarge', fg: 'islamicGreen', bg: 'parchment', use: 'large-text', className: 't-display-lg' },
+  {
+    key: 'greenFill',
+    fg: 'parchment',
+    bg: 'islamicGreen',
+    use: 'large-text',
+    className: 't-display-lg',
+  },
+  {
+    key: 'greenLarge',
+    fg: 'islamicGreen',
+    bg: 'parchment',
+    use: 'large-text',
+    className: 't-display-lg',
+  },
   { key: 'greenBody', fg: 'islamicGreenInk', bg: 'parchment', use: 'text', className: 't-body' },
 ];
 

@@ -1,77 +1,39 @@
 // @ts-check
 /**
- * Import polities, border snapshots, area stats and Egypt's country periods from
- * Cliopatria (Seshat Global History Databank, CC BY 4.0), and simplify the polygons at
- * three zoom levels with mapshaper.
+ * Import the world's polities from Cliopatria (CC BY 4.0) into the data tables: polities
+ * (with Wikidata names and capitals), border snapshots, areas and Egypt's country periods.
+ * The map's border files are built separately (npm run geo:build) from the same rows.
  *
- *   npm run data:fetch    (downloads data/raw/cliopatria/cliopatria.geojson)
  *   npm run data:import:cliopatria
  *
- * Selection (see SELECTION below): the world in 117 CE, the 610–661 CE window, and every
- * polity row whose territory contains Cairo (the Egypt deep dive).
- *
- * Transformations, recorded here and in docs/data-gaps.md:
- * - Cliopatria rows that end in "year 0" end in 1 BCE (-1) here: our calendar has no year 0.
- * - Names in parentheses are Cliopatria "relation" rows (overlords); they are skipped.
+ * - Polity names: Wikidata Arabic labels; null (flagged for translation) where none exists.
+ * - Capitals: Wikidata P36 with its start/end qualifiers; a capital without dates is used only
+ *   when it is the polity's only capital. Wikidata answers are cached in data/raw/wd/.
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import mapshaper from 'mapshaper';
-import { facts } from './wikidata.mjs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { certaintyFor, ensureRaw, loadRows, nextYear, ROOT, yr } from './cliopatria.mjs';
+import { capitals as fetchCapitals, labels as fetchLabels } from './wikidata.mjs';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const RAW = join(ROOT, 'data', 'raw', 'cliopatria', 'cliopatria.geojson');
-const GEO_OUT = join(ROOT, 'public', 'data', 'geo');
+const CACHE = join(ROOT, 'data', 'raw', 'wd');
 const TODAY = new Date().toISOString().slice(0, 10);
-const AGENT = {
-  created_by: 'agent',
-  agent_model: 'claude-opus-5-5',
-  verified_by: null,
-  review_status: 'draft',
-  updated_at: TODAY,
-};
+const AGENT = { created_by: 'agent', agent_model: 'claude-opus-5-5', verified_by: null, review_status: 'draft', updated_at: TODAY };
 const SOURCE = 'cliopatria';
+const MIN_YEAR = -5000;
+const MAX_YEAR = 2026;
+const EGYPT = { iso: 'egy', point: /** @type {[number, number]} */ ([31.24, 30.04]) };
 
-const SELECTION = {
-  world117: [
-    'Roman Empire',
-    'Parthian Empire',
-    'Kushan Empire',
-    'Han Dynasty',
-    'Kingdom of Axum',
-    'Mayan City-States',
-  ],
-  islamicEra: {
-    from: 610,
-    to: 661,
-    names: [
-      'Rashidun Caliphate',
-      'Umayyad Caliphate',
-      'Eastern Roman Empire',
-      'Byzantine Empire',
-      'Sasanian Empire',
-      'Sui Dynasty',
-      'Tang Dynasty',
-      "Harsha's Empire",
-      'Lakhmid Kingdom',
-      'Ghassanids',
-      'Kingdom of Axum',
-    ],
-  },
-  egypt: { iso: 'egy', point: /** @type {[number, number]} */ ([31.24, 30.04]) },
-};
-
-/** Map-ready colours for the polities we show most (others stay null = default palette). */
+/** Colours chosen for the polities of the first screens; the rest get a palette colour by hash. */
 const COLORS = {
   'roman-empire': 'porphyry',
   'parthian-empire': 'terracotta',
   'kushan-empire': 'gold',
   'han-dynasty': 'jade',
-  'kingdom-of-axum': 'bronze',
+  'kingdom-of-axum': 'lapis',
   'mayan-city-states': 'lapis',
   'rashidun-caliphate': 'islamicGreen',
   'umayyad-caliphate': 'islamicGreen',
+  'abbasid-caliphate': 'islamicGreen',
   'eastern-roman-empire': 'porphyry',
   'byzantine-empire': 'porphyry',
   'sasanian-empire': 'terracotta',
@@ -79,6 +41,7 @@ const COLORS = {
   'sui-dynasty': 'jade',
   'harshas-empire': 'gold',
 };
+const PALETTE = ['terracotta', 'lapis', 'jade', 'porphyry', 'gold', 'islamicGreen'];
 
 /**
  * Arabic names where the Wikidata item Cliopatria links is not the polity itself
@@ -95,16 +58,9 @@ const AR_OVERRIDES = {
   'eastern-roman-empire': 'الإمبراطورية الرومانية الشرقية',
 };
 
-const slugify = (/** @type {string} */ s) =>
-  s
-    .normalize('NFKD')
-    .replace(/[̀-ͯ]/g, '')
-    .toLowerCase()
-    .replace(/['’]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-const yr = (/** @type {number} */ y) => (y < 0 ? `${-y}bce` : `${y}`);
-const fixYear = (/** @type {number} */ y) => (y === 0 ? -1 : y);
+const clampYear = (/** @type {number} */ y) => Math.min(MAX_YEAR, Math.max(MIN_YEAR, y));
+const noYear0 = (/** @type {number} */ y, /** @type {'start'|'end'} */ side) => (y === 0 ? (side === 'start' ? 1 : -1) : y);
+const hash = (/** @type {string} */ s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
 /** @param {string} name */
 function kindFor(name) {
@@ -114,9 +70,8 @@ function kindFor(name) {
   if (/confedera/i.test(name)) return 'confederation';
   if (/republic/i.test(name)) return 'republic';
   if (/empire/i.test(name)) return 'empire';
-  if (/kingdom|khedivate/i.test(name)) return 'kingdom';
+  if (/kingdom|khedivate|khanate|emirate/i.test(name)) return 'kingdom';
   if (/dynasty|tulunids|ghassanids|hyksos/i.test(name)) return 'dynasty';
-  if (/egypt$|directory|consulate|africa/i.test(name)) return 'other';
   return 'other';
 }
 
@@ -131,176 +86,148 @@ function contains(/** @type {any} */ g, /** @type {[number, number]} */ [x, y]) 
     }
     return c;
   };
-  const polys =
-    g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : [];
-  return polys.some(
-    (/** @type {number[][][]} */ p) => inRing(p[0] ?? []) && !p.slice(1).some(inRing),
-  );
+  const polys = g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : [];
+  return polys.some((/** @type {number[][][]} */ p) => inRing(p[0] ?? []) && !p.slice(1).some(inRing));
+}
+
+/** Cached JSON lookups so re-runs do not hit Wikidata again. */
+async function cached(/** @type {string} */ file, /** @type {() => Promise<any>} */ fetcher) {
+  const path = join(CACHE, file);
+  if (existsSync(path)) return JSON.parse(readFileSync(path, 'utf8'));
+  const v = await fetcher();
+  mkdirSync(CACHE, { recursive: true });
+  writeFileSync(path, JSON.stringify(v));
+  return v;
 }
 
 async function main() {
-  /** @type {{ features: any[] }} */
-  const raw = JSON.parse(readFileSync(RAW, 'utf8'));
-  const polityRows = raw.features.filter(
-    (f) => f.properties.Type === 'POLITY' && f.geometry && !f.properties.Name.startsWith('('),
-  );
+  await ensureRaw();
+  const rows = loadRows();
+  console.log(`${rows.length} polity rows`);
 
-  /** @type {Map<string, any>} snapshot id -> feature */
-  const selected = new Map();
-  const egyptIds = new Set();
-  const add = (/** @type {any} */ f) => {
-    const p = f.properties;
-    const id = `${slugify(p.Name)}-${yr(fixYear(p.FromYear))}-${yr(fixYear(p.ToYear))}`;
-    selected.set(id, f);
-    return id;
+  /** @type {Map<string, typeof rows>} */
+  const byPolity = new Map();
+  for (const r of rows) (byPolity.get(r.polityId) ?? byPolity.set(r.polityId, []).get(r.polityId))?.push(r);
+  /** Most frequent Wikidata id among a polity's rows. */
+  const qidOf = (/** @type {typeof rows} */ rs) => {
+    const n = new Map();
+    for (const r of rs) if (r.qid) n.set(r.qid, (n.get(r.qid) ?? 0) + 1);
+    return [...n].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
   };
-  for (const f of polityRows) {
-    const p = f.properties;
-    if (SELECTION.world117.includes(p.Name) && p.FromYear <= 117 && 117 <= p.ToYear) add(f);
-    const w = SELECTION.islamicEra;
-    if (w.names.includes(p.Name) && p.FromYear <= w.to && p.ToYear >= w.from) add(f);
-    if (contains(f.geometry, SELECTION.egypt.point)) egyptIds.add(add(f));
-  }
-  console.log(`selected ${selected.size} snapshots (${egyptIds.size} for Egypt)`);
 
-  // ----- Polities (overall span from all of the polity's Cliopatria rows) -----
-  const names = [...new Set([...selected.values()].map((f) => f.properties.Name))];
-  const qids = [
-    ...new Set([...selected.values()].map((f) => f.properties.Wikidata).filter(Boolean)),
-  ];
-  const wd = new Map((await facts(qids)).map((x) => [x.qid, x]));
-  const missingArabic = [];
-  const polities = names.map((name) => {
-    const rows = polityRows.filter((f) => f.properties.Name === name).map((f) => f.properties);
-    const first = /** @type {any} */ (rows[0]);
-    const qid = first.Wikidata || null;
-    const seshat = rows.find((r) => r.SeshatID)?.SeshatID || null;
-    const id = slugify(name);
-    const ar =
-      /** @type {Record<string,string>} */ (AR_OVERRIDES)[id] ?? (qid ? wd.get(qid)?.ar : null);
-    if (!ar) missingArabic.push(name);
+  const qids = [...new Set([...byPolity.values()].map(qidOf).filter(Boolean))];
+  const labels = await cached('polity-labels.json', () => fetchLabels(qids));
+  const caps = await cached('polity-capitals.json', () => fetchCapitals(qids));
+
+  // Cliopatria links some distinct polities to one Wikidata item (Eastern and Western
+  // Gökturks -> Q205466). That item's Arabic label and capitals describe the umbrella entity,
+  // so a polity sharing its QID uses them only if its own name is the item's English label.
+  const qidUse = new Map();
+  for (const rs of byPolity.values()) {
+    const q = qidOf(rs);
+    if (q) qidUse.set(q, (qidUse.get(q) ?? 0) + 1);
+  }
+  const norm = (/** @type {string} */ x) => x.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+
+  const polities = [...byPolity].map(([id, rs]) => {
+    const name = /** @type {string} */ (rs[0]?.name);
+    const q0 = qidOf(rs);
+    const usable = q0 && (qidUse.get(q0) === 1 || norm(labels[q0]?.en ?? '') === norm(name));
+    const qid = usable ? q0 : null;
+    const valid = { start: Math.min(...rs.map((r) => r.start)), end: Math.max(...rs.map((r) => r.end)) };
+    const ar = /** @type {Record<string,string>} */ (AR_OVERRIDES)[id] ?? (qid ? labels[qid]?.ar : null) ?? null;
+    const statements = (qid ? caps.byItem[qid] : null) ?? [];
+    const capitals = statements
+      .filter((/** @type {any} */ c) => caps.places[c.qid] && (statements.length === 1 || c.start !== null || c.end !== null))
+      .map((/** @type {any} */ c) => {
+        const place = caps.places[c.qid];
+        const s = Math.max(valid.start, clampYear(noYear0(c.start ?? valid.start, 'start')));
+        const e = Math.min(valid.end, clampYear(noYear0(c.end ?? valid.end, 'end')));
+        return s <= e
+          ? {
+              name: { en: place.en ?? c.qid, ar: place.ar ?? null, ar_reviewed: false },
+              lon: Math.round(place.lon * 1e4) / 1e4,
+              lat: Math.round(place.lat * 1e4) / 1e4,
+              valid: { start: s, end: e },
+              wikidata_qid: c.qid,
+            }
+          : null;
+      })
+      .filter(Boolean);
     return {
       id,
-      name: { en: name, ar: ar ?? name, ar_reviewed: false },
+      name: { en: name, ar, ar_reviewed: false },
       kind: kindFor(name),
-      valid: {
-        start: fixYear(Math.min(...rows.map((r) => r.FromYear))),
-        end: fixYear(Math.max(...rows.map((r) => r.ToYear))),
-      },
-      color: /** @type {Record<string,string>} */ (COLORS)[id] ?? null,
-      wikidata_qid: qid,
-      seshat_id: seshat,
+      valid,
+      color: /** @type {Record<string,string>} */ (COLORS)[id] ?? PALETTE[hash(id) % PALETTE.length],
+      capitals,
+      wikidata_qid: q0,
+      seshat_id: rs.find((r) => r.seshat)?.seshat ?? null,
       ...AGENT,
       certainty: 'medium',
-      source_ids: qid ? [SOURCE, 'wikidata'] : [SOURCE],
+      source_ids: capitals.length || ar ? [SOURCE, 'wikidata'] : [SOURCE],
     };
   });
+  const polityById = new Map(polities.map((p) => [p.id, p]));
 
-  // ----- Border snapshots + area stats -----
-  const snapshots = [];
-  const stats = [];
-  for (const [id, f] of [...selected].sort(([a], [b]) => a.localeCompare(b))) {
-    const p = f.properties;
-    const valid = { start: fixYear(p.FromYear), end: fixYear(p.ToYear) };
-    const certainty = valid.end < -1000 ? 'low' : 'medium';
-    snapshots.push({
-      id,
-      polity_id: slugify(p.Name),
-      valid,
-      feature_id: id,
-      ...AGENT,
-      certainty,
-      source_ids: [SOURCE],
-    });
-    stats.push({
-      id: `area-${id}`,
-      metric: 'area',
-      scope: { kind: 'polity', id: slugify(p.Name) },
-      at: { kind: 'span', start: { year: valid.start }, end: { year: valid.end } },
-      value: Math.round(p.Area),
-      range: null,
-      unit: 'km2',
-      method: 'computed',
-      ...AGENT,
-      certainty,
-      source_ids: [SOURCE],
-    });
-  }
+  const snapshots = rows.map((r) => ({
+    id: r.id,
+    polity_id: r.polityId,
+    valid: { start: r.start, end: r.end },
+    feature_id: r.id,
+    ...AGENT,
+    certainty: certaintyFor(r.end),
+    source_ids: [SOURCE],
+  }));
+  const stats = rows.map((r) => ({
+    id: `area-${r.id}`,
+    metric: 'area',
+    scope: { kind: 'polity', id: r.polityId },
+    at: { kind: 'span', start: { year: r.start }, end: { year: r.end } },
+    value: r.area,
+    range: null,
+    unit: 'km2',
+    method: 'computed',
+    ...AGENT,
+    certainty: certaintyFor(r.end),
+    source_ids: [SOURCE],
+  }));
 
-  // ----- Egypt country periods: consecutive rows of the same polity merge -----
-  const egyptRows = [...egyptIds]
-    .map((id) => ({ id, p: selected.get(id).properties }))
-    .sort((a, b) => a.p.FromYear - b.p.FromYear || a.p.ToYear - b.p.ToYear);
+  // Egypt country periods: rows containing Cairo; consecutive rows of one polity merge.
   /** @type {any[]} */
   const periods = [];
-  for (const { p } of egyptRows) {
-    const polityId = slugify(p.Name);
-    const start = fixYear(p.FromYear);
-    const end = fixYear(p.ToYear);
-    const last = periods.findLast((x) => x.polity_id === polityId);
-    if (last && start <= last.valid.end + 1 + (last.valid.end === -1 ? 1 : 0)) {
-      last.valid.end = Math.max(last.valid.end, end);
+  for (const r of rows.filter((r) => contains(r.geometry, EGYPT.point)).sort((a, b) => a.start - b.start || a.end - b.end)) {
+    const last = periods.findLast((x) => x.polity_id === r.polityId);
+    if (last && r.start <= nextYear(last.valid.end)) {
+      last.valid.end = Math.max(last.valid.end, r.end);
       continue;
     }
-    const polity = polities.find((x) => x.id === polityId);
     periods.push({
-      id: `egy-${polityId}-${yr(start)}`,
-      iso: 'egy',
-      polity_id: polityId,
-      name: { ...(polity?.name ?? { en: p.Name, ar: p.Name, ar_reviewed: false }) },
-      valid: { start, end },
+      id: `egy-${r.polityId}-${yr(r.start)}`,
+      iso: EGYPT.iso,
+      polity_id: r.polityId,
+      name: { ...polityById.get(r.polityId)?.name },
+      valid: { start: r.start, end: r.end },
       summary: null,
       ...AGENT,
-      certainty: end < -1000 ? 'low' : 'medium',
+      certainty: certaintyFor(r.end),
       source_ids: [SOURCE],
     });
   }
 
-  // ----- Geometry: three levels of detail -----
-  mkdirSync(GEO_OUT, { recursive: true });
-  const fc = {
-    type: 'FeatureCollection',
-    features: [...selected].map(([id, f]) => ({
-      type: 'Feature',
-      properties: { id },
-      geometry: f.geometry,
-    })),
-  };
-  const input = { 'in.json': JSON.stringify(fc) };
-  // Cliopatria polygons are already generalized (~1,500 vertices for the Roman Empire), so:
-  // lod0 world view (8% of removable vertices), lod1 region view
-  // (30%), lod2 full source detail. keep-shapes never drops a polygon or island.
-  const lods = [
-    ['borders-lod0.geojson', '-simplify 8% keep-shapes', '0.01'],
-    ['borders-lod1.geojson', '-simplify 30% keep-shapes', '0.001'],
-    ['borders-lod2.geojson', '', '0.0001'],
-  ];
-  for (const [file, simplify, precision] of lods) {
-    const out = await mapshaper.applyCommands(
-      `-i in.json ${simplify} -o ${file} format=geojson precision=${precision}`,
-      input,
-    );
-    writeFileSync(join(GEO_OUT, file), out[file]);
-    console.log(`${file}: ${(Buffer.byteLength(out[file]) / 1024).toFixed(0)} KB`);
-  }
-
-  const write = (/** @type {string} */ table, /** @type {unknown[]} */ rows) =>
-    writeFileSync(join(ROOT, 'data', `${table}.json`), JSON.stringify(rows, null, 2) + '\n');
-  write(
-    'polities',
-    polities.sort((a, b) => a.id.localeCompare(b.id)),
-  );
+  const write = (/** @type {string} */ table, /** @type {unknown[]} */ data) =>
+    writeFileSync(join(ROOT, 'data', `${table}.json`), JSON.stringify(data, null, 2) + '\n');
+  write('polities', polities.sort((a, b) => a.id.localeCompare(b.id)));
   write('border_snapshots', snapshots);
-  write('stats', stats);
-  write('country_periods', periods);
-  console.log(
-    `polities ${polities.length}, snapshots ${snapshots.length}, stats ${stats.length}, egypt periods ${periods.length}`,
+  // Keep stats from other sources (e.g. world population); replace Cliopatria areas.
+  const otherStats = JSON.parse(readFileSync(join(ROOT, 'data', 'stats.json'), 'utf8')).filter(
+    (/** @type {any} */ s) => !s.source_ids.includes(SOURCE),
   );
-  if (missingArabic.length)
-    console.log(
-      'No Wikidata Arabic label (name kept in English, flagged):',
-      missingArabic.join(', '),
-    );
+  write('stats', [...otherStats, ...stats]);
+  write('country_periods', periods);
+  const noAr = polities.filter((p) => !p.name.ar).length;
+  console.log(`polities ${polities.length} (${noAr} without an Arabic label), snapshots ${snapshots.length}, egypt periods ${periods.length}`);
+  console.log(`capitals: ${polities.filter((p) => p.capitals.length).length} polities have a dated or single capital`);
 }
 
 await main();

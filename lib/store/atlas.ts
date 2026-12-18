@@ -1,10 +1,17 @@
 import { createStore } from 'zustand/vanilla';
 import { timePointsEqual, type TimePoint } from '@/lib/time/types';
+import type { MapView } from '@/lib/map/view';
 import type { FocusMode, UrlState } from '@/lib/url/state';
 
-export interface AtlasState extends UrlState {
+export interface AtlasState extends Omit<UrlState, 'polity'> {
+  /** Selected polity id, or null. */
+  polity: string | null;
   setTime: (time: TimePoint) => void;
   setFocus: (focus: FocusMode) => void;
+  setPolity: (polity: string | null) => void;
+  /** What the world map shows (not in the URL). */
+  mapView: MapView | null;
+  setMapView: (view: MapView) => void;
   /** Replace URL-backed state, without notifying subscribers if nothing changed. */
   hydrate: (state: UrlState) => void;
 }
@@ -19,20 +26,27 @@ export function createAtlasStore(initial: UrlState) {
   return createStore<AtlasState>()((set, get) => ({
     time: initial.time,
     focus: initial.focus,
+    polity: initial.polity ?? null,
+    mapView: null,
+    setMapView: (mapView) => set({ mapView }),
     setTime: (time) => {
       if (!timePointsEqual(get().time, time)) set({ time });
     },
     setFocus: (focus) => {
       if (get().focus !== focus) set({ focus });
     },
-    hydrate: ({ time, focus }) => {
+    setPolity: (polity) => {
+      if (get().polity !== polity) set({ polity });
+    },
+    hydrate: ({ time, focus, polity = undefined }) => {
       const s = get();
-      if (timePointsEqual(s.time, time) && s.focus === focus) return;
-      set({ time, focus });
+      const p = polity ?? null;
+      if (timePointsEqual(s.time, time) && s.focus === focus && s.polity === p) return;
+      set({ time, focus, polity: p });
     },
   }));
 }
 
 export function selectUrlState(s: AtlasState): UrlState {
-  return { time: s.time, focus: s.focus };
+  return { time: s.time, focus: s.focus, ...(s.polity ? { polity: s.polity } : {}) };
 }

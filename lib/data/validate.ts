@@ -4,6 +4,7 @@
  * and the unit tests both call `validateDataset`.
  */
 import type { z } from 'zod';
+import { neverPictured } from '@/lib/figures/imagePolicy';
 import { MAX_YEARS_AGO } from '@/lib/time/types';
 import {
   tables,
@@ -26,37 +27,28 @@ export interface ValidateOptions {
 
 const ARABIC_LETTER = /[؀-ۿ]/;
 
-/** Honorific rules: ﷺ for Muhammad only, عليه السلام other prophets, رضي الله عنه/عنها companions. */
-export function honorificProblem(
-  f: Pick<Figure, 'id' | 'kind' | 'gender' | 'honorific'>,
-): string | null {
-  if (f.honorific === 'pbuh' && !(f.kind === 'prophet' && f.id === 'muhammad'))
-    return 'ﷺ (pbuh) is used for the Prophet Muhammad only';
-  if (f.kind === 'prophet') {
-    if (f.id === 'muhammad' && f.honorific !== 'pbuh') return 'the Prophet Muhammad takes ﷺ (pbuh)';
-    if (f.id !== 'muhammad' && f.honorific !== 'as') return 'prophets take عليه السلام (as)';
-    return null;
-  }
-  if (f.kind === 'companion') {
-    const want = f.gender === 'female' ? 'ra_f' : 'ra';
-    return f.honorific === want
-      ? null
-      : `companions take ${want === 'ra' ? 'رضي الله عنه (ra)' : 'رضي الله عنها (ra_f)'}`;
-  }
-  return f.honorific === null ? null : 'only prophets and companions carry an honorific';
-}
+/** A localized text; `ar` is null only for imported names awaiting translation. */
+export type Text = { en: string; ar: string | null; ar_reviewed: boolean };
 
 /** All localized fields of a record, with their path (for the review sheet and checks). */
-export function localizedFields(
-  record: Record<string, unknown>,
-  prefix = '',
-): [string, { en: string; ar: string; ar_reviewed: boolean }][] {
-  const out: [string, { en: string; ar: string; ar_reviewed: boolean }][] = [];
+export function localizedFields(record: Record<string, unknown>, prefix = ''): [string, Text][] {
+  const out: [string, Text][] = [];
   for (const [k, v] of Object.entries(record)) {
-    if (!v || typeof v !== 'object' || Array.isArray(v)) continue;
+    if (!v || typeof v !== 'object') continue;
+    if (Array.isArray(v)) {
+      v.forEach((item, i) => {
+        if (item && typeof item === 'object')
+          out.push(...localizedFields(item as Record<string, unknown>, `${prefix}${k}.${i}.`));
+      });
+      continue;
+    }
     const o = v as Record<string, unknown>;
-    if (typeof o.en === 'string' && typeof o.ar === 'string' && typeof o.ar_reviewed === 'boolean')
-      out.push([prefix + k, o as { en: string; ar: string; ar_reviewed: boolean }]);
+    if (
+      typeof o.en === 'string' &&
+      (typeof o.ar === 'string' || o.ar === null) &&
+      typeof o.ar_reviewed === 'boolean'
+    )
+      out.push([prefix + k, o as unknown as Text]);
     else out.push(...localizedFields(o, `${prefix}${k}.`));
   }
   return out;
@@ -124,6 +116,7 @@ export function validateDataset(
   }
   for (const f of data.figures) {
     f.polity_ids.forEach((p) => ref('polities', `figures/${f.id}`, 'polity_ids', p));
+    f.reigns.forEach((r) => ref('polities', `figures/${f.id}`, 'reigns.polity_id', r.polity_id));
     ref('images', `figures/${f.id}`, 'image_id', f.image_id);
   }
   for (const d of data.documents)
@@ -171,27 +164,33 @@ export function validateDataset(
   }
 
   // 5. Text: every localized field has real Arabic (the schema already requires both languages).
+  let missingArabic = 0;
   for (const name of Object.keys(tables) as TableName[]) {
     for (const r of data[name] as Record<string, unknown>[]) {
-      for (const [path, t] of localizedFields(r))
-        if (!ARABIC_LETTER.test(t.ar))
+      for (const [path, t] of localizedFields(r)) {
+        if (t.ar === null) missingArabic++;
+        else if (!ARABIC_LETTER.test(t.ar))
           errors.push(`${name}/${String(r.id)}: ${path}.ar has no Arabic text`);
+      }
     }
   }
+  if (missingArabic)
+    warnings.push(
+      `${missingArabic} imported names have no Arabic yet (listed in docs/arabic-review.md)`,
+    );
 
   // 6. Religious rules.
   const figById = new Map(data.figures.map((f) => [f.id, f]));
-  const noImage = (f: Figure | undefined) =>
-    !!f && (f.kind === 'prophet' || f.kind === 'companion');
+  const noImage = (f: Figure | undefined) => !!f && neverPictured(f);
   for (const f of data.figures) {
-    const h = honorificProblem(f);
-    if (h) errors.push(`figures/${f.id}: ${h}`);
+    const who = f.kind === 'prophet' ? 'prophets' : 'companions';
     if (noImage(f) && f.image_id !== null)
-      errors.push(`figures/${f.id}: ${f.kind}s are never shown as images (image_id must be null)`);
-    if ((f.kind === 'prophet' || f.kind === 'companion') && !f.religious)
-      errors.push(`figures/${f.id}: ${f.kind} records are religious`);
+      errors.push(`figures/${f.id}: ${who} are never shown as images (image_id must be null)`);
+    if (noImage(f) && !f.religious) errors.push(`figures/${f.id}: ${who} are religious records`);
     if (/ﷺ|عليه السلام|رضي الله/.test(f.name.ar + f.name.en))
-      errors.push(`figures/${f.id}: names carry no honorific; the UI adds it from "honorific"`);
+      errors.push(
+        `figures/${f.id}: names carry no honorific; the UI derives it (lib/figures/honorific.ts)`,
+      );
   }
   for (const im of data.images)
     if (im.subject.kind === 'figure' && noImage(figById.get(im.subject.id)))

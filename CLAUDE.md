@@ -23,11 +23,11 @@ static JSON/GeoJSON in `/data` behind a typed loader (Supabase/PostGIS later) ·
 - Every user-facing string is `{ en: string; ar: string }`. Missing Arabic is flagged for human translation, never machine-translated silently.
 - Logical CSS only (`ms/me/ps/pe/start/end`), never left/right.
 - Accessibility: keyboard, screen reader, 4.5:1 contrast, 44px touch targets, `prefers-reduced-motion` respected.
-- **Prophets are never drawn as images**: `if (figure.kind === 'prophet') image = null`. Calligraphic medallions only. Honorifics: ﷺ for Muhammad, عليه السلام for other prophets, رضي الله عنه for companions.
+- **Prophets are never drawn as images**: `if (figure.kind === 'prophet') image = null`. Calligraphic medallions only. Honorifics (owner's decision B, prophets only): ﷺ for Muhammad, عليه السلام for other prophets, nothing for companions or anyone else. One rule from figure data (`kind`, `is_companion`) in `lib/figures/honorific.ts`, never stored per person; companions are never pictured either.
 - Qur'an text is never stored; store references (e.g. `2:30-38`) and fetch from a trusted API with credit.
 - Religious records need `sources[]` and `reviewed_by`; nothing religious ships without human review.
 - Images: Wikimedia Commons, public domain or CC only, with credit and license shown.
-- Shared motion tokens in `/lib/motion`: ease `[0.22, 1, 0.36, 1]`, plus a `useReducedMotion` gate.
+- Shared motion tokens in `/lib/motion`: ease `[0.22, 1, 0.36, 1]` (`EASE`, `ease(t)`), `DURATION`, `useReducedMotion` / `prefersReducedMotion`.
 
 ## Visual design: "museum at night / ancient archive"
 
@@ -63,7 +63,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 | 2   | Design system + /styleguide                                               | done   |
 | 3   | Time scale + timeline (`/lib/time/scale.ts`, tests)                       | done   |
 | 4   | Data layer: Zod schemas, loaders, seed scripts, validation, first dataset | done   |
-| 5   | World map: styles, polities, morphing, certainty, layers                  | todo   |
+| 5   | World map: styles, polities, morphing, certainty, layers                  | done   |
 | 6   | Chronicle sidebar                                                         | todo   |
 | 7   | Key figures + Prophets/Rulers lanes                                       | todo   |
 | 8   | Top events window                                                         | todo   |
@@ -102,6 +102,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 | Param   | Example                      | Meaning                                                                                                                                                         |
 | ------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `t`     | `632`, `-500`                | Calendar year; negative = BCE; no year 0; range −5000 … 2026                                                                                                    |
+| `p`     | `roman-empire`               | Selected polity (slug); invalid ids are ignored                                                                                                                 |
 | `t`     | `-13.8Ga`, `-66Ma`, `-300ka` | Years ago (deep time): Ga = 10⁹, Ma = 10⁶, ka = 10³; must be > 7,025 years ago (older than 5000 BCE) and ≤ 13.82 Ga (the track starts just before the Big Bang) |
 | `focus` | `all` · `islam` · `prophets` | Focus mode                                                                                                                                                      |
 
@@ -129,12 +130,25 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 - **Text**: every localized field is `{ en, ar, ar_reviewed }`; events, figures and documents have `summary` + nullable `body`. `npm run i18n` lists every data string in `docs/arabic-review.md` (key = `table/id field`).
 - **Time**: `timeValue` = `{ year, earliest?, latest? }` (calendar, no year 0, −5000…2026) or `{ ago, earliest?, latest? }` (deep time only, ≤ 13.82 Ga); `when` = `{kind:'point', at}` or `{kind:'span', start, end}`. In years-ago values `earliest` is the larger number.
 - **IDs**: stable kebab-case slugs; `wikidata_qid`, `seshat_id` (polities), `openiti_id` (documents, figures) where they exist.
-- **Religious rules (validator)**: honorific `pbuh` (ﷺ) only for `muhammad`, `as` for other prophets, `ra`/`ra_f` for companions by gender, null otherwise; prophets and companions have `image_id: null` and no image may depict them; names never embed honorifics (the UI adds them); sacred-lane entries need `quran_refs` (references only) and `reviewed_by`.
+- **Religious rules (validator)**: no stored honorifics (derived by `honorificFor`: `pbuh` for `muhammad`, `as` for other prophets, none otherwise); figures carry `is_companion`; prophets and companions have `image_id: null` and no image may depict them; names never embed honorifics (the UI adds them); sacred-lane entries need `quran_refs` (references only) and `reviewed_by`.
 - **Access**: `lib/data/source.ts` (`DataSource`: `getWorldAt`, `getCountryAt`, `getEventsInWindow`, `getFiguresAt`, `getSacredSequence`, `getDeepTimeEvents`, `getSources`, `getImage`, `getDocuments`; all async). `lib/data/static.ts`: `StaticJsonSource` + `getDataSource()` (server only). It never returns rejected records, and hides unapproved religious records unless `ATLAS_SHOW_DRAFTS=1`. Country view picks the smallest-area period when Cliopatria rows overlap.
 - **Timeline**: `lib/data/timelineLane.ts` turns deep-time events into era bands and markers; spans (Great Oxidation Event) are bands, published ranges are whiskers clamped to the track.
-- **Validation**: `lib/data/validate.ts` (pure; tests include broken fixtures) via `npm run validate:data` (`scripts/validate-data.ts`, run with tsx): schemas, unique ids, references, snapshot overlaps per polity and within polity validity, every feature in all three LOD files, real Arabic in every `ar`, religious rules. Warnings list unreviewed religious records.
+- **Validation**: `lib/data/validate.ts` (pure; tests include broken fixtures) via `npm run validate:data` (`scripts/validate-data.ts`, run with tsx): schemas, unique ids, references, snapshot overlaps per polity and within polity validity, every snapshot in all three LOD levels of the built border files (skipped with a warning if not built), real Arabic in every `ar` (imported names may be `null` = awaiting translation, a warning), religious rules. Warnings list unreviewed religious records.
 - **Import scripts** (`scripts/data/`): `import-cliopatria.mjs` (Cliopatria v0.2.2, CC BY 4.0, from `data/raw/`, gitignored → polities, snapshots, area stats, Egypt periods; mapshaper LODs: 8% / 30% / full, `keep-shapes`), `bootstrap-curated.mjs` (one-time: sources, events, figures, documents, images, sacred lane; dates/labels/licences from Wikidata and Commons), `wikidata.mjs` (lookup helper). After bootstrap, `data/*.json` is the source of truth.
 - **Gaps and disagreements**: `docs/data-gaps.md`. Never fill a gap by hand without a source.
+
+## World map (phase 5)
+
+- **Border files** (`scripts/data/build-geo.mjs` → `public/data/geo/`, gitignored, rebuilt by `predev`/`prebuild` when the inputs hash changes): Cliopatria v0.2.2 pinned + SHA-256 (`scripts/data/cliopatria.mjs`). Compact "cgeo" JSON: quantized, delta-encoded rings (`lib/map/geoCodec.ts`). lod0 (zoom < 3): 51 time buckets, one file per moment, each < 290 KB raw. lod1 (3–5) / lod2 (≥ 5): one file per snapshot + per-century index `[id, polity, s, e, bbox…, bytes]` (`lib/map/geoIndex.ts`). Feature props: `i p s e c a l` (c: 0 low, 1 medium, 2 high).
+- **Client** (`components/map/`): `controller.ts` (MapLibre + `lib/map/geo.worker.ts`; outside React) and `WorldMap.tsx` (overlays), `PolityPanel.tsx` (sidebar). The worker fetches/decodes and hands MapLibre a GeoJSON Blob; the main thread gets only feature props. Two GeoJSON sources (slots) swap when new files arrive; which snapshots show is **feature state `v`**, so a year change only repaints. Changes cross-fade 300 ms, one-piece shape changes morph (`lib/map/morph.ts`, rings resampled in the worker); none while scrubbing (< 180 ms between changes) or under reduced motion. Outside the loaded files' years the old borders stay until the new file is ready. Prefetch: next bucket / next century index in the play direction, only after the timeline has moved.
+- **Style**: inline MapLibre style, no tiles or glyphs. Ocean + graticule, Natural Earth land 110m/50m (`public/data/base/`, `scripts/data/import-basemap.mjs`), coasts in gold at 45%. Fills 70% via feature state; borders solid / dashed `[4,3]` / dotted + canvas hatch by certainty; selected polity outlined bright gold.
+- **Labels**: DOM overlay (`.map-label` in globals.css, dark halo), greedy collision placement largest-first (`lib/map/labels.ts`), only polities ≥ 28 px across. EN Cinzel; AR Reem Kufi at 20 px, Amiri at 14 px (Reem Kufi only ≥ 20 px). Missing Arabic falls back to English with `lang="en"`.
+- **Metadata**: `GET /api/map-meta` (force-static, `lib/map/meta.ts`): polity names/colours/capitals, reigns, world population. `populationAt` = latest source year ≤ t (never interpolated), `capitalsAt`, `rulersAt`.
+- **Store**: `polity` (URL `p`) and `mapView` (what the map shows; not in the URL). The controller publishes the view asynchronously (never inside a store listener).
+- **Data**: polity `name` and capitals use `importedName` (`ar` may be null → warning + **MISSING** in the review sheet). Figures have `reigns` (Wikidata P39). World population stats from OWID (`scripts/data/import-population.mjs`).
+- **Review page** `/[locale]/review` (`lib/data/review.ts`, `reviewStore.ts`, `app/[locale]/review/`): only when `ATLAS_SHOW_DRAFTS=1` and not on Vercel; one server action per button (`formAction`); every change is validated before it is written; `ATLAS_DATA_DIR` points it at a copy for testing.
+- **Methodology** `/[locale]/methodology`: datasets + licences, Cliopatria CC BY attribution, certainty legend, known gaps. The map's credit line links to it.
+- **Tests**: `lib/map/map.test.ts`; `e2e/map.spec.ts` (screenshots 117 CE, 632 CE, 1259 BCE in EN + AR, < 300 KB of borders per moment, tooltip, selection, layers, methodology, /review 404); `e2e/*-perf.spec.ts` run in the serial `perf` project with the hardware GPU (skipped on software GL; 60 fps median and p90 while the year changes every frame).
 
 ## Known follow-ups
 
@@ -142,7 +156,10 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 - Recorded-history era boundaries are conventional and Eurasia-centred (they only shape the scale); revisit with regional era lanes.
 - Client components that format time import the message catalog (both JSON files, ~10 kB gzipped); trim in phase 14.
 - `next build` lists `/[locale]` and `/deep-time` as SSG (●), but they read `searchParams` and render per request (verified: server HTML contains the URL's year).
-- Border files are 2.0 / 2.6 / 4.5 MB (lod0/1/2, all 397 snapshots, 6-figure precision only at lod2). Phase 5: load per moment (split by snapshot or convert to vector tiles) instead of whole files.
+- Trade routes: no sourced dataset; the layer shows [NO DATA] (owner to choose). Cities beyond capitals: SEDAC's historical urban dataset needs a NASA Earthdata login (owner).
+- `/[locale]` first-load JS is ~283 kB because of MapLibre; consider `next/dynamic` for the map in phase 14.
+- Detail zooms prefetch only the next century index, not the snapshot files.
+- Polity labels sit at Cliopatria's most-interior point of the snapshot; they don't follow a morph mid-animation.
 - Next 15's bundled postcss is pinned via `overrides` to clear advisories (`npm audit --omit=dev` is clean).
 
 ## Definition of done (summary)

@@ -33,6 +33,20 @@ export const localized = z
   .object({ en: z.string().trim().min(1), ar: z.string().trim().min(1), ar_reviewed: z.boolean() })
   .strict();
 
+/**
+ * A name imported from a dataset: the Arabic may be missing (null) and is then flagged for
+ * human translation in docs/arabic-review.md; it is never machine-translated. The UI shows
+ * the English name, marked as English, until the Arabic is supplied.
+ */
+export const importedName = z
+  .object({
+    en: z.string().trim().min(1),
+    ar: z.string().trim().min(1).nullable(),
+    ar_reviewed: z.boolean(),
+  })
+  .strict()
+  .refine((n) => n.ar !== null || !n.ar_reviewed, 'a missing Arabic name cannot be reviewed');
+
 export const certainty = z.enum(certaintyLevels);
 export const colorToken = z.enum(Object.keys(colors) as [ColorToken, ...ColorToken[]]);
 
@@ -202,10 +216,21 @@ export const source = z
       ctx.addIssue({ code: 'custom', path: ['url'], message: 'a source needs a URL or DOI' });
   });
 
+/** A capital, with the years it served (Wikidata P36 and its qualifiers). */
+export const capital = z
+  .object({
+    name: importedName,
+    lon: z.number().min(-180).max(180),
+    lat: z.number().min(-90).max(90),
+    valid: yearSpan,
+    wikidata_qid: wikidataQid,
+  })
+  .strict();
+
 export const polity = z
   .object({
     id: slug,
-    name: localized,
+    name: importedName,
     kind: z.enum([
       'empire',
       'kingdom',
@@ -221,6 +246,7 @@ export const polity = z
     /** Overall span covered by our border snapshots. */
     valid: yearSpan,
     color: colorToken.nullable(),
+    capitals: z.array(capital).default([]),
     wikidata_qid: wikidataQid.nullable(),
     seshat_id: z.string().min(1).nullable(),
     ...sourcedFields,
@@ -290,21 +316,23 @@ export const event = z
   .strict()
   .superRefine(checkProvenance);
 
-/** ﷺ (Muhammad only), عليه السلام (prophets), رضي الله عنه / عنها (companions). */
-export const honorific = z.enum(['pbuh', 'as', 'ra', 'ra_f']);
-export type Honorific = z.infer<typeof honorific>;
-
 export const figure = z
   .object({
     id: slug,
     name: localized,
-    kind: z.enum(['prophet', 'companion', 'ruler', 'scholar', 'military', 'other']),
+    kind: z.enum(['prophet', 'ruler', 'scholar', 'military', 'other']),
+    /** A Companion of the Prophet ﷺ, whatever their kind (ruler, general, scholar…). */
+    is_companion: z.boolean(),
     roles: z.array(slug).default([]),
     gender: z.enum(['male', 'female']),
-    honorific: honorific.nullable(),
+    // No honorific field: it is derived by one rule (lib/figures/honorific.ts).
     born: timeValue.nullable(),
     died: timeValue.nullable(),
     polity_ids: z.array(slug).default([]),
+    /** Reigns (Wikidata P39 "position held" with start/end), mapped to our polities. */
+    reigns: z
+      .array(z.object({ polity_id: slug, valid: yearSpan, title_qid: wikidataQid }).strict())
+      .default([]),
     tags: z.array(slug).default([]),
     /** Always null for prophets and companions (enforced). */
     image_id: slug.nullable(),
@@ -386,7 +414,7 @@ export const countryPeriod = z
     /** Lowercase ISO 3166-1 alpha-3 of the modern country. */
     iso: z.string().regex(/^[a-z]{3}$/),
     polity_id: slug.nullable(),
-    name: localized,
+    name: importedName,
     valid: yearSpan,
     summary: localized.nullable(),
     ...sourcedFields,
@@ -452,6 +480,8 @@ export type CountryPeriod = z.infer<typeof countryPeriod>;
 export type SacredEntry = z.infer<typeof sacredEntry>;
 export type SourceChunk = z.infer<typeof sourceChunk>;
 export type Localized = z.infer<typeof localized>;
+export type ImportedName = z.infer<typeof importedName>;
+export type Capital = z.infer<typeof capital>;
 
 export interface Dataset {
   sources: Source[];

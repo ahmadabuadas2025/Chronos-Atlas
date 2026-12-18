@@ -18,9 +18,14 @@
     "i18n:check": "node scripts/i18n.mjs --check",
     "validate:data": "tsx scripts/validate-data.ts",
     "data:import:cliopatria": "node scripts/data/import-cliopatria.mjs",
-    "data:bootstrap": "node scripts/data/bootstrap-curated.mjs"
+    "data:bootstrap": "node scripts/data/bootstrap-curated.mjs",
+    "geo:build": "node --max-old-space-size=6144 scripts/data/build-geo.mjs",
+    "predev": "node --max-old-space-size=6144 scripts/data/build-geo.mjs --if-missing",
+    "prebuild": "node --max-old-space-size=6144 scripts/data/build-geo.mjs --if-missing",
+    "data:import:population": "node scripts/data/import-population.mjs"
   },
   "dependencies": {
+    "maplibre-gl": "^5.24.2",
     "next": "15.5.31",
     "next-intl": "^4.17.4",
     "react": "^19.1.0",
@@ -41,6 +46,7 @@
     "eslint": "^9",
     "eslint-config-next": "15.5.31",
     "eslint-config-prettier": "^10",
+    "fflate": "^0.8.4",
     "mapshaper": "^0.8.23",
     "prettier": "^3",
     "tailwindcss": "^4",

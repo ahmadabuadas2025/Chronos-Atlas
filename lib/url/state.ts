@@ -6,6 +6,13 @@ export type FocusMode = (typeof focusModes)[number];
 export interface UrlState {
   time: TimePoint;
   focus: FocusMode;
+  /** Selected polity (`p` param), a slug; absent when nothing is selected. */
+  polity?: string;
+}
+
+const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+export function parsePolity(raw: string | null | undefined): string | null {
+  return raw && raw.length <= 120 && SLUG_RE.test(raw) ? raw : null;
 }
 
 export const DEFAULT_TIME: TimePoint = { kind: 'year', year: 1000 };
@@ -59,9 +66,11 @@ export function parseFocus(raw: string | null | undefined): FocusMode | null {
 }
 
 export function parseUrlState(params: URLSearchParams): UrlState {
+  const polity = parsePolity(params.get('p'));
   return {
     time: parseTime(params.get('t')) ?? DEFAULT_STATE.time,
     focus: parseFocus(params.get('focus')) ?? DEFAULT_STATE.focus,
+    ...(polity ? { polity } : {}),
   };
 }
 
@@ -88,5 +97,7 @@ export function serializeUrlState(state: UrlState, base?: URLSearchParams): stri
   else params.set('t', t);
   if (state.focus === DEFAULT_STATE.focus) params.delete('focus');
   else params.set('focus', state.focus);
+  if (state.polity) params.set('p', state.polity);
+  else params.delete('p');
   return params.toString();
 }

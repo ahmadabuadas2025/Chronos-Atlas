@@ -20,6 +20,7 @@ import {
   type AtlasEvent,
   type Dataset,
   type Figure,
+  type Stat,
   type TableName,
 } from './schema';
 import type {
@@ -195,6 +196,19 @@ export class StaticJsonSource implements DataSource {
 
   async getDocuments(filters: { focus?: FocusMode } = {}) {
     return this.d.documents.filter((d) => matchesFocus(d.tags, filters.focus));
+  }
+  async getPolities() {
+    return this.d.polities;
+  }
+
+  async getStats(filter: { metric: Stat['metric']; scope?: Stat['scope']['kind'] }) {
+    return this.d.stats.filter(
+      (s) => s.metric === filter.metric && (!filter.scope || s.scope.kind === filter.scope),
+    );
+  }
+
+  async getRulers() {
+    return this.d.figures.filter((f) => f.reigns.length > 0);
   }
 }
 

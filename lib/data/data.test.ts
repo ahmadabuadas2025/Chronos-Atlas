@@ -4,7 +4,8 @@ import { describe, expect, it } from 'vitest';
 import { tables, type Dataset, type TableName } from './schema';
 import { StaticJsonSource, parseDataset } from './static';
 import { deepTimeLane } from './timelineLane';
-import { honorificProblem, validateDataset } from './validate';
+import { honorificFor } from '@/lib/figures/honorific';
+import { validateDataset } from './validate';
 
 const root = join(__dirname, '..', '..');
 const read = (p: string) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -16,20 +17,17 @@ const clone = (): Dataset => structuredClone(data);
 const errorsOf = (d: Dataset) => validateDataset(d as unknown as Record<TableName, unknown>).errors;
 
 describe('the dataset in /data', () => {
-  it('passes validate:data with no errors, including the simplified border files', () => {
-    const geoFeatureIds = Object.fromEntries(
-      [0, 1, 2].map((l) => [
-        `lod${l}`,
-        new Set(
-          (
-            read(`public/data/geo/borders-lod${l}.geojson`) as {
-              features: { properties: { id: string } }[];
-            }
-          ).features.map((f) => f.properties.id),
-        ),
-      ]),
-    );
-    expect(validateDataset(raw, { geoFeatureIds }).errors).toEqual([]);
+  it('passes validation with no errors (border files are checked by npm run validate:data)', () => {
+    expect(validateDataset(raw).errors).toEqual([]);
+  });
+
+  it('has world population estimates from 5000 BCE, cited, with no year 0', () => {
+    const pop = data.stats.filter((s) => s.metric === 'population');
+    expect(pop.length).toBeGreaterThan(200);
+    expect(
+      pop.every((s) => s.source_ids.includes('owid-population') && s.method === 'estimated'),
+    ).toBe(true);
+    expect(pop.find((s) => s.id === 'population-world-1')!.value).toBe(232268832);
   });
 
   it('cites a licence and version for the Cliopatria polygons', () => {
@@ -49,10 +47,18 @@ describe('the dataset in /data', () => {
   });
 
   it('never gives a prophet or companion an image, and names carry no honorific text', () => {
-    for (const f of data.figures.filter((f) => f.kind === 'prophet' || f.kind === 'companion')) {
+    for (const f of data.figures.filter((f) => f.kind === 'prophet' || f.is_companion)) {
       expect(f.image_id).toBeNull();
       expect(data.images.some((i) => i.subject.id === f.id)).toBe(false);
     }
+  });
+
+  it('has the owner-reviewed Arabic title of the Kitos War', () => {
+    expect(data.events.find((e) => e.id === 'kitos-war')!.title).toEqual({
+      en: 'Kitos War',
+      ar: 'حرب كيتوس',
+      ar_reviewed: true,
+    });
   });
 
   it('keeps every Arabic data string unreviewed until the owner reviews it', () => {
@@ -148,27 +154,22 @@ describe('validateDataset catches broken data', () => {
   });
 });
 
-describe('honorific rules', () => {
-  const base = { id: 'x', gender: 'male' as const };
-  it.each([
-    [{ ...base, id: 'muhammad', kind: 'prophet' as const, honorific: 'pbuh' as const }, null],
-    [
-      { ...base, id: 'musa', kind: 'prophet' as const, honorific: 'pbuh' as const },
-      /Muhammad only/,
-    ],
-    [{ ...base, id: 'musa', kind: 'prophet' as const, honorific: 'as' as const }, null],
-    [{ ...base, id: 'musa', kind: 'prophet' as const, honorific: null }, /prophets take/],
-    [{ ...base, kind: 'companion' as const, honorific: 'ra' as const }, null],
-    [
-      { ...base, kind: 'companion' as const, gender: 'female' as const, honorific: 'ra' as const },
-      /ra_f/,
-    ],
-    [{ ...base, kind: 'ruler' as const, honorific: 'ra' as const }, /only prophets and companions/],
-    [{ ...base, kind: 'ruler' as const, honorific: 'pbuh' as const }, /Muhammad only/],
-  ])('%o', (f, want) => {
-    const got = honorificProblem(f);
-    if (want === null) expect(got).toBeNull();
-    else expect(got).toMatch(want);
+describe('honorific rule on the data', () => {
+  it('names carry no honorific text, and a companion ruler is still never pictured', () => {
+    const d = clone();
+    d.figures.find((f) => f.id === 'umar')!.name.ar = 'عمر بن الخطاب رضي الله عنه';
+    d.figures.find((f) => f.id === 'muawiya')!.image_id = 'img-hadrian';
+    const errs = errorsOf(d).join('\n');
+    expect(errs).toMatch(/figures\/umar: names carry no honorific/);
+    expect(errs).toMatch(/figures\/muawiya: companions are never shown as images/);
+  });
+
+  it('companions are flagged by is_companion, whatever their kind', () => {
+    const ids = data.figures.filter((f) => f.is_companion).map((f) => f.id);
+    expect(ids).toEqual(
+      expect.arrayContaining(['abu-bakr', 'aisha', 'khalid-ibn-al-walid', 'muawiya']),
+    );
+    expect(data.figures.find((f) => f.id === 'abu-bakr')!.kind).toBe('ruler');
   });
 });
 
@@ -252,7 +253,8 @@ describe('StaticJsonSource', () => {
       'isa',
       'muhammad',
     ]);
-    expect(seq[0]!.figure?.honorific).toBe('as');
+    expect(honorificFor(seq[0]!.figure!)).toBe('as');
+    expect(honorificFor(seq.at(-1)!.figure!)).toBe('pbuh');
     expect(await published.getSacredSequence()).toEqual([]);
   });
 

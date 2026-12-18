@@ -126,12 +126,172 @@
       "en": "The map arrives in phase 5.",
       "ar": "تصل الخريطة في المرحلة الخامسة.",
       "reviewed": false
+    },
+    "loading": {
+      "en": "Loading borders…",
+      "ar": "جارٍ تحميل الحدود…",
+      "reviewed": false
+    },
+    "empty": {
+      "en": "No polity borders are recorded for this moment.",
+      "ar": "لا توجد حدود دول مسجّلة لهذه اللحظة.",
+      "reviewed": false
+    },
+    "error": {
+      "en": "The border files could not be loaded.",
+      "ar": "تعذّر تحميل ملفات الحدود.",
+      "reviewed": false
+    },
+    "layers": {
+      "en": "Layers",
+      "ar": "الطبقات",
+      "reviewed": false
+    },
+    "empires": {
+      "en": "Empires and states",
+      "ar": "الإمبراطوريات والدول",
+      "reviewed": false
+    },
+    "cities": {
+      "en": "Capitals",
+      "ar": "العواصم",
+      "reviewed": false
+    },
+    "routes": {
+      "en": "Trade routes",
+      "ar": "طرق التجارة",
+      "reviewed": false
+    },
+    "routesNoData": {
+      "en": "No sourced trade-route data yet.",
+      "ar": "لا توجد بعد بيانات موثّقة لطرق التجارة.",
+      "reviewed": false
+    },
+    "zoomIn": {
+      "en": "Zoom map in",
+      "ar": "تكبير الخريطة",
+      "reviewed": false
+    },
+    "zoomOut": {
+      "en": "Zoom map out",
+      "ar": "تصغير الخريطة",
+      "reviewed": false
+    },
+    "ruler": {
+      "en": "Ruler",
+      "ar": "الحاكم",
+      "reviewed": false
+    },
+    "capital": {
+      "en": "Capital",
+      "ar": "العاصمة",
+      "reviewed": false
+    },
+    "borders": {
+      "en": "Borders drawn for",
+      "ar": "الحدود المرسومة للفترة",
+      "reviewed": false
+    },
+    "certainty": {
+      "en": "Certainty",
+      "ar": "درجة اليقين",
+      "reviewed": false
+    },
+    "credit": {
+      "en": "Borders: Cliopatria (Seshat), CC BY 4.0 · Land: Natural Earth · Population: OWID, CC BY 4.0",
+      "ar": "الحدود: كليوباتريا (سِشات)، CC BY 4.0 · اليابسة: Natural Earth · السكان: OWID، CC BY 4.0",
+      "reviewed": false
+    },
+    "methodology": {
+      "en": "Methodology",
+      "ar": "المنهجية",
+      "reviewed": false
+    },
+    "selected": {
+      "en": "Selected polity",
+      "ar": "الدولة المختارة",
+      "reviewed": false
+    },
+    "clear": {
+      "en": "Clear selection",
+      "ar": "إلغاء الاختيار",
+      "reviewed": false
+    },
+    "notInForce": {
+      "en": "Not on the map at this moment.",
+      "ar": "غير ظاهرة على الخريطة في هذه اللحظة.",
+      "reviewed": false
+    },
+    "area": {
+      "en": "Area",
+      "ar": "المساحة",
+      "reviewed": false
+    },
+    "areaValue": {
+      "en": "{n} km²",
+      "ar": "{n} كم²",
+      "reviewed": false
+    },
+    "source": {
+      "en": "Sources",
+      "ar": "المصادر",
+      "reviewed": false
+    },
+    "sourceBorders": {
+      "en": "Borders and area: Cliopatria v0.2.2 (Seshat Global History Databank), CC BY 4.0",
+      "ar": "الحدود والمساحة: كليوباتريا الإصدار 0.2.2 (قاعدة بيانات سِشات للتاريخ العالمي)، CC BY 4.0",
+      "reviewed": false
+    },
+    "sourceWikidata": {
+      "en": "Rulers and capitals: Wikidata (CC0)",
+      "ar": "الحكّام والعواصم: ويكي بيانات (CC0)",
+      "reviewed": false
+    },
+    "polityList": {
+      "en": "Polities on the map",
+      "ar": "الدول على الخريطة",
+      "reviewed": false
+    },
+    "englishName": {
+      "en": "Arabic name not yet available",
+      "ar": "الاسم العربي غير متوفر بعد",
+      "reviewed": false
     }
   },
   "stats": {
     "label": {
       "en": "Key statistics",
       "ar": "إحصاءات رئيسية",
+      "reviewed": false
+    },
+    "population": {
+      "en": "World population",
+      "ar": "سكان العالم",
+      "reviewed": false
+    },
+    "millions": {
+      "en": "≈ {n} million",
+      "ar": "≈ {n} مليون",
+      "reviewed": false
+    },
+    "billions": {
+      "en": "≈ {n} billion",
+      "ar": "≈ {n} مليار",
+      "reviewed": false
+    },
+    "estimateFor": {
+      "en": "Estimate for {year} · {source}",
+      "ar": "تقدير لعام {year} · {source}",
+      "reviewed": false
+    },
+    "largest": {
+      "en": "Largest polity",
+      "ar": "أكبر دولة",
+      "reviewed": false
+    },
+    "count": {
+      "en": "Polities shown",
+      "ar": "الدول المعروضة",
       "reviewed": false
     }
   },
@@ -966,6 +1126,296 @@
     "modern": {
       "en": "Modern era",
       "ar": "العصر الحديث",
+      "reviewed": false
+    }
+  },
+  "review": {
+    "title": {
+      "en": "Review queue",
+      "ar": "قائمة المراجعة",
+      "reviewed": false
+    },
+    "intro": {
+      "en": "Local only. Approve, reject or edit records; every change is validated and written to data/*.json.",
+      "ar": "للاستخدام المحلي فقط. اعتمد السجلات أو ارفضها أو عدّلها؛ يُتحقق من كل تغيير ثم يُكتب في ملفات data.",
+      "reviewed": false
+    },
+    "reviewer": {
+      "en": "Reviewer name",
+      "ar": "اسم المراجع",
+      "reviewed": false
+    },
+    "saveReviewer": {
+      "en": "Save name",
+      "ar": "حفظ الاسم",
+      "reviewed": false
+    },
+    "needReviewer": {
+      "en": "Enter your name before approving or editing.",
+      "ar": "أدخل اسمك قبل الاعتماد أو التعديل.",
+      "reviewed": false
+    },
+    "filterPending": {
+      "en": "Awaiting review",
+      "ar": "بانتظار المراجعة",
+      "reviewed": false
+    },
+    "filterArabic": {
+      "en": "Unreviewed Arabic",
+      "ar": "عربية غير مراجعة",
+      "reviewed": false
+    },
+    "filterAll": {
+      "en": "All records",
+      "ar": "كل السجلات",
+      "reviewed": false
+    },
+    "approve": {
+      "en": "Approve",
+      "ar": "اعتماد",
+      "reviewed": false
+    },
+    "reject": {
+      "en": "Reject",
+      "ar": "رفض",
+      "reviewed": false
+    },
+    "save": {
+      "en": "Save text",
+      "ar": "حفظ النص",
+      "reviewed": false
+    },
+    "english": {
+      "en": "English",
+      "ar": "الإنجليزية",
+      "reviewed": false
+    },
+    "arabic": {
+      "en": "Arabic",
+      "ar": "العربية",
+      "reviewed": false
+    },
+    "arabicReviewed": {
+      "en": "Arabic reviewed",
+      "ar": "العربية مراجعة",
+      "reviewed": false
+    },
+    "status": {
+      "en": "Status",
+      "ar": "الحالة",
+      "reviewed": false
+    },
+    "createdBy": {
+      "en": "Created by",
+      "ar": "أنشأه",
+      "reviewed": false
+    },
+    "religious": {
+      "en": "Religious record",
+      "ar": "سجل ديني",
+      "reviewed": false
+    },
+    "sources": {
+      "en": "Sources",
+      "ar": "المصادر",
+      "reviewed": false
+    },
+    "when": {
+      "en": "Date",
+      "ar": "التاريخ",
+      "reviewed": false
+    },
+    "empty": {
+      "en": "Nothing to review here.",
+      "ar": "لا شيء للمراجعة هنا.",
+      "reviewed": false
+    },
+    "saved": {
+      "en": "Saved.",
+      "ar": "حُفظ.",
+      "reviewed": false
+    },
+    "refused": {
+      "en": "Not saved: the change would make the data invalid.",
+      "ar": "لم يُحفظ: التغيير يجعل البيانات غير صالحة.",
+      "reviewed": false
+    },
+    "previous": {
+      "en": "Previous",
+      "ar": "السابق",
+      "reviewed": false
+    },
+    "next": {
+      "en": "Next",
+      "ar": "التالي",
+      "reviewed": false
+    },
+    "pageOf": {
+      "en": "Page {page} of {pages}",
+      "ar": "صفحة {page} من {pages}",
+      "reviewed": false
+    },
+    "tables": {
+      "events": {
+        "en": "Events",
+        "ar": "الأحداث",
+        "reviewed": false
+      },
+      "figures": {
+        "en": "Figures",
+        "ar": "الشخصيات",
+        "reviewed": false
+      },
+      "sacred_sequence": {
+        "en": "Sacred lane",
+        "ar": "المسار المقدس",
+        "reviewed": false
+      },
+      "documents": {
+        "en": "Documents",
+        "ar": "الوثائق",
+        "reviewed": false
+      },
+      "images": {
+        "en": "Images",
+        "ar": "الصور",
+        "reviewed": false
+      },
+      "polities": {
+        "en": "Polities",
+        "ar": "الكيانات السياسية",
+        "reviewed": false
+      },
+      "country_periods": {
+        "en": "Country periods",
+        "ar": "فترات الدول",
+        "reviewed": false
+      }
+    },
+    "statuses": {
+      "draft": {
+        "en": "Draft",
+        "ar": "مسودة",
+        "reviewed": false
+      },
+      "verified": {
+        "en": "Verified",
+        "ar": "متحقق منه",
+        "reviewed": false
+      },
+      "approved": {
+        "en": "Approved",
+        "ar": "معتمد",
+        "reviewed": false
+      },
+      "rejected": {
+        "en": "Rejected",
+        "ar": "مرفوض",
+        "reviewed": false
+      }
+    }
+  },
+  "methodology": {
+    "title": {
+      "en": "Methodology",
+      "ar": "المنهجية",
+      "reviewed": false
+    },
+    "back": {
+      "en": "Back to the atlas",
+      "ar": "العودة إلى الأطلس",
+      "reviewed": false
+    },
+    "intro": {
+      "en": "Every border, number and name on the map comes from a published dataset, listed here with its licence. Where no source exists the atlas shows [NO DATA] instead of a guess.",
+      "ar": "كل حدّ ورقم واسم على الخريطة مأخوذ من مجموعة بيانات منشورة، مذكورة هنا مع رخصتها. وحيث لا يوجد مصدر يعرض الأطلس [لا توجد بيانات] بدلاً من التخمين.",
+      "reviewed": false
+    },
+    "sourcesTitle": {
+      "en": "Datasets",
+      "ar": "مجموعات البيانات",
+      "reviewed": false
+    },
+    "licence": {
+      "en": "Licence",
+      "ar": "الرخصة",
+      "reviewed": false
+    },
+    "licenceUnknown": {
+      "en": "Not stated",
+      "ar": "غير مذكورة",
+      "reviewed": false
+    },
+    "website": {
+      "en": "Website",
+      "ar": "الموقع",
+      "reviewed": false
+    },
+    "use": {
+      "cliopatria": {
+        "en": "Polity borders, years and areas on the world map.",
+        "ar": "حدود الدول وسنواتها ومساحاتها على خريطة العالم.",
+        "reviewed": false
+      },
+      "wikidata": {
+        "en": "Polity names, capitals (with the years they served) and rulers’ reigns.",
+        "ar": "أسماء الدول والعواصم (مع سنواتها) وفترات حكم الحكّام.",
+        "reviewed": false
+      },
+      "owid-population": {
+        "en": "World population estimates (shown for the latest source year at or before the selected moment).",
+        "ar": "تقديرات سكان العالم (تُعرض لآخر سنة في المصدر عند اللحظة المختارة أو قبلها).",
+        "reviewed": false
+      },
+      "natural-earth": {
+        "en": "Land and coastlines under the historical borders (modern outlines).",
+        "ar": "اليابسة والسواحل تحت الحدود التاريخية (بخطوطها الحديثة).",
+        "reviewed": false
+      }
+    },
+    "attributionTitle": {
+      "en": "Attribution",
+      "ar": "الإسناد",
+      "reviewed": false
+    },
+    "cliopatria": {
+      "en": "Borders: Cliopatria v0.2.2, Seshat Global History Databank, licensed under CC BY 4.0. Changes: shapes simplified for three zoom levels; rows starting or ending in \"year 0\" moved to 1 CE / 1 BCE, as our calendar has no year 0.",
+      "ar": "الحدود: كليوباتريا الإصدار 0.2.2، قاعدة بيانات سِشات للتاريخ العالمي، بترخيص CC BY 4.0. التعديلات: تبسيط الأشكال لثلاثة مستويات تكبير؛ ونقل الصفوف التي تبدأ أو تنتهي في «السنة صفر» إلى سنة 1 م / 1 ق.م، إذ لا سنة صفر في تقويمنا.",
+      "reviewed": false
+    },
+    "certaintyTitle": {
+      "en": "How certainty is drawn",
+      "ar": "كيف تُرسم درجة اليقين",
+      "reviewed": false
+    },
+    "certaintyIntro": {
+      "en": "Border lines encode certainty: solid for high, dashed for medium, dotted with hatching for low. Cliopatria shapes are rated by period: older borders are less certain.",
+      "ar": "تُظهر خطوط الحدود درجة اليقين: متصلة للعالية، متقطعة للمتوسطة، منقّطة مع تظليل للمنخفضة. تُقدَّر أشكال كليوباتريا حسب الحقبة: الحدود الأقدم أقل يقيناً.",
+      "reviewed": false
+    },
+    "gapsTitle": {
+      "en": "Known gaps",
+      "ar": "ثغرات معروفة",
+      "reviewed": false
+    },
+    "gapRoutes": {
+      "en": "Trade routes: no sourced dataset yet, so the layer shows [NO DATA].",
+      "ar": "طرق التجارة: لا توجد بعد مجموعة بيانات موثّقة، لذا تعرض الطبقة [لا توجد بيانات].",
+      "reviewed": false
+    },
+    "gapCities": {
+      "en": "Cities: only capitals from Wikidata for now; a historical city-population dataset is pending.",
+      "ar": "المدن: العواصم من ويكي بيانات فقط حالياً؛ ومجموعة بيانات تاريخية لسكان المدن قيد الانتظار.",
+      "reviewed": false
+    },
+    "gapNames": {
+      "en": "Some imported names have no Arabic yet; they are shown in English until a translator adds them.",
+      "ar": "بعض الأسماء المستوردة ليس لها اسم عربي بعد؛ وتُعرض بالإنجليزية حتى يضيفها مترجم.",
+      "reviewed": false
+    },
+    "gapYearZero": {
+      "en": "Population sources use a \"year 0\"; we show that estimate as 1 CE.",
+      "ar": "تستخدم مصادر السكان «السنة صفر»؛ ونعرض ذلك التقدير على أنه سنة 1 م.",
       "reviewed": false
     }
   }

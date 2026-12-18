@@ -16,9 +16,20 @@ interface AppShellProps {
   title: string;
   subtitle?: string;
   children?: ReactNode;
+  /** Replaces the placeholder map stage (the world map). */
+  stage?: ReactNode;
+  /** Extra Chronicle content (e.g. the selected polity). */
+  sidebar?: ReactNode;
 }
 
-export async function AppShell({ initialState, title, subtitle, children }: AppShellProps) {
+export async function AppShell({
+  initialState,
+  title,
+  subtitle,
+  children,
+  stage,
+  sidebar,
+}: AppShellProps) {
   const t = await getTranslations();
   const data = getDataSource();
   const deepEvents = await data.getDeepTimeEvents();
@@ -45,19 +56,23 @@ export async function AppShell({ initialState, title, subtitle, children }: AppS
               id="map-stage"
               tabIndex={-1}
               aria-label={t('map.label')}
-              className="relative m-4 min-h-[22rem] flex-1 overflow-hidden border border-(--line) bg-ocean"
+              className="relative m-4 min-h-[28rem] flex-1 overflow-hidden border border-(--line) bg-ocean"
             >
-              <ul
-                aria-label={t('stats.label')}
-                className="absolute start-3 top-3 flex flex-wrap gap-2"
-              >
-                <li className="t-caption border border-(--line) bg-panel px-3 py-1 text-(--fg-muted)">
-                  {t('noData')}
-                </li>
-              </ul>
-              <div className="t-body grid h-full place-items-center p-8 text-center text-(--fg-muted)">
-                {children ?? <p>{t('map.placeholder')}</p>}
-              </div>
+              {stage ?? (
+                <>
+                  <ul
+                    aria-label={t('stats.label')}
+                    className="absolute start-3 top-3 flex flex-wrap gap-2"
+                  >
+                    <li className="t-caption border border-(--line) bg-panel px-3 py-1 text-(--fg-muted)">
+                      {t('noData')}
+                    </li>
+                  </ul>
+                  <div className="t-body grid h-full place-items-center p-8 text-center text-(--fg-muted)">
+                    {children ?? <p>{t('map.placeholder')}</p>}
+                  </div>
+                </>
+              )}
             </section>
 
             <section
@@ -80,6 +95,7 @@ export async function AppShell({ initialState, title, subtitle, children }: AppS
               <hr className="rule-double my-3" />
               <p className="t-label text-(--fg-muted)">{t('chronicle.selectedYear')}</p>
               <TimeLabel className="t-display-lg block" testId="chronicle-time" />
+              {sidebar}
               <p className="t-body mt-4 text-(--fg-muted)">{t('chronicle.empty')}</p>
             </div>
           </aside>

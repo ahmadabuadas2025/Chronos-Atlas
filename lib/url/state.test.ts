@@ -115,6 +115,23 @@ describe('url state', () => {
     });
   });
 
+  it('restores and writes the selected polity (p), ignoring invalid ids', () => {
+    expect(parseUrlState(new URLSearchParams('t=117&p=roman-empire')).polity).toBe('roman-empire');
+    expect(parseUrlState(new URLSearchParams('p=Roman%20Empire')).polity).toBeUndefined();
+    const qs = serializeUrlState({
+      time: { kind: 'year', year: 117 },
+      focus: 'all',
+      polity: 'han-dynasty',
+    });
+    expect(new URLSearchParams(qs).get('p')).toBe('han-dynasty');
+    expect(
+      serializeUrlState(
+        { time: { kind: 'year', year: 117 }, focus: 'all' },
+        new URLSearchParams('p=x'),
+      ),
+    ).toBe('t=117');
+  });
+
   it('omits defaults and keeps unrelated params', () => {
     expect(serializeUrlState(DEFAULT_STATE)).toBe('');
     const out = new URLSearchParams(

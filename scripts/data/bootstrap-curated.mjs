@@ -8,7 +8,8 @@
  *   node scripts/data/bootstrap-curated.mjs --force
  *
  * After bootstrap, data/*.json is the source of truth: edit those files (or let agents
- * propose records there), not this script.
+ * propose records there), not this script. Records added later (e.g. kitos-war, muawiya on
+ * 2026-12-18) exist only in data/*.json; rerunning with --force would drop them.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -1314,6 +1315,17 @@ function wdTime(/** @type {any} */ f, /** @type {string} */ prop) {
   return { year, earliest: years[0], latest: years.at(-1) };
 }
 
+/** Kind of each companion record (2026-12-18: "companion" became the is_companion flag). */
+const COMPANION_KIND = /** @type {Record<string, string>} */ ({
+  'abu-bakr': 'ruler',
+  umar: 'ruler',
+  uthman: 'ruler',
+  ali: 'ruler',
+  'khalid-ibn-al-walid': 'military',
+  khadijah: 'other',
+  aisha: 'scholar',
+});
+
 async function main() {
   const force = process.argv.includes('--force');
   for (const t of ['sources', 'events', 'figures', 'documents', 'images', 'sacred_sequence']) {
@@ -1406,10 +1418,11 @@ async function main() {
     return {
       id: x.id,
       name: L(x.name[0], x.name[1]),
-      kind: x.kind,
+      // Companions keep their role as kind; honorifics are derived (lib/figures/honorific.ts).
+      kind: x.kind === 'companion' ? COMPANION_KIND[x.id] : x.kind,
+      is_companion: x.kind === 'companion',
       roles: x.roles,
       gender: x.gender,
-      honorific: x.hon,
       born,
       died,
       polity_ids: x.polities,

@@ -80,6 +80,10 @@ export interface DataSource {
   getSources(ids: readonly string[]): Promise<Source[]>;
   getImage(id: string): Promise<AtlasImage | null>;
   getDocuments(filters?: { focus?: Focus }): Promise<AtlasDocument[]>;
+  getPolities(): Promise<Polity[]>;
+  getStats(filter: { metric: Stat['metric']; scope?: Stat['scope']['kind'] }): Promise<Stat[]>;
+  /** Figures with at least one reign (for "ruler at t"). */
+  getRulers(): Promise<Figure[]>;
 }
 
 /** Simplified border files, coarse to fine; feature ids match `BorderSnapshot.feature_id`. */

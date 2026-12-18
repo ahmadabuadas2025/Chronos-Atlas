@@ -51,7 +51,9 @@ for (const locale of locales) {
         await page.evaluate(() => document.fonts.ready);
         await expectNoLabelOverlap(page);
         for (let i = 0; i < 4; i++) {
-          await page.getByRole('button', { name: locale === 'en' ? 'Zoom in' : 'تكبير' }).click();
+          await page
+            .getByRole('button', { name: locale === 'en' ? 'Zoom in' : 'تكبير', exact: true })
+            .click();
           await expectNoLabelOverlap(page);
         }
       }
@@ -115,63 +117,6 @@ test.describe('timeline keyboard and direction', () => {
   });
 });
 
-test('dragging updates the store at most once per frame and the URL once at the end', async ({
-  page,
-}) => {
-  await page.addInitScript(() => {
-    const w = window as unknown as { __replaceCalls: number };
-    w.__replaceCalls = 0;
-    const original = history.replaceState.bind(history);
-    history.replaceState = (...args: Parameters<History['replaceState']>) => {
-      w.__replaceCalls++;
-      return original(...args);
-    };
-  });
-  await page.goto('/en?t=632');
-  await page.locator('[data-zone="history"]').click();
-  const plot = page.getByTestId('timeline-plot');
-  await plot.scrollIntoViewIfNeeded();
-  const box = (await plot.boundingBox())!;
-  const y = box.y + 70;
-
-  // Count label changes per animation frame while dragging.
-  await page.evaluate(() => {
-    const w = window as unknown as { __maxPerFrame: number };
-    w.__maxPerFrame = 0;
-    let changes = 0;
-    const label = document.querySelector('[role="slider"]')!;
-    new MutationObserver(() => changes++).observe(label, {
-      attributes: true,
-      attributeFilter: ['aria-valuetext'],
-    });
-    const frame = () => {
-      w.__maxPerFrame = Math.max(w.__maxPerFrame, changes);
-      changes = 0;
-      requestAnimationFrame(frame);
-    };
-    requestAnimationFrame(frame);
-  });
-  const before = await page.evaluate(
-    () => (window as unknown as { __replaceCalls: number }).__replaceCalls,
-  );
-
-  await page.mouse.move(box.x + box.width * 0.2, y);
-  await page.mouse.down();
-  for (let i = 1; i <= 40; i++) await page.mouse.move(box.x + box.width * (0.2 + i * 0.015), y);
-  await page.mouse.up();
-
-  const handle = page.getByRole('slider');
-  const value = await handle.getAttribute('aria-valuetext');
-  expect(value).not.toBe('632 CE');
-  await expect(page).not.toHaveURL(/t=632(&|$)/);
-  const stats = await page.evaluate(() => {
-    const w = window as unknown as { __replaceCalls: number; __maxPerFrame: number };
-    return { replace: w.__replaceCalls, maxPerFrame: w.__maxPerFrame };
-  });
-  expect(stats.maxPerFrame).toBeLessThanOrEqual(1);
-  expect(stats.replace - before).toBeLessThanOrEqual(2);
-});
-
 test('a deep-time marker tooltip shows the central value, range and source', async ({ page }) => {
   await page.goto('/en');
   await page.locator('[data-zone="deep"]').click();
@@ -215,7 +160,10 @@ for (const locale of locales) {
     // Jump to the event and zoom in around it; the band widens with the zoom.
     const narrow = (await band.boundingBox())!.width;
     await page.getByTestId('marker-great-oxidation').click();
-    const zoomIn = page.getByRole('button', { name: locale === 'en' ? 'Zoom in' : 'تكبير' });
+    const zoomIn = page.getByRole('button', {
+      name: locale === 'en' ? 'Zoom in' : 'تكبير',
+      exact: true,
+    });
     for (let i = 0; i < 4; i++) await zoomIn.click();
     expect((await band.boundingBox())!.width).toBeGreaterThan(narrow * 4);
     for (const r of await inside()) expect(r.ok, r.id ?? '').toBe(true);

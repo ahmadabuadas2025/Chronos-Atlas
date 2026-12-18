@@ -101,6 +101,66 @@ export async function facts(qids) {
 }
 
 /**
+ * English and Arabic labels only (light: 50 items per request).
+ * @param {string[]} qids
+ * @returns {Promise<Record<string, { en: string | null; ar: string | null }>>}
+ */
+export async function labels(qids) {
+  /** @type {Record<string, { en: string | null; ar: string | null }>} */
+  const out = {};
+  for (let i = 0; i < qids.length; i += 50) {
+    const batch = qids.slice(i, i + 50);
+    const json = await call({ action: 'wbgetentities', ids: batch.join('|'), props: 'labels', languages: 'en|ar' });
+    for (const q of batch) {
+      const e = json.entities?.[q];
+      out[q] = { en: e?.labels?.en?.value ?? null, ar: e?.labels?.ar?.value ?? null };
+    }
+  }
+  return out;
+}
+
+/**
+ * Capitals (P36) of items, with their start/end qualifiers (P580/P582), and each capital's
+ * labels and coordinates (P625). Deprecated statements are skipped.
+ * @param {string[]} qids
+ */
+export async function capitals(qids) {
+  /** @type {Record<string, { qid: string; start: number | null; end: number | null; rank: string }[]>} */
+  const byItem = {};
+  for (let i = 0; i < qids.length; i += 50) {
+    const batch = qids.slice(i, i + 50);
+    const json = await call({ action: 'wbgetentities', ids: batch.join('|'), props: 'claims' });
+    for (const q of batch) {
+      const claims = json.entities?.[q]?.claims?.P36 ?? [];
+      byItem[q] = claims
+        .filter((/** @type {any} */ c) => c.rank !== 'deprecated' && c.mainsnak?.datavalue)
+        .map((/** @type {any} */ c) => {
+          const qual = (/** @type {string} */ prop) => {
+            const t = c.qualifiers?.[prop]?.[0]?.datavalue?.value?.time;
+            return t ? parseWikidataYear(t) : null;
+          };
+          return { qid: c.mainsnak.datavalue.value.id, start: qual('P580'), end: qual('P582'), rank: c.rank };
+        });
+    }
+  }
+  const capQids = [...new Set(Object.values(byItem).flat().map((c) => c.qid))];
+  /** @type {Record<string, { en: string | null; ar: string | null; lat: number; lon: number } | null>} */
+  const places = {};
+  for (let i = 0; i < capQids.length; i += 50) {
+    const batch = capQids.slice(i, i + 50);
+    const json = await call({ action: 'wbgetentities', ids: batch.join('|'), props: 'labels|claims', languages: 'en|ar' });
+    for (const q of batch) {
+      const e = json.entities?.[q];
+      const co = e?.claims?.P625?.find((/** @type {any} */ c) => c.rank !== 'deprecated' && c.mainsnak?.datavalue)?.mainsnak.datavalue.value;
+      places[q] = co
+        ? { en: e.labels?.en?.value ?? null, ar: e.labels?.ar?.value ?? null, lat: co.latitude, lon: co.longitude }
+        : null;
+    }
+  }
+  return { byItem, places };
+}
+
+/**
  * Facts for English Wikipedia article titles (no search index needed).
  * @param {string[]} titles
  */

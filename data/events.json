@@ -815,6 +815,48 @@
     ]
   },
   {
+    "id": "kitos-war",
+    "title": {
+      "en": "Kitos War",
+      "ar": "حرب كيتوس",
+      "ar_reviewed": true
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 117
+      }
+    },
+    "category": "military",
+    "tags": [],
+    "importance": 2,
+    "religious": false,
+    "polity_ids": [
+      "roman-empire"
+    ],
+    "figure_ids": [
+      "trajan"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q18192091",
+    "summary": {
+      "en": "Jewish communities in the eastern Roman provinces revolt during Trajan’s Parthian campaign; the uprisings are crushed.",
+      "ar": "ثارت الجماعات اليهودية في الولايات الرومانية الشرقية أثناء حملة تراجان على الفرثيين، وقُمعت الثورات.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
     "id": "death-of-trajan",
     "title": {
       "en": "Death of Trajan; Hadrian becomes emperor",
@@ -1744,7 +1786,8 @@
       "rashidun-caliphate"
     ],
     "figure_ids": [
-      "ali"
+      "ali",
+      "muawiya"
     ],
     "place": null,
     "color": null,
@@ -1831,7 +1874,9 @@
     "polity_ids": [
       "umayyad-caliphate"
     ],
-    "figure_ids": [],
+    "figure_ids": [
+      "muawiya"
+    ],
     "place": null,
     "color": null,
     "wikidata_qid": null,
