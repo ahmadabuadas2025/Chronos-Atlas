@@ -179,6 +179,11 @@ export function validateDataset(
       `${missingArabic} imported names have no Arabic yet (listed in docs/arabic-review.md)`,
     );
 
+  // Event locations (a warning: many events have none yet; deep-time events have none).
+  for (const e of data.events)
+    if (e.place === null && !e.tags.includes('deep-time'))
+      warnings.push(`events/${e.id}: no location yet (listed in docs/data-gaps.md)`);
+
   // 6. Religious rules.
   const figById = new Map(data.figures.map((f) => [f.id, f]));
   const noImage = (f: Figure | undefined) => !!f && neverPictured(f);

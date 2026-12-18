@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"n":"Great Zimbabwe","s":1700,"e":2026,"c":2,"d":"pl","t":"s","a":"زيمبابوي العظمى","as":"wd"},"geometry":{"type":"Point","coordinates":[30.9332,-20.2709]}}]}
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"n":"Great Zimbabwe","s":1700,"e":2026,"c":2,"d":"pl","t":"s","m":"زيمبابوي العظمى","me":"Great Zimbabwe"},"geometry":{"type":"Point","coordinates":[30.9332,-20.2709]}}]}

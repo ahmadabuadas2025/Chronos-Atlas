@@ -795,7 +795,19 @@
     "figure_ids": [
       "trajan"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Levant",
+        "ar": "الشام",
+        "ar_reviewed": false
+      },
+      "lon": 36,
+      "lat": 34,
+      "source": {
+        "wikidata": "Q81483",
+        "property": "P276"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q3651751",
     "summary": {
@@ -808,7 +820,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -923,7 +935,19 @@
     "figure_ids": [
       "muhammad"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Hira",
+        "ar": "غار حراء",
+        "ar_reviewed": false
+      },
+      "lon": 39.8594,
+      "lat": 21.4576,
+      "source": {
+        "wikidata": "Q850602",
+        "property": "P276"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q4115424",
     "summary": {
@@ -936,7 +960,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
@@ -1009,7 +1033,19 @@
     "figure_ids": [
       "muhammad"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Badr",
+        "ar": "محافظة بدر",
+        "ar_reviewed": false
+      },
+      "lon": 38.7667,
+      "lat": 23.7333,
+      "source": {
+        "wikidata": "Q486124",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q486124",
     "summary": {
@@ -1022,7 +1058,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
@@ -1051,7 +1087,19 @@
     "figure_ids": [
       "muhammad"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Mount Uhud",
+        "ar": "جبل أحد",
+        "ar_reviewed": false
+      },
+      "lon": 39.6117,
+      "lat": 24.5033,
+      "source": {
+        "wikidata": "Q488278",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q488278",
     "summary": {
@@ -1064,7 +1112,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
@@ -1093,7 +1141,19 @@
     "figure_ids": [
       "muhammad"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Medina",
+        "ar": "المدينة المنورة",
+        "ar_reviewed": false
+      },
+      "lon": 39.6,
+      "lat": 24.4667,
+      "source": {
+        "wikidata": "Q826083",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q826083",
     "summary": {
@@ -1106,7 +1166,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
@@ -1135,7 +1195,19 @@
     "figure_ids": [
       "muhammad"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Ash Shumaysi",
+        "ar": "الشميسي (الحديبية)",
+        "ar_reviewed": false
+      },
+      "lon": 39.6833,
+      "lat": 21.5833,
+      "source": {
+        "wikidata": "Q1647162",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q1647162",
     "summary": {
@@ -1148,7 +1220,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
@@ -1180,7 +1252,19 @@
     "figure_ids": [
       "khalid-ibn-al-walid"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Mu'tah",
+        "ar": "مؤتة",
+        "ar_reviewed": false
+      },
+      "lon": 35.6972,
+      "lat": 31.0333,
+      "source": {
+        "wikidata": "Q1639459",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q1639459",
     "summary": {
@@ -1193,7 +1277,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
@@ -1223,7 +1307,19 @@
     "figure_ids": [
       "muhammad"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Mecca",
+        "ar": "مكة المكرمة",
+        "ar_reviewed": false
+      },
+      "lon": 39.8233,
+      "lat": 21.4225,
+      "source": {
+        "wikidata": "Q2092033",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q2092033",
     "summary": {
@@ -1236,7 +1332,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
@@ -1315,7 +1411,19 @@
       "abu-bakr",
       "khalid-ibn-al-walid"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Arabian Peninsula",
+        "ar": "شبه الجزيرة العربية",
+        "ar_reviewed": false
+      },
+      "lon": 46,
+      "lat": 23,
+      "source": {
+        "wikidata": "Q31945",
+        "property": "P276"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q1348630",
     "summary": {
@@ -1328,7 +1436,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1364,7 +1472,19 @@
       "umar",
       "yazdegerd-iii"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Khorasan",
+        "ar": "خراسان الكبرى",
+        "ar_reviewed": false
+      },
+      "lon": 62,
+      "lat": 36,
+      "source": {
+        "wikidata": "Q2352322",
+        "property": "P276"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q887684",
     "summary": {
@@ -1377,7 +1497,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1413,7 +1533,19 @@
       "khalid-ibn-al-walid",
       "heraclius"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Yarmuk",
+        "ar": "نهر اليرموك",
+        "ar_reviewed": false
+      },
+      "lon": 35.9547,
+      "lat": 32.8142,
+      "source": {
+        "wikidata": "Q194226",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q194226",
     "summary": {
@@ -1426,7 +1558,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1461,7 +1593,19 @@
     "figure_ids": [
       "umar"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Al-Qādisiyyah",
+        "ar": "القادسية",
+        "ar_reviewed": false
+      },
+      "lon": 44.5,
+      "lat": 31.5833,
+      "source": {
+        "wikidata": "Q836844",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q836844",
     "summary": {
@@ -1474,7 +1618,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1509,7 +1653,19 @@
     "figure_ids": [
       "umar"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Jerusalem",
+        "ar": "القدس",
+        "ar_reviewed": false
+      },
+      "lon": 35.2167,
+      "lat": 31.7833,
+      "source": {
+        "wikidata": "Q815154",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q815154",
     "summary": {
@@ -1522,7 +1678,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1557,7 +1713,19 @@
     "figure_ids": [
       "umar"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Roman Egypt",
+        "ar": "مصر",
+        "ar_reviewed": false
+      },
+      "lon": 32.1,
+      "lat": 28,
+      "source": {
+        "wikidata": "Q202311",
+        "property": "P276"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q317519",
     "summary": {
@@ -1570,7 +1738,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1616,7 +1784,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1647,7 +1815,19 @@
     "figure_ids": [
       "uthman"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Medina Province",
+        "ar": "منطقة المدينة المنورة",
+        "ar_reviewed": false
+      },
+      "lon": 39.5,
+      "lat": 25,
+      "source": {
+        "wikidata": "Q3625539",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q3625539",
     "summary": {
@@ -1660,7 +1840,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1696,7 +1876,19 @@
       "ali",
       "aisha"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Arabian Peninsula",
+        "ar": "شبه الجزيرة العربية",
+        "ar_reviewed": false
+      },
+      "lon": 46,
+      "lat": 23,
+      "source": {
+        "wikidata": "Q31945",
+        "property": "P276"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q1417059",
     "summary": {
@@ -1709,7 +1901,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1741,7 +1933,19 @@
       "ali",
       "aisha"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Basra",
+        "ar": "البصرة",
+        "ar_reviewed": false
+      },
+      "lon": 47.8167,
+      "lat": 30.5,
+      "source": {
+        "wikidata": "Q1133574",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q1133574",
     "summary": {
@@ -1754,7 +1958,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1789,7 +1993,19 @@
       "ali",
       "muawiya"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Siffin",
+        "ar": "صفين",
+        "ar_reviewed": false
+      },
+      "lon": 39.0167,
+      "lat": 35.95,
+      "source": {
+        "wikidata": "Q735876",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q735876",
     "summary": {
@@ -1802,7 +2018,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1833,7 +2049,19 @@
     "figure_ids": [
       "ali"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Great Mosque of Kufa",
+        "ar": "مسجد الكوفة",
+        "ar_reviewed": false
+      },
+      "lon": 44.4008,
+      "lat": 32.0286,
+      "source": {
+        "wikidata": "Q20650851",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q20650851",
     "summary": {
@@ -1846,7 +2074,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1924,7 +2152,19 @@
       "heraclius",
       "khosrow-ii"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Mesopotamia",
+        "ar": "بلاد الرافدين",
+        "ar_reviewed": false
+      },
+      "lon": 43.5,
+      "lat": 33.7,
+      "source": {
+        "wikidata": "Q11767",
+        "property": "P276"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q2326099",
     "summary": {
@@ -1937,7 +2177,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"
@@ -1967,7 +2207,19 @@
     "figure_ids": [
       "heraclius"
     ],
-    "place": null,
+    "place": {
+      "name": {
+        "en": "Nineveh",
+        "ar": "نينوى",
+        "ar_reviewed": false
+      },
+      "lon": 43.1528,
+      "lat": 36.3594,
+      "source": {
+        "wikidata": "Q755966",
+        "property": "P625"
+      }
+    },
     "color": null,
     "wikidata_qid": "Q755966",
     "summary": {
@@ -1980,7 +2232,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "medium",
     "source_ids": [
       "wikidata"

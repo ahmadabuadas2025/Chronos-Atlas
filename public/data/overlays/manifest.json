@@ -2878,7 +2878,7 @@
    "minzoom": 0,
    "maxzoom": 24,
    "bbox": null,
-   "bytes": 54166,
+   "bytes": 54409,
    "sources": [
     "pleiades",
     "pazout-levant-roads"
@@ -2928,7 +2928,7 @@
     0,
     40
    ],
-   "bytes": 66654,
+   "bytes": 66800,
    "sources": [
     "pleiades"
    ],
@@ -2953,7 +2953,7 @@
     0,
     50
    ],
-   "bytes": 52172,
+   "bytes": 52096,
    "sources": [
     "pleiades"
    ],
@@ -2978,7 +2978,7 @@
     0,
     60
    ],
-   "bytes": 20261,
+   "bytes": 20267,
    "sources": [
     "pleiades"
    ],
@@ -3028,7 +3028,7 @@
     10,
     40
    ],
-   "bytes": 181534,
+   "bytes": 181281,
    "sources": [
     "pleiades"
    ],
@@ -3053,7 +3053,7 @@
     10,
     50
    ],
-   "bytes": 130051,
+   "bytes": 130271,
    "sources": [
     "pleiades"
    ],
@@ -3078,7 +3078,7 @@
     10,
     60
    ],
-   "bytes": 28383,
+   "bytes": 28341,
    "sources": [
     "pleiades"
    ],
@@ -3103,7 +3103,7 @@
     20,
     30
    ],
-   "bytes": 4153,
+   "bytes": 4064,
    "sources": [
     "pleiades"
    ],
@@ -3128,7 +3128,7 @@
     20,
     40
    ],
-   "bytes": 100129,
+   "bytes": 100066,
    "sources": [
     "pleiades"
    ],
@@ -3153,7 +3153,7 @@
     20,
     50
    ],
-   "bytes": 164341,
+   "bytes": 164992,
    "sources": [
     "pleiades"
    ],
@@ -3178,7 +3178,7 @@
     20,
     60
    ],
-   "bytes": 12438,
+   "bytes": 12454,
    "sources": [
     "pleiades"
    ],
@@ -3203,7 +3203,7 @@
     30,
     30
    ],
-   "bytes": 5742,
+   "bytes": 5712,
    "sources": [
     "pleiades"
    ],
@@ -3228,7 +3228,7 @@
     30,
     40
    ],
-   "bytes": 250547,
+   "bytes": 249855,
    "sources": [
     "pleiades"
    ],
@@ -3253,7 +3253,7 @@
     30,
     50
    ],
-   "bytes": 112891,
+   "bytes": 112278,
    "sources": [
     "pleiades"
    ],
@@ -3303,7 +3303,7 @@
     40,
     0
    ],
-   "bytes": 228,
+   "bytes": 188,
    "sources": [
     "pleiades"
    ],
@@ -3328,7 +3328,7 @@
     40,
     -20
    ],
-   "bytes": 244,
+   "bytes": 256,
    "sources": [
     "pleiades"
    ],
@@ -3353,7 +3353,7 @@
     40,
     20
    ],
-   "bytes": 6018,
+   "bytes": 5995,
    "sources": [
     "pleiades"
    ],
@@ -3378,7 +3378,7 @@
     40,
     30
    ],
-   "bytes": 58223,
+   "bytes": 58259,
    "sources": [
     "pleiades"
    ],
@@ -3403,7 +3403,7 @@
     40,
     40
    ],
-   "bytes": 196142,
+   "bytes": 195844,
    "sources": [
     "pleiades"
    ],
@@ -3428,7 +3428,7 @@
     40,
     50
    ],
-   "bytes": 64405,
+   "bytes": 64365,
    "sources": [
     "pleiades"
    ],
@@ -3503,7 +3503,7 @@
     50,
     20
    ],
-   "bytes": 7423,
+   "bytes": 7406,
    "sources": [
     "pleiades"
    ],
@@ -3553,7 +3553,7 @@
     50,
     40
    ],
-   "bytes": 72749,
+   "bytes": 72863,
    "sources": [
     "pleiades"
    ],
@@ -3578,7 +3578,7 @@
     50,
     50
    ],
-   "bytes": 20524,
+   "bytes": 20499,
    "sources": [
     "pleiades"
    ],
@@ -3653,7 +3653,7 @@
     60,
     30
    ],
-   "bytes": 6818,
+   "bytes": 6793,
    "sources": [
     "pleiades"
    ],
@@ -3678,7 +3678,7 @@
     60,
     40
    ],
-   "bytes": 10049,
+   "bytes": 10057,
    "sources": [
     "pleiades"
    ],
@@ -3753,7 +3753,7 @@
     70,
     40
    ],
-   "bytes": 19766,
+   "bytes": 19791,
    "sources": [
     "pleiades"
    ],
@@ -3828,7 +3828,7 @@
     80,
     10
    ],
-   "bytes": 3512,
+   "bytes": 3488,
    "sources": [
     "pleiades"
    ],
@@ -3853,7 +3853,7 @@
     80,
     20
    ],
-   "bytes": 13043,
+   "bytes": 13004,
    "sources": [
     "pleiades"
    ],
@@ -3878,7 +3878,7 @@
     80,
     30
    ],
-   "bytes": 7069,
+   "bytes": 7063,
    "sources": [
     "pleiades"
    ],
@@ -3903,7 +3903,7 @@
     80,
     40
    ],
-   "bytes": 3568,
+   "bytes": 3581,
    "sources": [
     "pleiades"
    ],
@@ -3978,7 +3978,7 @@
     90,
     10
    ],
-   "bytes": 2905,
+   "bytes": 2915,
    "sources": [
     "pleiades"
    ],
@@ -4003,7 +4003,7 @@
     90,
     20
    ],
-   "bytes": 4658,
+   "bytes": 4680,
    "sources": [
     "pleiades"
    ],
@@ -4028,7 +4028,7 @@
     90,
     30
    ],
-   "bytes": 5212,
+   "bytes": 5174,
    "sources": [
     "pleiades"
    ],
@@ -4846,7 +4846,7 @@
   "thurayya/places.geojson": "9ceef49582106441fc63fc230a17045fdb6f5ef778f77d8c63eebbea2e2137d3",
   "pleiades/data/gis/places.csv": "a96bddc48de8150bc7b0182d477f927f8603fe76259121dbec86a59360bd0e89",
   "pleiades/data/gis/location_points.csv": "d6a8487d259dc851334951ffc8616c5d66f2a2e47052afd8982c6a6614f290b5",
-  "wd/pleiades-ar.json": "efed5d6dd542b4eb9406a29029c734660455c4f544db838e5a894d1664979095",
+  "wd/pleiades-ar.json": "1f05f7fee1ed17bbb3034a08bf676b89c2fd5d7122be3b4dcc1b8a4b5925725f",
   "pazout/early_islamic_roads.geojson": "2209838c19a64983be8f353c271499e2b0bab9f464992391b505cdc12fa051e3",
   "pazout/early_islamic_sites.geojson": "768b74ef9a639a5eee1ebca565e233c2483264fcc01a5b9e052859802e7a1884",
   "pazout/middle_islamic_roads.geojson": "55dafe1813b5cb1b3450466e0e99a4a8c5b395fd7d68eb406f5d9322a48c2356",

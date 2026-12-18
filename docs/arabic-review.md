@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 376 reviewed
-- Data strings: 1 of 2921 reviewed
+- UI strings: 0 of 385 reviewed
+- Data strings: 1 of 2942 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -88,6 +88,7 @@ sets the entry back to unreviewed.
 | `map.placeTypes.f` | Fort | حصن |  |
 | `map.placeTypes.u` | City | مدينة |  |
 | `map.arFromWikidata` | Arabic name from Wikidata, not yet reviewed | الاسم العربي من ويكي بيانات، لم يُراجَع بعد |  |
+| `map.today` | Today: {name} | اليوم: {name} |  |
 | `stats.label` | Key statistics | إحصاءات رئيسية |  |
 | `stats.population` | World population | سكان العالم |  |
 | `stats.millions` | ≈ {n} million | ≈ {n} مليون |  |
@@ -148,7 +149,10 @@ sets the entry back to unreviewed.
 | `chronicle.documentKinds.charter` | Charter | وثيقة عهد |  |
 | `chronicle.documentKinds.scripture-reference` | Scripture reference | إحالة إلى نص مقدّس |  |
 | `chronicle.documentKinds.other` | Document | وثيقة |  |
-| `events.title` | Top events | أبرز الأحداث |  |
+| `chronicle.circa` | c. {date} | نحو {date} |  |
+| `chronicle.place` | Place | المكان |  |
+| `chronicle.placeSource` | Coordinates: Wikidata {property} | الإحداثيات: ويكي بيانات {property} |  |
+| `chronicle.backToOverview` | Back to overview | العودة إلى النظرة العامة |  |
 | `timeline.label` | Timeline | الخط الزمني |  |
 | `timeline.earlier` | Earlier | أقدم |  |
 | `timeline.later` | Later | أحدث |  |
@@ -165,6 +169,8 @@ sets the entry back to unreviewed.
 | `timeline.laneMarkers` | Deep-time markers | معالم الزمن السحيق |  |
 | `timeline.overview` | Whole timeline; the frame shows the zoomed view | الخط الزمني كاملًا؛ يبيّن الإطار الجزء المكبَّر |  |
 | `timeline.keys` | Arrow keys step, Page Up and Page Down jump ten steps, Home and End go to the ends. | تنقّل الأسهم خطوة واحدة، ويقفز Page Up وPage Down عشر خطوات، وينقل Home وEnd إلى الطرفين. |  |
+| `timeline.play` | Play | تشغيل |  |
+| `timeline.pause` | Pause | إيقاف مؤقت |  |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
 | `deepTime.title` | Deep time | الزمن السحيق |  |
@@ -386,10 +392,13 @@ sets the entry back to unreviewed.
 | `figures.lanes.rulers` | Rulers | الحكّام |  |
 | `figures.lanes.rulersOf` | Rulers: {polity} | حكّام: {polity} |  |
 | `figures.lanes.rulersIslam` | Muslim rulers | الحكّام المسلمون |  |
-| `figures.lanes.attested` | attested dates | تواريخ موثّقة |  |
+| `figures.lanes.attested` | historical dates | تواريخ من المصادر التاريخية |  |
 | `figures.lanes.traditional` | traditional dates | تواريخ تقليدية |  |
 | `figures.lanes.noProphets` | No prophets with dates in the published data; undated ones are not placed. | لا أنبياء بتواريخ في البيانات المنشورة؛ ولا يوضع غير المؤرَّخين على الخط. |  |
 | `figures.lanes.noRulers` | No dated reigns in the published data for this selection. | لا فترات حكم مؤرَّخة في البيانات المنشورة لهذا الاختيار. |  |
+| `topEvents.title` | Top events | أبرز الأحداث |  |
+| `topEvents.none` | No published events in this window. | لا أحداث منشورة في هذه النافذة. |  |
+| `topEvents.position` | Where the selected moment sits in the window | موضع اللحظة المختارة في النافذة |  |
 
 ## Data strings (data/*.json; key = table/id field)
 
@@ -432,58 +441,79 @@ sets the entry back to unreviewed.
 | `events/great-oxidation title` | Great Oxidation Event | حدث الأكسدة العظيم |  |
 | `events/great-oxidation summary` | Oxygen first rose in the atmosphere about 2.43 billion years ago, then fluctuated for some 200 million years; permanent oxygenation came about 2.22 billion years ago (earlier estimates: 2.32 billion). | ارتفع الأكسجين في الغلاف الجوي أول مرة قبل نحو ٢٫٤٣ مليار سنة، ثم تذبذب نحو ٢٠٠ مليون سنة، واستقر نهائيًا قبل نحو ٢٫٢٢ مليار سنة (وتقديرات سابقة: ٢٫٣٢ مليار). |  |
 | `events/trajans-parthian-campaign title` | Trajan's Parthian campaign | حملة طريانوس الفرثية |  |
+| `events/trajans-parthian-campaign place.name` | Levant | الشام |  |
 | `events/trajans-parthian-campaign summary` | Trajan campaigns against Parthia and briefly takes Mesopotamia, the high-water mark of Roman expansion. | يشنّ تراجان حملة على الفرثيين ويستولي على بلاد الرافدين مؤقتًا، وهي ذروة التوسع الروماني. |  |
 | `events/kitos-war title` | Kitos War | حرب كيتوس | Reviewed. |
 | `events/kitos-war summary` | Jewish communities in the eastern Roman provinces revolt during Trajan’s Parthian campaign; the uprisings are crushed. | ثارت الجماعات اليهودية في الولايات الرومانية الشرقية أثناء حملة تراجان على الفرثيين، وقُمعت الثورات. |  |
 | `events/death-of-trajan title` | Death of Trajan; Hadrian becomes emperor | وفاة تراجان وتولّي هادريان الحكم |  |
 | `events/death-of-trajan summary` | Trajan dies in 117 and is succeeded by Hadrian, who gives up the new eastern provinces. | يتوفى تراجان سنة ١١٧ ويخلفه هادريان الذي يتخلى عن الولايات الشرقية الجديدة. |  |
 | `events/first-revelation title` | First revelation | نزول الوحي |  |
+| `events/first-revelation place.name` | Hira | غار حراء |  |
 | `events/first-revelation summary` | In Islamic tradition, the Prophet Muhammad ﷺ receives the first revelation in the cave of Hira near Mecca. | وفق التراث الإسلامي، نزل الوحي أول مرة على النبي محمد ﷺ في غار حراء قرب مكة. |  |
 | `events/hijra title` | The Hijra: migration to Medina | الهجرة النبوية إلى المدينة |  |
 | `events/hijra summary` | The Prophet Muhammad ﷺ and his followers migrate from Mecca to Medina; the Hijri calendar counts its years from this event. | هاجر النبي محمد ﷺ وأصحابه من مكة إلى المدينة، ومن هذا الحدث يبدأ التقويم الهجري. |  |
 | `events/battle-of-badr title` | Battle of Badr | غزوة بدر |  |
+| `events/battle-of-badr place.name` | Badr | محافظة بدر |  |
 | `events/battle-of-badr summary` | The Muslims of Medina defeat a larger Meccan force at Badr. | انتصر مسلمو المدينة على جيش قريش الأكبر عددًا في بدر. |  |
 | `events/battle-of-uhud title` | Battle of Uhud | غزوة أحد |  |
+| `events/battle-of-uhud place.name` | Mount Uhud | جبل أحد |  |
 | `events/battle-of-uhud summary` | Meccan forces fight the Muslims at Mount Uhud near Medina; the Muslims suffer heavy losses. | قاتلت قريش المسلمين عند جبل أحد قرب المدينة، وتكبّد المسلمون خسائر كبيرة. |  |
 | `events/battle-of-the-trench title` | Battle of the Trench | غزوة الخندق |  |
+| `events/battle-of-the-trench place.name` | Medina | المدينة المنورة |  |
 | `events/battle-of-the-trench summary` | A confederate army besieges Medina, which is defended by a trench; the siege fails. | حاصرت الأحزاب المدينة المحصّنة بخندق، وفشل الحصار. |  |
 | `events/treaty-of-hudaybiyyah title` | Treaty of Hudaybiyyah | صلح الحديبية |  |
+| `events/treaty-of-hudaybiyyah place.name` | Ash Shumaysi | الشميسي (الحديبية) |  |
 | `events/treaty-of-hudaybiyyah summary` | A truce between the Muslims of Medina and the Quraysh of Mecca. | هدنة بين مسلمي المدينة وقريش في مكة. |  |
 | `events/battle-of-mutah title` | Battle of Mu'tah | غزوة مؤتة |  |
+| `events/battle-of-mutah place.name` | Mu'tah | مؤتة |  |
 | `events/battle-of-mutah summary` | The first major clash between Muslim forces and Byzantine-allied troops, east of the Jordan. | أول مواجهة كبرى بين المسلمين وقوات حليفة للبيزنطيين شرق نهر الأردن. |  |
 | `events/conquest-of-mecca title` | Conquest of Mecca | فتح مكة |  |
+| `events/conquest-of-mecca place.name` | Mecca | مكة المكرمة |  |
 | `events/conquest-of-mecca summary` | The Muslims enter Mecca largely without fighting. | دخل المسلمون مكة دون قتال يُذكر. |  |
 | `events/death-of-muhammad title` | Death of the Prophet Muhammad ﷺ | وفاة النبي محمد ﷺ |  |
 | `events/death-of-muhammad summary` | The Prophet Muhammad ﷺ dies in Medina; Abu Bakr becomes the first caliph. | توفي النبي محمد ﷺ في المدينة، وأصبح أبو بكر أول الخلفاء. |  |
 | `events/ridda-wars title` | Ridda Wars | حروب الردة |  |
+| `events/ridda-wars place.name` | Arabian Peninsula | شبه الجزيرة العربية |  |
 | `events/ridda-wars summary` | Abu Bakr’s campaigns bring the tribes of Arabia back under Medina’s authority. | حملات أبي بكر التي أعادت قبائل الجزيرة العربية إلى سلطة المدينة. |  |
 | `events/muslim-conquest-of-persia title` | Muslim conquest of Persia | الفتح الإسلامي لفارس |  |
+| `events/muslim-conquest-of-persia place.name` | Khorasan | خراسان الكبرى |  |
 | `events/muslim-conquest-of-persia summary` | Arab Muslim armies conquer the Sasanian Empire, ending four centuries of Sasanian rule. | فتحت الجيوش العربية المسلمة الإمبراطورية الساسانية منهيةً أربعة قرون من حكمها. |  |
 | `events/battle-of-the-yarmuk title` | Battle of the Yarmuk | معركة اليرموك |  |
+| `events/battle-of-the-yarmuk place.name` | Yarmuk | نهر اليرموك |  |
 | `events/battle-of-the-yarmuk summary` | A decisive Muslim victory over the Byzantine army that opens Syria to the caliphate. | انتصار حاسم للمسلمين على الجيش البيزنطي فتح بلاد الشام أمام الخلافة. |  |
 | `events/battle-of-al-qadisiyyah title` | Battle of al-Qadisiyyah | معركة القادسية |  |
+| `events/battle-of-al-qadisiyyah place.name` | Al-Qādisiyyah | القادسية |  |
 | `events/battle-of-al-qadisiyyah summary` | Muslim forces defeat the Sasanian army in Iraq. | هزمت القوات الإسلامية الجيش الساساني في العراق. |  |
 | `events/siege-of-jerusalem-637 title` | Siege of Jerusalem | فتح بيت المقدس |  |
+| `events/siege-of-jerusalem-637 place.name` | Jerusalem | القدس |  |
 | `events/siege-of-jerusalem-637 summary` | Jerusalem surrenders to the caliphate after a siege; Umar comes to receive the city. | استسلمت القدس للخلافة بعد حصار، وقدم عمر لتسلّم المدينة. |  |
 | `events/arab-conquest-of-egypt title` | Arab conquest of Egypt | الفتح الإسلامي لمصر |  |
+| `events/arab-conquest-of-egypt place.name` | Roman Egypt | مصر |  |
 | `events/arab-conquest-of-egypt summary` | Muslim armies take Byzantine Egypt, including Alexandria. | فتحت الجيوش الإسلامية مصر البيزنطية بما فيها الإسكندرية. |  |
 | `events/battle-of-nahavand title` | Battle of Nahavand | معركة نهاوند |  |
 | `events/battle-of-nahavand summary` | The last great Sasanian field army is defeated in western Iran. | هُزم آخر جيش ساساني كبير في غرب إيران. |  |
 | `events/assassination-of-uthman title` | Assassination of Uthman | مقتل عثمان بن عفان |  |
+| `events/assassination-of-uthman place.name` | Medina Province | منطقة المدينة المنورة |  |
 | `events/assassination-of-uthman summary` | The third caliph is killed in Medina, opening the First Fitna. | قُتل الخليفة الثالث في المدينة، فبدأت الفتنة الأولى. |  |
 | `events/first-fitna title` | First Fitna | الفتنة الأولى |  |
+| `events/first-fitna place.name` | Arabian Peninsula | شبه الجزيرة العربية |  |
 | `events/first-fitna summary` | A civil war over the caliphate after the death of Uthman. | حرب أهلية على الخلافة بعد مقتل عثمان. |  |
 | `events/battle-of-the-camel title` | Battle of the Camel | موقعة الجمل |  |
+| `events/battle-of-the-camel place.name` | Basra | البصرة |  |
 | `events/battle-of-the-camel summary` | Ali’s forces fight those of Aisha, Talha and al-Zubayr near Basra. | قاتلت قوات علي قوات عائشة وطلحة والزبير قرب البصرة. |  |
 | `events/battle-of-siffin title` | Battle of Siffin | معركة صفين |  |
+| `events/battle-of-siffin place.name` | Siffin | صفين |  |
 | `events/battle-of-siffin summary` | Ali’s army meets that of Mu’awiya on the Euphrates; the battle ends in arbitration. | التقى جيش علي بجيش معاوية على الفرات، وانتهت المعركة بالتحكيم. |  |
 | `events/assassination-of-ali title` | Assassination of Ali | اغتيال علي بن أبي طالب |  |
+| `events/assassination-of-ali place.name` | Great Mosque of Kufa | مسجد الكوفة |  |
 | `events/assassination-of-ali summary` | The fourth caliph is assassinated in Kufa, ending the Rashidun era. | اغتيل الخليفة الرابع في الكوفة، فانتهى عهد الخلفاء الراشدين. |  |
 | `events/umayyad-caliphate-founded title` | Umayyad Caliphate founded | قيام الدولة الأموية |  |
 | `events/umayyad-caliphate-founded summary` | Mu’awiya becomes caliph and the caliphate passes to the Umayyad family, ruling from Damascus. | أصبح معاوية خليفة وانتقلت الخلافة إلى بني أمية وعاصمتهم دمشق. |  |
 | `events/byzantine-sasanian-war-602-628 title` | Byzantine–Sasanian War of 602–628 | الحرب البيزنطية الساسانية (٦٠٢–٦٢٨) |  |
+| `events/byzantine-sasanian-war-602-628 place.name` | Mesopotamia | بلاد الرافدين |  |
 | `events/byzantine-sasanian-war-602-628 summary` | The last and longest war between the two empires leaves both exhausted on the eve of the Arab conquests. | آخر الحروب بين الإمبراطوريتين وأطولها، تركتهما منهكتين عشية الفتوحات العربية. |  |
 | `events/battle-of-nineveh-627 title` | Battle of Nineveh | معركة نينوى |  |
+| `events/battle-of-nineveh-627 place.name` | Nineveh | نينوى |  |
 | `events/battle-of-nineveh-627 summary` | Heraclius defeats a Sasanian army near Nineveh, turning the war in Byzantium’s favour. | هزم هرقل جيشًا ساسانيًا قرب نينوى، فمالت الحرب لصالح بيزنطة. |  |
 | `events/tang-dynasty-founded title` | Tang dynasty founded | قيام سلالة تانغ |  |
 | `events/tang-dynasty-founded summary` | The Tang dynasty replaces the Sui and reunifies China. | حلّت سلالة تانغ محل سلالة سوي وأعادت توحيد الصين. |  |

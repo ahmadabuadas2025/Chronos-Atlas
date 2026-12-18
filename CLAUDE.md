@@ -66,7 +66,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 | 5   | World map: styles, polities, morphing, certainty, layers                  | done   |
 | 6   | Chronicle sidebar                                                         | done   |
 | 7   | Key figures + Prophets/Rulers lanes                                       | done   |
-| 8   | Top events window                                                         | todo   |
+| 8   | Top events window                                                         | done   |
 | 9   | Country view                                                              | todo   |
 | 10  | Deep time view + sacred lane + cinematic intro                            | todo   |
 | 11  | Islamic focus + Hijri                                                     | todo   |
@@ -173,6 +173,18 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 - **Opening a figure** (`components/figures/useOpenFigure.ts`): store `openFigure` → Chronicle People tab + profile (focus to the name; Back returns to the panel row); `setPolity` (map outline, URL `p`); `flyTo` the polity's capital at t (store `camera`; controller `flyTo`, a jump under reduced motion; none without a capital in the data).
 - **Lanes** `components/timeline/FigureLane.tsx`: Prophets (2 rows; line birth→death, filled dots = attested, hollow = traditional) and Rulers (3 rows; one bar per reign in the polity's colour; title says whose rulers). Choosing an item moves time to its start and opens the person. Religious records are drafts, so in production the Prophets lane shows [NO DATA] until they are approved.
 - **Tests**: `lib/figures/keyFigures.test.ts`; `e2e/figures.spec.ts` (EN + AR: ranking, filters, open → profile/polity/camera, lane labels never overlap at several zooms, Roman rulers, Islamic focus; screenshots `figures-*`, `lanes-*`).
+
+## Top events window (phase 8)
+
+- **Logic** `lib/events/topEvents.ts` (pure, tested): window half-width by era (`topWindowHalf`: ±200 years before 3000 BCE, ±50 before 500 CE, ±10 after; deep time ±10% of years ago), `topEvents` = top 6 by `importance` (ties: nearer), shown oldest first; `nearestEvent` (gold); `windowFraction` (the "now" diamond); `boundToTime` (no year 0).
+- **UI** `components/events/TopEvents.tsx` above the timeline, fixed height (`h-[13.5rem]`, the map never moves; the Chronicle column scrolls on its own at ≥ lg for the same reason). Header range via `formatTime` (Hijri first in Islamic focus). Cards are buttons with roving tabindex, ←/→ mirrored in RTL, Home/End. Motion: enter fade + rise 14px staggered 0.18 s, exit fade, diamond pulses while playing; reduced motion = instant, no pulse.
+- **Perf rule**: React renders only when the card set or the highlight changes; range/diamond/ticks are DOM writes. During a scrub (changes < 100 ms apart) the window holds still and updates 200 ms after it stops: any repaint there while the map redraws each frame cost the map its p90. Play (one step per 120 ms, `PLAY_MS` in Timeline) updates on every step.
+- **Open** a card: `setPlaying(false)`, `setTime(eventStart)`, `flyTo(place)` when it has one, store `openEvent` → Chronicle Overview shows the event detail at the top (title focused, place + coordinate source, Back returns focus to the card).
+- **Play**: Timeline Play/Pause button (store `playing`); stops at 2026, on any key or drag.
+- **Event places**: `place {name, lon, lat, source:{wikidata, property: P625|P276}}` from `scripts/data/fetch-event-places.mjs`; P625/P276 disagreements > 150 km are left null; gaps in `docs/data-gaps.md`; `validate:data` warns per event without one.
+- **Figure dating**: `figures.dating` = `historical | traditional | null`; only `traditional` is drawn hollow in the Prophets lane. Muhammad ﷺ is historical ("c. 570–632 CE", `lib/figures/lifeRange.ts`).
+- **Ancient vs modern place names**: the importer uses a Wikidata Arabic label as the primary name only when its P31 is an ancient class (`WD_ANCIENT`); when it is the modern city (`WD_MODERN`) the tooltip shows it as "Today: …" (props `m`/`me`).
+- **Tests**: `lib/events/topEvents.test.ts`; `e2e/top-events.spec.ts` (EN + AR at 117 CE: range, order, highlight, diamond, keyboard, open → time/camera/Chronicle; no layout shift while playing; Hijri range; reduced motion); `e2e/map-perf.spec.ts` "60 fps while playing".
 
 ## Data flags and audits
 

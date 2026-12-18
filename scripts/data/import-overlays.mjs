@@ -322,7 +322,7 @@ function routeFeatures(segs, { tolerance, digits, named }) {
 
 /* ---------------- cities ---------------- */
 
-/** @typedef {{ i: string, n: string, a?: string | null, as?: 'wd', qid?: string, s: number, e: number, c: number, d: string, t: string, lon: number, lat: number, rank: number, pop?: [number, number][] }} Place */
+/** @typedef {{ i: string, n: string, a?: string | null, as?: 'wd', qid?: string, m?: string, me?: string, s: number, e: number, c: number, d: string, t: string, lon: number, lat: number, rank: number, pop?: [number, number][] }} Place */
 
 function cleanTranslit(s) {
   return String(s ?? '')
@@ -447,7 +447,7 @@ function pleiadesPlaces() {
       arabic.set(r.place_id, r.attested_form.trim());
   // Arabic from Wikidata where Pleiades has none (items linked by P1584; unreviewed).
   const wdPath = join(RAW, 'wd', 'pleiades-ar.json');
-  /** @type {Record<string, { qid: string, ar: string }>} */
+  /** @type {Record<string, { qid: string, ar: string, en?: string, p31: string[] }>} */
   const wd = existsSync(wdPath) ? readJson(wdPath).labels : {};
   /** @type {Map<string, number>} */
   const links = new Map();
@@ -472,13 +472,15 @@ function pleiadesPlaces() {
     const s = Math.max(-5000, noYearZero(w.s));
     const e = Math.min(2026, noYearZero(w.e));
     if (e < s || s > 2026) continue;
+    const wdi = wd[r.id];
+    const kind = wdi ? wikidataKind(wdi.p31) : null;
+    const useWd = !arabic.has(r.id) && kind === 'ancient';
     out.push({
       i: `pl-${r.id}`,
       n: r.title,
-      a: arabic.get(r.id) ?? wd[r.id]?.ar ?? null,
-      ...(!arabic.has(r.id) && wd[r.id]
-        ? { as: /** @type {const} */ ('wd'), qid: wd[r.id].qid }
-        : {}),
+      a: arabic.get(r.id) ?? (useWd ? wdi.ar : null),
+      ...(useWd ? { as: /** @type {const} */ ('wd'), qid: wdi.qid } : {}),
+      ...(kind === 'modern' ? { m: wdi.ar, ...(wdi.en ? { me: wdi.en } : {}), qid: wdi.qid } : {}),
       s,
       e,
       c: w.c,
@@ -490,6 +492,49 @@ function pleiadesPlaces() {
     });
   }
   return out;
+}
+
+/**
+ * Wikidata classes (P31) of the item linked to a Pleiades place. 'ancient': the item is the
+ * ancient place itself (ancient city, archaeological site, former settlement, ruins, tell,
+ * polis, Roman city, Ancient Greek archaeological site) and not also a living settlement.
+ * 'modern': a living settlement (comune, city, town, village, municipality…). null: neither
+ * (a river, an island…): its label is not used at all.
+ */
+const WD_ANCIENT = new Set([
+  'Q15661340', // ancient city
+  'Q839954', // archaeological site
+  'Q22674925', // former settlement
+  'Q109607', // ruins
+  'Q755017', // tell
+  'Q148837', // polis
+  'Q2202509', // Roman city
+  'Q93342462', // Ancient Greek archaeological site
+]);
+const WD_MODERN = new Set([
+  'Q515', // city
+  'Q1549591', // big city
+  'Q1637706', // city with millions of inhabitants
+  'Q200250', // metropolis
+  'Q5119', // capital
+  'Q2264924', // port city
+  'Q3957', // town
+  'Q532', // village
+  'Q15284', // municipality
+  'Q747074', // comune of Italy
+  'Q484170', // commune of France
+  'Q2074737', // municipality of Spain
+  'Q42744322', // urban municipality in Germany
+  'Q116457956', // municipality without town privileges in Germany
+  'Q16127605', // populated place in Syria
+  'Q125366925', // village in Egypt
+  'Q56557504', // city of Iran
+]);
+/** @param {string[]} p31 @returns {'ancient' | 'modern' | null} */
+function wikidataKind(p31) {
+  if (p31.some((c) => WD_MODERN.has(c))) return 'modern';
+  if (p31.some((c) => WD_ANCIENT.has(c))) return 'ancient';
+  return null;
 }
 
 /** @returns {Place[] | null} */
@@ -539,6 +584,9 @@ function placeFeatures(places) {
       if (p.a) props.a = p.a;
       // Arabic from another source than the dataset (Wikidata), flagged as unreviewed.
       if (p.a && p.as) props.as = p.as;
+      // The living place's names today (Wikidata), for the tooltip only.
+      if (p.m) props.m = p.m;
+      if (p.me) props.me = p.me;
       for (const [y, v] of p.pop ?? []) props[`p${y}`] = v;
       return {
         type: 'Feature',
@@ -627,7 +675,7 @@ function writePack(packs, { id, kind, minzoom, maxzoom, features, tiled = false 
  */
 function writePriorityDoc(places, stats) {
   const LIMIT = 200;
-  /** @type {{ key: string, en: string, ar: string | null, source: string, why: string }[]} */
+  /** @type {{ key: string, en: string, ar: string | null, source: string, why: string, today?: string }[]} */
   const rows = [];
   const seen = new Set();
   const push = (/** @type {typeof rows[number]} */ r) => {
@@ -673,6 +721,7 @@ function writePriorityDoc(places, stats) {
       key: p.i,
       en: p.n,
       ar: p.a ?? null,
+      today: p.m ? `${p.m}${p.me ? ` (${p.me})` : ''}` : '',
       source: label(p),
       why:
         p.d === 'pleiades' ? 'Pleiades: urban/polis, most connections' : 'al-Thurayya: metropole',
@@ -695,14 +744,17 @@ function writePriorityDoc(places, stats) {
     `Map-wide: ${stats.fromWd} Pleiades places take their Arabic from Wikidata (items linked by P1584),`,
     `${stats.missing} places have no Arabic and show in English with an "EN" marker in the Arabic UI.`,
     '',
-    "Check especially: a Wikidata label is often the modern place's name (Parthenope/Neapolis shows",
-    'the Arabic for Naples), and one Wikidata item may stand for a wider area than the ancient site.',
+    "Wikidata's Arabic is the place's name only when the linked item is the ancient place itself",
+    '(P31: ancient city, archaeological site, former settlement, ruins, tell, polis, Roman city).',
+    'When the item is the living city that grew there (comune, city, town, village…), the ancient',
+    'name stays (English, with an "EN" marker in the Arabic UI) and the modern Arabic goes in the',
+    'tooltip as "today: …" (column "Today"). Parthenope/Neapolis is not shown as Naples.',
     '',
-    '| # | Place (English) | Arabic (current) | Arabic from | Why listed | Key |',
-    '| --- | --- | --- | --- | --- | --- |',
+    '| # | Place (English) | Arabic name (current) | Arabic from | Today (Wikidata, tooltip only) | Why listed | Key |',
+    '| --- | --- | --- | --- | --- | --- | --- |',
     ...rows.map(
       (r, i) =>
-        `| ${i + 1} | ${cell(r.en)} | ${r.ar ? cell(r.ar) : '**MISSING**'} | ${r.source || '—'} | ${r.why} | ${r.key} |`,
+        `| ${i + 1} | ${cell(r.en)} | ${r.ar ? cell(r.ar) : '**MISSING**'} | ${r.source || '—'} | ${r.today ? cell(r.today) : '—'} | ${r.why} | ${r.key} |`,
     ),
     '',
   ];

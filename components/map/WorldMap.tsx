@@ -276,6 +276,11 @@ function OverlayTooltip({
             locale={locale}
             className="t-body block font-semibold text-(--accent-strong)"
           />
+          {(locale === 'ar' ? hover.props.m : hover.props.me) ? (
+            <p className="t-caption text-(--fg-muted)" data-testid="place-today">
+              {t('today', { name: (locale === 'ar' ? hover.props.m : hover.props.me)! })}
+            </p>
+          ) : null}
           {locale === 'ar' && hover.props.a && hover.props.as === 'wd' ? (
             <p className="t-caption text-(--fg-muted)" data-testid="ar-from-wikidata">
               {t('arFromWikidata')}

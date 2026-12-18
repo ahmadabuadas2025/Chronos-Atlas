@@ -66,3 +66,39 @@ test('60 fps while the time changes every frame across 1,200 years (500 BCE → 
   // After the scrub, the map settles on the new moment.
   await expect(page.getByTestId('map-count')).not.toContainText(/0$/);
 });
+
+test('60 fps while playing (Play button), with the Top events window animating', async ({
+  page,
+}) => {
+  await page.goto('/en?t=-500');
+  await ready(page);
+  const renderer = await page.evaluate(() => {
+    const gl = document.createElement('canvas').getContext('webgl2');
+    const d = gl?.getExtension('WEBGL_debug_renderer_info');
+    return d ? String(gl!.getParameter(d.UNMASKED_RENDERER_WEBGL)) : 'unknown';
+  });
+  test.skip(/SwiftShader|llvmpipe/i.test(renderer), `no hardware GPU (${renderer})`);
+  await page.locator('[data-zone="history"]').click();
+  await page.waitForTimeout(1500);
+  await page.getByTestId('play').click();
+  const r = await page.evaluate(async () => {
+    const frames: number[] = [];
+    let last = performance.now();
+    await new Promise<void>((done) => {
+      let i = 0;
+      const step = (t: number) => {
+        frames.push(t - last);
+        last = t;
+        if (++i < 180) requestAnimationFrame(step);
+        else done();
+      };
+      requestAnimationFrame(step);
+    });
+    const s = frames.slice(1).sort((a, b) => a - b);
+    return { median: s[s.length >> 1]!, p90: s[Math.floor(s.length * 0.9)]! };
+  });
+  await page.getByTestId('play').click();
+  console.log(`playing: ${JSON.stringify(r)}`);
+  expect(r.median).toBeLessThan(18);
+  expect(r.p90).toBeLessThan(20);
+});

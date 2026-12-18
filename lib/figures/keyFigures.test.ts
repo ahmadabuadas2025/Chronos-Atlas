@@ -58,10 +58,17 @@ describe('key figures panel', () => {
 });
 
 describe('timeline lanes', () => {
-  it('prophets: only dated ones are placed; traditional dates are hollow', () => {
+  it('prophets: only dated ones are placed; only dating = traditional is hollow', () => {
     const { items, undated } = prophetLane(figures);
     expect(items.map((i) => i.id)).toEqual(['muhammad']);
-    expect(items[0]).toMatchObject({ start: 570, end: 632, attested: false });
+    // Muhammad ﷺ: historical dating (death 632 attested, birth c. 570) → filled.
+    expect(items[0]).toMatchObject({ start: 570, end: 632, attested: true });
+    const traditional = {
+      ...figures.find((f) => f.id === 'muhammad')!,
+      id: 'x',
+      dating: 'traditional' as const,
+    };
+    expect(prophetLane([traditional]).items[0]!.attested).toBe(false);
     expect(undated).toBe(5);
   });
 

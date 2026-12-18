@@ -299,11 +299,17 @@ export const event = z
     religious: z.boolean(),
     polity_ids: z.array(slug).default([]),
     figure_ids: z.array(slug).default([]),
+    /**
+     * Where it happened (Wikidata: the event's P625, else its location's P276 → P625;
+     * scripts/data/fetch-event-places.mjs). `source` names the item that holds the point.
+     * Null when unknown, or when the two Wikidata points disagree (docs/data-gaps.md).
+     */
     place: z
       .object({
-        name: localized,
+        name: importedName.nullable(),
         lon: z.number().min(-180).max(180),
         lat: z.number().min(-90).max(90),
+        source: z.object({ wikidata: wikidataQid, property: z.enum(['P625', 'P276']) }).strict(),
       })
       .strict()
       .nullable(),
@@ -328,6 +334,12 @@ export const figure = z
     // No honorific field: it is derived by one rule (lib/figures/honorific.ts).
     born: timeValue.nullable(),
     died: timeValue.nullable(),
+    /**
+     * How the life dates are known: 'historical' (from historical record, even if a year is
+     * approximate: see `earliest`/`latest`) or 'traditional' (from tradition only). The
+     * Prophets lane draws traditional dates hollow. Null: not stated (drawn filled).
+     */
+    dating: z.enum(['historical', 'traditional']).nullable().default(null),
     polity_ids: z.array(slug).default([]),
     /** Reigns (Wikidata P39 "position held" with start/end), mapped to our polities. */
     reigns: z

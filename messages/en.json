@@ -87,7 +87,8 @@
       "f": "Fort",
       "u": "City"
     },
-    "arFromWikidata": "Arabic name from Wikidata, not yet reviewed"
+    "arFromWikidata": "Arabic name from Wikidata, not yet reviewed",
+    "today": "Today: {name}"
   },
   "stats": {
     "label": "Key statistics",
@@ -161,10 +162,11 @@
       "charter": "Charter",
       "scripture-reference": "Scripture reference",
       "other": "Document"
-    }
-  },
-  "events": {
-    "title": "Top events"
+    },
+    "circa": "c. {date}",
+    "place": "Place",
+    "placeSource": "Coordinates: Wikidata {property}",
+    "backToOverview": "Back to overview"
   },
   "timeline": {
     "label": "Timeline",
@@ -182,7 +184,9 @@
     "laneEras": "Eras",
     "laneMarkers": "Deep-time markers",
     "overview": "Whole timeline; the frame shows the zoomed view",
-    "keys": "Arrow keys step, Page Up and Page Down jump ten steps, Home and End go to the ends."
+    "keys": "Arrow keys step, Page Up and Page Down jump ten steps, Home and End go to the ends.",
+    "play": "Play",
+    "pause": "Pause"
   },
   "country": {
     "title": "Country view",
@@ -459,10 +463,15 @@
       "rulers": "Rulers",
       "rulersOf": "Rulers: {polity}",
       "rulersIslam": "Muslim rulers",
-      "attested": "attested dates",
+      "attested": "historical dates",
       "traditional": "traditional dates",
       "noProphets": "No prophets with dates in the published data; undated ones are not placed.",
       "noRulers": "No dated reigns in the published data for this selection."
     }
+  },
+  "topEvents": {
+    "title": "Top events",
+    "none": "No published events in this window.",
+    "position": "Where the selected moment sits in the window"
   }
 }

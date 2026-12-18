@@ -19,6 +19,7 @@
     "died": {
       "year": 632
     },
+    "dating": "historical",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -39,7 +40,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
@@ -66,6 +67,7 @@
     "died": {
       "year": 619
     },
+    "dating": null,
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -114,6 +116,7 @@
     "died": {
       "year": 634
     },
+    "dating": null,
     "polity_ids": [
       "rashidun-caliphate"
     ],
@@ -173,6 +176,7 @@
     "died": {
       "year": 644
     },
+    "dating": null,
     "polity_ids": [
       "rashidun-caliphate"
     ],
@@ -233,6 +237,7 @@
     "died": {
       "year": 656
     },
+    "dating": null,
     "polity_ids": [
       "rashidun-caliphate"
     ],
@@ -292,6 +297,7 @@
     "died": {
       "year": 661
     },
+    "dating": null,
     "polity_ids": [
       "rashidun-caliphate"
     ],
@@ -350,6 +356,7 @@
       "year": 678,
       "earliest": 677
     },
+    "dating": null,
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -398,6 +405,7 @@
     "died": {
       "year": 642
     },
+    "dating": null,
     "polity_ids": [
       "rashidun-caliphate"
     ],
@@ -448,6 +456,7 @@
     "died": {
       "year": 641
     },
+    "dating": null,
     "polity_ids": [
       "eastern-roman-empire"
     ],
@@ -513,6 +522,7 @@
     "died": {
       "year": 628
     },
+    "dating": null,
     "polity_ids": [
       "sasanian-empire"
     ],
@@ -570,6 +580,7 @@
     "died": {
       "year": 652
     },
+    "dating": null,
     "polity_ids": [
       "sasanian-empire"
     ],
@@ -627,6 +638,7 @@
     "died": {
       "year": 649
     },
+    "dating": null,
     "polity_ids": [
       "tang-dynasty"
     ],
@@ -684,6 +696,7 @@
     "died": {
       "year": 647
     },
+    "dating": null,
     "polity_ids": [
       "harshas-empire"
     ],
@@ -732,6 +745,7 @@
     "died": {
       "year": 117
     },
+    "dating": null,
     "polity_ids": [
       "roman-empire"
     ],
@@ -789,6 +803,7 @@
     "died": {
       "year": 138
     },
+    "dating": null,
     "polity_ids": [
       "roman-empire"
     ],
@@ -846,6 +861,7 @@
     "died": {
       "year": 125
     },
+    "dating": null,
     "polity_ids": [
       "han-dynasty"
     ],
@@ -899,6 +915,7 @@
     "gender": "male",
     "born": null,
     "died": null,
+    "dating": "traditional",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -944,6 +961,7 @@
     "gender": "male",
     "born": null,
     "died": null,
+    "dating": "traditional",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -989,6 +1007,7 @@
     "gender": "male",
     "born": null,
     "died": null,
+    "dating": "traditional",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -1034,6 +1053,7 @@
     "gender": "male",
     "born": null,
     "died": null,
+    "dating": "traditional",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -1079,6 +1099,7 @@
     "gender": "male",
     "born": null,
     "died": null,
+    "dating": "traditional",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -1128,6 +1149,7 @@
     "died": {
       "year": 680
     },
+    "dating": null,
     "polity_ids": [
       "umayyad-caliphate"
     ],

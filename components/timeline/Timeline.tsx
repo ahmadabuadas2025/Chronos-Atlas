@@ -9,7 +9,8 @@ import { dirFor, type Locale } from '@/i18n/routing';
 import { colors } from '@/lib/design/tokens';
 import { ui } from '@/lib/i18n/catalog';
 import { rafThrottle } from '@/lib/perf/rafThrottle';
-import { useAtlas } from '@/lib/store/provider';
+import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
+import { timePointsEqual } from '@/lib/time/types';
 import { formatTime } from '@/lib/time/format';
 import { applyAction, keyToAction } from '@/lib/time/keys';
 import { ERA_SPANS, SEAM, fromPosition, snapForDrag, toPosition } from '@/lib/time/scale';
@@ -42,6 +43,19 @@ export interface TimelineProps {
 // Axis, eras, deep-time markers, Prophets (2 label rows), Rulers (3 label rows): see FigureLane.
 const ROWS = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem]';
 const ZOOM_STEP = 2;
+/** Play speed: one timeline step every 120 ms. */
+const PLAY_MS = 120;
+
+const PlayIcon = () => (
+  <svg viewBox="0 0 16 16" className="size-4 rtl:-scale-x-100" aria-hidden="true">
+    <path d="M4 2.5v11l9-5.5z" fill="currentColor" />
+  </svg>
+);
+const PauseIcon = () => (
+  <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true">
+    <path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor" />
+  </svg>
+);
 const pct = (f: number) => `${f * 100}%`;
 
 /**
@@ -58,6 +72,31 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
   const time = useAtlas((s) => s.time);
   const focus = useAtlas((s) => s.focus);
   const setTime = useAtlas((s) => s.setTime);
+  const playing = useAtlas((s) => s.playing);
+  const setPlaying = useAtlas((s) => s.setPlaying);
+  const store = useAtlasStoreApi();
+
+  // ----- Play: one timeline step every PLAY_MS, until the end or any other input -----
+  useEffect(() => {
+    if (!playing) return;
+    let raf = 0;
+    let last = performance.now();
+    const tick = (now: number) => {
+      if (now - last >= PLAY_MS) {
+        last = now;
+        const s = store.getState();
+        const next = applyAction(s.time, { steps: 1 });
+        if (timePointsEqual(next, s.time)) {
+          s.setPlaying(false);
+          return;
+        }
+        s.setTime(next);
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [playing, store]);
 
   const [view, setView] = useState<View>(ZONE_VIEWS.all);
   // Set once React has attached the handlers (tests wait for it before pressing keys).
@@ -100,6 +139,7 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
 
   const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     if (e.button !== 0 || (e.target as HTMLElement).closest('[data-marker]')) return;
+    setPlaying(false);
     dragging.current = true;
     e.currentTarget.setPointerCapture(e.pointerId);
     handleRef.current?.focus({ preventScroll: true });
@@ -143,6 +183,7 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
     const action = keyToAction(e.key, dir);
     if (!action) return;
     e.preventDefault();
+    setPlaying(false);
     setTime(applyAction(time, action));
   };
 
@@ -198,6 +239,17 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
         </div>
         <TimeLabel className="t-display-md order-first w-full text-center text-(--accent-strong) sm:order-none sm:w-auto" />
         <div className="flex gap-1.5">
+          <Button
+            variant="secondary"
+            className="gap-2 px-3"
+            // The label says what the button does (Play / Pause), so no aria-pressed.
+            onClick={() => setPlaying(!playing)}
+            data-testid="play"
+            data-playing={playing ? 'true' : 'false'}
+          >
+            {playing ? <PauseIcon /> : <PlayIcon />}
+            <span className="t-label">{playing ? t('pause') : t('play')}</span>
+          </Button>
           <Button
             variant="secondary"
             className="px-0"

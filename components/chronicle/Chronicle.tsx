@@ -155,6 +155,25 @@ const ChronicleView = memo(function ChronicleView({
   const opener = useRef<HTMLButtonElement | null>(null);
   /** Where focus returns on Back: this list, or the Key figures panel beside the map. */
   const openedFrom = useRef<'list' | 'panel'>('list');
+  // The Top events window opens an event here (Overview, at the top, until Back).
+  const [openEvent, setOpenEvent] = useState<string | null>(null);
+  const focusEvent = useRef(false);
+  const eventRequest = useAtlas((s) => s.eventRequest);
+  useEffect(() => {
+    if (!eventRequest) return;
+    setTab('overview');
+    setOpenEvent(eventRequest.id);
+    focusEvent.current = true;
+  }, [eventRequest]);
+  // Focus moves to the opened event's title once it is on screen (once per request).
+  useEffect(() => {
+    if (!focusEvent.current) return;
+    const el = document.getElementById('event-detail-title');
+    if (el) {
+      el.focus();
+      focusEvent.current = false;
+    }
+  });
   // The Key figures panel (and the timeline lanes) open a person here.
   const figureRequest = useAtlas((s) => s.figureRequest);
   useEffect(() => {
@@ -175,6 +194,7 @@ const ChronicleView = memo(function ChronicleView({
     [data],
   );
   const figuresById = useMemo(() => new Map((data?.figures ?? []).map((f) => [f.id, f])), [data]);
+  const eventsById = useMemo(() => new Map((data?.events ?? []).map((e) => [e.id, e])), [data]);
   const imagesById = useMemo(() => new Map((data?.images ?? []).map((i) => [i.id, i])), [data]);
   const polityName = (id: string) => {
     const p = meta?.polities[id];
@@ -239,8 +259,30 @@ const ChronicleView = memo(function ChronicleView({
   else if (stale) body = skeletons(tab === 'people' ? 4 : 2);
   else if (tab === 'overview') {
     const rulers = sel.figures.filter((f) => reigningAt(f, shownTime));
+    const opened = openEvent ? eventsById.get(openEvent) : undefined;
     body = (
       <div className="flex flex-col gap-4">
+        {opened ? (
+          <section aria-labelledby="event-detail-title" className="flex flex-col gap-2">
+            <button
+              type="button"
+              onClick={() => {
+                setOpenEvent(null);
+                requestAnimationFrame(() =>
+                  (
+                    document.querySelector(
+                      `[data-testid="top-event"][data-id="${opened.id}"]`,
+                    ) as HTMLButtonElement | null
+                  )?.focus(),
+                );
+              }}
+              className="t-label min-h-11 self-start border border-(--control-line) px-3 hover:text-(--accent)"
+            >
+              {t('backToOverview')}
+            </button>
+            <EventCard event={opened} sources={sources} locale={locale} detail />
+          </section>
+        ) : null}
         {overviewExtra}
         <section aria-labelledby="chronicle-events">
           <h3 id="chronicle-events" className="t-label text-(--fg-muted)">

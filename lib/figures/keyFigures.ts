@@ -86,7 +86,7 @@ export interface LaneItem {
   /** Calendar years (no year 0); start ≤ end. */
   start: number;
   end: number;
-  /** Prophets: filled when the dates are attested, hollow when traditional. */
+  /** Filled when the dates are historical, hollow only when the figure's `dating` is 'traditional'. */
   attested: boolean;
   /** Rulers: the polity of the reign. */
   polityId?: string;
@@ -105,7 +105,7 @@ export function prophetLane(figures: readonly Figure[]): { items: LaneItem[]; un
       figureId: f.id,
       start: b ?? d!,
       end: d ?? b!,
-      attested: f.certainty !== 'traditional',
+      attested: f.dating !== 'traditional',
     });
   }
   return {
@@ -133,7 +133,7 @@ export function rulerLane(
         figureId: f.id,
         start: r.valid.start,
         end: r.valid.end,
-        attested: f.certainty !== 'traditional',
+        attested: f.dating !== 'traditional',
         polityId: r.polity_id,
       });
     }

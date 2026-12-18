@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { Suspense, type ReactNode } from 'react';
 import { Chronicle } from '@/components/chronicle/Chronicle';
+import { TopEvents } from '@/components/events/TopEvents';
 import { KeyFigures } from '@/components/figures/KeyFigures';
 import { Timeline } from '@/components/timeline/Timeline';
 import { getDataSource } from '@/lib/data/static';
@@ -84,22 +85,18 @@ export async function AppShell({
               </div>
             </div>
 
-            <section
-              aria-label={t('events.title')}
-              className="surface-dark mx-4 mb-3 border border-(--line) px-4 py-3"
-            >
-              <h2 className="t-label text-(--accent)">{t('events.title')}</h2>
-              <p className="t-body-sm text-(--fg-muted)">{t('noData')}</p>
-            </section>
+            <TopEvents />
 
             <Timeline deepEras={lane.eras} markers={lane.markers} />
           </main>
 
           <aside
             aria-label={t('chronicle.title')}
-            className="surface-parchment border-(--line) lg:border-s"
+            className="surface-parchment relative border-(--line) lg:border-s"
           >
-            <div className="p-5">
+            {/* On wide screens the Chronicle scrolls in its own column, so its length never
+                changes the row height (and with it the map's size). */}
+            <div className="p-5 lg:absolute lg:inset-0 lg:overflow-y-auto">
               <h2 className="t-display-md">{t('chronicle.title')}</h2>
               <hr className="rule-double my-3" />
               <p className="t-label text-(--fg-muted)">{t('chronicle.selectedYear')}</p>

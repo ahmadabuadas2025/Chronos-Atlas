@@ -18,6 +18,7 @@ import type {
 import { sourceCountForms } from '@/lib/design/labels';
 import { honorificFor } from '@/lib/figures/honorific';
 import { imageForFigure } from '@/lib/figures/imagePolicy';
+import { lifeRangeText } from '@/lib/figures/lifeRange';
 import { formatCount, formatList } from '@/lib/i18n/text';
 import { formatTime } from '@/lib/time/format';
 import type { TimePoint } from '@/lib/time/types';
@@ -88,19 +89,50 @@ export function EventCard({
   event,
   sources,
   locale,
+  detail = false,
 }: {
   event: AtlasEvent;
   sources: ReadonlyMap<string, SourceRef>;
   locale: Locale;
+  /** Opened from the Top events window: focusable title, place shown. */
+  detail?: boolean;
 }) {
   const t = useTranslations('chronicle');
+  const place = event.place;
   return (
-    <article className={card} data-testid="chronicle-event" data-id={event.id}>
+    <article
+      className={`${card} ${detail ? 'border-(--accent)' : ''}`}
+      data-testid={detail ? 'chronicle-event-detail' : 'chronicle-event'}
+      data-id={event.id}
+    >
       <p className="t-caption text-(--fg-muted)">
         {t(`categories.${event.category}`)} · <WhenText when={event.when} locale={locale} />
       </p>
-      <h4 className="t-body font-semibold text-(--fg)">{text(event.title, locale)}</h4>
+      <h4
+        id={detail ? 'event-detail-title' : undefined}
+        tabIndex={detail ? -1 : undefined}
+        className="t-body font-semibold text-(--fg)"
+      >
+        {text(event.title, locale)}
+      </h4>
       <p className="t-body-sm mt-1">{text(event.summary, locale)}</p>
+      {detail && place ? (
+        <p className="t-caption mt-1 text-(--fg-muted)" data-testid="event-place">
+          {t('place')}:{' '}
+          {place.name ? (
+            locale === 'ar' && place.name.ar ? (
+              place.name.ar
+            ) : (
+              <span lang="en">{place.name.en}</span>
+            )
+          ) : (
+            <bdi dir="ltr">
+              {place.lat}, {place.lon}
+            </bdi>
+          )}{' '}
+          · {t('placeSource', { property: place.source.property })}
+        </p>
+      ) : null}
       {event.body ? (
         <details className="t-body-sm mt-1">
           <summary className="inline-flex min-h-11 cursor-pointer items-center text-(--accent)">
@@ -199,14 +231,18 @@ export function useFigureName() {
   };
 }
 
-function LifeSpan({ f, locale }: { f: Figure; locale: Locale }) {
+/** "c. 570–632 CE": the life as one range, "c." on approximate years (lib/figures/lifeRange). */
+export function useLifeRange() {
   const t = useTranslations('chronicle');
-  return (
-    <>
-      {f.born ? <TimeValueText v={f.born} locale={locale} /> : t('unknown')} –{' '}
-      {f.died ? <TimeValueText v={f.died} locale={locale} /> : t('unknown')}
-    </>
-  );
+  return (f: Pick<Figure, 'born' | 'died'>, locale: Locale) =>
+    lifeRangeText(f.born, f.died, locale, {
+      circa: (date) => t('circa', { date }),
+      unknown: t('unknown'),
+    });
+}
+
+export function LifeSpan({ f, locale }: { f: Figure; locale: Locale }) {
+  return <bdi data-testid="life-range">{useLifeRange()(f, locale)}</bdi>;
 }
 
 export function FigureCard({

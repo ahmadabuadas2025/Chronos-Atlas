@@ -2,7 +2,7 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 import { memo, useMemo, useState } from 'react';
-import { TimeValueText } from '@/components/chronicle/cards';
+import { LifeSpan } from '@/components/chronicle/cards';
 import { Chip } from '@/components/ui/Chip';
 import { MedallionMark } from '@/components/ui/Medallion';
 import type { Locale } from '@/i18n/routing';
@@ -161,8 +161,7 @@ function FigureRow({ k }: { k: Row }) {
             ) : null}
           </span>
           <span className="t-caption text-(--fg-muted)">
-            {f.born ? <TimeValueText v={f.born} locale={locale} /> : tc('unknown')} –{' '}
-            {f.died ? <TimeValueText v={f.died} locale={locale} /> : tc('unknown')}
+            <LifeSpan f={f} locale={locale} />
           </span>
           {reign && polityName ? (
             <span className="t-caption text-(--fg-muted)">

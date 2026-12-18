@@ -29,6 +29,9 @@ export interface PlaceProps {
   a?: string;
   /** Where the Arabic name comes from when not the dataset itself ('wd' = Wikidata, unreviewed). */
   as?: 'wd';
+  /** The living place's name today (Wikidata; Arabic, English), when it is not the ancient one. */
+  m?: string;
+  me?: string;
   s: number;
   e: number;
   c: 0 | 1 | 2;
@@ -225,6 +228,8 @@ export class OverlayLayers {
             n: String(p.n ?? ''),
             a: typeof p.a === 'string' ? p.a : undefined,
             as: p.as === 'wd' ? 'wd' : undefined,
+            m: typeof p.m === 'string' ? p.m : undefined,
+            me: typeof p.me === 'string' ? p.me : undefined,
             s: Number(p.s),
             e: Number(p.e),
             c: Number(p.c) as 0 | 1 | 2,

@@ -385,6 +385,11 @@
       "en": "Arabic name from Wikidata, not yet reviewed",
       "ar": "الاسم العربي من ويكي بيانات، لم يُراجَع بعد",
       "reviewed": false
+    },
+    "today": {
+      "en": "Today: {name}",
+      "ar": "اليوم: {name}",
+      "reviewed": false
     }
   },
   "stats": {
@@ -699,12 +704,25 @@
         "ar": "وثيقة",
         "reviewed": false
       }
-    }
-  },
-  "events": {
-    "title": {
-      "en": "Top events",
-      "ar": "أبرز الأحداث",
+    },
+    "circa": {
+      "en": "c. {date}",
+      "ar": "نحو {date}",
+      "reviewed": false
+    },
+    "place": {
+      "en": "Place",
+      "ar": "المكان",
+      "reviewed": false
+    },
+    "placeSource": {
+      "en": "Coordinates: Wikidata {property}",
+      "ar": "الإحداثيات: ويكي بيانات {property}",
+      "reviewed": false
+    },
+    "backToOverview": {
+      "en": "Back to overview",
+      "ar": "العودة إلى النظرة العامة",
       "reviewed": false
     }
   },
@@ -787,6 +805,16 @@
     "keys": {
       "en": "Arrow keys step, Page Up and Page Down jump ten steps, Home and End go to the ends.",
       "ar": "تنقّل الأسهم خطوة واحدة، ويقفز Page Up وPage Down عشر خطوات، وينقل Home وEnd إلى الطرفين.",
+      "reviewed": false
+    },
+    "play": {
+      "en": "Play",
+      "ar": "تشغيل",
+      "reviewed": false
+    },
+    "pause": {
+      "en": "Pause",
+      "ar": "إيقاف مؤقت",
       "reviewed": false
     }
   },
@@ -1990,8 +2018,8 @@
         "reviewed": false
       },
       "attested": {
-        "en": "attested dates",
-        "ar": "تواريخ موثّقة",
+        "en": "historical dates",
+        "ar": "تواريخ من المصادر التاريخية",
         "reviewed": false
       },
       "traditional": {
@@ -2009,6 +2037,23 @@
         "ar": "لا فترات حكم مؤرَّخة في البيانات المنشورة لهذا الاختيار.",
         "reviewed": false
       }
+    }
+  },
+  "topEvents": {
+    "title": {
+      "en": "Top events",
+      "ar": "أبرز الأحداث",
+      "reviewed": false
+    },
+    "none": {
+      "en": "No published events in this window.",
+      "ar": "لا أحداث منشورة في هذه النافذة.",
+      "reviewed": false
+    },
+    "position": {
+      "en": "Where the selected moment sits in the window",
+      "ar": "موضع اللحظة المختارة في النافذة",
+      "reviewed": false
     }
   }
 }

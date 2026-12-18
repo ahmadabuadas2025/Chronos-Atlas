@@ -2,6 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import { memo, useMemo } from 'react';
+import { useLifeRange } from '@/components/chronicle/cards';
 import { useOpenFigure } from '@/components/figures/useOpenFigure';
 import type { Locale } from '@/i18n/routing';
 import { useChronicleData } from '@/lib/chronicle/useChronicleData';
@@ -74,9 +75,12 @@ export const FigureLane = memo(function FigureLane({
     return { items: rulerLane(data.figures, { polity, focus }), undated: 0 };
   }, [data, kind, polity, focus]);
 
+  const life = useLifeRange();
+  // Prophets carry their life range in the label ("Muhammad ﷺ · c. 570–632 CE").
   const label = (f: Figure) => {
     const h = honorificFor(f);
-    return `${f.name[locale]}${h ? ` ${tc(`honorific.${h}`)}` : ''}`;
+    const name = `${f.name[locale]}${h ? ` ${tc(`honorific.${h}`)}` : ''}`;
+    return kind === 'prophets' ? `${name} · ${life(f, locale)}` : name;
   };
 
   const placed = useMemo(() => {
@@ -110,7 +114,11 @@ export const FigureLane = memo(function FigureLane({
   }, [lane, byId, view, width, measure, rows, locale]);
 
   const describe = (it: LaneItem, text: string) => {
-    const span = `${formatTime({ kind: 'year', year: it.start }, locale)} – ${formatTime({ kind: 'year', year: it.end }, locale)}`;
+    // Prophets' labels already carry the life range.
+    const span =
+      kind === 'prophets'
+        ? null
+        : `${formatTime({ kind: 'year', year: it.start }, locale)} – ${formatTime({ kind: 'year', year: it.end }, locale)}`;
     const how = kind === 'prophets' ? (it.attested ? t('attested') : t('traditional')) : null;
     const where =
       kind === 'rulers' && it.polityId

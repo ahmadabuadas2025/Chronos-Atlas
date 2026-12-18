@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"n":"Rhapta","s":2000,"e":2026,"c":0,"d":"pl","t":"s","a":"رابطة (ميناء)","as":"wd"},"geometry":{"type":"Point","coordinates":[39.6268,-7.803]}}]}
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"n":"Rhapta","s":2000,"e":2026,"c":0,"d":"pl","t":"s"},"geometry":{"type":"Point","coordinates":[39.6268,-7.803]}}]}
