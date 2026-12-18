@@ -36,8 +36,22 @@ export function PlaceName({
   const t = useTranslations('map');
   if (locale === 'ar' && ar) return <span className={className}>{ar}</span>;
   return (
-    <span className={className} lang="en" title={locale === 'ar' ? t('englishName') : undefined}>
-      {en}
+    <span className={className} title={locale === 'ar' ? t('englishName') : undefined}>
+      <span lang="en">{en}</span>
+      {locale === 'ar' ? (
+        <>
+          {' '}
+          {/* Marks an English fallback in the Arabic UI; the title explains it. */}
+          <abbr
+            lang="en"
+            className="t-caption border border-(--line) px-1 align-middle font-normal text-(--fg-muted) no-underline"
+            aria-label={t('englishName')}
+            data-testid="en-marker"
+          >
+            EN
+          </abbr>
+        </>
+      ) : null}
     </span>
   );
 }
@@ -67,7 +81,7 @@ function Stats({ view, meta, locale }: { view: MapView; meta: MapMeta; locale: L
   return (
     <ul
       aria-label={t('label')}
-      className="pointer-events-auto absolute start-3 top-3 flex max-w-[calc(100%-1.5rem)] flex-wrap gap-2"
+      className="pointer-events-auto absolute start-3 top-3 flex max-w-[calc(100%-1.5rem)] flex-wrap gap-2 sm:max-w-[calc(100%-15rem)]"
       data-testid="map-stats"
     >
       <li className={item}>
@@ -262,6 +276,11 @@ function OverlayTooltip({
             locale={locale}
             className="t-body block font-semibold text-(--accent-strong)"
           />
+          {locale === 'ar' && hover.props.a && hover.props.as === 'wd' ? (
+            <p className="t-caption text-(--fg-muted)" data-testid="ar-from-wikidata">
+              {t('arFromWikidata')}
+            </p>
+          ) : null}
         </>
       ) : (
         <>
@@ -351,6 +370,10 @@ export function WorldMap() {
     const unsubscribe = store.subscribe((s, prev) => {
       if (s.time !== prev.time) c.setYear(yearOf(s.time));
       if (s.polity !== prev.polity) c.setSelected(s.polity);
+      if (s.camera && s.camera !== prev.camera) {
+        c.flyTo(s.camera.lon, s.camera.lat);
+        box.current?.setAttribute('data-fly-to', `${s.camera.lon},${s.camera.lat}`);
+      }
     });
     return () => {
       unsubscribe();

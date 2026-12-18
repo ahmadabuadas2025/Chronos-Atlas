@@ -12,6 +12,12 @@ export interface AtlasState extends Omit<UrlState, 'polity'> {
   /** What the world map shows (not in the URL). */
   mapView: MapView | null;
   setMapView: (view: MapView) => void;
+  /** A figure to open in the Chronicle (seq changes on every request, even for the same id). */
+  figureRequest: { id: string; seq: number } | null;
+  openFigure: (id: string) => void;
+  /** Where the map camera should fly (seq changes on every request). */
+  camera: { lon: number; lat: number; seq: number } | null;
+  flyTo: (lon: number, lat: number) => void;
   /** Replace URL-backed state, without notifying subscribers if nothing changed. */
   hydrate: (state: UrlState) => void;
 }
@@ -29,6 +35,10 @@ export function createAtlasStore(initial: UrlState) {
     polity: initial.polity ?? null,
     mapView: null,
     setMapView: (mapView) => set({ mapView }),
+    figureRequest: null,
+    openFigure: (id) => set({ figureRequest: { id, seq: (get().figureRequest?.seq ?? 0) + 1 } }),
+    camera: null,
+    flyTo: (lon, lat) => set({ camera: { lon, lat, seq: (get().camera?.seq ?? 0) + 1 } }),
     setTime: (time) => {
       if (!timePointsEqual(get().time, time)) set({ time });
     },

@@ -86,7 +86,8 @@
       "s": "Settlement",
       "f": "Fort",
       "u": "City"
-    }
+    },
+    "arFromWikidata": "Arabic name from Wikidata, not yet reviewed"
   },
   "stats": {
     "label": "Key statistics",
@@ -426,5 +427,42 @@
     "attrPleiades": "Places: Pleiades, © the Pleiades contributors, licensed under CC BY 3.0 (https://pleiades.stoa.org). Changes: settlements only; years from the attested dates of each place’s locations.",
     "overlayCertainty": "Roads use the same lines: solid for high, dashed for medium, dotted for low (segment or road certainty from Itiner-e and Pažout; al-Ṯurayyā routes are medium). Places: a filled dot is high, a faint dot medium, an empty ring low.",
     "gapPlaceNames": "About 11,000 place names, mostly from Pleiades, have no Arabic yet; they are shown in English."
+  },
+  "figures": {
+    "title": "Key figures",
+    "filtersLabel": "Show",
+    "filters": {
+      "all": "All",
+      "prophets": "Prophets",
+      "rulers": "Caliphs & kings",
+      "scholars": "Scholars"
+    },
+    "order": "Reigning first, then by Wikipedia coverage (Wikidata sitelinks).",
+    "orderIslam": "Caliphs and Muslim rulers first.",
+    "orderProphets": "Prophets first.",
+    "none": "No one in the published data for this moment and filter.",
+    "loading": "Loading figures…",
+    "reigning": "reigning",
+    "open": "open profile, show on map",
+    "roles": {
+      "prophet": "Prophet",
+      "merchant": "Merchant",
+      "caliph": "Caliph",
+      "scholar": "Scholar",
+      "general": "General",
+      "emperor": "Emperor",
+      "shahanshah": "Shahanshah",
+      "king": "King"
+    },
+    "lanes": {
+      "prophets": "Prophets",
+      "rulers": "Rulers",
+      "rulersOf": "Rulers: {polity}",
+      "rulersIslam": "Muslim rulers",
+      "attested": "attested dates",
+      "traditional": "traditional dates",
+      "noProphets": "No prophets with dates in the published data; undated ones are not placed.",
+      "noRulers": "No dated reigns in the published data for this selection."
+    }
   }
 }

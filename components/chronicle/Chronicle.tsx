@@ -21,6 +21,7 @@ import {
   type SourceRef,
 } from '@/lib/chronicle/select';
 import { useChronicleData } from '@/lib/chronicle/useChronicleData';
+import { aliveAt } from '@/lib/figures/keyFigures';
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { DURATION, EASE } from '@/lib/motion';
 import { useAtlas } from '@/lib/store/provider';
@@ -152,6 +153,16 @@ const ChronicleView = memo(function ChronicleView({
   const [tab, setTab] = useState<Tab>('overview');
   const [profile, setProfile] = useState<string | null>(null);
   const opener = useRef<HTMLButtonElement | null>(null);
+  /** Where focus returns on Back: this list, or the Key figures panel beside the map. */
+  const openedFrom = useRef<'list' | 'panel'>('list');
+  // The Key figures panel (and the timeline lanes) open a person here.
+  const figureRequest = useAtlas((s) => s.figureRequest);
+  useEffect(() => {
+    if (!figureRequest) return;
+    openedFrom.current = 'panel';
+    setTab('people');
+    setProfile(figureRequest.id);
+  }, [figureRequest]);
   const tabRefs = useRef<Record<Tab, HTMLButtonElement | null>>({
     overview: null,
     documents: null,
@@ -170,9 +181,13 @@ const ChronicleView = memo(function ChronicleView({
     return p ? ((locale === 'ar' ? p[1] : null) ?? p[0]) : id;
   };
 
-  // A profile closes when its person is no longer in the moment.
+  // A profile closes when its person is no longer alive (or reigning) at the moment shown.
+  // (Focus does not close it: the panel may open someone outside the focus.)
+  const candidate = profile ? figuresById.get(profile) : undefined;
   const profileFigure =
-    profile && sel?.figures.some((f) => f.id === profile) ? figuresById.get(profile) : undefined;
+    candidate && (sel?.figures.some((f) => f.id === profile) || aliveAt(candidate, shownTime))
+      ? candidate
+      : undefined;
   useEffect(() => {
     if (profileFigure) document.getElementById('figure-profile-name')?.focus();
   }, [profileFigure]);
@@ -262,6 +277,7 @@ const ChronicleView = memo(function ChronicleView({
                     className="t-body-sm min-h-11 text-start underline-offset-2 hover:text-(--accent) hover:underline"
                     onClick={(e) => {
                       opener.current = e.currentTarget;
+                      openedFrom.current = 'list';
                       setTab('people');
                       setProfile(f.id);
                     }}
@@ -318,12 +334,12 @@ const ChronicleView = memo(function ChronicleView({
             locale={locale}
             onBack={() => {
               setProfile(null);
+              const target =
+                openedFrom.current === 'panel'
+                  ? `[data-key-figure="${profileFigure.id}"]`
+                  : `[data-figure="${profileFigure.id}"]`;
               requestAnimationFrame(() =>
-                (
-                  document.querySelector(
-                    `[data-figure="${profileFigure.id}"]`,
-                  ) as HTMLButtonElement | null
-                )?.focus(),
+                (document.querySelector(target) as HTMLButtonElement | null)?.focus(),
               );
             }}
           />
@@ -337,6 +353,7 @@ const ChronicleView = memo(function ChronicleView({
                 locale={locale}
                 onOpen={(id, el) => {
                   opener.current = el;
+                  openedFrom.current = 'list';
                   setProfile(id);
                 }}
               />

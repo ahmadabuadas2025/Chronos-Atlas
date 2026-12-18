@@ -50,6 +50,8 @@ for (const locale of ['en', 'ar'] as const) {
       const cps = await kitos.evaluate((h) =>
         [...(h.textContent ?? '')].map((c) => c.codePointAt(0)!.toString(16)),
       );
+      // Reversed text would start with U+0633.
+      expect(cps[0], 'first code point').toBe('62d');
       expect(cps).toEqual(['62d', '631', '628', '20', '643', '64a', '62a', '648', '633']);
     } else await expect(kitos).toHaveText('Kitos War');
     await page.screenshot({ path: `docs/screenshots/chronicle-${locale}-117ce-overview.png` });

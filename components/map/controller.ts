@@ -422,6 +422,19 @@ export class MapController {
     this.o.reducedMotion = on;
   }
 
+  /** Fly to a point (a figure's capital), keeping at least regional zoom. Jumps under reduced motion. */
+  flyTo(lon: number, lat: number) {
+    const zoom = Math.max(this.map.getZoom(), 4);
+    if (this.o.reducedMotion) this.map.jumpTo({ center: [lon, lat], zoom });
+    else this.map.flyTo({ center: [lon, lat], zoom, duration: 1600, essential: false });
+  }
+
+  /** The camera centre, [lon, lat] (for tests and the URL-less view state). */
+  center(): [number, number] {
+    const c = this.map.getCenter();
+    return [c.lng, c.lat];
+  }
+
   zoomBy(delta: number) {
     this.map.easeTo({ zoom: this.map.getZoom() + delta, duration: this.o.reducedMotion ? 0 : 250 });
   }

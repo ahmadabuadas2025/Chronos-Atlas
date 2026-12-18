@@ -380,6 +380,11 @@
         "ar": "مدينة",
         "reviewed": false
       }
+    },
+    "arFromWikidata": {
+      "en": "Arabic name from Wikidata, not yet reviewed",
+      "ar": "الاسم العربي من ويكي بيانات، لم يُراجَع بعد",
+      "reviewed": false
     }
   },
   "stats": {
@@ -1851,6 +1856,159 @@
       "en": "About 11,000 place names, mostly from Pleiades, have no Arabic yet; they are shown in English.",
       "ar": "نحو ١١٬٠٠٠ اسم مكان، معظمها من بلياديس، ليس لها اسم عربي بعد؛ وتظهر بالإنجليزية.",
       "reviewed": false
+    }
+  },
+  "figures": {
+    "title": {
+      "en": "Key figures",
+      "ar": "أبرز الأعلام",
+      "reviewed": false
+    },
+    "filtersLabel": {
+      "en": "Show",
+      "ar": "عرض",
+      "reviewed": false
+    },
+    "filters": {
+      "all": {
+        "en": "All",
+        "ar": "الكل",
+        "reviewed": false
+      },
+      "prophets": {
+        "en": "Prophets",
+        "ar": "الأنبياء",
+        "reviewed": false
+      },
+      "rulers": {
+        "en": "Caliphs & kings",
+        "ar": "الخلفاء والملوك",
+        "reviewed": false
+      },
+      "scholars": {
+        "en": "Scholars",
+        "ar": "العلماء",
+        "reviewed": false
+      }
+    },
+    "order": {
+      "en": "Reigning first, then by Wikipedia coverage (Wikidata sitelinks).",
+      "ar": "الحكّام القائمون أولاً، ثم بحسب التغطية في ويكيبيديا (روابط ويكي بيانات).",
+      "reviewed": false
+    },
+    "orderIslam": {
+      "en": "Caliphs and Muslim rulers first.",
+      "ar": "الخلفاء والحكّام المسلمون أولاً.",
+      "reviewed": false
+    },
+    "orderProphets": {
+      "en": "Prophets first.",
+      "ar": "الأنبياء أولاً.",
+      "reviewed": false
+    },
+    "none": {
+      "en": "No one in the published data for this moment and filter.",
+      "ar": "لا أحد في البيانات المنشورة لهذه اللحظة ولهذا التصنيف.",
+      "reviewed": false
+    },
+    "loading": {
+      "en": "Loading figures…",
+      "ar": "جارٍ تحميل الأعلام…",
+      "reviewed": false
+    },
+    "reigning": {
+      "en": "reigning",
+      "ar": "في الحكم",
+      "reviewed": false
+    },
+    "open": {
+      "en": "open profile, show on map",
+      "ar": "فتح الملف وإظهاره على الخريطة",
+      "reviewed": false
+    },
+    "roles": {
+      "prophet": {
+        "en": "Prophet",
+        "ar": "نبي",
+        "reviewed": false
+      },
+      "merchant": {
+        "en": "Merchant",
+        "ar": "تاجر",
+        "reviewed": false
+      },
+      "caliph": {
+        "en": "Caliph",
+        "ar": "خليفة",
+        "reviewed": false
+      },
+      "scholar": {
+        "en": "Scholar",
+        "ar": "عالم",
+        "reviewed": false
+      },
+      "general": {
+        "en": "General",
+        "ar": "قائد عسكري",
+        "reviewed": false
+      },
+      "emperor": {
+        "en": "Emperor",
+        "ar": "إمبراطور",
+        "reviewed": false
+      },
+      "shahanshah": {
+        "en": "Shahanshah",
+        "ar": "شاهنشاه",
+        "reviewed": false
+      },
+      "king": {
+        "en": "King",
+        "ar": "ملك",
+        "reviewed": false
+      }
+    },
+    "lanes": {
+      "prophets": {
+        "en": "Prophets",
+        "ar": "الأنبياء",
+        "reviewed": false
+      },
+      "rulers": {
+        "en": "Rulers",
+        "ar": "الحكّام",
+        "reviewed": false
+      },
+      "rulersOf": {
+        "en": "Rulers: {polity}",
+        "ar": "حكّام: {polity}",
+        "reviewed": false
+      },
+      "rulersIslam": {
+        "en": "Muslim rulers",
+        "ar": "الحكّام المسلمون",
+        "reviewed": false
+      },
+      "attested": {
+        "en": "attested dates",
+        "ar": "تواريخ موثّقة",
+        "reviewed": false
+      },
+      "traditional": {
+        "en": "traditional dates",
+        "ar": "تواريخ تقليدية",
+        "reviewed": false
+      },
+      "noProphets": {
+        "en": "No prophets with dates in the published data; undated ones are not placed.",
+        "ar": "لا أنبياء بتواريخ في البيانات المنشورة؛ ولا يوضع غير المؤرَّخين على الخط.",
+        "reviewed": false
+      },
+      "noRulers": {
+        "en": "No dated reigns in the published data for this selection.",
+        "ar": "لا فترات حكم مؤرَّخة في البيانات المنشورة لهذا الاختيار.",
+        "reviewed": false
+      }
     }
   }
 }

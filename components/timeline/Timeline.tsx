@@ -29,6 +29,7 @@ import { TimeLabel } from '@/components/shell/TimeLabel';
 import { useElementWidth, useTextMeasure } from './hooks';
 import type { TimelineEra, TimelineMarker } from '@/lib/data/timelineLane';
 import { MarkerLane } from './MarkerLane';
+import { FigureLane, useRulerLaneTitle } from './FigureLane';
 
 export type { TimelineEra };
 
@@ -38,7 +39,8 @@ export interface TimelineProps {
   markers: TimelineMarker[];
 }
 
-const ROWS = 'grid-rows-[3rem_2rem_2.75rem]';
+// Axis, eras, deep-time markers, Prophets (2 label rows), Rulers (3 label rows): see FigureLane.
+const ROWS = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem]';
 const ZOOM_STEP = 2;
 const pct = (f: number) => `${f * 100}%`;
 
@@ -51,6 +53,8 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
   const locale = useLocale() as Locale;
   const dir = dirFor(locale);
   const t = useTranslations('timeline');
+  const tf = useTranslations('figures.lanes');
+  const rulersTitle = useRulerLaneTitle(locale);
   const time = useAtlas((s) => s.time);
   const focus = useAtlas((s) => s.focus);
   const setTime = useAtlas((s) => s.setTime);
@@ -260,6 +264,10 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
           <span />
           <span className="self-center">{t('laneEras')}</span>
           <span className="self-center">{t('laneMarkers')}</span>
+          <span className="self-start pt-0.5">{tf('prophets')}</span>
+          <span className="self-start pt-0.5" data-testid="lane-rulers-title">
+            {rulersTitle}
+          </span>
         </div>
 
         {/* Plot: axis + lanes + handle */}
@@ -348,6 +356,10 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
             locale={locale}
             onSelect={setTime}
           />
+
+          {/* People: Prophets and Rulers */}
+          <FigureLane kind="prophets" view={view} width={width} locale={locale} measure={measure} />
+          <FigureLane kind="rulers" view={view} width={width} locale={locale} measure={measure} />
 
           {/* Handle: the slider */}
           {handleF >= 0 && handleF <= 1 ? (

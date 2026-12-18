@@ -13,6 +13,7 @@ import type {
   PointLike,
 } from 'maplibre-gl';
 import { colors } from '@/lib/design/tokens';
+import { DISABLED_SOURCES } from '@/lib/flags';
 import type { Bounds } from '@/lib/map/geoIndex';
 import {
   creditedSources,
@@ -26,6 +27,8 @@ import {
 export interface PlaceProps {
   n: string;
   a?: string;
+  /** Where the Arabic name comes from when not the dataset itself ('wd' = Wikidata, unreviewed). */
+  as?: 'wd';
   s: number;
   e: number;
   c: 0 | 1 | 2;
@@ -138,6 +141,8 @@ export class OverlayLayers {
     fetch('/data/overlays/manifest.json')
       .then((r) => (r.ok ? (r.json() as Promise<OverlayManifest>) : null))
       .then((m) => {
+        // Datasets turned off by a flag are never loaded or credited.
+        if (m) m.packs = m.packs.filter((p) => !p.sources.some((s) => DISABLED_SOURCES.has(s)));
         this.manifest = m;
         if (this.last) this.update(this.last);
       })
@@ -219,6 +224,7 @@ export class OverlayLayers {
           props: {
             n: String(p.n ?? ''),
             a: typeof p.a === 'string' ? p.a : undefined,
+            as: p.as === 'wd' ? 'wd' : undefined,
             s: Number(p.s),
             e: Number(p.e),
             c: Number(p.c) as 0 | 1 | 2,

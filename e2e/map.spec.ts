@@ -1,5 +1,8 @@
 import { expect, test, type Page } from '@playwright/test';
 
+/** Same rule as next.config.ts for a production build (the e2e tests run against one). */
+const ALTHURAYYA = process.env.ENABLE_ALTHURAYYA === '1';
+
 /** Phase 5: the world map. Screenshots land in docs/screenshots/map-<locale>-<moment>.png. */
 
 const MOMENTS = [
@@ -127,12 +130,15 @@ test('roads and places: sourced layers per moment, credited, small at world zoom
   for (const [path, n] of Object.entries(sizes)) expect(n, path).toBeLessThan(100 * 1024);
   await page.screenshot({ path: 'docs/screenshots/map-en-117ce-roads.png' });
 
-  // 900 CE: al-Ṯurayyā routes and toponyms, Arabic names in the Arabic UI.
+  // 900 CE: Pažout's roads; al-Ṯurayyā routes and toponyms only when the build has
+  // ENABLE_ALTHURAYYA=1 (off by default in production builds until reuse is confirmed).
   await page.goto('/ar?t=900');
   await ready(page);
   await page.getByLabel('الطرق والمسالك').check();
-  await expect(page.getByTestId('map-credit-overlays')).toContainText('الثريا');
-  await expect(page.getByTestId('map-credit-overlays')).toContainText('باجوت');
+  const islamic = page.getByTestId('map-credit-overlays');
+  await expect(islamic).toContainText('باجوت');
+  if (ALTHURAYYA) await expect(islamic).toContainText('الثريا');
+  else await expect(islamic).not.toContainText('الثريا');
   await page.screenshot({ path: 'docs/screenshots/map-ar-900ce-roads.png' });
 });
 
@@ -143,11 +149,14 @@ test('the methodology page credits every map dataset', async ({ page }) => {
   await expect(page.getByTestId('attribution-attrItinere')).toContainText(
     '10.5281/zenodo.17122148',
   );
-  await expect(page.getByTestId('attribution-attrThurayya')).toContainText('CC BY 4.0');
+  if (ALTHURAYYA)
+    await expect(page.getByTestId('attribution-attrThurayya')).toContainText('CC BY 4.0');
+  else await expect(page.getByTestId('attribution-attrThurayya')).toHaveCount(0);
   await expect(page.getByTestId('attribution-attrPazout')).toContainText('10.5281/zenodo.21904951');
   await expect(page.getByTestId('attribution-attrPleiades')).toContainText('CC BY 3.0');
-  for (const id of ['itinere', 'althurayya', 'pazout-levant-roads', 'pleiades'])
+  for (const id of ['itinere', 'pazout-levant-roads', 'pleiades'])
     await expect(page.getByTestId(`source-${id}`)).toBeVisible();
+  await expect(page.getByTestId('source-althurayya')).toHaveCount(ALTHURAYYA ? 1 : 0);
 });
 
 test('/review is not served unless ATLAS_SHOW_DRAFTS=1', async ({ page }) => {

@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { Suspense, type ReactNode } from 'react';
 import { Chronicle } from '@/components/chronicle/Chronicle';
+import { KeyFigures } from '@/components/figures/KeyFigures';
 import { Timeline } from '@/components/timeline/Timeline';
 import { getDataSource } from '@/lib/data/static';
 import { deepTimeLane } from '@/lib/data/timelineLane';
@@ -53,28 +54,35 @@ export async function AppShell({
               {subtitle ? <p className="t-body text-(--fg-muted)">{subtitle}</p> : null}
             </div>
 
-            <section
-              id="map-stage"
-              tabIndex={-1}
-              aria-label={t('map.label')}
-              className="relative m-4 min-h-[28rem] flex-1 overflow-hidden border border-(--line) bg-ocean"
-            >
-              {stage ?? (
-                <>
-                  <ul
-                    aria-label={t('stats.label')}
-                    className="absolute start-3 top-3 flex flex-wrap gap-2"
-                  >
-                    <li className="t-caption border border-(--line) bg-panel px-3 py-1 text-(--fg-muted)">
-                      {t('noData')}
-                    </li>
-                  </ul>
-                  <div className="t-body grid h-full place-items-center p-8 text-center text-(--fg-muted)">
-                    {children ?? <p>{t('map.placeholder')}</p>}
-                  </div>
-                </>
-              )}
-            </section>
+            <div className="m-4 flex min-h-0 flex-1 flex-col gap-3 xl:flex-row">
+              <section
+                id="map-stage"
+                tabIndex={-1}
+                aria-label={t('map.label')}
+                className="relative min-h-[28rem] min-w-0 flex-1 overflow-hidden border border-(--line) bg-ocean"
+              >
+                {stage ?? (
+                  <>
+                    <ul
+                      aria-label={t('stats.label')}
+                      className="absolute start-3 top-3 flex flex-wrap gap-2"
+                    >
+                      <li className="t-caption border border-(--line) bg-panel px-3 py-1 text-(--fg-muted)">
+                        {t('noData')}
+                      </li>
+                    </ul>
+                    <div className="t-body grid h-full place-items-center p-8 text-center text-(--fg-muted)">
+                      {children ?? <p>{t('map.placeholder')}</p>}
+                    </div>
+                  </>
+                )}
+              </section>
+              {/* Key figures beside the map (below it on narrower screens). A fixed box: the
+                  list scrolls inside it, so who is listed never resizes the map canvas. */}
+              <div className="relative h-80 xl:h-auto xl:w-80">
+                <KeyFigures />
+              </div>
+            </div>
 
             <section
               aria-label={t('events.title')}

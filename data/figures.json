@@ -43,7 +43,11 @@
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 293,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "khadijah",
@@ -85,7 +89,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 96,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "abu-bakr",
@@ -140,7 +148,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 130,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "umar",
@@ -195,7 +207,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 154,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "uthman",
@@ -251,7 +267,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 109,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "ali",
@@ -306,7 +326,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 152,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "aisha",
@@ -349,7 +373,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 108,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "khalid-ibn-al-walid",
@@ -395,7 +423,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 77,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "heraclius",
@@ -456,7 +488,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 90,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "khosrow-ii",
@@ -509,7 +545,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 62,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "yazdegerd-iii",
@@ -562,7 +602,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 53,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "taizong",
@@ -615,7 +659,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 57,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "harsha",
@@ -659,7 +707,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 53,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "trajan",
@@ -712,7 +764,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 116,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "hadrian",
@@ -765,7 +821,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 113,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "emperor-an-of-han",
@@ -818,7 +878,11 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 27,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "adam",
@@ -859,7 +923,11 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "sitelinks": {
+      "count": 43,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "nuh",
@@ -900,7 +968,11 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "sitelinks": {
+      "count": 44,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "ibrahim",
@@ -941,7 +1013,11 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "sitelinks": {
+      "count": 57,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "musa",
@@ -982,7 +1058,11 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "sitelinks": {
+      "count": 45,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "isa",
@@ -1023,7 +1103,11 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "sitelinks": {
+      "count": 78,
+      "retrieved": "2026-12-18"
+    }
   },
   {
     "id": "muawiya",
@@ -1078,6 +1162,10 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "sitelinks": {
+      "count": 91,
+      "retrieved": "2026-12-18"
+    }
   }
 ]

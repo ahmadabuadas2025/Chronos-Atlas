@@ -1,3 +1,4 @@
+import { DISABLED_SOURCES } from '@/lib/flags';
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
@@ -26,8 +27,17 @@ const DATASETS = [
   'althurayya',
   'pazout-levant-roads',
   'pleiades',
-] as const;
-const ATTRIBUTIONS = ['attrItinere', 'attrThurayya', 'attrPazout', 'attrPleiades'] as const;
+].filter((id) => !DISABLED_SOURCES.has(id));
+const ATTRIBUTIONS = (
+  [
+    ['attrItinere', 'itinere'],
+    ['attrThurayya', 'althurayya'],
+    ['attrPazout', 'pazout-levant-roads'],
+    ['attrPleiades', 'pleiades'],
+  ] as const
+)
+  .filter(([, id]) => !DISABLED_SOURCES.has(id))
+  .map(([k]) => k);
 
 export default async function MethodologyPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;

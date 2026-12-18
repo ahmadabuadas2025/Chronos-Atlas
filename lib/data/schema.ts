@@ -339,6 +339,15 @@ export const figure = z
     religious: z.boolean(),
     wikidata_qid: wikidataQid.nullable(),
     openiti_id: openitiId.nullable(),
+    /**
+     * Wikidata sitelink count (articles across Wikipedias and sister projects), with the
+     * date read. Orders the Key figures panel only; not a claim about importance.
+     */
+    sitelinks: z
+      .object({ count: z.number().int().nonnegative(), retrieved: z.iso.date() })
+      .strict()
+      .nullable()
+      .default(null),
     ...textFields,
     ...sourcedFields,
   })

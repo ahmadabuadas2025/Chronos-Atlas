@@ -49,3 +49,30 @@ export function Medallion({ name, honorific, size = 'md' }: MedallionProps) {
     </figure>
   );
 }
+
+/**
+ * A small medallion mark for lists (the Key figures panel): the same frame with the name's
+ * first letter. Like Medallion, it has no image prop, so it can stand for anyone, prophets
+ * included.
+ */
+export function MedallionMark({ name, lang }: { name: string; lang?: string }) {
+  const initial = [...name.trim()][0] ?? '';
+  return (
+    <span
+      aria-hidden="true"
+      className="relative grid size-11 shrink-0 place-items-center text-(--accent)"
+    >
+      <svg viewBox="0 0 100 100" className="absolute inset-0 size-full" focusable="false">
+        <circle cx="50" cy="50" r="47" fill="none" stroke="currentColor" strokeWidth="3" />
+        <g fill="none" stroke="currentColor" strokeWidth="2" opacity="0.55">
+          <rect x="24" y="24" width="52" height="52" />
+          <rect x="24" y="24" width="52" height="52" transform="rotate(45 50 50)" />
+        </g>
+        <circle cx="50" cy="50" r="30" fill="var(--bg)" stroke="currentColor" strokeWidth="2" />
+      </svg>
+      <span lang={lang} className="relative t-body font-semibold leading-none text-(--fg)">
+        {initial}
+      </span>
+    </span>
+  );
+}

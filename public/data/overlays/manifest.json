@@ -780,24 +780,39 @@
    }
   },
   {
-   "id": "routes-islamic-z0",
+   "id": "routes-th-z0",
    "kind": "routes",
-   "url": "/data/overlays/routes-islamic-z0.json",
-   "s": 650,
-   "e": 1517,
+   "url": "/data/overlays/routes-th-z0.json",
+   "s": 800,
+   "e": 1000,
    "minzoom": 0,
    "maxzoom": 4,
    "bbox": null,
-   "bytes": 47011,
+   "bytes": 35863,
    "sources": [
-    "althurayya",
-    "pazout-levant-roads"
+    "althurayya"
    ],
    "spans": {
     "althurayya": [
      800,
      1000
-    ],
+    ]
+   }
+  },
+  {
+   "id": "routes-pz-z0",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz-z0.json",
+   "s": 650,
+   "e": 1517,
+   "minzoom": 0,
+   "maxzoom": 4,
+   "bbox": null,
+   "bytes": 11189,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
     "pazout-levant-roads": [
      650,
      1517
@@ -2863,10 +2878,9 @@
    "minzoom": 0,
    "maxzoom": 24,
    "bbox": null,
-   "bytes": 71286,
+   "bytes": 54166,
    "sources": [
     "pleiades",
-    "althurayya",
     "pazout-levant-roads"
    ],
    "spans": {
@@ -2874,13 +2888,29 @@
      -5000,
      2026
     ],
-    "althurayya": [
-     800,
-     1000
-    ],
     "pazout-levant-roads": [
      650,
      1517
+    ]
+   }
+  },
+  {
+   "id": "cities-major-th",
+   "kind": "cities",
+   "url": "/data/overlays/cities-major-th.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 0,
+   "maxzoom": 24,
+   "bbox": null,
+   "bytes": 21101,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
     ]
    }
   },
@@ -2898,7 +2928,7 @@
     0,
     40
    ],
-   "bytes": 65072,
+   "bytes": 66654,
    "sources": [
     "pleiades"
    ],
@@ -2923,7 +2953,7 @@
     0,
     50
    ],
-   "bytes": 51522,
+   "bytes": 52172,
    "sources": [
     "pleiades"
    ],
@@ -2948,7 +2978,7 @@
     0,
     60
    ],
-   "bytes": 20122,
+   "bytes": 20261,
    "sources": [
     "pleiades"
    ],
@@ -2998,7 +3028,7 @@
     10,
     40
    ],
-   "bytes": 180342,
+   "bytes": 181534,
    "sources": [
     "pleiades"
    ],
@@ -3023,7 +3053,7 @@
     10,
     50
    ],
-   "bytes": 127097,
+   "bytes": 130051,
    "sources": [
     "pleiades"
    ],
@@ -3048,7 +3078,7 @@
     10,
     60
    ],
-   "bytes": 27813,
+   "bytes": 28383,
    "sources": [
     "pleiades"
    ],
@@ -3073,7 +3103,7 @@
     20,
     30
    ],
-   "bytes": 4039,
+   "bytes": 4153,
    "sources": [
     "pleiades"
    ],
@@ -3098,7 +3128,7 @@
     20,
     40
    ],
-   "bytes": 97910,
+   "bytes": 100129,
    "sources": [
     "pleiades"
    ],
@@ -3123,7 +3153,7 @@
     20,
     50
    ],
-   "bytes": 157252,
+   "bytes": 164341,
    "sources": [
     "pleiades"
    ],
@@ -3148,7 +3178,7 @@
     20,
     60
    ],
-   "bytes": 12279,
+   "bytes": 12438,
    "sources": [
     "pleiades"
    ],
@@ -3173,7 +3203,7 @@
     30,
     30
    ],
-   "bytes": 5441,
+   "bytes": 5742,
    "sources": [
     "pleiades"
    ],
@@ -3198,7 +3228,7 @@
     30,
     40
    ],
-   "bytes": 248017,
+   "bytes": 250547,
    "sources": [
     "pleiades"
    ],
@@ -3223,7 +3253,7 @@
     30,
     50
    ],
-   "bytes": 111356,
+   "bytes": 112891,
    "sources": [
     "pleiades"
    ],
@@ -3273,7 +3303,7 @@
     40,
     0
    ],
-   "bytes": 188,
+   "bytes": 228,
    "sources": [
     "pleiades"
    ],
@@ -3298,7 +3328,7 @@
     40,
     -20
    ],
-   "bytes": 198,
+   "bytes": 244,
    "sources": [
     "pleiades"
    ],
@@ -3323,7 +3353,7 @@
     40,
     20
    ],
-   "bytes": 5933,
+   "bytes": 6018,
    "sources": [
     "pleiades"
    ],
@@ -3348,7 +3378,7 @@
     40,
     30
    ],
-   "bytes": 56389,
+   "bytes": 58223,
    "sources": [
     "pleiades"
    ],
@@ -3373,7 +3403,7 @@
     40,
     40
    ],
-   "bytes": 191095,
+   "bytes": 196142,
    "sources": [
     "pleiades"
    ],
@@ -3398,7 +3428,7 @@
     40,
     50
    ],
-   "bytes": 63844,
+   "bytes": 64405,
    "sources": [
     "pleiades"
    ],
@@ -3473,7 +3503,7 @@
     50,
     20
    ],
-   "bytes": 7306,
+   "bytes": 7423,
    "sources": [
     "pleiades"
    ],
@@ -3498,7 +3528,7 @@
     50,
     30
    ],
-   "bytes": 2001,
+   "bytes": 2028,
    "sources": [
     "pleiades"
    ],
@@ -3523,7 +3553,7 @@
     50,
     40
    ],
-   "bytes": 71769,
+   "bytes": 72749,
    "sources": [
     "pleiades"
    ],
@@ -3548,7 +3578,7 @@
     50,
     50
    ],
-   "bytes": 20333,
+   "bytes": 20524,
    "sources": [
     "pleiades"
    ],
@@ -3598,7 +3628,7 @@
     60,
     20
    ],
-   "bytes": 639,
+   "bytes": 670,
    "sources": [
     "pleiades"
    ],
@@ -3623,7 +3653,7 @@
     60,
     30
    ],
-   "bytes": 6560,
+   "bytes": 6818,
    "sources": [
     "pleiades"
    ],
@@ -3648,7 +3678,7 @@
     60,
     40
    ],
-   "bytes": 9936,
+   "bytes": 10049,
    "sources": [
     "pleiades"
    ],
@@ -3698,7 +3728,7 @@
     70,
     30
    ],
-   "bytes": 2645,
+   "bytes": 2718,
    "sources": [
     "pleiades"
    ],
@@ -3723,7 +3753,7 @@
     70,
     40
    ],
-   "bytes": 19618,
+   "bytes": 19766,
    "sources": [
     "pleiades"
    ],
@@ -3798,7 +3828,7 @@
     80,
     10
    ],
-   "bytes": 3452,
+   "bytes": 3512,
    "sources": [
     "pleiades"
    ],
@@ -3823,7 +3853,7 @@
     80,
     20
    ],
-   "bytes": 12882,
+   "bytes": 13043,
    "sources": [
     "pleiades"
    ],
@@ -3848,7 +3878,7 @@
     80,
     30
    ],
-   "bytes": 6897,
+   "bytes": 7069,
    "sources": [
     "pleiades"
    ],
@@ -3873,7 +3903,7 @@
     80,
     40
    ],
-   "bytes": 3505,
+   "bytes": 3568,
    "sources": [
     "pleiades"
    ],
@@ -3948,7 +3978,7 @@
     90,
     10
    ],
-   "bytes": 2870,
+   "bytes": 2905,
    "sources": [
     "pleiades"
    ],
@@ -3973,7 +4003,7 @@
     90,
     20
    ],
-   "bytes": 4574,
+   "bytes": 4658,
    "sources": [
     "pleiades"
    ],
@@ -3998,7 +4028,7 @@
     90,
     30
    ],
-   "bytes": 4962,
+   "bytes": 5212,
    "sources": [
     "pleiades"
    ],
@@ -4060,9 +4090,9 @@
    }
   },
   {
-   "id": "cities-islamic--1_3",
+   "id": "cities-th--1_3",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic--1_3.json",
+   "url": "/data/overlays/cities-th--1_3.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4085,9 +4115,9 @@
    }
   },
   {
-   "id": "cities-islamic--1_4",
+   "id": "cities-th--1_4",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic--1_4.json",
+   "url": "/data/overlays/cities-th--1_4.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4110,9 +4140,9 @@
    }
   },
   {
-   "id": "cities-islamic-0_3",
+   "id": "cities-th-0_3",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-0_3.json",
+   "url": "/data/overlays/cities-th-0_3.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4135,9 +4165,9 @@
    }
   },
   {
-   "id": "cities-islamic-0_4",
+   "id": "cities-th-0_4",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-0_4.json",
+   "url": "/data/overlays/cities-th-0_4.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4160,9 +4190,9 @@
    }
   },
   {
-   "id": "cities-islamic-1_2",
+   "id": "cities-th-1_2",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-1_2.json",
+   "url": "/data/overlays/cities-th-1_2.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4185,9 +4215,9 @@
    }
   },
   {
-   "id": "cities-islamic-1_3",
+   "id": "cities-th-1_3",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-1_3.json",
+   "url": "/data/overlays/cities-th-1_3.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4210,9 +4240,9 @@
    }
   },
   {
-   "id": "cities-islamic-2_2",
+   "id": "cities-th-2_2",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-2_2.json",
+   "url": "/data/overlays/cities-th-2_2.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4235,9 +4265,9 @@
    }
   },
   {
-   "id": "cities-islamic-2_3",
+   "id": "cities-th-2_3",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-2_3.json",
+   "url": "/data/overlays/cities-th-2_3.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4260,9 +4290,9 @@
    }
   },
   {
-   "id": "cities-islamic-3_1",
+   "id": "cities-th-3_1",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-3_1.json",
+   "url": "/data/overlays/cities-th-3_1.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4285,11 +4315,11 @@
    }
   },
   {
-   "id": "cities-islamic-3_2",
+   "id": "cities-th-3_2",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-3_2.json",
-   "s": 650,
-   "e": 1517,
+   "url": "/data/overlays/cities-th-3_2.json",
+   "s": 800,
+   "e": 1000,
    "minzoom": 4,
    "maxzoom": 24,
    "bbox": [
@@ -4298,28 +4328,23 @@
     40,
     30
    ],
-   "bytes": 16522,
+   "bytes": 15929,
    "sources": [
-    "althurayya",
-    "pazout-levant-roads"
+    "althurayya"
    ],
    "spans": {
     "althurayya": [
      800,
      1000
-    ],
-    "pazout-levant-roads": [
-     650,
-     1517
     ]
    }
   },
   {
-   "id": "cities-islamic-3_3",
+   "id": "cities-th-3_3",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-3_3.json",
-   "s": 650,
-   "e": 1517,
+   "url": "/data/overlays/cities-th-3_3.json",
+   "s": 800,
+   "e": 1000,
    "minzoom": 4,
    "maxzoom": 24,
    "bbox": [
@@ -4328,26 +4353,21 @@
     40,
     40
    ],
-   "bytes": 101633,
+   "bytes": 45720,
    "sources": [
-    "althurayya",
-    "pazout-levant-roads"
+    "althurayya"
    ],
    "spans": {
     "althurayya": [
      800,
      1000
-    ],
-    "pazout-levant-roads": [
-     650,
-     1517
     ]
    }
   },
   {
-   "id": "cities-islamic-3_4",
+   "id": "cities-th-3_4",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-3_4.json",
+   "url": "/data/overlays/cities-th-3_4.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4370,9 +4390,9 @@
    }
   },
   {
-   "id": "cities-islamic-4_1",
+   "id": "cities-th-4_1",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-4_1.json",
+   "url": "/data/overlays/cities-th-4_1.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4395,9 +4415,9 @@
    }
   },
   {
-   "id": "cities-islamic-4_2",
+   "id": "cities-th-4_2",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-4_2.json",
+   "url": "/data/overlays/cities-th-4_2.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4420,11 +4440,11 @@
    }
   },
   {
-   "id": "cities-islamic-4_3",
+   "id": "cities-th-4_3",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-4_3.json",
-   "s": 650,
-   "e": 1517,
+   "url": "/data/overlays/cities-th-4_3.json",
+   "s": 800,
+   "e": 1000,
    "minzoom": 4,
    "maxzoom": 24,
    "bbox": [
@@ -4433,26 +4453,21 @@
     50,
     40
    ],
-   "bytes": 44663,
+   "bytes": 44061,
    "sources": [
-    "althurayya",
-    "pazout-levant-roads"
+    "althurayya"
    ],
    "spans": {
     "althurayya": [
      800,
      1000
-    ],
-    "pazout-levant-roads": [
-     650,
-     1517
     ]
    }
   },
   {
-   "id": "cities-islamic-4_4",
+   "id": "cities-th-4_4",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-4_4.json",
+   "url": "/data/overlays/cities-th-4_4.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4475,9 +4490,9 @@
    }
   },
   {
-   "id": "cities-islamic-4_5",
+   "id": "cities-th-4_5",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-4_5.json",
+   "url": "/data/overlays/cities-th-4_5.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4500,9 +4515,9 @@
    }
   },
   {
-   "id": "cities-islamic-5_2",
+   "id": "cities-th-5_2",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-5_2.json",
+   "url": "/data/overlays/cities-th-5_2.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4525,9 +4540,9 @@
    }
   },
   {
-   "id": "cities-islamic-5_3",
+   "id": "cities-th-5_3",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-5_3.json",
+   "url": "/data/overlays/cities-th-5_3.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4550,9 +4565,9 @@
    }
   },
   {
-   "id": "cities-islamic-5_4",
+   "id": "cities-th-5_4",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-5_4.json",
+   "url": "/data/overlays/cities-th-5_4.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4575,9 +4590,9 @@
    }
   },
   {
-   "id": "cities-islamic-6_2",
+   "id": "cities-th-6_2",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-6_2.json",
+   "url": "/data/overlays/cities-th-6_2.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4600,9 +4615,9 @@
    }
   },
   {
-   "id": "cities-islamic-6_3",
+   "id": "cities-th-6_3",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-6_3.json",
+   "url": "/data/overlays/cities-th-6_3.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4625,9 +4640,9 @@
    }
   },
   {
-   "id": "cities-islamic-6_4",
+   "id": "cities-th-6_4",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-6_4.json",
+   "url": "/data/overlays/cities-th-6_4.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4650,9 +4665,9 @@
    }
   },
   {
-   "id": "cities-islamic-7_1",
+   "id": "cities-th-7_1",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-7_1.json",
+   "url": "/data/overlays/cities-th-7_1.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4675,9 +4690,9 @@
    }
   },
   {
-   "id": "cities-islamic-7_2",
+   "id": "cities-th-7_2",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-7_2.json",
+   "url": "/data/overlays/cities-th-7_2.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4700,9 +4715,9 @@
    }
   },
   {
-   "id": "cities-islamic-7_3",
+   "id": "cities-th-7_3",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-7_3.json",
+   "url": "/data/overlays/cities-th-7_3.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4725,9 +4740,9 @@
    }
   },
   {
-   "id": "cities-islamic-7_4",
+   "id": "cities-th-7_4",
    "kind": "cities",
-   "url": "/data/overlays/cities-islamic-7_4.json",
+   "url": "/data/overlays/cities-th-7_4.json",
    "s": 800,
    "e": 1000,
    "minzoom": 4,
@@ -4748,6 +4763,81 @@
      1000
     ]
    }
+  },
+  {
+   "id": "cities-levant-3_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-levant-3_2.json",
+   "s": 650,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 634,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     650,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "cities-levant-3_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-levant-3_3.json",
+   "s": 650,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 55954,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     650,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "cities-levant-4_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-levant-4_3.json",
+   "s": 650,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 643,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     650,
+     1517
+    ]
+   }
   }
  ],
  "inputs": {
@@ -4756,6 +4846,7 @@
   "thurayya/places.geojson": "9ceef49582106441fc63fc230a17045fdb6f5ef778f77d8c63eebbea2e2137d3",
   "pleiades/data/gis/places.csv": "a96bddc48de8150bc7b0182d477f927f8603fe76259121dbec86a59360bd0e89",
   "pleiades/data/gis/location_points.csv": "d6a8487d259dc851334951ffc8616c5d66f2a2e47052afd8982c6a6614f290b5",
+  "wd/pleiades-ar.json": "efed5d6dd542b4eb9406a29029c734660455c4f544db838e5a894d1664979095",
   "pazout/early_islamic_roads.geojson": "2209838c19a64983be8f353c271499e2b0bab9f464992391b505cdc12fa051e3",
   "pazout/early_islamic_sites.geojson": "768b74ef9a639a5eee1ebca565e233c2483264fcc01a5b9e052859802e7a1884",
   "pazout/middle_islamic_roads.geojson": "55dafe1813b5cb1b3450466e0e99a4a8c5b395fd7d68eb406f5d9322a48c2356",

@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 346 reviewed
+- UI strings: 0 of 376 reviewed
 - Data strings: 1 of 2921 reviewed
 
 ## UI strings (messages/ar.json)
@@ -87,6 +87,7 @@ sets the entry back to unreviewed.
 | `map.placeTypes.s` | Settlement | مستوطنة |  |
 | `map.placeTypes.f` | Fort | حصن |  |
 | `map.placeTypes.u` | City | مدينة |  |
+| `map.arFromWikidata` | Arabic name from Wikidata, not yet reviewed | الاسم العربي من ويكي بيانات، لم يُراجَع بعد |  |
 | `stats.label` | Key statistics | إحصاءات رئيسية |  |
 | `stats.population` | World population | سكان العالم |  |
 | `stats.millions` | ≈ {n} million | ≈ {n} مليون |  |
@@ -360,6 +361,35 @@ sets the entry back to unreviewed.
 | `methodology.attrPleiades` | Places: Pleiades, © the Pleiades contributors, licensed under CC BY 3.0 (https://pleiades.stoa.org). Changes: settlements only; years from the attested dates of each place’s locations. | الأماكن: بلياديس، © المساهمون في بلياديس، بترخيص CC BY 3.0 (https://pleiades.stoa.org). التعديلات: المستوطنات فقط؛ السنوات من التواريخ المُثبتة لمواقع كل مكان. |  |
 | `methodology.overlayCertainty` | Roads use the same lines: solid for high, dashed for medium, dotted for low (segment or road certainty from Itiner-e and Pažout; al-Ṯurayyā routes are medium). Places: a filled dot is high, a faint dot medium, an empty ring low. | تستخدم الطرق الخطوط نفسها: متصل للعالية، متقطع للمتوسطة، منقّط للمنخفضة (يقين المقطع أو الطريق من إيتينر-إي وباجوت؛ ومسالك الثريا متوسطة). الأماكن: النقطة الممتلئة عالية، والباهتة متوسطة، والحلقة الفارغة منخفضة. |  |
 | `methodology.gapPlaceNames` | About 11,000 place names, mostly from Pleiades, have no Arabic yet; they are shown in English. | نحو ١١٬٠٠٠ اسم مكان، معظمها من بلياديس، ليس لها اسم عربي بعد؛ وتظهر بالإنجليزية. |  |
+| `figures.title` | Key figures | أبرز الأعلام |  |
+| `figures.filtersLabel` | Show | عرض |  |
+| `figures.filters.all` | All | الكل |  |
+| `figures.filters.prophets` | Prophets | الأنبياء |  |
+| `figures.filters.rulers` | Caliphs & kings | الخلفاء والملوك |  |
+| `figures.filters.scholars` | Scholars | العلماء |  |
+| `figures.order` | Reigning first, then by Wikipedia coverage (Wikidata sitelinks). | الحكّام القائمون أولاً، ثم بحسب التغطية في ويكيبيديا (روابط ويكي بيانات). |  |
+| `figures.orderIslam` | Caliphs and Muslim rulers first. | الخلفاء والحكّام المسلمون أولاً. |  |
+| `figures.orderProphets` | Prophets first. | الأنبياء أولاً. |  |
+| `figures.none` | No one in the published data for this moment and filter. | لا أحد في البيانات المنشورة لهذه اللحظة ولهذا التصنيف. |  |
+| `figures.loading` | Loading figures… | جارٍ تحميل الأعلام… |  |
+| `figures.reigning` | reigning | في الحكم |  |
+| `figures.open` | open profile, show on map | فتح الملف وإظهاره على الخريطة |  |
+| `figures.roles.prophet` | Prophet | نبي |  |
+| `figures.roles.merchant` | Merchant | تاجر |  |
+| `figures.roles.caliph` | Caliph | خليفة |  |
+| `figures.roles.scholar` | Scholar | عالم |  |
+| `figures.roles.general` | General | قائد عسكري |  |
+| `figures.roles.emperor` | Emperor | إمبراطور |  |
+| `figures.roles.shahanshah` | Shahanshah | شاهنشاه |  |
+| `figures.roles.king` | King | ملك |  |
+| `figures.lanes.prophets` | Prophets | الأنبياء |  |
+| `figures.lanes.rulers` | Rulers | الحكّام |  |
+| `figures.lanes.rulersOf` | Rulers: {polity} | حكّام: {polity} |  |
+| `figures.lanes.rulersIslam` | Muslim rulers | الحكّام المسلمون |  |
+| `figures.lanes.attested` | attested dates | تواريخ موثّقة |  |
+| `figures.lanes.traditional` | traditional dates | تواريخ تقليدية |  |
+| `figures.lanes.noProphets` | No prophets with dates in the published data; undated ones are not placed. | لا أنبياء بتواريخ في البيانات المنشورة؛ ولا يوضع غير المؤرَّخين على الخط. |  |
+| `figures.lanes.noRulers` | No dated reigns in the published data for this selection. | لا فترات حكم مؤرَّخة في البيانات المنشورة لهذا الاختيار. |  |
 
 ## Data strings (data/*.json; key = table/id field)
 
