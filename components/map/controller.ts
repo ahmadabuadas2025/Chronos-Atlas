@@ -36,6 +36,7 @@ import type { WorkerRequest, WorkerResponse } from '@/lib/map/geo.worker';
 import { placeLabels, type LabelCandidate } from '@/lib/map/labels';
 import { capitalsAt, type CapitalTuple, type MapMeta } from '@/lib/map/meta';
 import type { MapStatus, MapView } from '@/lib/map/view';
+import { OverlayLayers, type PlaceProps, type RouteProps } from './overlayLayers';
 
 type SlotName = 'pa' | 'pb';
 type DistributiveOmit<T, K extends PropertyKey> = T extends unknown ? Omit<T, K> : never;
@@ -52,7 +53,9 @@ interface Slot {
 
 export type MapHover =
   | { kind: 'polity'; x: number; y: number; props: PolityProps }
-  | { kind: 'capital'; x: number; y: number; polity: string; capital: CapitalTuple };
+  | { kind: 'capital'; x: number; y: number; polity: string; capital: CapitalTuple }
+  | { kind: 'place'; x: number; y: number; props: PlaceProps }
+  | { kind: 'route'; x: number; y: number; props: RouteProps };
 
 export interface ControllerOptions {
   container: HTMLElement;
@@ -63,6 +66,8 @@ export interface ControllerOptions {
   onView: (v: MapView) => void;
   onHover: (h: MapHover | null) => void;
   onSelect: (polity: string | null) => void;
+  /** Source ids of the routes and cities on screen (for the credit line). */
+  onSources: (ids: string[]) => void;
 }
 
 const EMPTY: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
@@ -161,7 +166,6 @@ function style(): StyleSpecification {
       pb: { type: 'geojson', data: EMPTY, promoteId: 'id' },
       morph: { type: 'geojson', data: EMPTY },
       capitals: { type: 'geojson', data: EMPTY },
-      routes: { type: 'geojson', data: EMPTY },
     },
     layers: [
       { id: 'ocean', type: 'background', paint: { 'background-color': colors.ocean } },
@@ -201,12 +205,6 @@ function style(): StyleSpecification {
       },
       coast('coast110', 'land110', { maxzoom: 3 }),
       coast('coast50', 'land50', { minzoom: 3 }),
-      {
-        id: 'routes-line',
-        type: 'line',
-        source: 'routes',
-        paint: { 'line-color': colors.goldBright, 'line-width': 1.2 },
-      },
       {
         id: 'capitals-dot',
         type: 'circle',
@@ -323,13 +321,17 @@ export class MapController {
     this.map.keyboard.disableRotation();
     this.map.on('load', () => {
       this.map.addImage('hatch', hatchImage());
+      this.overlays = new OverlayLayers(this.map, o.onSources);
       this.ready = true;
       this.setSelected(this.selected);
       this.applyLayers();
       void this.apply();
     });
     this.map.on('move', () => this.scheduleLabels());
-    this.map.on('moveend', () => void this.apply());
+    this.map.on('moveend', () => {
+      this.updateOverlays();
+      void this.apply();
+    });
     this.map.on('mousemove', (e) => this.hover(e));
     this.map.on('mouseout', () => {
       this.map.getCanvas().style.cursor = '';
@@ -385,11 +387,24 @@ export class MapController {
     if (this.ready) this.applyLayers();
   }
 
+  private overlays: OverlayLayers | null = null;
+
+  /** Routes and cities for the current year, zoom and view. */
+  private updateOverlays() {
+    if (!this.ready || !this.overlays) return;
+    this.overlays.update({
+      year: this.year,
+      zoom: this.map.getZoom(),
+      bounds: this.viewBounds(),
+      layers: { routes: this.layers.routes, cities: this.layers.cities },
+    });
+  }
+
   private applyLayers() {
     const ids = {
       empires: [...EMPIRE_LAYERS, 'morph-fill', 'morph-line'],
       cities: ['capitals-dot'],
-      routes: ['routes-line'],
+      routes: [],
     } as const;
     for (const [layer, on] of Object.entries(this.layers) as [
       'empires' | 'cities' | 'routes',
@@ -400,6 +415,7 @@ export class MapController {
     }
     this.o.labels.style.display = this.layers.empires ? '' : 'none';
     this.o.onHover(null);
+    this.updateOverlays();
   }
 
   setReducedMotion(on: boolean) {
@@ -486,6 +502,7 @@ export class MapController {
   }
 
   private async apply() {
+    this.updateOverlays();
     if (!this.ready || !this.manifest || this.destroyed) return;
     const seq = ++this.applySeq;
     const year = this.year;
@@ -888,7 +905,7 @@ export class MapController {
       }
   }
 
-  private hit(e: MapMouseEvent): MapHover | null {
+  private hit(e: MapMouseEvent, overlays = true): MapHover | null {
     const { x, y } = e.point;
     const capLayer = this.map.getLayoutProperty('capitals-dot', 'visibility') !== 'none';
     if (capLayer && this.year !== null) {
@@ -909,6 +926,8 @@ export class MapController {
         if (cap) return { kind: 'capital', x, y, polity, capital: cap };
       }
     }
+    const o = overlays && this.year !== null ? this.overlays?.hit(e.point) : null;
+    if (o) return { ...o, x, y } as MapHover;
     const slot = this.slots[this.active];
     if (this.map.getLayoutProperty(`${slot.name}-fill`, 'visibility') === 'none') return null;
     const feats = this.map.queryRenderedFeatures(e.point, { layers: [`${slot.name}-fill`] });
@@ -926,7 +945,7 @@ export class MapController {
   }
 
   private click(e: MapMouseEvent) {
-    const h = this.hit(e);
+    const h = this.hit(e, false);
     const p = h?.kind === 'polity' ? h.props.p : h?.kind === 'capital' ? h.polity : null;
     this.o.onSelect(p && p === this.selected ? null : p);
   }

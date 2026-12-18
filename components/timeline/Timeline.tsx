@@ -56,6 +56,9 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
   const setTime = useAtlas((s) => s.setTime);
 
   const [view, setView] = useState<View>(ZONE_VIEWS.all);
+  // Set once React has attached the handlers (tests wait for it before pressing keys).
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
   const plotRef = useRef<HTMLDivElement>(null);
   const handleRef = useRef<HTMLDivElement>(null);
   const probeRef = useRef<HTMLSpanElement>(null);
@@ -172,6 +175,7 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
       aria-label={t('label')}
       className="surface-dark border-t border-(--line) px-4 pt-2 pb-3"
       data-testid="timeline"
+      data-hydrated={hydrated ? 'true' : 'false'}
     >
       {/* Controls: zoom presets, current moment, zoom buttons */}
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">

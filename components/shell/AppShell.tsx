@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Suspense, type ReactNode } from 'react';
+import { Chronicle } from '@/components/chronicle/Chronicle';
 import { Timeline } from '@/components/timeline/Timeline';
 import { getDataSource } from '@/lib/data/static';
 import { deepTimeLane } from '@/lib/data/timelineLane';
@@ -18,7 +19,7 @@ interface AppShellProps {
   children?: ReactNode;
   /** Replaces the placeholder map stage (the world map). */
   stage?: ReactNode;
-  /** Extra Chronicle content (e.g. the selected polity). */
+  /** Extra content at the top of the Chronicle's Overview tab (e.g. the selected polity). */
   sidebar?: ReactNode;
 }
 
@@ -95,8 +96,7 @@ export async function AppShell({
               <hr className="rule-double my-3" />
               <p className="t-label text-(--fg-muted)">{t('chronicle.selectedYear')}</p>
               <TimeLabel className="t-display-lg block" testId="chronicle-time" />
-              {sidebar}
-              <p className="t-body mt-4 text-(--fg-muted)">{t('chronicle.empty')}</p>
+              <Chronicle overviewExtra={sidebar} />
             </div>
           </aside>
         </div>

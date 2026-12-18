@@ -1,5 +1,12 @@
 import { expect, test, type Page } from '@playwright/test';
 
+/** React has attached the timeline's handlers (pressing earlier does nothing). */
+async function hydrated(page: Page) {
+  await expect(page.getByTestId('timeline')).toHaveAttribute('data-hydrated', 'true', {
+    timeout: 30_000,
+  });
+}
+
 const zones = ['all', 'deep', 'history'] as const;
 const locales = ['en', 'ar'] as const;
 
@@ -34,6 +41,7 @@ for (const locale of locales) {
     for (const zone of zones) {
       test(`zone "${zone}": screenshot, labels never overlap`, async ({ page }) => {
         await page.goto(`/${locale}?t=632`);
+        await hydrated(page);
         await page.locator(`[data-zone="${zone}"]`).click();
         await expect(page.locator(`[data-zone="${zone}"]`)).toHaveAttribute('aria-pressed', 'true');
         await page.evaluate(() => document.fonts.ready);
@@ -48,6 +56,7 @@ for (const locale of locales) {
       for (const width of [375, 900, 1920]) {
         await page.setViewportSize({ width, height: 900 });
         await page.goto(`/${locale}?t=1453`);
+        await hydrated(page);
         await page.evaluate(() => document.fonts.ready);
         await expectNoLabelOverlap(page);
         for (let i = 0; i < 4; i++) {
@@ -66,6 +75,7 @@ test.describe('timeline keyboard and direction', () => {
     page,
   }) => {
     await page.goto('/en?t=632');
+    await hydrated(page);
     const handle = page.getByRole('slider');
     await handle.focus();
     await page.keyboard.press('ArrowRight');
@@ -83,6 +93,7 @@ test.describe('timeline keyboard and direction', () => {
 
   test('in Arabic the present is on the left and ArrowLeft moves later', async ({ page }) => {
     await page.goto('/ar?t=632&focus=islam');
+    await hydrated(page);
     const handle = page.getByRole('slider');
     await handle.focus();
     await page.keyboard.press('ArrowLeft');
@@ -97,6 +108,7 @@ test.describe('timeline keyboard and direction', () => {
 
   test('in English the present is on the right', async ({ page }) => {
     await page.goto('/en');
+    await hydrated(page);
     const handle = page.getByRole('slider');
     await handle.focus();
     await page.keyboard.press('End');
@@ -108,6 +120,7 @@ test.describe('timeline keyboard and direction', () => {
 
   test('crossing the 5000 BCE seam by keyboard', async ({ page }) => {
     await page.goto('/en?t=-5000');
+    await hydrated(page);
     const handle = page.getByRole('slider');
     await handle.focus();
     await page.keyboard.press('ArrowLeft');
@@ -119,6 +132,7 @@ test.describe('timeline keyboard and direction', () => {
 
 test('a deep-time marker tooltip shows the central value, range and source', async ({ page }) => {
   await page.goto('/en');
+  await hydrated(page);
   await page.locator('[data-zone="deep"]').click();
   await page.getByTestId('marker-first-life').hover();
   const tip = page.getByTestId('marker-tooltip');
@@ -136,6 +150,7 @@ for (const locale of locales) {
   }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto(`/${locale}`);
+    await hydrated(page);
     // Fully zoomed out the Big Bang range (13.807 bn) sits at the very start of the track.
     const inside = async () =>
       page.evaluate(() => {

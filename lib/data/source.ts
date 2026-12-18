@@ -3,6 +3,7 @@
  * `StaticJsonSource` reads /data today; a Postgres + PostGIS + pgvector source can replace
  * it later with the same queries. Every method is async for that reason.
  */
+import type { ChronicleBundle } from '@/lib/chronicle/select';
 import type { FocusMode as Focus } from '@/lib/url/state';
 import type { TimePoint } from '@/lib/time/types';
 import type {
@@ -84,6 +85,8 @@ export interface DataSource {
   getStats(filter: { metric: Stat['metric']; scope?: Stat['scope']['kind'] }): Promise<Stat[]>;
   /** Figures with at least one reign (for "ruler at t"). */
   getRulers(): Promise<Figure[]>;
+  /** Every published event, figure, document and image, plus the sources they cite. */
+  getChronicle(): Promise<ChronicleBundle>;
 }
 
 /** Simplified border files, coarse to fine; feature ids match `BorderSnapshot.feature_id`. */

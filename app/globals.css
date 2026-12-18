@@ -220,3 +220,8 @@ body {
 .map-label[data-selected='true'] {
   color: var(--color-gold-bright);
 }
+
+/* Chronicle skeletons: static blocks (no shimmer), so playback never flickers. */
+.skeleton {
+  background: color-mix(in srgb, var(--fg) 12%, transparent);
+}

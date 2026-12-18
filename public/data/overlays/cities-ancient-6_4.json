@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"n":"Alexandria Eschate","s":-330,"e":640,"c":2,"d":"pl","t":"s"},"geometry":{"type":"Point","coordinates":[69.6406,40.2648]}},{"type":"Feature","properties":{"n":"Elkharas","s":-540,"e":1258,"c":2,"d":"pl","t":"s"},"geometry":{"type":"Point","coordinates":[61.6026,41.1372]}}]}

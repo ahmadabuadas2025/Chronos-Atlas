@@ -32,7 +32,7 @@ export function PolityPanel() {
   return (
     <section
       aria-labelledby="polity-panel-title"
-      className="mt-5 border border-(--line) p-4"
+      className="border border-(--line) p-4"
       data-testid="polity-panel"
     >
       <p className="t-label text-(--fg-muted)">{t('selected')}</p>

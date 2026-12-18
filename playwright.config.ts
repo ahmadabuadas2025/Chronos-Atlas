@@ -35,6 +35,8 @@ export default defineConfig({
       testMatch: /-perf.spec.ts$/,
       dependencies: ['chromium'],
       fullyParallel: false,
+      // One worker: timing tests in different files must not share the GPU either.
+      workers: 1,
     },
   ],
   webServer: {

@@ -1,0 +1,404 @@
+'use client';
+
+import { AnimatePresence, LayoutGroup, MotionConfig, motion } from 'motion/react';
+import { useLocale, useTranslations } from 'next-intl';
+import {
+  memo,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type ReactNode,
+} from 'react';
+import type { Locale } from '@/i18n/routing';
+import {
+  reigningAt,
+  selectChronicle,
+  selectionKey,
+  type ChronicleBundle,
+  type ChronicleSelection,
+  type SourceRef,
+} from '@/lib/chronicle/select';
+import { useChronicleData } from '@/lib/chronicle/useChronicleData';
+import { useMapMeta } from '@/lib/map/useMapMeta';
+import { DURATION, EASE } from '@/lib/motion';
+import { useAtlas } from '@/lib/store/provider';
+import { formatTime } from '@/lib/time/format';
+import { PRESENT_YEAR, ZONE_BOUNDARY_YEARS_AGO, type TimePoint } from '@/lib/time/types';
+import { formatNumber } from '@/lib/i18n/text';
+import {
+  CardSkeleton,
+  DocumentCard,
+  EventCard,
+  FigureCard,
+  FigureProfile,
+  ImageCard,
+} from './cards';
+
+const TABS = ['overview', 'documents', 'images', 'people'] as const;
+type Tab = (typeof TABS)[number];
+
+/** Changes closer together than this count as playback (scrubbing, keys held, play). */
+const BURST_MS = 300;
+/**
+ * After playback settles, a new burst this soon keeps the settled content instead of going
+ * back to skeletons (a stalled frame can split one burst in two; no skeleton flicker).
+ */
+const REENTER_MS = 800;
+
+/**
+ * The moment the sidebar shows. A single change (a click, one key press) shows at once; during
+ * playback the content holds still and, once it no longer matches the moment, gives way to
+ * skeletons until the timeline has been still for BURST_MS. Skeletons never toggle mid-burst.
+ */
+function useSettledSelection(
+  compute: (t: TimePoint) => ChronicleSelection | null,
+  time: TimePoint,
+) {
+  const [shown, setShown] = useState(() => ({ time, sel: compute(time) }));
+  const [stale, setStale] = useState(false);
+  const shownRef = useRef(shown);
+  shownRef.current = shown;
+  const last = useRef(0);
+  const settledAt = useRef(-Infinity);
+  const timer = useRef(0);
+  const computeRef = useRef(compute);
+  computeRef.current = compute;
+
+  useEffect(() => {
+    const now = performance.now();
+    const burst = now - last.current < BURST_MS;
+    last.current = now;
+    window.clearTimeout(timer.current);
+    const settle = () => {
+      setShown({ time, sel: computeRef.current(time) });
+      setStale(false);
+    };
+    if (!burst) {
+      settle();
+      return;
+    }
+    const next = computeRef.current(time);
+    const cur = shownRef.current.sel;
+    const changed = !next || !cur || selectionKey(next) !== selectionKey(cur);
+    if (changed && now - settledAt.current >= REENTER_MS) setStale(true);
+    timer.current = window.setTimeout(() => {
+      settledAt.current = performance.now();
+      settle();
+    }, BURST_MS);
+    return () => window.clearTimeout(timer.current);
+  }, [time]);
+
+  // New data (first load) or a new focus/selection applies at once.
+  useEffect(() => {
+    setShown((s) => ({ time: s.time, sel: compute(s.time) }));
+  }, [compute]);
+
+  return { ...shown, stale };
+}
+
+function Empty({ children }: { children: ReactNode }) {
+  const tRoot = useTranslations();
+  return (
+    <p className="t-body-sm text-(--fg-muted)">
+      {tRoot('noData')} {children}
+    </p>
+  );
+}
+
+/**
+ * The Chronicle sidebar: Overview | Documents | Images | People for the selected moment.
+ * This wrapper follows the timeline; the view below re-renders only when what it shows
+ * changes (not on every frame of playback).
+ */
+export function Chronicle({ overviewExtra }: { overviewExtra?: ReactNode }) {
+  const data = useChronicleData();
+  const time = useAtlas((s) => s.time);
+  const focus = useAtlas((s) => s.focus);
+  const polity = useAtlas((s) => s.polity);
+  const compute = useMemo(
+    () => (t: TimePoint) => (data ? selectChronicle(data, t, { focus, polity }) : null),
+    [data, focus, polity],
+  );
+  const { time: shownTime, sel, stale } = useSettledSelection(compute, time);
+  return (
+    <ChronicleView
+      overviewExtra={overviewExtra}
+      data={data}
+      sel={sel}
+      stale={stale}
+      shownTime={shownTime}
+    />
+  );
+}
+
+const ChronicleView = memo(function ChronicleView({
+  overviewExtra,
+  data,
+  sel,
+  stale,
+  shownTime,
+}: {
+  overviewExtra?: ReactNode;
+  data: ChronicleBundle | null;
+  sel: ChronicleSelection | null;
+  stale: boolean;
+  shownTime: TimePoint;
+}) {
+  const locale = useLocale() as Locale;
+  const t = useTranslations('chronicle');
+  const meta = useMapMeta();
+  const [tab, setTab] = useState<Tab>('overview');
+  const [profile, setProfile] = useState<string | null>(null);
+  const opener = useRef<HTMLButtonElement | null>(null);
+  const tabRefs = useRef<Record<Tab, HTMLButtonElement | null>>({
+    overview: null,
+    documents: null,
+    images: null,
+    people: null,
+  });
+
+  const sources = useMemo(
+    () => new Map<string, SourceRef>((data?.sources ?? []).map((s) => [s.id, s])),
+    [data],
+  );
+  const figuresById = useMemo(() => new Map((data?.figures ?? []).map((f) => [f.id, f])), [data]);
+  const imagesById = useMemo(() => new Map((data?.images ?? []).map((i) => [i.id, i])), [data]);
+  const polityName = (id: string) => {
+    const p = meta?.polities[id];
+    return p ? ((locale === 'ar' ? p[1] : null) ?? p[0]) : id;
+  };
+
+  // A profile closes when its person is no longer in the moment.
+  const profileFigure =
+    profile && sel?.figures.some((f) => f.id === profile) ? figuresById.get(profile) : undefined;
+  useEffect(() => {
+    if (profileFigure) document.getElementById('figure-profile-name')?.focus();
+  }, [profileFigure]);
+
+  const counts: Record<Tab, number | null> = {
+    overview: null,
+    documents: sel?.documents.length ?? 0,
+    images: sel?.images.length ?? 0,
+    people: sel?.figures.length ?? 0,
+  };
+
+  const onTabKey = (e: KeyboardEvent<HTMLButtonElement>) => {
+    const i = TABS.indexOf(tab);
+    const forward = locale === 'ar' ? 'ArrowLeft' : 'ArrowRight';
+    const back = locale === 'ar' ? 'ArrowRight' : 'ArrowLeft';
+    const next =
+      e.key === forward
+        ? TABS[(i + 1) % TABS.length]
+        : e.key === back
+          ? TABS[(i - 1 + TABS.length) % TABS.length]
+          : e.key === 'Home'
+            ? TABS[0]
+            : e.key === 'End'
+              ? TABS[TABS.length - 1]
+              : null;
+    if (!next) return;
+    e.preventDefault();
+    setTab(next);
+    tabRefs.current[next]?.focus();
+  };
+
+  const half = sel ? sel.window : null;
+  const windowText = (ago: number): string => {
+    if (ago > ZONE_BOUNDARY_YEARS_AGO) return formatTime({ kind: 'ago', yearsAgo: ago }, locale);
+    const astro = PRESENT_YEAR - ago;
+    return formatTime({ kind: 'year', year: astro <= 0 ? astro - 1 : astro }, locale);
+  };
+
+  const skeletons = (n: number) => (
+    <div className="flex flex-col gap-3" role="status" aria-label={t('updating')}>
+      {Array.from({ length: n }, (_, i) => (
+        <CardSkeleton key={i} />
+      ))}
+    </div>
+  );
+
+  let body: ReactNode;
+  if (!data || !sel) body = data === null ? skeletons(2) : null;
+  else if (stale) body = skeletons(tab === 'people' ? 4 : 2);
+  else if (tab === 'overview') {
+    const rulers = sel.figures.filter((f) => reigningAt(f, shownTime));
+    body = (
+      <div className="flex flex-col gap-4">
+        {overviewExtra}
+        <section aria-labelledby="chronicle-events">
+          <h3 id="chronicle-events" className="t-label text-(--fg-muted)">
+            {t('eventsTitle')}
+          </h3>
+          {half ? (
+            <p className="t-caption text-(--fg-muted)" data-testid="chronicle-window">
+              {t('window', {
+                from: windowText(half[0]),
+                to: windowText(half[1]),
+              })}
+            </p>
+          ) : null}
+          {sel.events.length ? (
+            <div className="mt-2 flex flex-col gap-3">
+              {sel.events.slice(0, 5).map((e) => (
+                <EventCard key={e.id} event={e} sources={sources} locale={locale} />
+              ))}
+            </div>
+          ) : (
+            <Empty>{t('noEvents')}</Empty>
+          )}
+        </section>
+        {rulers.length ? (
+          <section aria-labelledby="chronicle-rulers">
+            <h3 id="chronicle-rulers" className="t-label text-(--fg-muted)">
+              {t('rulersTitle')}
+            </h3>
+            <ul className="mt-2 flex flex-col gap-2">
+              {rulers.map((f) => (
+                <li key={f.id}>
+                  <button
+                    type="button"
+                    className="t-body-sm min-h-11 text-start underline-offset-2 hover:text-(--accent) hover:underline"
+                    onClick={(e) => {
+                      opener.current = e.currentTarget;
+                      setTab('people');
+                      setProfile(f.id);
+                    }}
+                  >
+                    {locale === 'ar' ? f.name.ar : f.name.en}
+                    {f.reigns
+                      .filter((r) => reigningAt({ ...f, reigns: [r] }, shownTime))
+                      .map((r) => ` · ${polityName(r.polity_id)}`)
+                      .join('')}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+      </div>
+    );
+  } else if (tab === 'documents')
+    body = sel.documents.length ? (
+      <div className="flex flex-col gap-3">
+        {sel.documents.map((d) => (
+          <DocumentCard
+            key={d.id}
+            doc={d}
+            author={d.author_figure_id ? (figuresById.get(d.author_figure_id) ?? null) : null}
+            sources={sources}
+            locale={locale}
+          />
+        ))}
+      </div>
+    ) : (
+      <Empty>{t('noDocuments')}</Empty>
+    );
+  else if (tab === 'images')
+    body = sel.images.length ? (
+      <div className="flex flex-col gap-4">
+        {sel.images.map((i) => (
+          <ImageCard key={i.id} image={i} locale={locale} />
+        ))}
+      </div>
+    ) : (
+      <Empty>{t('noImages')}</Empty>
+    );
+  else
+    body = (
+      <AnimatePresence mode="popLayout" initial={false}>
+        {profileFigure ? (
+          <FigureProfile
+            key="profile"
+            figure={profileFigure}
+            image={profileFigure.image_id ? (imagesById.get(profileFigure.image_id) ?? null) : null}
+            polityName={polityName}
+            sources={sources}
+            locale={locale}
+            onBack={() => {
+              setProfile(null);
+              requestAnimationFrame(() =>
+                (
+                  document.querySelector(
+                    `[data-figure="${profileFigure.id}"]`,
+                  ) as HTMLButtonElement | null
+                )?.focus(),
+              );
+            }}
+          />
+        ) : sel.figures.length ? (
+          <motion.ul key="list" className="flex flex-col gap-3">
+            {sel.figures.map((f) => (
+              <FigureCard
+                key={f.id}
+                figure={f}
+                reigning={reigningAt(f, shownTime)}
+                locale={locale}
+                onOpen={(id, el) => {
+                  opener.current = el;
+                  setProfile(id);
+                }}
+              />
+            ))}
+          </motion.ul>
+        ) : (
+          <Empty key="empty">{t('noPeople')}</Empty>
+        )}
+      </AnimatePresence>
+    );
+
+  return (
+    <MotionConfig reducedMotion="user" transition={{ duration: DURATION.base / 1000, ease: EASE }}>
+      <LayoutGroup id="chronicle">
+        <div className="mt-4" data-testid="chronicle" data-stale={stale ? 'true' : 'false'}>
+          <div
+            role="tablist"
+            aria-label={t('tabsLabel')}
+            className="flex justify-between gap-1 border-b border-(--line)"
+          >
+            {TABS.map((k) => (
+              <button
+                key={k}
+                ref={(el) => {
+                  tabRefs.current[k] = el;
+                }}
+                type="button"
+                role="tab"
+                id={`chronicle-tab-${k}`}
+                aria-selected={tab === k}
+                aria-controls="chronicle-panel"
+                tabIndex={tab === k ? 0 : -1}
+                onKeyDown={onTabKey}
+                onClick={() => setTab(k)}
+                className={`t-body-sm relative min-h-11 px-1.5 whitespace-nowrap ${tab === k ? 'text-(--fg)' : 'text-(--fg-muted) hover:text-(--fg)'}`}
+              >
+                {t(`tabs.${k}`)}
+                {counts[k] !== null && data ? (
+                  <span className="ms-1 text-(--fg-muted)" aria-hidden="true">
+                    {formatNumber(counts[k], locale)}
+                  </span>
+                ) : null}
+                {tab === k ? (
+                  <motion.span
+                    layoutId="chronicle-tab-indicator"
+                    className="absolute inset-x-0 -bottom-px h-0.5 bg-(--accent)"
+                  />
+                ) : null}
+              </button>
+            ))}
+          </div>
+          <div
+            id="chronicle-panel"
+            role="tabpanel"
+            aria-labelledby={`chronicle-tab-${tab}`}
+            aria-busy={stale || !data}
+            className="pt-4"
+          >
+            {body}
+          </div>
+        </div>
+      </LayoutGroup>
+    </MotionConfig>
+  );
+});

@@ -38,9 +38,9 @@
     "error": "The border files could not be loaded.",
     "layers": "Layers",
     "empires": "Empires and states",
-    "cities": "Capitals",
-    "routes": "Trade routes",
-    "routesNoData": "No sourced trade-route data yet.",
+    "cities": "Cities",
+    "routes": "Roads and routes",
+    "routesNoData": "No sourced roads for this moment.",
     "zoomIn": "Zoom map in",
     "zoomOut": "Zoom map out",
     "ruler": "Ruler",
@@ -58,7 +58,35 @@
     "sourceBorders": "Borders and area: Cliopatria v0.2.2 (Seshat Global History Databank), CC BY 4.0",
     "sourceWikidata": "Rulers and capitals: Wikidata (CC0)",
     "polityList": "Polities on the map",
-    "englishName": "Arabic name not yet available"
+    "englishName": "Arabic name not yet available",
+    "routesMissing": "Silk Road and Indian Ocean routes: no sourced dataset yet.",
+    "creditOverlays": "Roads and places: {list}",
+    "place": "Place",
+    "mainRoad": "Main road",
+    "secondaryRoad": "Secondary road",
+    "route": "Route",
+    "shownFor": "Shown for",
+    "dataset": "Source",
+    "population": "Population",
+    "populationIn": "{n} in {year}",
+    "datasets": {
+      "it": "Itiner-e (CC BY 4.0)",
+      "th": "al-Ṯurayyā Gazetteer (CC BY 4.0)",
+      "pz": "Pažout, Medieval roads of Bilād al-Šām (CC BY 4.0)",
+      "pl": "Pleiades (CC BY 3.0)",
+      "rs": "Reba, Reitsma & Seto, NASA SEDAC"
+    },
+    "placeTypes": {
+      "m": "Metropolis",
+      "k": "Provincial capital",
+      "w": "Town",
+      "v": "Village",
+      "y": "Way station",
+      "c": "City",
+      "s": "Settlement",
+      "f": "Fort",
+      "u": "City"
+    }
   },
   "stats": {
     "label": "Key statistics",
@@ -72,7 +100,67 @@
   "chronicle": {
     "title": "Chronicle",
     "selectedYear": "Selected moment",
-    "empty": "No sourced records for this moment yet."
+    "tabsLabel": "Chronicle sections",
+    "tabs": {
+      "overview": "Overview",
+      "documents": "Documents",
+      "images": "Images",
+      "people": "People"
+    },
+    "window": "Window: {from} – {to}",
+    "eventsTitle": "Events in this window",
+    "rulersTitle": "Ruling at this moment",
+    "noEvents": "No sourced events in this window.",
+    "noDocuments": "No sourced documents for this moment.",
+    "noImages": "No licensed images for this moment.",
+    "noPeople": "No sourced people for this moment.",
+    "loading": "Loading the Chronicle…",
+    "updating": "Updating for the new moment…",
+    "error": "The Chronicle could not be loaded.",
+    "sources": "Sources",
+    "life": "Life",
+    "reigned": "Reigned",
+    "unknown": "unknown",
+    "openProfile": "Open profile",
+    "back": "Back to people",
+    "readMore": "Read more",
+    "author": "Author",
+    "language": "Original language",
+    "quranRefs": "Qur’an references",
+    "undated": "Undated",
+    "honorific": {
+      "pbuh": "ﷺ",
+      "as": "peace be upon him"
+    },
+    "kinds": {
+      "prophet": "Prophet",
+      "ruler": "Ruler",
+      "scholar": "Scholar",
+      "military": "Military leader",
+      "other": "Figure"
+    },
+    "categories": {
+      "cosmic": "Cosmic",
+      "geologic-era": "Geological era",
+      "life": "Life",
+      "human-origins": "Human origins",
+      "political": "Political",
+      "military": "Military",
+      "religious": "Religious",
+      "treaty": "Treaty",
+      "cultural": "Cultural",
+      "migration": "Migration"
+    },
+    "documentKinds": {
+      "treaty": "Treaty",
+      "letter": "Letter",
+      "chronicle": "Chronicle",
+      "biography": "Biography",
+      "inscription": "Inscription",
+      "charter": "Charter",
+      "scripture-reference": "Scripture reference",
+      "other": "Document"
+    }
   },
   "events": {
     "title": "Top events"
@@ -317,16 +405,26 @@
       "cliopatria": "Polity borders, years and areas on the world map.",
       "wikidata": "Polity names, capitals (with the years they served) and rulers’ reigns.",
       "owid-population": "World population estimates (shown for the latest source year at or before the selected moment).",
-      "natural-earth": "Land and coastlines under the historical borders (modern outlines)."
+      "natural-earth": "Land and coastlines under the historical borders (modern outlines).",
+      "itinere": "Roman main roads, shown from 300 BCE to 300 CE (the dataset’s period), simplified for each zoom level.",
+      "althurayya": "Routes and places of the 9th–10th-century Islamic world, shown from 800 to 1000 CE, with Arabic place names.",
+      "pazout-levant-roads": "Roads and sites of Bilād al-Šām for four periods between 650 and 1517 CE.",
+      "pleiades": "Ancient settlements, each shown for the years its locations are attested."
     },
     "attributionTitle": "Attribution",
     "cliopatria": "Borders: Cliopatria v0.2.2, Seshat Global History Databank, licensed under CC BY 4.0. Changes: shapes simplified for three zoom levels; rows starting or ending in \"year 0\" moved to 1 CE / 1 BCE, as our calendar has no year 0.",
     "certaintyTitle": "How certainty is drawn",
     "certaintyIntro": "Border lines encode certainty: solid for high, dashed for medium, dotted with hatching for low. Cliopatria shapes are rated by period: older borders are less certain.",
     "gapsTitle": "Known gaps",
-    "gapRoutes": "Trade routes: no sourced dataset yet, so the layer shows [NO DATA].",
-    "gapCities": "Cities: only capitals from Wikidata for now; a historical city-population dataset is pending.",
+    "gapRoutes": "Silk Road and Indian Ocean routes: no sourced dataset yet, so they are not drawn.",
+    "gapCities": "City populations: the historical urban population dataset (Reba, Reitsma & Seto, NASA SEDAC) is not imported yet. Until then cities are plain markers drawn by certainty.",
     "gapNames": "Some imported names have no Arabic yet; they are shown in English until a translator adds them.",
-    "gapYearZero": "Population sources use a \"year 0\"; we show that estimate as 1 CE."
+    "gapYearZero": "Population sources use a \"year 0\"; we show that estimate as 1 CE.",
+    "attrItinere": "Roads: de Soto, Pažout, Brughmans et al., Itiner-e static version 2024 (v1.3), Zenodo, doi:10.5281/zenodo.17122148, licensed under CC BY 4.0. Changes: main roads only; reprojected from World Mercator; simplified per zoom.",
+    "attrThurayya": "Routes and places: al-Ṯurayyā Gazetteer Project, https://github.com/althurayya/althurayya.github.io, licensed under CC BY 4.0 (georeferenced from G. Cornu, Atlas du monde arabo-islamique à l’époque classique, 1983). Changes: transliterations shortened; simplified per zoom.",
+    "attrPazout": "Roads and sites: A. Pažout, Geospatial data for the Medieval road system in the Levant (Bilād al-Šām), Zenodo, doi:10.5281/zenodo.21904951 (data paper: Journal of Open Archaeology Data 14, 23), licensed under CC BY 4.0. Changes: reprojected from World Mercator; periods joined where a road continues; simplified per zoom.",
+    "attrPleiades": "Places: Pleiades, © the Pleiades contributors, licensed under CC BY 3.0 (https://pleiades.stoa.org). Changes: settlements only; years from the attested dates of each place’s locations.",
+    "overlayCertainty": "Roads use the same lines: solid for high, dashed for medium, dotted for low (segment or road certainty from Itiner-e and Pažout; al-Ṯurayyā routes are medium). Places: a filled dot is high, a faint dot medium, an empty ring low.",
+    "gapPlaceNames": "About 11,000 place names, mostly from Pleiades, have no Arabic yet; they are shown in English."
   }
 }

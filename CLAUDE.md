@@ -64,7 +64,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 | 3   | Time scale + timeline (`/lib/time/scale.ts`, tests)                       | done   |
 | 4   | Data layer: Zod schemas, loaders, seed scripts, validation, first dataset | done   |
 | 5   | World map: styles, polities, morphing, certainty, layers                  | done   |
-| 6   | Chronicle sidebar                                                         | todo   |
+| 6   | Chronicle sidebar                                                         | done   |
 | 7   | Key figures + Prophets/Rulers lanes                                       | todo   |
 | 8   | Top events window                                                         | todo   |
 | 9   | Country view                                                              | todo   |
@@ -150,13 +150,32 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 - **Methodology** `/[locale]/methodology`: datasets + licences, Cliopatria CC BY attribution, certainty legend, known gaps. The map's credit line links to it.
 - **Tests**: `lib/map/map.test.ts`; `e2e/map.spec.ts` (screenshots 117 CE, 632 CE, 1259 BCE in EN + AR, < 300 KB of borders per moment, tooltip, selection, layers, methodology, /review 404); `e2e/*-perf.spec.ts` run in the serial `perf` project with the hardware GPU (skipped on software GL; 60 fps median and p90 while the year changes every frame).
 
+## Roads and places (before phase 6)
+
+- **Importer** `scripts/data/import-overlays.mjs` (`npm run data:import:overlays`; helpers in `overlay-lib.mjs`, tested): downloads (Zenodo md5-pinned where published) into `data/raw/`, writes `public/data/overlays/` (**committed**, ~7 MB in 190 files) + `manifest.json` (packs with years, zoom range, 10° tile bbox, sources and per-source year spans, input SHA-256s). Licences and how each dataset is used: `docs/data-gaps.md` → "Roads and places".
+- **Routes**: Itiner-e main roads (shown −300…300), al-Ṯurayyā routes (800–1000, medium), Pažout roads per period (650–1517). Overview zooms (< 4): one MultiLineString per property set (~50 KB a file); zoom 4–6 and ≥ 6: tiled, named segments, Islamic roads split per period. Silk Road / Indian Ocean: not drawn, the layer says [NO DATA].
+- **Cities**: Pleiades settlements (years from dated locations), al-Ṯurayyā toponyms (with Arabic), Pažout sites. `cities-major` (world zoom, 70 KB) + tiled detail packs from zoom 4. Marker: filled = high, faint = medium, ring = low; sized by population only where `reba-urban-population` has a figure (latest data year ≤ t, never interpolated). SEDAC: the importer refuses until `SEDAC_CERTAINTY` is filled from the dataset's documentation.
+- **Client** `components/map/overlayLayers.ts`: one GeoJSON source per pack, added when year/zoom/view need it, hidden (not removed; LRU cap 48) otherwise. The year is MapLibre **global state** used in paint opacity, so a year change is a repaint only (a per-frame `setFilter` cost 33 ms frames). Hover: places then routes (tooltip: type, name, years shown, dataset, certainty). Credit line lists only datasets on screen (`creditedSources`).
+
+## Chronicle (phase 6)
+
+- **Data**: `GET /api/chronicle` (force-static, `DataSource.getChronicle()`): published events, figures, documents, images + cited sources. Client hook `lib/chronicle/useChronicleData.ts`.
+- **Selection** `lib/chronicle/select.ts` (pure, client-safe, tested): events whose `when` overlaps a window of ±10 timeline steps (±10% in deep time; deep-time events only in deep time), people alive at t (reigning first; unknown birth = ≤ 100 years before death), documents in the window or by those people, images of any of them (never of prophets or companions, whatever the data says). Focus filters by tag.
+- **UI** `components/chronicle/`: `Chronicle` (follows the timeline) → memoized `ChronicleView` (re-renders only when the selection changes). Tabs Overview | Documents | Images | People (ARIA tabs, arrows mirrored in RTL, Home/End; counts). Overview = selected polity card (the page's `sidebar` prop), events, rulers now. Cards (`cards.tsx`): certainty badge + source count opening to the source list. Figure profile: Motion shared layout (`layoutId`) from the card, focus to the name and back; Medallion for prophets/companions, `PictureFrame` with credit/licence otherwise; honorific from `honorificFor` via `chronicle.honorific.*`. `MotionConfig reducedMotion="user"`.
+- **Playback**: changes < 300 ms apart are a burst. A single change shows at once; during a burst the content holds and turns to static skeletons only once it no longer matches, until 300 ms of stillness; a new burst within 800 ms of settling keeps the content (no flicker when a frame stalls). `data-stale` on the root.
+- **Tests**: `lib/chronicle/select.test.ts`; `e2e/chronicle.spec.ts` (EN + AR at 117 CE: tabs, keyboard, Kitos War code points, profile focus, images with licence, [NO DATA] documents; screenshots); `e2e/chronicle-perf.spec.ts` (one skeleton phase per burst). The `perf` project runs with `workers: 1`.
+- Timeline exposes `data-hydrated="true"` once its handlers are attached; e2e tests that press keys or click wait for it.
+
 ## Known follow-ups
 
 - The Arabic UI copy was written by Claude; the owner (a native speaker) reviews it via `docs/arabic-review.md` and sets `reviewed: true` in `messages/ar.json`.
 - Recorded-history era boundaries are conventional and Eurasia-centred (they only shape the scale); revisit with regional era lanes.
 - Client components that format time import the message catalog (both JSON files, ~10 kB gzipped); trim in phase 14.
 - `next build` lists `/[locale]` and `/deep-time` as SSG (●), but they read `searchParams` and render per request (verified: server HTML contains the URL's year).
-- Trade routes: no sourced dataset; the layer shows [NO DATA] (owner to choose). Cities beyond capitals: SEDAC's historical urban dataset needs a NASA Earthdata login (owner).
+- Silk Road / Indian Ocean routes: no sourced dataset (owner to choose). City populations: SEDAC file pending from the owner; then map its Certainty codes and import.
+- al-Ṯurayyā data is georeferenced from Cornu's atlas; its licence excludes "source-derived material" unless otherwise noted. Owner to confirm the reading in `docs/data-gaps.md`.
+- ~11,000 place names (Pleiades, Pažout) have no Arabic; they render in English. City labels are not drawn on the map yet (tooltips only).
+- Chronicle: event `place` is still null everywhere, so events are not drawn on the map; most religious records stay hidden until approved.
 - `/[locale]` first-load JS is ~283 kB because of MapLibre; consider `next/dynamic` for the map in phase 14.
 - Detail zooms prefetch only the next century index, not the snapshot files.
 - Polity labels sit at Cliopatria's most-interior point of the snapshot; they don't follow a morph mid-animation.

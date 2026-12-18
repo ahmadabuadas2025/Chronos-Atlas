@@ -17,7 +17,8 @@ test.describe('first paint uses the URL state', () => {
       'aria-pressed',
       'true',
     );
-    expect(await page.content()).not.toContain(DEFAULT_YEAR_AR);
+    // Rendered text only: the message catalog in the page data legitimately contains ١٠٠٠.
+    expect(await page.locator('body').innerText()).not.toContain(DEFAULT_YEAR_AR);
     await context.close();
   });
 

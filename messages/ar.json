@@ -153,18 +153,18 @@
       "reviewed": false
     },
     "cities": {
-      "en": "Capitals",
-      "ar": "العواصم",
+      "en": "Cities",
+      "ar": "المدن",
       "reviewed": false
     },
     "routes": {
-      "en": "Trade routes",
-      "ar": "طرق التجارة",
+      "en": "Roads and routes",
+      "ar": "الطرق والمسالك",
       "reviewed": false
     },
     "routesNoData": {
-      "en": "No sourced trade-route data yet.",
-      "ar": "لا توجد بعد بيانات موثّقة لطرق التجارة.",
+      "en": "No sourced roads for this moment.",
+      "ar": "لا توجد طرق موثّقة لهذه اللحظة.",
       "reviewed": false
     },
     "zoomIn": {
@@ -256,6 +256,130 @@
       "en": "Arabic name not yet available",
       "ar": "الاسم العربي غير متوفر بعد",
       "reviewed": false
+    },
+    "routesMissing": {
+      "en": "Silk Road and Indian Ocean routes: no sourced dataset yet.",
+      "ar": "طريق الحرير وطرق المحيط الهندي: لا توجد بعد مجموعة بيانات موثّقة.",
+      "reviewed": false
+    },
+    "creditOverlays": {
+      "en": "Roads and places: {list}",
+      "ar": "الطرق والأماكن: {list}",
+      "reviewed": false
+    },
+    "place": {
+      "en": "Place",
+      "ar": "مكان",
+      "reviewed": false
+    },
+    "mainRoad": {
+      "en": "Main road",
+      "ar": "طريق رئيسي",
+      "reviewed": false
+    },
+    "secondaryRoad": {
+      "en": "Secondary road",
+      "ar": "طريق فرعي",
+      "reviewed": false
+    },
+    "route": {
+      "en": "Route",
+      "ar": "مسلك",
+      "reviewed": false
+    },
+    "shownFor": {
+      "en": "Shown for",
+      "ar": "يظهر في",
+      "reviewed": false
+    },
+    "dataset": {
+      "en": "Source",
+      "ar": "المصدر",
+      "reviewed": false
+    },
+    "population": {
+      "en": "Population",
+      "ar": "عدد السكان",
+      "reviewed": false
+    },
+    "populationIn": {
+      "en": "{n} in {year}",
+      "ar": "{n} عام {year}",
+      "reviewed": false
+    },
+    "datasets": {
+      "it": {
+        "en": "Itiner-e (CC BY 4.0)",
+        "ar": "إيتينر-إي (CC BY 4.0)",
+        "reviewed": false
+      },
+      "th": {
+        "en": "al-Ṯurayyā Gazetteer (CC BY 4.0)",
+        "ar": "معجم الثريا (CC BY 4.0)",
+        "reviewed": false
+      },
+      "pz": {
+        "en": "Pažout, Medieval roads of Bilād al-Šām (CC BY 4.0)",
+        "ar": "باجوت، طرق بلاد الشام في العصور الوسطى (CC BY 4.0)",
+        "reviewed": false
+      },
+      "pl": {
+        "en": "Pleiades (CC BY 3.0)",
+        "ar": "بلياديس (CC BY 3.0)",
+        "reviewed": false
+      },
+      "rs": {
+        "en": "Reba, Reitsma & Seto, NASA SEDAC",
+        "ar": "ريبا وريتسما وسيتو، ناسا SEDAC",
+        "reviewed": false
+      }
+    },
+    "placeTypes": {
+      "m": {
+        "en": "Metropolis",
+        "ar": "حاضرة كبرى",
+        "reviewed": false
+      },
+      "k": {
+        "en": "Provincial capital",
+        "ar": "قاعدة إقليم",
+        "reviewed": false
+      },
+      "w": {
+        "en": "Town",
+        "ar": "بلدة",
+        "reviewed": false
+      },
+      "v": {
+        "en": "Village",
+        "ar": "قرية",
+        "reviewed": false
+      },
+      "y": {
+        "en": "Way station",
+        "ar": "محطة على الطريق",
+        "reviewed": false
+      },
+      "c": {
+        "en": "City",
+        "ar": "مدينة",
+        "reviewed": false
+      },
+      "s": {
+        "en": "Settlement",
+        "ar": "مستوطنة",
+        "reviewed": false
+      },
+      "f": {
+        "en": "Fort",
+        "ar": "حصن",
+        "reviewed": false
+      },
+      "u": {
+        "en": "City",
+        "ar": "مدينة",
+        "reviewed": false
+      }
     }
   },
   "stats": {
@@ -306,10 +430,270 @@
       "ar": "اللحظة المختارة",
       "reviewed": false
     },
-    "empty": {
-      "en": "No sourced records for this moment yet.",
-      "ar": "لا توجد سجلات موثقة لهذه اللحظة بعد.",
+    "tabsLabel": {
+      "en": "Chronicle sections",
+      "ar": "أقسام السجل",
       "reviewed": false
+    },
+    "tabs": {
+      "overview": {
+        "en": "Overview",
+        "ar": "نظرة عامة",
+        "reviewed": false
+      },
+      "documents": {
+        "en": "Documents",
+        "ar": "الوثائق",
+        "reviewed": false
+      },
+      "images": {
+        "en": "Images",
+        "ar": "الصور",
+        "reviewed": false
+      },
+      "people": {
+        "en": "People",
+        "ar": "الأعلام",
+        "reviewed": false
+      }
+    },
+    "window": {
+      "en": "Window: {from} – {to}",
+      "ar": "النطاق: {from} – {to}",
+      "reviewed": false
+    },
+    "eventsTitle": {
+      "en": "Events in this window",
+      "ar": "أحداث هذا النطاق",
+      "reviewed": false
+    },
+    "rulersTitle": {
+      "en": "Ruling at this moment",
+      "ar": "الحكّام في هذه اللحظة",
+      "reviewed": false
+    },
+    "noEvents": {
+      "en": "No sourced events in this window.",
+      "ar": "لا توجد أحداث موثّقة في هذا النطاق.",
+      "reviewed": false
+    },
+    "noDocuments": {
+      "en": "No sourced documents for this moment.",
+      "ar": "لا توجد وثائق موثّقة لهذه اللحظة.",
+      "reviewed": false
+    },
+    "noImages": {
+      "en": "No licensed images for this moment.",
+      "ar": "لا توجد صور مرخّصة لهذه اللحظة.",
+      "reviewed": false
+    },
+    "noPeople": {
+      "en": "No sourced people for this moment.",
+      "ar": "لا يوجد أعلام موثّقون لهذه اللحظة.",
+      "reviewed": false
+    },
+    "loading": {
+      "en": "Loading the Chronicle…",
+      "ar": "جارٍ تحميل السجل…",
+      "reviewed": false
+    },
+    "updating": {
+      "en": "Updating for the new moment…",
+      "ar": "جارٍ التحديث للحظة الجديدة…",
+      "reviewed": false
+    },
+    "error": {
+      "en": "The Chronicle could not be loaded.",
+      "ar": "تعذّر تحميل السجل.",
+      "reviewed": false
+    },
+    "sources": {
+      "en": "Sources",
+      "ar": "المصادر",
+      "reviewed": false
+    },
+    "life": {
+      "en": "Life",
+      "ar": "الحياة",
+      "reviewed": false
+    },
+    "reigned": {
+      "en": "Reigned",
+      "ar": "مدة الحكم",
+      "reviewed": false
+    },
+    "unknown": {
+      "en": "unknown",
+      "ar": "غير معروف",
+      "reviewed": false
+    },
+    "openProfile": {
+      "en": "Open profile",
+      "ar": "فتح الملف",
+      "reviewed": false
+    },
+    "back": {
+      "en": "Back to people",
+      "ar": "العودة إلى الأعلام",
+      "reviewed": false
+    },
+    "readMore": {
+      "en": "Read more",
+      "ar": "اقرأ المزيد",
+      "reviewed": false
+    },
+    "author": {
+      "en": "Author",
+      "ar": "المؤلف",
+      "reviewed": false
+    },
+    "language": {
+      "en": "Original language",
+      "ar": "اللغة الأصلية",
+      "reviewed": false
+    },
+    "quranRefs": {
+      "en": "Qur’an references",
+      "ar": "مواضع في القرآن الكريم",
+      "reviewed": false
+    },
+    "undated": {
+      "en": "Undated",
+      "ar": "غير مؤرَّخ",
+      "reviewed": false
+    },
+    "honorific": {
+      "pbuh": {
+        "en": "ﷺ",
+        "ar": "ﷺ",
+        "reviewed": false
+      },
+      "as": {
+        "en": "peace be upon him",
+        "ar": "عليه السلام",
+        "reviewed": false
+      }
+    },
+    "kinds": {
+      "prophet": {
+        "en": "Prophet",
+        "ar": "نبي",
+        "reviewed": false
+      },
+      "ruler": {
+        "en": "Ruler",
+        "ar": "حاكم",
+        "reviewed": false
+      },
+      "scholar": {
+        "en": "Scholar",
+        "ar": "عالم",
+        "reviewed": false
+      },
+      "military": {
+        "en": "Military leader",
+        "ar": "قائد عسكري",
+        "reviewed": false
+      },
+      "other": {
+        "en": "Figure",
+        "ar": "شخصية",
+        "reviewed": false
+      }
+    },
+    "categories": {
+      "cosmic": {
+        "en": "Cosmic",
+        "ar": "كوني",
+        "reviewed": false
+      },
+      "geologic-era": {
+        "en": "Geological era",
+        "ar": "حقبة جيولوجية",
+        "reviewed": false
+      },
+      "life": {
+        "en": "Life",
+        "ar": "الحياة",
+        "reviewed": false
+      },
+      "human-origins": {
+        "en": "Human origins",
+        "ar": "أصول الإنسان",
+        "reviewed": false
+      },
+      "political": {
+        "en": "Political",
+        "ar": "سياسي",
+        "reviewed": false
+      },
+      "military": {
+        "en": "Military",
+        "ar": "عسكري",
+        "reviewed": false
+      },
+      "religious": {
+        "en": "Religious",
+        "ar": "ديني",
+        "reviewed": false
+      },
+      "treaty": {
+        "en": "Treaty",
+        "ar": "معاهدة",
+        "reviewed": false
+      },
+      "cultural": {
+        "en": "Cultural",
+        "ar": "ثقافي",
+        "reviewed": false
+      },
+      "migration": {
+        "en": "Migration",
+        "ar": "هجرة",
+        "reviewed": false
+      }
+    },
+    "documentKinds": {
+      "treaty": {
+        "en": "Treaty",
+        "ar": "معاهدة",
+        "reviewed": false
+      },
+      "letter": {
+        "en": "Letter",
+        "ar": "رسالة",
+        "reviewed": false
+      },
+      "chronicle": {
+        "en": "Chronicle",
+        "ar": "حولية",
+        "reviewed": false
+      },
+      "biography": {
+        "en": "Biography",
+        "ar": "سيرة",
+        "reviewed": false
+      },
+      "inscription": {
+        "en": "Inscription",
+        "ar": "نقش",
+        "reviewed": false
+      },
+      "charter": {
+        "en": "Charter",
+        "ar": "وثيقة عهد",
+        "reviewed": false
+      },
+      "scripture-reference": {
+        "en": "Scripture reference",
+        "ar": "إحالة إلى نص مقدّس",
+        "reviewed": false
+      },
+      "other": {
+        "en": "Document",
+        "ar": "وثيقة",
+        "reviewed": false
+      }
     }
   },
   "events": {
@@ -1371,6 +1755,26 @@
         "en": "Land and coastlines under the historical borders (modern outlines).",
         "ar": "اليابسة والسواحل تحت الحدود التاريخية (بخطوطها الحديثة).",
         "reviewed": false
+      },
+      "itinere": {
+        "en": "Roman main roads, shown from 300 BCE to 300 CE (the dataset’s period), simplified for each zoom level.",
+        "ar": "الطرق الرومانية الرئيسية، تظهر من ٣٠٠ ق.م إلى ٣٠٠ م (فترة مجموعة البيانات)، مبسّطة لكل مستوى تكبير.",
+        "reviewed": false
+      },
+      "althurayya": {
+        "en": "Routes and places of the 9th–10th-century Islamic world, shown from 800 to 1000 CE, with Arabic place names.",
+        "ar": "مسالك العالم الإسلامي وأماكنه في القرنين التاسع والعاشر الميلاديين، تظهر من ٨٠٠ إلى ١٠٠٠ م، مع أسماء الأماكن بالعربية.",
+        "reviewed": false
+      },
+      "pazout-levant-roads": {
+        "en": "Roads and sites of Bilād al-Šām for four periods between 650 and 1517 CE.",
+        "ar": "طرق بلاد الشام ومواقعها في أربع فترات بين ٦٥٠ و١٥١٧ م.",
+        "reviewed": false
+      },
+      "pleiades": {
+        "en": "Ancient settlements, each shown for the years its locations are attested.",
+        "ar": "المستوطنات القديمة، يظهر كل منها في السنوات التي تُثبت فيها مواقعه.",
+        "reviewed": false
       }
     },
     "attributionTitle": {
@@ -1399,13 +1803,13 @@
       "reviewed": false
     },
     "gapRoutes": {
-      "en": "Trade routes: no sourced dataset yet, so the layer shows [NO DATA].",
-      "ar": "طرق التجارة: لا توجد بعد مجموعة بيانات موثّقة، لذا تعرض الطبقة [لا توجد بيانات].",
+      "en": "Silk Road and Indian Ocean routes: no sourced dataset yet, so they are not drawn.",
+      "ar": "طريق الحرير وطرق المحيط الهندي: لا توجد بعد مجموعة بيانات موثّقة، لذلك لا تُرسم.",
       "reviewed": false
     },
     "gapCities": {
-      "en": "Cities: only capitals from Wikidata for now; a historical city-population dataset is pending.",
-      "ar": "المدن: العواصم من ويكي بيانات فقط حالياً؛ ومجموعة بيانات تاريخية لسكان المدن قيد الانتظار.",
+      "en": "City populations: the historical urban population dataset (Reba, Reitsma & Seto, NASA SEDAC) is not imported yet. Until then cities are plain markers drawn by certainty.",
+      "ar": "أعداد سكان المدن: لم تُستورد بعد مجموعة بيانات السكان الحضريين التاريخية (ريبا وريتسما وسيتو، ناسا SEDAC). وحتى ذلك الحين تظهر المدن علامات بسيطة بحسب درجة اليقين.",
       "reviewed": false
     },
     "gapNames": {
@@ -1416,6 +1820,36 @@
     "gapYearZero": {
       "en": "Population sources use a \"year 0\"; we show that estimate as 1 CE.",
       "ar": "تستخدم مصادر السكان «السنة صفر»؛ ونعرض ذلك التقدير على أنه سنة 1 م.",
+      "reviewed": false
+    },
+    "attrItinere": {
+      "en": "Roads: de Soto, Pažout, Brughmans et al., Itiner-e static version 2024 (v1.3), Zenodo, doi:10.5281/zenodo.17122148, licensed under CC BY 4.0. Changes: main roads only; reprojected from World Mercator; simplified per zoom.",
+      "ar": "الطرق: دي سوتو وباجوت وبروغمانز وآخرون، إيتينر-إي النسخة الثابتة ٢٠٢٤ (الإصدار ١٫٣)، زينودو، doi:10.5281/zenodo.17122148، بترخيص CC BY 4.0. التعديلات: الطرق الرئيسية فقط؛ أُعيد إسقاطها من مسقط مركاتور العالمي؛ مبسّطة لكل مستوى تكبير.",
+      "reviewed": false
+    },
+    "attrThurayya": {
+      "en": "Routes and places: al-Ṯurayyā Gazetteer Project, https://github.com/althurayya/althurayya.github.io, licensed under CC BY 4.0 (georeferenced from G. Cornu, Atlas du monde arabo-islamique à l’époque classique, 1983). Changes: transliterations shortened; simplified per zoom.",
+      "ar": "المسالك والأماكن: مشروع معجم الثريا، https://github.com/althurayya/althurayya.github.io، بترخيص CC BY 4.0 (مُسقطة جغرافيًا من أطلس جورجيت كورنو للعالم العربي الإسلامي في العصر الكلاسيكي، ١٩٨٣). التعديلات: اختُصرت الكتابة اللاتينية؛ مبسّطة لكل مستوى تكبير.",
+      "reviewed": false
+    },
+    "attrPazout": {
+      "en": "Roads and sites: A. Pažout, Geospatial data for the Medieval road system in the Levant (Bilād al-Šām), Zenodo, doi:10.5281/zenodo.21904951 (data paper: Journal of Open Archaeology Data 14, 23), licensed under CC BY 4.0. Changes: reprojected from World Mercator; periods joined where a road continues; simplified per zoom.",
+      "ar": "الطرق والمواقع: أ. باجوت، بيانات جغرافية لشبكة الطرق في بلاد الشام في العصور الوسطى، زينودو، doi:10.5281/zenodo.21904951 (ورقة البيانات: مجلة بيانات الآثار المفتوحة ١٤، ٢٣)، بترخيص CC BY 4.0. التعديلات: أُعيد إسقاطها من مسقط مركاتور العالمي؛ وُصلت الفترات حيث يستمر الطريق؛ مبسّطة لكل مستوى تكبير.",
+      "reviewed": false
+    },
+    "attrPleiades": {
+      "en": "Places: Pleiades, © the Pleiades contributors, licensed under CC BY 3.0 (https://pleiades.stoa.org). Changes: settlements only; years from the attested dates of each place’s locations.",
+      "ar": "الأماكن: بلياديس، © المساهمون في بلياديس، بترخيص CC BY 3.0 (https://pleiades.stoa.org). التعديلات: المستوطنات فقط؛ السنوات من التواريخ المُثبتة لمواقع كل مكان.",
+      "reviewed": false
+    },
+    "overlayCertainty": {
+      "en": "Roads use the same lines: solid for high, dashed for medium, dotted for low (segment or road certainty from Itiner-e and Pažout; al-Ṯurayyā routes are medium). Places: a filled dot is high, a faint dot medium, an empty ring low.",
+      "ar": "تستخدم الطرق الخطوط نفسها: متصل للعالية، متقطع للمتوسطة، منقّط للمنخفضة (يقين المقطع أو الطريق من إيتينر-إي وباجوت؛ ومسالك الثريا متوسطة). الأماكن: النقطة الممتلئة عالية، والباهتة متوسطة، والحلقة الفارغة منخفضة.",
+      "reviewed": false
+    },
+    "gapPlaceNames": {
+      "en": "About 11,000 place names, mostly from Pleiades, have no Arabic yet; they are shown in English.",
+      "ar": "نحو ١١٬٠٠٠ اسم مكان، معظمها من بلياديس، ليس لها اسم عربي بعد؛ وتظهر بالإنجليزية.",
       "reviewed": false
     }
   }

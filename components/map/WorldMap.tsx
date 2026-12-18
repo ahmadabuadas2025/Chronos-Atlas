@@ -9,6 +9,7 @@ import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
 import { formatList, formatNumber } from '@/lib/i18n/text';
 import { capitalsAt, populationAt, rulersAt, type MapMeta } from '@/lib/map/meta';
 import { useMapMeta } from '@/lib/map/useMapMeta';
+import { isDatasetKey, isPlaceType } from '@/lib/map/overlays';
 import { certaintyOf, type MapView } from '@/lib/map/view';
 import { prefersReducedMotion, useReducedMotion } from '@/lib/motion';
 import { useAtlasStoreApi } from '@/lib/store/provider';
@@ -152,13 +153,15 @@ function Tooltip({
 }) {
   const t = useTranslations('map');
   const tRoot = useTranslations();
-  const polityId = hover.kind === 'polity' ? hover.props.p : hover.polity;
-  const p = meta.polities[polityId];
-  if (!p) return null;
   const flip = hover.x > width - 300;
   const style = {
     transform: `translate(${hover.x + (flip ? -14 : 14)}px, ${hover.y + 14}px)${flip ? ' translateX(-100%)' : ''}`,
   };
+  if (hover.kind === 'place' || hover.kind === 'route')
+    return <OverlayTooltip hover={hover} locale={locale} style={style} />;
+  const polityId = hover.kind === 'polity' ? hover.props.p : hover.polity;
+  const p = meta.polities[polityId];
+  if (!p) return null;
   const rulers = rulersAt(meta.reigns, polityId, year);
   const caps = capitalsAt(p, year);
   return (
@@ -226,6 +229,87 @@ function Tooltip({
   );
 }
 
+/** Tooltip for a road or a place from the overlay datasets. */
+function OverlayTooltip({
+  hover,
+  locale,
+  style,
+}: {
+  hover: Extract<MapHover, { kind: 'place' | 'route' }>;
+  locale: Locale;
+  style: React.CSSProperties;
+}) {
+  const t = useTranslations('map');
+  const p = hover.props;
+  const dataset = isDatasetKey(p.d) ? t(`datasets.${p.d}`) : p.d;
+  return (
+    <div
+      role="tooltip"
+      dir={locale === 'ar' ? 'rtl' : 'ltr'}
+      style={style}
+      className="surface-dark pointer-events-none absolute start-0 top-0 z-20 w-72 border border-(--line) p-3 shadow-lg"
+      data-testid="map-tooltip"
+      data-kind={hover.kind}
+    >
+      {hover.kind === 'place' ? (
+        <>
+          <p className="t-caption text-(--fg-muted)">
+            {isPlaceType(hover.props.t) ? t(`placeTypes.${hover.props.t}`) : t('place')}
+          </p>
+          <PlaceName
+            en={hover.props.n}
+            ar={hover.props.a ?? null}
+            locale={locale}
+            className="t-body block font-semibold text-(--accent-strong)"
+          />
+        </>
+      ) : (
+        <>
+          <p className="t-caption text-(--fg-muted)">
+            {hover.props.t === 1 ? t('secondaryRoad') : p.d === 'th' ? t('route') : t('mainRoad')}
+          </p>
+          {hover.props.n ? (
+            <p className="t-body font-semibold text-(--accent-strong)" lang="en">
+              {hover.props.n}
+            </p>
+          ) : null}
+        </>
+      )}
+      <dl className="t-caption mt-1 grid grid-cols-[auto_1fr] gap-x-2 gap-y-0.5">
+        {hover.kind === 'place' && hover.props.pop ? (
+          <>
+            <dt className="text-(--fg-muted)">{t('population')}</dt>
+            <dd>
+              {t('populationIn', {
+                n: formatNumber(hover.props.pop[1], locale),
+                year: yearText(hover.props.pop[0], locale),
+              })}
+            </dd>
+          </>
+        ) : null}
+        <dt className="text-(--fg-muted)">{t('shownFor')}</dt>
+        <dd>
+          <bdi>{yearText(p.s, locale)}</bdi> – <bdi>{yearText(p.e, locale)}</bdi>
+        </dd>
+        <dt className="text-(--fg-muted)">{t('dataset')}</dt>
+        <dd>{dataset}</dd>
+      </dl>
+      <div className="mt-2">
+        <CertaintyBadge level={certaintyOf(p.c)} locale={locale} />
+      </div>
+    </div>
+  );
+}
+
+const ROUTE_SOURCES = new Set(['itinere', 'althurayya', 'pazout-levant-roads']);
+const SOURCE_KEY: Record<string, 'it' | 'th' | 'pz' | 'pl' | 'rs'> = {
+  itinere: 'it',
+  althurayya: 'th',
+  'pazout-levant-roads': 'pz',
+  pleiades: 'pl',
+  'reba-urban-population': 'rs',
+};
+
 export function WorldMap() {
   const locale = useLocale() as Locale;
   const t = useTranslations('map');
@@ -238,6 +322,7 @@ export function WorldMap() {
   const ctl = useRef<MapController | null>(null);
   const [view, setView] = useState<MapView | null>(null);
   const [hover, setHover] = useState<MapHover | null>(null);
+  const [overlaySources, setOverlaySources] = useState<string[]>([]);
   const [layers, setLayers] = useState<Record<LayerKey, boolean>>({
     empires: true,
     cities: true,
@@ -258,6 +343,7 @@ export function WorldMap() {
       },
       onHover: setHover,
       onSelect: (p) => store.getState().setPolity(p),
+      onSources: setOverlaySources,
     });
     ctl.current = c;
     c.setSelected(store.getState().polity);
@@ -306,9 +392,16 @@ export function WorldMap() {
             </label>
           ))}
           {layers.routes ? (
-            <p className="t-caption max-w-48 pb-2 text-(--fg-muted)" data-testid="routes-no-data">
-              {tRoot('noData')} {t('routesNoData')}
-            </p>
+            <div className="t-caption max-w-52 pb-2 text-(--fg-muted)">
+              {overlaySources.some((s) => ROUTE_SOURCES.has(s)) ? null : (
+                <p data-testid="routes-no-data">
+                  {tRoot('noData')} {t('routesNoData')}
+                </p>
+              )}
+              <p data-testid="routes-missing">
+                {tRoot('noData')} {t('routesMissing')}
+              </p>
+            </div>
           ) : null}
         </fieldset>
 
@@ -349,6 +442,19 @@ export function WorldMap() {
           data-testid="map-credit"
         >
           {t('credit')} ·{' '}
+          {overlaySources.length ? (
+            <span data-testid="map-credit-overlays">
+              {t('creditOverlays', {
+                list: formatList(
+                  overlaySources.flatMap((s) =>
+                    SOURCE_KEY[s] ? [t(`datasets.${SOURCE_KEY[s]}`)] : [],
+                  ),
+                  locale,
+                ),
+              })}{' '}
+              ·{' '}
+            </span>
+          ) : null}
           <Link href="/methodology" className="underline hover:text-(--accent-strong)">
             {t('methodology')}
           </Link>

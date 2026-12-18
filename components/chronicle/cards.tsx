@@ -1,0 +1,336 @@
+'use client';
+
+import { motion } from 'motion/react';
+import { useTranslations } from 'next-intl';
+import type { Locale } from '@/i18n/routing';
+import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
+import { Medallion } from '@/components/ui/Medallion';
+import { PictureFrame } from '@/components/ui/PictureFrame';
+import type { SourceRef } from '@/lib/chronicle/select';
+import type {
+  AtlasDocument,
+  AtlasEvent,
+  AtlasImage,
+  Figure,
+  TimeValue,
+  When,
+} from '@/lib/data/schema';
+import { sourceCountForms } from '@/lib/design/labels';
+import { honorificFor } from '@/lib/figures/honorific';
+import { imageForFigure } from '@/lib/figures/imagePolicy';
+import { formatCount, formatList } from '@/lib/i18n/text';
+import { formatTime } from '@/lib/time/format';
+import type { TimePoint } from '@/lib/time/types';
+
+/** A stored time value as a moment (central value). */
+export const pointOf = (v: TimeValue): TimePoint =>
+  'ago' in v ? { kind: 'ago', yearsAgo: v.ago } : { kind: 'year', year: v.year };
+
+export function TimeValueText({ v, locale }: { v: TimeValue; locale: Locale }) {
+  return <bdi>{formatTime(pointOf(v), locale)}</bdi>;
+}
+
+export function WhenText({ when, locale }: { when: When; locale: Locale }) {
+  if (when.kind === 'point') return <TimeValueText v={when.at} locale={locale} />;
+  return (
+    <>
+      <TimeValueText v={when.start} locale={locale} /> –{' '}
+      <TimeValueText v={when.end} locale={locale} />
+    </>
+  );
+}
+
+const text = (l: { en: string; ar: string }, locale: Locale) => (locale === 'ar' ? l.ar : l.en);
+
+/** Certainty and a source count that opens to the list of sources. */
+export function RecordMeta({
+  certainty,
+  sourceIds,
+  sources,
+  locale,
+}: {
+  certainty: AtlasEvent['certainty'];
+  sourceIds: readonly string[];
+  sources: ReadonlyMap<string, SourceRef>;
+  locale: Locale;
+}) {
+  const t = useTranslations('chronicle');
+  const list = sourceIds.map((id) => sources.get(id)).filter((s) => s !== undefined);
+  return (
+    <div className="mt-2 flex flex-col gap-1">
+      <CertaintyBadge level={certainty} locale={locale} />
+      <details className="t-caption text-(--fg-muted)">
+        <summary className="inline-flex min-h-11 cursor-pointer items-center underline-offset-2 hover:underline">
+          {formatCount(sourceIds.length, sourceCountForms, locale)}
+        </summary>
+        <ul aria-label={t('sources')} className="mt-1 flex flex-col gap-1 ps-4">
+          {list.map((s) => (
+            <li key={s.id} lang="en" dir="ltr" className="text-start">
+              {s.url ? (
+                <a href={s.url} className="underline hover:text-(--accent)">
+                  {s.title}
+                </a>
+              ) : (
+                s.title
+              )}
+              {s.license ? <> · {s.license.name}</> : null}
+            </li>
+          ))}
+        </ul>
+      </details>
+    </div>
+  );
+}
+
+const card = 'border border-(--line) bg-(--bg) p-3';
+
+export function EventCard({
+  event,
+  sources,
+  locale,
+}: {
+  event: AtlasEvent;
+  sources: ReadonlyMap<string, SourceRef>;
+  locale: Locale;
+}) {
+  const t = useTranslations('chronicle');
+  return (
+    <article className={card} data-testid="chronicle-event" data-id={event.id}>
+      <p className="t-caption text-(--fg-muted)">
+        {t(`categories.${event.category}`)} · <WhenText when={event.when} locale={locale} />
+      </p>
+      <h4 className="t-body font-semibold text-(--fg)">{text(event.title, locale)}</h4>
+      <p className="t-body-sm mt-1">{text(event.summary, locale)}</p>
+      {event.body ? (
+        <details className="t-body-sm mt-1">
+          <summary className="inline-flex min-h-11 cursor-pointer items-center text-(--accent)">
+            {t('readMore')}
+          </summary>
+          <p>{text(event.body, locale)}</p>
+        </details>
+      ) : null}
+      <RecordMeta
+        certainty={event.certainty}
+        sourceIds={event.source_ids}
+        sources={sources}
+        locale={locale}
+      />
+    </article>
+  );
+}
+
+export function DocumentCard({
+  doc,
+  author,
+  sources,
+  locale,
+}: {
+  doc: AtlasDocument;
+  author: Figure | null;
+  sources: ReadonlyMap<string, SourceRef>;
+  locale: Locale;
+}) {
+  const t = useTranslations('chronicle');
+  const lang = new Intl.DisplayNames([locale], { type: 'language' }).of(doc.language);
+  return (
+    <article className={card} data-testid="chronicle-document" data-id={doc.id}>
+      <p className="t-caption text-(--fg-muted)">
+        {t(`documentKinds.${doc.kind}`)} ·{' '}
+        {doc.when ? <WhenText when={doc.when} locale={locale} /> : t('undated')}
+      </p>
+      <h4 className="t-body font-semibold text-(--fg)">{text(doc.title, locale)}</h4>
+      <p className="t-body-sm mt-1">{text(doc.summary, locale)}</p>
+      <dl className="t-caption mt-1 grid grid-cols-[auto_1fr] gap-x-2 text-(--fg-muted)">
+        {author ? (
+          <>
+            <dt>{t('author')}</dt>
+            <dd className="text-(--fg)">{text(author.name, locale)}</dd>
+          </>
+        ) : null}
+        {lang ? (
+          <>
+            <dt>{t('language')}</dt>
+            <dd className="text-(--fg)">{lang}</dd>
+          </>
+        ) : null}
+        {doc.quran_refs.length ? (
+          <>
+            <dt>{t('quranRefs')}</dt>
+            <dd className="text-(--fg)">
+              <bdi dir="ltr">{formatList(doc.quran_refs, locale)}</bdi>
+            </dd>
+          </>
+        ) : null}
+      </dl>
+      <RecordMeta
+        certainty={doc.certainty}
+        sourceIds={doc.source_ids}
+        sources={sources}
+        locale={locale}
+      />
+    </article>
+  );
+}
+
+export function ImageCard({ image, locale }: { image: AtlasImage; locale: Locale }) {
+  return (
+    <div data-testid="chronicle-image" data-id={image.id}>
+      <PictureFrame
+        src={image.thumb_url}
+        alt={text(image.alt, locale)}
+        caption={text(image.alt, locale)}
+        credit={image.credit}
+        license={image.license.name}
+        licenseUrl={image.license.url ?? image.page_url}
+        width={480}
+        height={480}
+        locale={locale}
+      />
+    </div>
+  );
+}
+
+/** Name plus the honorific rule (prophets only; never stored per person). */
+export function useFigureName() {
+  const t = useTranslations('chronicle');
+  return (f: Figure, locale: Locale) => {
+    const h = honorificFor(f);
+    return { name: text(f.name, locale), honorific: h ? t(`honorific.${h}`) : null };
+  };
+}
+
+function LifeSpan({ f, locale }: { f: Figure; locale: Locale }) {
+  const t = useTranslations('chronicle');
+  return (
+    <>
+      {f.born ? <TimeValueText v={f.born} locale={locale} /> : t('unknown')} –{' '}
+      {f.died ? <TimeValueText v={f.died} locale={locale} /> : t('unknown')}
+    </>
+  );
+}
+
+export function FigureCard({
+  figure,
+  reigning,
+  locale,
+  onOpen,
+}: {
+  figure: Figure;
+  reigning: boolean;
+  locale: Locale;
+  onOpen: (id: string, el: HTMLButtonElement) => void;
+}) {
+  const t = useTranslations('chronicle');
+  const named = useFigureName()(figure, locale);
+  return (
+    <motion.li layoutId={`figure-${figure.id}`} className={card} data-testid="chronicle-figure">
+      <button
+        type="button"
+        className="flex min-h-11 w-full flex-col items-start text-start"
+        onClick={(e) => onOpen(figure.id, e.currentTarget)}
+        aria-label={`${t('openProfile')}: ${named.name}`}
+        data-figure={figure.id}
+      >
+        <span className="t-caption text-(--fg-muted)">
+          {t(`kinds.${figure.kind}`)}
+          {reigning ? ' ·' : null}
+          {reigning ? <span className="text-(--accent)"> {t('rulersTitle')}</span> : null}
+        </span>
+        <span className="t-body font-semibold text-(--fg)">
+          {named.name}
+          {named.honorific ? <span className="ms-1 text-(--accent)">{named.honorific}</span> : null}
+        </span>
+        <span className="t-caption text-(--fg-muted)">
+          <LifeSpan f={figure} locale={locale} />
+        </span>
+      </button>
+    </motion.li>
+  );
+}
+
+export function FigureProfile({
+  figure,
+  image,
+  polityName,
+  sources,
+  locale,
+  onBack,
+}: {
+  figure: Figure;
+  image: AtlasImage | null;
+  polityName: (id: string) => string;
+  sources: ReadonlyMap<string, SourceRef>;
+  locale: Locale;
+  onBack: () => void;
+}) {
+  const t = useTranslations('chronicle');
+  const named = useFigureName()(figure, locale);
+  // Prophets and companions are never pictured, whatever the data says.
+  const picture = imageForFigure({ ...figure, image });
+  return (
+    <motion.section
+      layoutId={`figure-${figure.id}`}
+      className={card}
+      aria-labelledby="figure-profile-name"
+      data-testid="figure-profile"
+    >
+      <button
+        type="button"
+        onClick={onBack}
+        className="t-label min-h-11 border border-(--control-line) px-3 hover:text-(--accent)"
+      >
+        {t('back')}
+      </button>
+      <div className="mt-3 flex justify-center">
+        {picture ? (
+          <div className="w-56">
+            <ImageCard image={picture} locale={locale} />
+          </div>
+        ) : (
+          <Medallion name={named.name} honorific={named.honorific ?? undefined} />
+        )}
+      </div>
+      <p className="t-caption mt-3 text-(--fg-muted)">{t(`kinds.${figure.kind}`)}</p>
+      <h4 id="figure-profile-name" tabIndex={-1} className="t-display-md text-(--fg)">
+        {named.name}
+        {named.honorific ? <span className="ms-1 text-(--accent)">{named.honorific}</span> : null}
+      </h4>
+      <dl className="t-body-sm mt-2 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
+        <dt className="text-(--fg-muted)">{t('life')}</dt>
+        <dd>
+          <LifeSpan f={figure} locale={locale} />
+        </dd>
+        {figure.reigns.map((r) => (
+          <div key={`${r.polity_id}-${r.valid.start}`} className="contents">
+            <dt className="text-(--fg-muted)">{t('reigned')}</dt>
+            <dd>
+              {polityName(r.polity_id)}:{' '}
+              <bdi>{formatTime({ kind: 'year', year: r.valid.start }, locale)}</bdi> –{' '}
+              <bdi>{formatTime({ kind: 'year', year: r.valid.end }, locale)}</bdi>
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p className="t-body mt-2">{text(figure.summary, locale)}</p>
+      {figure.body ? <p className="t-body-sm mt-2">{text(figure.body, locale)}</p> : null}
+      <RecordMeta
+        certainty={figure.certainty}
+        sourceIds={figure.source_ids}
+        sources={sources}
+        locale={locale}
+      />
+    </motion.section>
+  );
+}
+
+/** Placeholder blocks while the moment is changing (same height as a card, no layout jump). */
+export function CardSkeleton({ lines = 3 }: { lines?: number }) {
+  return (
+    <div className={`${card} animate-none`} aria-hidden="true" data-testid="chronicle-skeleton">
+      <div className="skeleton h-3 w-1/3" />
+      {Array.from({ length: lines }, (_, i) => (
+        <div key={i} className={`skeleton mt-2 h-3 ${i === lines - 1 ? 'w-2/3' : 'w-full'}`} />
+      ))}
+    </div>
+  );
+}

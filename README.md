@@ -4,10 +4,10 @@ A bilingual (English + Arabic) interactive world-history simulator, from the Big
 One global timeline drives a map of civilizations, empires, borders, trade routes and stats, plus a Chronicle
 of events, primary sources and key figures. Every fact shows its certainty and sources.
 
-**Status:** phase 4 (data layer) done: Zod schemas with provenance on every record, a `DataSource`
-interface (static JSON now, Postgres later), `npm run validate:data`, and the first sourced dataset
-(the world in 117 CE, 610–661 CE, Egypt across its rulers, deep-time markers). Phase 3 built the
-two-zone timeline (logarithmic deep time, era-weighted recorded history).
+**Status:** phase 6 (Chronicle sidebar) done: Overview | Documents | Images | People for the selected
+moment, every card with certainty and its sources, figure profiles, skeletons during playback. Before
+it, the map gained sourced roads (Itiner-e, al-Ṯurayyā, Pažout) and places (Pleiades, al-Ṯurayyā,
+Pažout). Phase 5 built the world map, phase 4 the sourced data layer, phase 3 the two-zone timeline.
 See [CLAUDE.md](./CLAUDE.md) for the stack, conventions and phase plan.
 
 ## Stack
@@ -22,17 +22,18 @@ cp .env.example .env.local
 npm run dev        # http://localhost:3000 -> /en
 ```
 
-| Script                           | What it does                                                                                                                     |
-| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| `npm run dev`                    | Dev server                                                                                                                       |
-| `npm run build`                  | Production build                                                                                                                 |
-| `npm run check`                  | Lint + type-check + Arabic catalog check + data validation + unit tests                                                          |
-| `npm run validate:data`          | Validate every table in `data/` and the border files                                                                             |
-| `npm run data:import:cliopatria` | Rebuild polities (names, capitals), snapshots, areas and Egypt periods from Cliopatria v0.2.2 (downloaded and checksum-verified) |
-| `npm run geo:build`              | Build the map's border files in `public/data/geo/` (runs automatically before `dev` and `build` when missing or stale)           |
-| `npm run data:import:population` | World population estimates from Our World in Data                                                                                |
-| `npm run i18n`                   | Sync `messages/ar.json` and regenerate the review sheet                                                                          |
-| `npm run test:e2e`               | Playwright end-to-end tests (run `npm run build` first)                                                                          |
+| Script                           | What it does                                                                                                                                                          |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`                    | Dev server                                                                                                                                                            |
+| `npm run build`                  | Production build                                                                                                                                                      |
+| `npm run check`                  | Lint + type-check + Arabic catalog check + data validation + unit tests                                                                                               |
+| `npm run validate:data`          | Validate every table in `data/` and the border files                                                                                                                  |
+| `npm run data:import:cliopatria` | Rebuild polities (names, capitals), snapshots, areas and Egypt periods from Cliopatria v0.2.2 (downloaded and checksum-verified)                                      |
+| `npm run geo:build`              | Build the map's border files in `public/data/geo/` (runs automatically before `dev` and `build` when missing or stale)                                                |
+| `npm run data:import:population` | World population estimates from Our World in Data                                                                                                                     |
+| `npm run data:import:overlays`   | Roads and places for the map (Itiner-e, al-Ṯurayyā, Pažout, Pleiades; NASA SEDAC city populations once the file is in `data/raw/sedac/`) into `public/data/overlays/` |
+| `npm run i18n`                   | Sync `messages/ar.json` and regenerate the review sheet                                                                                                               |
+| `npm run test:e2e`               | Playwright end-to-end tests (run `npm run build` first)                                                                                                               |
 
 ## Routes and shareable URLs
 
@@ -59,7 +60,10 @@ Tables live in `data/*.json` (sources, polities, border_snapshots, events, figur
 stats, country_periods, sacred_sequence). Map borders are a build artefact (`npm run geo:build`,
 gitignored): `public/data/geo/` holds world-zoom time buckets (one file per moment, each under 300 KB)
 and one file per snapshot for closer zooms, with per-century indexes. Land: Natural Earth
-(`public/data/base/`, public domain). World population: Our World in Data (CC BY 4.0). Every record names its sources, certainty and who created
+(`public/data/base/`, public domain). World population: Our World in Data (CC BY 4.0). Roads and places
+(`public/data/overlays/`, committed): Itiner-e (CC BY 4.0), al-Ṯurayyā Gazetteer (CC BY 4.0), Pažout's
+medieval roads of Bilād al-Šām (CC BY 4.0) and Pleiades (CC BY 3.0); the map's credit line names the
+ones on screen, and the Methodology page gives the full attribution. Every record names its sources, certainty and who created
 it (human or agent) with its review status. Licences: polygons from
 [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) (CC BY 4.0, v0.2.2),
 facts and labels from Wikidata (CC0), images from Wikimedia Commons (licence per image).
@@ -71,8 +75,10 @@ and unreviewed Arabic with their sources; Approve / Reject / Edit write back to 
 
 ## Screenshots
 
-`docs/screenshots/map-{en,ar}-{117ce,632ce,1259bce}.png` and `map-en-117ce-tooltip.png` are written by
-the Playwright map tests. Frame-time tests (`e2e/*-perf.spec.ts`) run alone after the others and need a
+`docs/screenshots/map-{en,ar}-{117ce,632ce,1259bce}.png`, `map-en-117ce-tooltip.png`,
+`map-en-117ce-roads.png` and `map-ar-900ce-roads.png` are written by the Playwright map tests;
+`chronicle-{en,ar}-117ce-{overview,profile,images}.png` and `chronicle-en-632ce-documents.png` by the
+Chronicle tests. Frame-time tests (`e2e/*-perf.spec.ts`) run alone after the others and need a
 hardware GPU (skipped on software GL).
 
 `docs/screenshots/timeline-{en,ar}-{all,deep,history,goe-band,goe-tooltip}.png` are written by the Playwright timeline tests.

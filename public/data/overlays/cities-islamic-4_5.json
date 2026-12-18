@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"n":"Bulġār","s":800,"e":1000,"c":1,"d":"th","t":"w","a":"بلغار"},"geometry":{"type":"Point","coordinates":[49.2504,54.8671]}},{"type":"Feature","properties":{"n":"Suwār","s":800,"e":1000,"c":1,"d":"th","t":"w","a":"سوار"},"geometry":{"type":"Point","coordinates":[49.9635,54.453]}}]}

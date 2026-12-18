@@ -91,7 +91,7 @@ test('hover shows name, ruler, capital and certainty; click selects and updates 
   await expect(page.getByTestId('polity-panel')).toHaveCount(0);
 });
 
-test('keyboard: the polity list selects a polity; layers toggle; routes say [NO DATA]', async ({
+test('keyboard: the polity list selects a polity; layers toggle; no roads at 632 say [NO DATA]', async ({
   page,
 }) => {
   await page.goto('/en?t=632');
@@ -99,16 +99,55 @@ test('keyboard: the polity list selects a polity; layers toggle; routes say [NO 
   await page.getByTestId('map-count').click();
   await page.getByRole('list', { name: 'Polities on the map' }).getByRole('button').first().click();
   await expect(page.getByTestId('polity-panel')).toBeVisible();
-  await page.getByLabel('Trade routes').check();
+  await page.getByLabel('Roads and routes').check();
   await expect(page.getByTestId('routes-no-data')).toContainText('[NO DATA]');
+  await expect(page.getByTestId('routes-missing')).toContainText('Silk Road');
   await page.getByLabel('Empires and states').uncheck();
   await expect(page.locator('.map-labels')).toBeHidden();
 });
 
-test('the methodology page credits Cliopatria (CC BY 4.0)', async ({ page }) => {
+test('roads and places: sourced layers per moment, credited, small at world zoom', async ({
+  page,
+}) => {
+  const sizes: Record<string, number> = {};
+  page.on('response', async (r) => {
+    if (!r.url().includes('/data/overlays/') || r.url().endsWith('manifest.json')) return;
+    const body = await r.body().catch(() => null);
+    if (body) sizes[new URL(r.url()).pathname] = body.length;
+  });
+  await page.goto('/en?t=117');
+  await ready(page);
+  await page.getByLabel('Roads and routes').check();
+  const credit = page.getByTestId('map-credit-overlays');
+  await expect(credit).toContainText('Itiner-e (CC BY 4.0)');
+  await expect(credit).toContainText('Pleiades (CC BY 3.0)');
+  await expect(credit).not.toContainText('Ṯurayyā');
+  await expect(page.getByTestId('routes-no-data')).toHaveCount(0);
+  await expect.poll(() => Object.keys(sizes).length).toBeGreaterThanOrEqual(2);
+  for (const [path, n] of Object.entries(sizes)) expect(n, path).toBeLessThan(100 * 1024);
+  await page.screenshot({ path: 'docs/screenshots/map-en-117ce-roads.png' });
+
+  // 900 CE: al-Ṯurayyā routes and toponyms, Arabic names in the Arabic UI.
+  await page.goto('/ar?t=900');
+  await ready(page);
+  await page.getByLabel('الطرق والمسالك').check();
+  await expect(page.getByTestId('map-credit-overlays')).toContainText('الثريا');
+  await expect(page.getByTestId('map-credit-overlays')).toContainText('باجوت');
+  await page.screenshot({ path: 'docs/screenshots/map-ar-900ce-roads.png' });
+});
+
+test('the methodology page credits every map dataset', async ({ page }) => {
   await page.goto('/en/methodology');
   await expect(page.getByTestId('cliopatria-attribution')).toContainText('CC BY 4.0');
   await expect(page.getByTestId('source-cliopatria')).toContainText('v0.2.2');
+  await expect(page.getByTestId('attribution-attrItinere')).toContainText(
+    '10.5281/zenodo.17122148',
+  );
+  await expect(page.getByTestId('attribution-attrThurayya')).toContainText('CC BY 4.0');
+  await expect(page.getByTestId('attribution-attrPazout')).toContainText('10.5281/zenodo.21904951');
+  await expect(page.getByTestId('attribution-attrPleiades')).toContainText('CC BY 3.0');
+  for (const id of ['itinere', 'althurayya', 'pazout-levant-roads', 'pleiades'])
+    await expect(page.getByTestId(`source-${id}`)).toBeVisible();
 });
 
 test('/review is not served unless ATLAS_SHOW_DRAFTS=1', async ({ page }) => {

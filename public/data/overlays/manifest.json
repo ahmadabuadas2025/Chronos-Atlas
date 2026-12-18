@@ -1,0 +1,4768 @@
+{
+ "generated": "2026-12-18",
+ "tile": 10,
+ "datasets": {
+  "itinere": "it",
+  "althurayya": "th",
+  "pazout-levant-roads": "pz",
+  "pleiades": "pl",
+  "reba-urban-population": "rs"
+ },
+ "packs": [
+  {
+   "id": "routes-roman-z0",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z0.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 0,
+   "maxzoom": 4,
+   "bbox": null,
+   "bytes": 56871,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4--1_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4--1_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    -10,
+    30,
+    0,
+    40
+   ],
+   "bytes": 49415,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4--1_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4--1_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    -10,
+    40,
+    0,
+    50
+   ],
+   "bytes": 61655,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4--1_5",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4--1_5.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    -10,
+    50,
+    0,
+    60
+   ],
+   "bytes": 63730,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-0_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-0_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    0,
+    30,
+    10,
+    40
+   ],
+   "bytes": 43650,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-0_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-0_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    0,
+    40,
+    10,
+    50
+   ],
+   "bytes": 143007,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-0_5",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-0_5.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    0,
+    50,
+    10,
+    60
+   ],
+   "bytes": 65208,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-1_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-1_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    10,
+    30,
+    20,
+    40
+   ],
+   "bytes": 32084,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-1_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-1_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    10,
+    40,
+    20,
+    50
+   ],
+   "bytes": 168271,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-2_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-2_2.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    20,
+    20,
+    30,
+    30
+   ],
+   "bytes": 2540,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-2_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-2_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    20,
+    30,
+    30,
+    40
+   ],
+   "bytes": 99564,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-2_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-2_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    20,
+    40,
+    30,
+    50
+   ],
+   "bytes": 83398,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-3_2.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 41618,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-3_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 155458,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-3_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-3_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    40,
+    40,
+    50
+   ],
+   "bytes": 20241,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z4-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z4-4_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 432,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6--1_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6--1_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    30,
+    0,
+    40
+   ],
+   "bytes": 68896,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6--1_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6--1_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    40,
+    0,
+    50
+   ],
+   "bytes": 85469,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6--1_5",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6--1_5.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    50,
+    0,
+    60
+   ],
+   "bytes": 72629,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-0_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-0_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    30,
+    10,
+    40
+   ],
+   "bytes": 55919,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-0_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-0_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    40,
+    10,
+    50
+   ],
+   "bytes": 188990,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-0_5",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-0_5.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    50,
+    10,
+    60
+   ],
+   "bytes": 70110,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-1_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-1_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    30,
+    20,
+    40
+   ],
+   "bytes": 49678,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-1_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-1_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    40,
+    20,
+    50
+   ],
+   "bytes": 238198,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-2_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-2_2.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    20,
+    30,
+    30
+   ],
+   "bytes": 4033,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-2_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-2_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    30,
+    30,
+    40
+   ],
+   "bytes": 126999,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-2_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-2_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    40,
+    30,
+    50
+   ],
+   "bytes": 118218,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-3_2.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 58858,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-3_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 209716,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-3_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-3_4.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    40,
+    40,
+    50
+   ],
+   "bytes": 32945,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-roman-z6-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-roman-z6-4_3.json",
+   "s": -300,
+   "e": 300,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 510,
+   "sources": [
+    "itinere"
+   ],
+   "spans": {
+    "itinere": [
+     -300,
+     300
+    ]
+   }
+  },
+  {
+   "id": "routes-islamic-z0",
+   "kind": "routes",
+   "url": "/data/overlays/routes-islamic-z0.json",
+   "s": 650,
+   "e": 1517,
+   "minzoom": 0,
+   "maxzoom": 4,
+   "bbox": null,
+   "bytes": 47011,
+   "sources": [
+    "althurayya",
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ],
+    "pazout-levant-roads": [
+     650,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4--1_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4--1_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    -10,
+    30,
+    0,
+    40
+   ],
+   "bytes": 29182,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4--1_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4--1_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    -10,
+    40,
+    0,
+    50
+   ],
+   "bytes": 1443,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-0_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-0_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    0,
+    30,
+    10,
+    40
+   ],
+   "bytes": 16159,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-0_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-0_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    0,
+    40,
+    10,
+    50
+   ],
+   "bytes": 1356,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-1_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-1_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    10,
+    20,
+    20,
+    30
+   ],
+   "bytes": 778,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-1_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-1_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    10,
+    30,
+    20,
+    40
+   ],
+   "bytes": 6276,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-2_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-2_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    20,
+    20,
+    30,
+    30
+   ],
+   "bytes": 280,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-2_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-2_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    20,
+    30,
+    30,
+    40
+   ],
+   "bytes": 4906,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-3_1",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-3_1.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    10,
+    40,
+    20
+   ],
+   "bytes": 414,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-3_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 20273,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-3_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 62318,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-4_1",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-4_1.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    10,
+    50,
+    20
+   ],
+   "bytes": 10244,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-4_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-4_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    20,
+    50,
+    30
+   ],
+   "bytes": 14405,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-4_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 62605,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-4_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-4_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    40,
+    50,
+    50
+   ],
+   "bytes": 7361,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-4_5",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-4_5.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    50,
+    50,
+    60
+   ],
+   "bytes": 259,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-5_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-5_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    50,
+    20,
+    60,
+    30
+   ],
+   "bytes": 29030,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-5_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-5_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    50,
+    30,
+    60,
+    40
+   ],
+   "bytes": 52186,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-5_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-5_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    50,
+    40,
+    60,
+    50
+   ],
+   "bytes": 3235,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-5_5",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-5_5.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    50,
+    50,
+    60,
+    60
+   ],
+   "bytes": 328,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-6_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-6_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    60,
+    20,
+    70,
+    30
+   ],
+   "bytes": 13101,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-6_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-6_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    60,
+    30,
+    70,
+    40
+   ],
+   "bytes": 54734,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-6_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-6_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    60,
+    40,
+    70,
+    50
+   ],
+   "bytes": 10909,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-7_1",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-7_1.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    70,
+    10,
+    80,
+    20
+   ],
+   "bytes": 497,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-7_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-7_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    70,
+    20,
+    80,
+    30
+   ],
+   "bytes": 2038,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-7_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-7_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    70,
+    30,
+    80,
+    40
+   ],
+   "bytes": 1856,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z4-7_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z4-7_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    70,
+    40,
+    80,
+    50
+   ],
+   "bytes": 9044,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6--1_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6--1_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    30,
+    0,
+    40
+   ],
+   "bytes": 40678,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6--1_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6--1_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    40,
+    0,
+    50
+   ],
+   "bytes": 3009,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-0_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-0_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    30,
+    10,
+    40
+   ],
+   "bytes": 22458,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-0_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-0_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    40,
+    10,
+    50
+   ],
+   "bytes": 1787,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-1_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-1_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    20,
+    20,
+    30
+   ],
+   "bytes": 1350,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-1_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-1_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    30,
+    20,
+    40
+   ],
+   "bytes": 7630,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-2_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-2_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    20,
+    30,
+    30
+   ],
+   "bytes": 390,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-2_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-2_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    30,
+    30,
+    40
+   ],
+   "bytes": 5607,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-3_1",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-3_1.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    10,
+    40,
+    20
+   ],
+   "bytes": 539,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-3_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 26921,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-3_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 78555,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-4_1",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-4_1.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    10,
+    50,
+    20
+   ],
+   "bytes": 15009,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-4_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-4_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    20,
+    50,
+    30
+   ],
+   "bytes": 19110,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-4_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 80076,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-4_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-4_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    40,
+    50,
+    50
+   ],
+   "bytes": 10867,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-4_5",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-4_5.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    50,
+    50,
+    60
+   ],
+   "bytes": 323,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-5_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-5_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    20,
+    60,
+    30
+   ],
+   "bytes": 38017,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-5_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-5_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    30,
+    60,
+    40
+   ],
+   "bytes": 69780,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-5_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-5_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    40,
+    60,
+    50
+   ],
+   "bytes": 3644,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-5_5",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-5_5.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    50,
+    60,
+    60
+   ],
+   "bytes": 504,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-6_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-6_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    20,
+    70,
+    30
+   ],
+   "bytes": 20446,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-6_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-6_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    30,
+    70,
+    40
+   ],
+   "bytes": 69751,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-6_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-6_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    40,
+    70,
+    50
+   ],
+   "bytes": 13763,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-7_1",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-7_1.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    10,
+    80,
+    20
+   ],
+   "bytes": 624,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-7_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-7_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    20,
+    80,
+    30
+   ],
+   "bytes": 3142,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-7_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-7_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    30,
+    80,
+    40
+   ],
+   "bytes": 3469,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-th800-1000-z6-7_4",
+   "kind": "routes",
+   "url": "/data/overlays/routes-th800-1000-z6-7_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    40,
+    80,
+    50
+   ],
+   "bytes": 11020,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "routes-pz650-950-z4-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz650-950-z4-3_2.json",
+   "s": 650,
+   "e": 950,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 1110,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     650,
+     950
+    ]
+   }
+  },
+  {
+   "id": "routes-pz650-950-z4-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz650-950-z4-3_3.json",
+   "s": 650,
+   "e": 950,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 99872,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     650,
+     950
+    ]
+   }
+  },
+  {
+   "id": "routes-pz650-950-z4-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz650-950-z4-4_3.json",
+   "s": 650,
+   "e": 950,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 1308,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     650,
+     950
+    ]
+   }
+  },
+  {
+   "id": "routes-pz650-950-z6-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz650-950-z6-3_2.json",
+   "s": 650,
+   "e": 950,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 1717,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     650,
+     950
+    ]
+   }
+  },
+  {
+   "id": "routes-pz650-950-z6-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz650-950-z6-3_3.json",
+   "s": 650,
+   "e": 950,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 143114,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     650,
+     950
+    ]
+   }
+  },
+  {
+   "id": "routes-pz650-950-z6-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz650-950-z6-4_3.json",
+   "s": 650,
+   "e": 950,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 1595,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     650,
+     950
+    ]
+   }
+  },
+  {
+   "id": "routes-pz950-1250-z4-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz950-1250-z4-3_2.json",
+   "s": 950,
+   "e": 1250,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 1093,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     950,
+     1250
+    ]
+   }
+  },
+  {
+   "id": "routes-pz950-1250-z4-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz950-1250-z4-3_3.json",
+   "s": 950,
+   "e": 1250,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 105947,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     950,
+     1250
+    ]
+   }
+  },
+  {
+   "id": "routes-pz950-1250-z4-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz950-1250-z4-4_3.json",
+   "s": 950,
+   "e": 1250,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 1303,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     950,
+     1250
+    ]
+   }
+  },
+  {
+   "id": "routes-pz950-1250-z6-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz950-1250-z6-3_2.json",
+   "s": 950,
+   "e": 1250,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 1360,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     950,
+     1250
+    ]
+   }
+  },
+  {
+   "id": "routes-pz950-1250-z6-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz950-1250-z6-3_3.json",
+   "s": 950,
+   "e": 1250,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 149934,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     950,
+     1250
+    ]
+   }
+  },
+  {
+   "id": "routes-pz950-1250-z6-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz950-1250-z6-4_3.json",
+   "s": 950,
+   "e": 1250,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 1511,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     950,
+     1250
+    ]
+   }
+  },
+  {
+   "id": "routes-pz950-1350-z4-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz950-1350-z4-3_3.json",
+   "s": 950,
+   "e": 1350,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 911,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     950,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "routes-pz950-1350-z6-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz950-1350-z6-3_3.json",
+   "s": 950,
+   "e": 1350,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 1101,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     950,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1250-1350-z4-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1250-1350-z4-3_2.json",
+   "s": 1250,
+   "e": 1350,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 1096,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1250,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1250-1350-z4-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1250-1350-z4-3_3.json",
+   "s": 1250,
+   "e": 1350,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 112153,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1250,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1250-1350-z4-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1250-1350-z4-4_3.json",
+   "s": 1250,
+   "e": 1350,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 1086,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1250,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1250-1350-z6-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1250-1350-z6-3_2.json",
+   "s": 1250,
+   "e": 1350,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 1363,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1250,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1250-1350-z6-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1250-1350-z6-3_3.json",
+   "s": 1250,
+   "e": 1350,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 155888,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1250,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1250-1350-z6-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1250-1350-z6-4_3.json",
+   "s": 1250,
+   "e": 1350,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 1230,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1250,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1250-1517-z4-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1250-1517-z4-3_3.json",
+   "s": 1250,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 212,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1250,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1250-1517-z6-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1250-1517-z6-3_3.json",
+   "s": 1250,
+   "e": 1517,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 212,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1250,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1350-1517-z4-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1350-1517-z4-3_2.json",
+   "s": 1350,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 1096,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1350,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1350-1517-z4-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1350-1517-z4-3_3.json",
+   "s": 1350,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 115633,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1350,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1350-1517-z4-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1350-1517-z4-4_3.json",
+   "s": 1350,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 6,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 1083,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1350,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1350-1517-z6-3_2",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1350-1517-z6-3_2.json",
+   "s": 1350,
+   "e": 1517,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 1363,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1350,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1350-1517-z6-3_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1350-1517-z6-3_3.json",
+   "s": 1350,
+   "e": 1517,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 159864,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1350,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "routes-pz1350-1517-z6-4_3",
+   "kind": "routes",
+   "url": "/data/overlays/routes-pz1350-1517-z6-4_3.json",
+   "s": 1350,
+   "e": 1517,
+   "minzoom": 6,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 1227,
+   "sources": [
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pazout-levant-roads": [
+     1350,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "cities-major",
+   "kind": "cities",
+   "url": "/data/overlays/cities-major.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 0,
+   "maxzoom": 24,
+   "bbox": null,
+   "bytes": 71286,
+   "sources": [
+    "pleiades",
+    "althurayya",
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ],
+    "althurayya": [
+     800,
+     1000
+    ],
+    "pazout-levant-roads": [
+     650,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient--1_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient--1_3.json",
+   "s": -4000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    30,
+    0,
+    40
+   ],
+   "bytes": 65072,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -4000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient--1_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient--1_4.json",
+   "s": -2000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    40,
+    0,
+    50
+   ],
+   "bytes": 51522,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -2000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient--1_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient--1_5.json",
+   "s": -4000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    50,
+    0,
+    60
+   ],
+   "bytes": 20122,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -4000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-0_1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-0_1.json",
+   "s": -5000,
+   "e": -1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    10,
+    10,
+    20
+   ],
+   "bytes": 190,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     -1000
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-0_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-0_3.json",
+   "s": -4000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    30,
+    10,
+    40
+   ],
+   "bytes": 180342,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -4000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-0_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-0_4.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    40,
+    10,
+    50
+   ],
+   "bytes": 127097,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-0_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-0_5.json",
+   "s": -800,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    50,
+    10,
+    60
+   ],
+   "bytes": 27813,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -800,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-1_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-1_2.json",
+   "s": -750,
+   "e": 640,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    20,
+    20,
+    30
+   ],
+   "bytes": 4039,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -750,
+     640
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-1_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-1_3.json",
+   "s": -2500,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    30,
+    20,
+    40
+   ],
+   "bytes": 97910,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -2500,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-1_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-1_4.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    40,
+    20,
+    50
+   ],
+   "bytes": 157252,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-1_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-1_5.json",
+   "s": -1000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    50,
+    20,
+    60
+   ],
+   "bytes": 12279,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -1000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-2_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-2_2.json",
+   "s": -750,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    20,
+    30,
+    30
+   ],
+   "bytes": 5441,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -750,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-2_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-2_3.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    30,
+    30,
+    40
+   ],
+   "bytes": 248017,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-2_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-2_4.json",
+   "s": -3000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    40,
+    30,
+    50
+   ],
+   "bytes": 111356,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -3000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-2_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-2_5.json",
+   "s": -330,
+   "e": 640,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    50,
+    30,
+    60
+   ],
+   "bytes": 1236,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -330,
+     640
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-3_-1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-3_-1.json",
+   "s": 2000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    -10,
+    40,
+    0
+   ],
+   "bytes": 188,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     2000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-3_-3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-3_-3.json",
+   "s": 1700,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    -30,
+    40,
+    -20
+   ],
+   "bytes": 198,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     1700,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-3_1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-3_1.json",
+   "s": -1548,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    10,
+    40,
+    20
+   ],
+   "bytes": 5933,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -1548,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-3_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-3_2.json",
+   "s": -4500,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 56389,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -4500,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-3_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-3_3.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 191095,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-3_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-3_4.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    40,
+    40,
+    50
+   ],
+   "bytes": 63844,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-3_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-3_5.json",
+   "s": -2000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    50,
+    40,
+    60
+   ],
+   "bytes": 503,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -2000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-4_-1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-4_-1.json",
+   "s": 1100,
+   "e": 1699,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    -10,
+    50,
+    0
+   ],
+   "bytes": 196,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     1100,
+     1699
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-4_1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-4_1.json",
+   "s": -1000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    10,
+    50,
+    20
+   ],
+   "bytes": 7306,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -1000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-4_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-4_2.json",
+   "s": -750,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    20,
+    50,
+    30
+   ],
+   "bytes": 2001,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -750,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-4_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-4_3.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 71769,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-4_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-4_4.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    40,
+    50,
+    50
+   ],
+   "bytes": 20333,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-4_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-4_5.json",
+   "s": -1000,
+   "e": 799,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    50,
+    50,
+    60
+   ],
+   "bytes": 209,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -1000,
+     799
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-5_1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-5_1.json",
+   "s": -30,
+   "e": 300,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    10,
+    60,
+    20
+   ],
+   "bytes": 639,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -30,
+     300
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-5_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-5_2.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    20,
+    60,
+    30
+   ],
+   "bytes": 6560,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-5_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-5_3.json",
+   "s": -5000,
+   "e": 640,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    30,
+    60,
+    40
+   ],
+   "bytes": 9936,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     640
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-5_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-5_5.json",
+   "s": -1000,
+   "e": 1299,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    50,
+    60,
+    60
+   ],
+   "bytes": 349,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -1000,
+     1299
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-6_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-6_2.json",
+   "s": -3000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    20,
+    70,
+    30
+   ],
+   "bytes": 2645,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -3000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-6_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-6_3.json",
+   "s": -5000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    30,
+    70,
+    40
+   ],
+   "bytes": 19618,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-6_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-6_4.json",
+   "s": -540,
+   "e": 1258,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    40,
+    70,
+    50
+   ],
+   "bytes": 350,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -540,
+     1258
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-6_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-6_5.json",
+   "s": -2000,
+   "e": -1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    50,
+    70,
+    60
+   ],
+   "bytes": 193,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -2000,
+     -1000
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-7_0",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-7_0.json",
+   "s": -200,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    0,
+    80,
+    10
+   ],
+   "bytes": 3452,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -200,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-7_1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-7_1.json",
+   "s": -330,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    10,
+    80,
+    20
+   ],
+   "bytes": 12882,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -330,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-7_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-7_2.json",
+   "s": -3000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    20,
+    80,
+    30
+   ],
+   "bytes": 6897,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -3000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-7_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-7_3.json",
+   "s": -2000,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    30,
+    80,
+    40
+   ],
+   "bytes": 3505,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -2000,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-7_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-7_4.json",
+   "s": -550,
+   "e": 640,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    40,
+    80,
+    50
+   ],
+   "bytes": 193,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -550,
+     640
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-7_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-7_5.json",
+   "s": -5000,
+   "e": -1501,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    50,
+    80,
+    60
+   ],
+   "bytes": 343,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -5000,
+     -1501
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-8_0",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-8_0.json",
+   "s": -30,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    80,
+    0,
+    90,
+    10
+   ],
+   "bytes": 2870,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -30,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-8_1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-8_1.json",
+   "s": -30,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    80,
+    10,
+    90,
+    20
+   ],
+   "bytes": 4574,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -30,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-8_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-8_2.json",
+   "s": -1000,
+   "e": 1599,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    80,
+    20,
+    90,
+    30
+   ],
+   "bytes": 4962,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -1000,
+     1599
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-9_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-9_2.json",
+   "s": -30,
+   "e": 2026,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    90,
+    20,
+    100,
+    30
+   ],
+   "bytes": 639,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -30,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "cities-ancient-9_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-ancient-9_5.json",
+   "s": -4000,
+   "e": 1258,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    90,
+    50,
+    100,
+    60
+   ],
+   "bytes": 352,
+   "sources": [
+    "pleiades"
+   ],
+   "spans": {
+    "pleiades": [
+     -4000,
+     1258
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic--1_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic--1_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    30,
+    0,
+    40
+   ],
+   "bytes": 16426,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic--1_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic--1_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    -10,
+    40,
+    0,
+    50
+   ],
+   "bytes": 1407,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-0_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-0_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    30,
+    10,
+    40
+   ],
+   "bytes": 9566,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-0_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-0_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    0,
+    40,
+    10,
+    50
+   ],
+   "bytes": 882,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-1_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-1_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    20,
+    20,
+    30
+   ],
+   "bytes": 368,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-1_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-1_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    10,
+    30,
+    20,
+    40
+   ],
+   "bytes": 9292,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-2_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-2_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    20,
+    30,
+    30
+   ],
+   "bytes": 705,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-2_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-2_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    20,
+    30,
+    30,
+    40
+   ],
+   "bytes": 3623,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-3_1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-3_1.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    10,
+    40,
+    20
+   ],
+   "bytes": 1038,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-3_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-3_2.json",
+   "s": 650,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    20,
+    40,
+    30
+   ],
+   "bytes": 16522,
+   "sources": [
+    "althurayya",
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ],
+    "pazout-levant-roads": [
+     650,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-3_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-3_3.json",
+   "s": 650,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    30,
+    40,
+    40
+   ],
+   "bytes": 101633,
+   "sources": [
+    "althurayya",
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ],
+    "pazout-levant-roads": [
+     650,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-3_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-3_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    30,
+    40,
+    40,
+    50
+   ],
+   "bytes": 234,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-4_1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-4_1.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    10,
+    50,
+    20
+   ],
+   "bytes": 8156,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-4_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-4_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    20,
+    50,
+    30
+   ],
+   "bytes": 9830,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-4_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-4_3.json",
+   "s": 650,
+   "e": 1517,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    30,
+    50,
+    40
+   ],
+   "bytes": 44663,
+   "sources": [
+    "althurayya",
+    "pazout-levant-roads"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ],
+    "pazout-levant-roads": [
+     650,
+     1517
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-4_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-4_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    40,
+    50,
+    50
+   ],
+   "bytes": 3440,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-4_5",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-4_5.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    40,
+    50,
+    50,
+    60
+   ],
+   "bytes": 368,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-5_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-5_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    20,
+    60,
+    30
+   ],
+   "bytes": 23398,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-5_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-5_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    30,
+    60,
+    40
+   ],
+   "bytes": 34894,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-5_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-5_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    50,
+    40,
+    60,
+    50
+   ],
+   "bytes": 2496,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-6_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-6_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    20,
+    70,
+    30
+   ],
+   "bytes": 5031,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-6_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-6_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    30,
+    70,
+    40
+   ],
+   "bytes": 31534,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-6_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-6_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    60,
+    40,
+    70,
+    50
+   ],
+   "bytes": 8958,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-7_1",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-7_1.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    10,
+    80,
+    20
+   ],
+   "bytes": 540,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-7_2",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-7_2.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    20,
+    80,
+    30
+   ],
+   "bytes": 1025,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-7_3",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-7_3.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    30,
+    80,
+    40
+   ],
+   "bytes": 702,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "cities-islamic-7_4",
+   "kind": "cities",
+   "url": "/data/overlays/cities-islamic-7_4.json",
+   "s": 800,
+   "e": 1000,
+   "minzoom": 4,
+   "maxzoom": 24,
+   "bbox": [
+    70,
+    40,
+    80,
+    50
+   ],
+   "bytes": 6569,
+   "sources": [
+    "althurayya"
+   ],
+   "spans": {
+    "althurayya": [
+     800,
+     1000
+    ]
+   }
+  }
+ ],
+ "inputs": {
+  "itinere/itinere_roads.geojson": "4f8f5cf99f387bab2c509b1bf50143e9a3117691e316f2f46a9bb1d3d4b1cc34",
+  "thurayya/routes.json": "40dd41ec54cb84b643a4206b8275660ac06752d5114b2c1bcec047845eb462b3",
+  "thurayya/places.geojson": "9ceef49582106441fc63fc230a17045fdb6f5ef778f77d8c63eebbea2e2137d3",
+  "pleiades/data/gis/places.csv": "a96bddc48de8150bc7b0182d477f927f8603fe76259121dbec86a59360bd0e89",
+  "pleiades/data/gis/location_points.csv": "d6a8487d259dc851334951ffc8616c5d66f2a2e47052afd8982c6a6614f290b5",
+  "pazout/early_islamic_roads.geojson": "2209838c19a64983be8f353c271499e2b0bab9f464992391b505cdc12fa051e3",
+  "pazout/early_islamic_sites.geojson": "768b74ef9a639a5eee1ebca565e233c2483264fcc01a5b9e052859802e7a1884",
+  "pazout/middle_islamic_roads.geojson": "55dafe1813b5cb1b3450466e0e99a4a8c5b395fd7d68eb406f5d9322a48c2356",
+  "pazout/middle_islamic_sites.geojson": "369c6d6d8f7b3bed5f118f23a61cf7a55c304dc463aa295e09105cb27eb258fd",
+  "pazout/early_mamluk_roads.geojson": "a8583de0491deb69b04c56f1af33fe06bd634a16427b2f80db3aecf65cc12192",
+  "pazout/early_mamluk_sites.geojson": "4f24cda47f2fda7edc60da31e2610428cdd4d87e714d0d06b25822b14b4667dc",
+  "pazout/late_mamluk_roads.geojson": "08239183e4ae8552c6616e4d7dd5ba97ee192af95a1b69ac44652dd7c8626ae5",
+  "pazout/late_mamluk_sites.geojson": "e5cc363472c5b94fe82dbb2f24696bc3737488b8373291796bfbe157db952be4"
+ }
+}

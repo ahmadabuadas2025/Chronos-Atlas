@@ -428,5 +428,102 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-18"
+  },
+  {
+    "id": "itinere",
+    "kind": "dataset",
+    "title": "A High-Resolution Dataset of Roads of the Roman Empire: Itiner-e static version 2024",
+    "authors": [
+      "de Soto, P.",
+      "Pažout, A.",
+      "Brughmans, T.",
+      "et al."
+    ],
+    "year": 2025,
+    "publisher": "Zenodo",
+    "url": "https://zenodo.org/records/17122148",
+    "doi": "10.5281/zenodo.17122148",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "version": "1.3",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18"
+  },
+  {
+    "id": "althurayya",
+    "kind": "dataset",
+    "title": "al-Ṯurayyā Gazetteer: toponyms and route sections georeferenced from G. Cornu, Atlas du monde arabo-islamique à l’époque classique (IXe–Xe siècles)",
+    "authors": [
+      "Seydi, M.",
+      "Romanov, M.",
+      "al-Ṯurayyā Gazetteer contributors"
+    ],
+    "year": null,
+    "publisher": "al-Ṯurayyā Gazetteer Project",
+    "url": "https://github.com/althurayya/althurayya.github.io",
+    "doi": null,
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "version": "master (GitHub)",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18"
+  },
+  {
+    "id": "pazout-levant-roads",
+    "kind": "dataset",
+    "title": "Geospatial data for the Medieval road system in the Levant (Bilād al-Šām)",
+    "authors": [
+      "Pažout, A."
+    ],
+    "year": 2026,
+    "publisher": "Zenodo (data paper: Journal of Open Archaeology Data 14, 23, doi:10.5334/joad.231)",
+    "url": "https://zenodo.org/records/21981430",
+    "doi": "10.5281/zenodo.21904951",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "version": "1.1",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18"
+  },
+  {
+    "id": "pleiades",
+    "kind": "database",
+    "title": "Pleiades: a gazetteer of past places",
+    "authors": [
+      "Pleiades contributors"
+    ],
+    "year": null,
+    "publisher": "Institute for the Study of the Ancient World, NYU; Ancient World Mapping Center",
+    "url": "https://pleiades.stoa.org/",
+    "doi": "10.5281/zenodo.1193921",
+    "license": {
+      "name": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "version": "GIS data export",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18"
   }
 ]

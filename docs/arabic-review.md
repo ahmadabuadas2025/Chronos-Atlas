@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 262 reviewed
+- UI strings: 0 of 346 reviewed
 - Data strings: 1 of 2921 reviewed
 
 ## UI strings (messages/ar.json)
@@ -42,9 +42,9 @@ sets the entry back to unreviewed.
 | `map.error` | The border files could not be loaded. | تعذّر تحميل ملفات الحدود. |  |
 | `map.layers` | Layers | الطبقات |  |
 | `map.empires` | Empires and states | الإمبراطوريات والدول |  |
-| `map.cities` | Capitals | العواصم |  |
-| `map.routes` | Trade routes | طرق التجارة |  |
-| `map.routesNoData` | No sourced trade-route data yet. | لا توجد بعد بيانات موثّقة لطرق التجارة. |  |
+| `map.cities` | Cities | المدن |  |
+| `map.routes` | Roads and routes | الطرق والمسالك |  |
+| `map.routesNoData` | No sourced roads for this moment. | لا توجد طرق موثّقة لهذه اللحظة. |  |
 | `map.zoomIn` | Zoom map in | تكبير الخريطة |  |
 | `map.zoomOut` | Zoom map out | تصغير الخريطة |  |
 | `map.ruler` | Ruler | الحاكم |  |
@@ -63,6 +63,30 @@ sets the entry back to unreviewed.
 | `map.sourceWikidata` | Rulers and capitals: Wikidata (CC0) | الحكّام والعواصم: ويكي بيانات (CC0) |  |
 | `map.polityList` | Polities on the map | الدول على الخريطة |  |
 | `map.englishName` | Arabic name not yet available | الاسم العربي غير متوفر بعد |  |
+| `map.routesMissing` | Silk Road and Indian Ocean routes: no sourced dataset yet. | طريق الحرير وطرق المحيط الهندي: لا توجد بعد مجموعة بيانات موثّقة. |  |
+| `map.creditOverlays` | Roads and places: {list} | الطرق والأماكن: {list} |  |
+| `map.place` | Place | مكان |  |
+| `map.mainRoad` | Main road | طريق رئيسي |  |
+| `map.secondaryRoad` | Secondary road | طريق فرعي |  |
+| `map.route` | Route | مسلك |  |
+| `map.shownFor` | Shown for | يظهر في |  |
+| `map.dataset` | Source | المصدر |  |
+| `map.population` | Population | عدد السكان |  |
+| `map.populationIn` | {n} in {year} | {n} عام {year} |  |
+| `map.datasets.it` | Itiner-e (CC BY 4.0) | إيتينر-إي (CC BY 4.0) |  |
+| `map.datasets.th` | al-Ṯurayyā Gazetteer (CC BY 4.0) | معجم الثريا (CC BY 4.0) |  |
+| `map.datasets.pz` | Pažout, Medieval roads of Bilād al-Šām (CC BY 4.0) | باجوت، طرق بلاد الشام في العصور الوسطى (CC BY 4.0) |  |
+| `map.datasets.pl` | Pleiades (CC BY 3.0) | بلياديس (CC BY 3.0) |  |
+| `map.datasets.rs` | Reba, Reitsma & Seto, NASA SEDAC | ريبا وريتسما وسيتو، ناسا SEDAC |  |
+| `map.placeTypes.m` | Metropolis | حاضرة كبرى |  |
+| `map.placeTypes.k` | Provincial capital | قاعدة إقليم |  |
+| `map.placeTypes.w` | Town | بلدة |  |
+| `map.placeTypes.v` | Village | قرية |  |
+| `map.placeTypes.y` | Way station | محطة على الطريق |  |
+| `map.placeTypes.c` | City | مدينة |  |
+| `map.placeTypes.s` | Settlement | مستوطنة |  |
+| `map.placeTypes.f` | Fort | حصن |  |
+| `map.placeTypes.u` | City | مدينة |  |
 | `stats.label` | Key statistics | إحصاءات رئيسية |  |
 | `stats.population` | World population | سكان العالم |  |
 | `stats.millions` | ≈ {n} million | ≈ {n} مليون |  |
@@ -72,7 +96,57 @@ sets the entry back to unreviewed.
 | `stats.count` | Polities shown | الدول المعروضة |  |
 | `chronicle.title` | Chronicle | السجل |  |
 | `chronicle.selectedYear` | Selected moment | اللحظة المختارة |  |
-| `chronicle.empty` | No sourced records for this moment yet. | لا توجد سجلات موثقة لهذه اللحظة بعد. |  |
+| `chronicle.tabsLabel` | Chronicle sections | أقسام السجل |  |
+| `chronicle.tabs.overview` | Overview | نظرة عامة |  |
+| `chronicle.tabs.documents` | Documents | الوثائق |  |
+| `chronicle.tabs.images` | Images | الصور |  |
+| `chronicle.tabs.people` | People | الأعلام |  |
+| `chronicle.window` | Window: {from} – {to} | النطاق: {from} – {to} |  |
+| `chronicle.eventsTitle` | Events in this window | أحداث هذا النطاق |  |
+| `chronicle.rulersTitle` | Ruling at this moment | الحكّام في هذه اللحظة |  |
+| `chronicle.noEvents` | No sourced events in this window. | لا توجد أحداث موثّقة في هذا النطاق. |  |
+| `chronicle.noDocuments` | No sourced documents for this moment. | لا توجد وثائق موثّقة لهذه اللحظة. |  |
+| `chronicle.noImages` | No licensed images for this moment. | لا توجد صور مرخّصة لهذه اللحظة. |  |
+| `chronicle.noPeople` | No sourced people for this moment. | لا يوجد أعلام موثّقون لهذه اللحظة. |  |
+| `chronicle.loading` | Loading the Chronicle… | جارٍ تحميل السجل… |  |
+| `chronicle.updating` | Updating for the new moment… | جارٍ التحديث للحظة الجديدة… |  |
+| `chronicle.error` | The Chronicle could not be loaded. | تعذّر تحميل السجل. |  |
+| `chronicle.sources` | Sources | المصادر |  |
+| `chronicle.life` | Life | الحياة |  |
+| `chronicle.reigned` | Reigned | مدة الحكم |  |
+| `chronicle.unknown` | unknown | غير معروف |  |
+| `chronicle.openProfile` | Open profile | فتح الملف |  |
+| `chronicle.back` | Back to people | العودة إلى الأعلام |  |
+| `chronicle.readMore` | Read more | اقرأ المزيد |  |
+| `chronicle.author` | Author | المؤلف |  |
+| `chronicle.language` | Original language | اللغة الأصلية |  |
+| `chronicle.quranRefs` | Qur’an references | مواضع في القرآن الكريم |  |
+| `chronicle.undated` | Undated | غير مؤرَّخ |  |
+| `chronicle.honorific.pbuh` | ﷺ | ﷺ |  |
+| `chronicle.honorific.as` | peace be upon him | عليه السلام |  |
+| `chronicle.kinds.prophet` | Prophet | نبي |  |
+| `chronicle.kinds.ruler` | Ruler | حاكم |  |
+| `chronicle.kinds.scholar` | Scholar | عالم |  |
+| `chronicle.kinds.military` | Military leader | قائد عسكري |  |
+| `chronicle.kinds.other` | Figure | شخصية |  |
+| `chronicle.categories.cosmic` | Cosmic | كوني |  |
+| `chronicle.categories.geologic-era` | Geological era | حقبة جيولوجية |  |
+| `chronicle.categories.life` | Life | الحياة |  |
+| `chronicle.categories.human-origins` | Human origins | أصول الإنسان |  |
+| `chronicle.categories.political` | Political | سياسي |  |
+| `chronicle.categories.military` | Military | عسكري |  |
+| `chronicle.categories.religious` | Religious | ديني |  |
+| `chronicle.categories.treaty` | Treaty | معاهدة |  |
+| `chronicle.categories.cultural` | Cultural | ثقافي |  |
+| `chronicle.categories.migration` | Migration | هجرة |  |
+| `chronicle.documentKinds.treaty` | Treaty | معاهدة |  |
+| `chronicle.documentKinds.letter` | Letter | رسالة |  |
+| `chronicle.documentKinds.chronicle` | Chronicle | حولية |  |
+| `chronicle.documentKinds.biography` | Biography | سيرة |  |
+| `chronicle.documentKinds.inscription` | Inscription | نقش |  |
+| `chronicle.documentKinds.charter` | Charter | وثيقة عهد |  |
+| `chronicle.documentKinds.scripture-reference` | Scripture reference | إحالة إلى نص مقدّس |  |
+| `chronicle.documentKinds.other` | Document | وثيقة |  |
 | `events.title` | Top events | أبرز الأحداث |  |
 | `timeline.label` | Timeline | الخط الزمني |  |
 | `timeline.earlier` | Earlier | أقدم |  |
@@ -267,15 +341,25 @@ sets the entry back to unreviewed.
 | `methodology.use.wikidata` | Polity names, capitals (with the years they served) and rulers’ reigns. | أسماء الدول والعواصم (مع سنواتها) وفترات حكم الحكّام. |  |
 | `methodology.use.owid-population` | World population estimates (shown for the latest source year at or before the selected moment). | تقديرات سكان العالم (تُعرض لآخر سنة في المصدر عند اللحظة المختارة أو قبلها). |  |
 | `methodology.use.natural-earth` | Land and coastlines under the historical borders (modern outlines). | اليابسة والسواحل تحت الحدود التاريخية (بخطوطها الحديثة). |  |
+| `methodology.use.itinere` | Roman main roads, shown from 300 BCE to 300 CE (the dataset’s period), simplified for each zoom level. | الطرق الرومانية الرئيسية، تظهر من ٣٠٠ ق.م إلى ٣٠٠ م (فترة مجموعة البيانات)، مبسّطة لكل مستوى تكبير. |  |
+| `methodology.use.althurayya` | Routes and places of the 9th–10th-century Islamic world, shown from 800 to 1000 CE, with Arabic place names. | مسالك العالم الإسلامي وأماكنه في القرنين التاسع والعاشر الميلاديين، تظهر من ٨٠٠ إلى ١٠٠٠ م، مع أسماء الأماكن بالعربية. |  |
+| `methodology.use.pazout-levant-roads` | Roads and sites of Bilād al-Šām for four periods between 650 and 1517 CE. | طرق بلاد الشام ومواقعها في أربع فترات بين ٦٥٠ و١٥١٧ م. |  |
+| `methodology.use.pleiades` | Ancient settlements, each shown for the years its locations are attested. | المستوطنات القديمة، يظهر كل منها في السنوات التي تُثبت فيها مواقعه. |  |
 | `methodology.attributionTitle` | Attribution | الإسناد |  |
 | `methodology.cliopatria` | Borders: Cliopatria v0.2.2, Seshat Global History Databank, licensed under CC BY 4.0. Changes: shapes simplified for three zoom levels; rows starting or ending in "year 0" moved to 1 CE / 1 BCE, as our calendar has no year 0. | الحدود: كليوباتريا الإصدار 0.2.2، قاعدة بيانات سِشات للتاريخ العالمي، بترخيص CC BY 4.0. التعديلات: تبسيط الأشكال لثلاثة مستويات تكبير؛ ونقل الصفوف التي تبدأ أو تنتهي في «السنة صفر» إلى سنة 1 م / 1 ق.م، إذ لا سنة صفر في تقويمنا. |  |
 | `methodology.certaintyTitle` | How certainty is drawn | كيف تُرسم درجة اليقين |  |
 | `methodology.certaintyIntro` | Border lines encode certainty: solid for high, dashed for medium, dotted with hatching for low. Cliopatria shapes are rated by period: older borders are less certain. | تُظهر خطوط الحدود درجة اليقين: متصلة للعالية، متقطعة للمتوسطة، منقّطة مع تظليل للمنخفضة. تُقدَّر أشكال كليوباتريا حسب الحقبة: الحدود الأقدم أقل يقيناً. |  |
 | `methodology.gapsTitle` | Known gaps | ثغرات معروفة |  |
-| `methodology.gapRoutes` | Trade routes: no sourced dataset yet, so the layer shows [NO DATA]. | طرق التجارة: لا توجد بعد مجموعة بيانات موثّقة، لذا تعرض الطبقة [لا توجد بيانات]. |  |
-| `methodology.gapCities` | Cities: only capitals from Wikidata for now; a historical city-population dataset is pending. | المدن: العواصم من ويكي بيانات فقط حالياً؛ ومجموعة بيانات تاريخية لسكان المدن قيد الانتظار. |  |
+| `methodology.gapRoutes` | Silk Road and Indian Ocean routes: no sourced dataset yet, so they are not drawn. | طريق الحرير وطرق المحيط الهندي: لا توجد بعد مجموعة بيانات موثّقة، لذلك لا تُرسم. |  |
+| `methodology.gapCities` | City populations: the historical urban population dataset (Reba, Reitsma & Seto, NASA SEDAC) is not imported yet. Until then cities are plain markers drawn by certainty. | أعداد سكان المدن: لم تُستورد بعد مجموعة بيانات السكان الحضريين التاريخية (ريبا وريتسما وسيتو، ناسا SEDAC). وحتى ذلك الحين تظهر المدن علامات بسيطة بحسب درجة اليقين. |  |
 | `methodology.gapNames` | Some imported names have no Arabic yet; they are shown in English until a translator adds them. | بعض الأسماء المستوردة ليس لها اسم عربي بعد؛ وتُعرض بالإنجليزية حتى يضيفها مترجم. |  |
 | `methodology.gapYearZero` | Population sources use a "year 0"; we show that estimate as 1 CE. | تستخدم مصادر السكان «السنة صفر»؛ ونعرض ذلك التقدير على أنه سنة 1 م. |  |
+| `methodology.attrItinere` | Roads: de Soto, Pažout, Brughmans et al., Itiner-e static version 2024 (v1.3), Zenodo, doi:10.5281/zenodo.17122148, licensed under CC BY 4.0. Changes: main roads only; reprojected from World Mercator; simplified per zoom. | الطرق: دي سوتو وباجوت وبروغمانز وآخرون، إيتينر-إي النسخة الثابتة ٢٠٢٤ (الإصدار ١٫٣)، زينودو، doi:10.5281/zenodo.17122148، بترخيص CC BY 4.0. التعديلات: الطرق الرئيسية فقط؛ أُعيد إسقاطها من مسقط مركاتور العالمي؛ مبسّطة لكل مستوى تكبير. |  |
+| `methodology.attrThurayya` | Routes and places: al-Ṯurayyā Gazetteer Project, https://github.com/althurayya/althurayya.github.io, licensed under CC BY 4.0 (georeferenced from G. Cornu, Atlas du monde arabo-islamique à l’époque classique, 1983). Changes: transliterations shortened; simplified per zoom. | المسالك والأماكن: مشروع معجم الثريا، https://github.com/althurayya/althurayya.github.io، بترخيص CC BY 4.0 (مُسقطة جغرافيًا من أطلس جورجيت كورنو للعالم العربي الإسلامي في العصر الكلاسيكي، ١٩٨٣). التعديلات: اختُصرت الكتابة اللاتينية؛ مبسّطة لكل مستوى تكبير. |  |
+| `methodology.attrPazout` | Roads and sites: A. Pažout, Geospatial data for the Medieval road system in the Levant (Bilād al-Šām), Zenodo, doi:10.5281/zenodo.21904951 (data paper: Journal of Open Archaeology Data 14, 23), licensed under CC BY 4.0. Changes: reprojected from World Mercator; periods joined where a road continues; simplified per zoom. | الطرق والمواقع: أ. باجوت، بيانات جغرافية لشبكة الطرق في بلاد الشام في العصور الوسطى، زينودو، doi:10.5281/zenodo.21904951 (ورقة البيانات: مجلة بيانات الآثار المفتوحة ١٤، ٢٣)، بترخيص CC BY 4.0. التعديلات: أُعيد إسقاطها من مسقط مركاتور العالمي؛ وُصلت الفترات حيث يستمر الطريق؛ مبسّطة لكل مستوى تكبير. |  |
+| `methodology.attrPleiades` | Places: Pleiades, © the Pleiades contributors, licensed under CC BY 3.0 (https://pleiades.stoa.org). Changes: settlements only; years from the attested dates of each place’s locations. | الأماكن: بلياديس، © المساهمون في بلياديس، بترخيص CC BY 3.0 (https://pleiades.stoa.org). التعديلات: المستوطنات فقط؛ السنوات من التواريخ المُثبتة لمواقع كل مكان. |  |
+| `methodology.overlayCertainty` | Roads use the same lines: solid for high, dashed for medium, dotted for low (segment or road certainty from Itiner-e and Pažout; al-Ṯurayyā routes are medium). Places: a filled dot is high, a faint dot medium, an empty ring low. | تستخدم الطرق الخطوط نفسها: متصل للعالية، متقطع للمتوسطة، منقّط للمنخفضة (يقين المقطع أو الطريق من إيتينر-إي وباجوت؛ ومسالك الثريا متوسطة). الأماكن: النقطة الممتلئة عالية، والباهتة متوسطة، والحلقة الفارغة منخفضة. |  |
+| `methodology.gapPlaceNames` | About 11,000 place names, mostly from Pleiades, have no Arabic yet; they are shown in English. | نحو ١١٬٠٠٠ اسم مكان، معظمها من بلياديس، ليس لها اسم عربي بعد؛ وتظهر بالإنجليزية. |  |
 
 ## Data strings (data/*.json; key = table/id field)
 

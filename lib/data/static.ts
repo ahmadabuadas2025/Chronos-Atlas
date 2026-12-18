@@ -13,6 +13,7 @@ import sacredSequence from '@/data/sacred_sequence.json';
 import sources from '@/data/sources.json';
 import stats from '@/data/stats.json';
 import { PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
+import type { ChronicleBundle } from '@/lib/chronicle/select';
 import type { FocusMode } from '@/lib/url/state';
 import {
   tables,
@@ -209,6 +210,25 @@ export class StaticJsonSource implements DataSource {
 
   async getRulers() {
     return this.d.figures.filter((f) => f.reigns.length > 0);
+  }
+
+  async getChronicle(): Promise<ChronicleBundle> {
+    const { events, figures, documents, images } = this.d;
+    const cited = new Set(
+      [...events, ...figures, ...documents, ...images].flatMap((r) => r.source_ids),
+    );
+    const sources = this.d.sources
+      .filter((s) => cited.has(s.id))
+      .map(({ id, title, authors, year, url, doi, license }) => ({
+        id,
+        title,
+        authors,
+        year,
+        url,
+        doi,
+        license,
+      }));
+    return { events, figures, documents, images, sources };
   }
 }
 

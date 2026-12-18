@@ -15,6 +15,10 @@ test('dragging updates the store at most once per frame and the URL once at the 
     };
   });
   await page.goto('/en?t=632');
+  // React has attached the handlers (a drag before hydration does nothing).
+  await expect(page.getByTestId('timeline')).toHaveAttribute('data-hydrated', 'true', {
+    timeout: 30_000,
+  });
   await page.locator('[data-zone="history"]').click();
   const plot = page.getByTestId('timeline-plot');
   await plot.scrollIntoViewIfNeeded();

@@ -17,7 +17,17 @@ export async function generateMetadata({
 }
 
 /** The datasets behind the map, with their licences, and how certainty is shown. */
-const DATASETS = ['cliopatria', 'wikidata', 'owid-population', 'natural-earth'] as const;
+const DATASETS = [
+  'cliopatria',
+  'wikidata',
+  'owid-population',
+  'natural-earth',
+  'itinere',
+  'althurayya',
+  'pazout-levant-roads',
+  'pleiades',
+] as const;
+const ATTRIBUTIONS = ['attrItinere', 'attrThurayya', 'attrPazout', 'attrPleiades'] as const;
 
 export default async function MethodologyPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
@@ -79,6 +89,11 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
         <p className="t-body mt-2" data-testid="cliopatria-attribution">
           {t('cliopatria')}
         </p>
+        {ATTRIBUTIONS.map((k) => (
+          <p key={k} className="t-body mt-2" data-testid={`attribution-${k}`}>
+            {t(k)}
+          </p>
+        ))}
 
         <h2 className="t-display-md mt-8">{t('certaintyTitle')}</h2>
         <p className="t-body mt-2">{t('certaintyIntro')}</p>
@@ -89,12 +104,14 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
             </li>
           ))}
         </ul>
+        <p className="t-body mt-3">{t('overlayCertainty')}</p>
 
         <h2 className="t-display-md mt-8">{t('gapsTitle')}</h2>
         <ul className="t-body mt-2 list-disc ps-6">
           <li>{t('gapRoutes')}</li>
           <li>{t('gapCities')}</li>
           <li>{t('gapNames')}</li>
+          <li>{t('gapPlaceNames')}</li>
           <li>{t('gapYearZero')}</li>
         </ul>
       </div>
