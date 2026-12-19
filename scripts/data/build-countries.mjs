@@ -21,7 +21,8 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { countryPeriods, ensureRaw, loadRows, ROOT } from './cliopatria.mjs';
+import { countryPeriods, ensureRaw, keepDates, loadRows, ROOT } from './cliopatria.mjs';
+import { countryCoverage } from './country-coverage.mjs';
 
 const ISO = ['egy', 'irq', 'irn', 'sau', 'syr', 'tur', 'chn', 'ind', 'ita', 'mex'];
 const NE = join(ROOT, 'data', 'raw', 'ne');
@@ -50,14 +51,6 @@ const writeJson = (/** @type {string} */ f, /** @type {unknown} */ v) =>
   writeFileSync(f, JSON.stringify(v, null, 2) + '\n');
 
 /** Keep `updated_at` when nothing else changed. */
-function keepDates(/** @type {any[]} */ next, /** @type {any[]} */ prev) {
-  const old = new Map(prev.map((r) => [r.id, r]));
-  const strip = (/** @type {any} */ r) => JSON.stringify({ ...r, updated_at: null });
-  return next.map((r) => {
-    const o = old.get(r.id);
-    return o && strip(o) === strip(r) ? { ...r, updated_at: o.updated_at } : r;
-  });
-}
 
 async function shapefile(/** @type {keyof typeof NE_FILES} */ key) {
   const name = NE_FILES[key].split('/')[1];
@@ -170,11 +163,13 @@ async function main() {
   const polities = readJson(join(ROOT, 'data', 'polities.json'));
   const polityById = new Map(polities.map((/** @type {any} */ p) => [p.id, p]));
   const periodsPath = join(ROOT, 'data', 'country_periods.json');
+  // Polities covering ≥ 15% of the modern country's area (turf, cached).
+  const coverage = await countryCoverage(rows, ISO);
   const periods = ISO.flatMap((iso) =>
     countryPeriods(
       rows,
       iso,
-      [sorted[iso].capital.lon, sorted[iso].capital.lat],
+      (r) => coverage.get(iso)?.get(r.id) ?? 0,
       (id) => polityById.get(id)?.name,
       AGENT,
     ),

@@ -4,7 +4,9 @@
  */
 import type { Bounds } from './geoIndex';
 
-export const OVERLAY_BASE = '/data/overlays';
+import { OVERLAY_BASE } from '@/lib/data/cdn';
+
+export { OVERLAY_BASE };
 
 export type OverlayKind = 'routes' | 'cities';
 

@@ -11,6 +11,8 @@ export interface CountryPeriod {
   start: number;
   end: number;
   certainty: Certainty;
+  /** [start, end, share 0…1] of the modern country's area covered by the polity (Cliopatria). */
+  coverage: [number, number, number][];
   /** Official languages of the ruling polity (Wikidata P37); empty = [NO DATA]. */
   languages: { qid: string; name: { en: string; ar: string | null } }[];
 }
@@ -22,7 +24,7 @@ export interface CountryInfo {
   iso: string;
   name: { en: string; ar: string };
   bbox: Bbox;
-  /** Modern capital (Natural Earth): the point the ruling periods are derived from. */
+  /** Modern capital (Natural Earth). */
   capital: { name: string; lon: number; lat: number };
   periods: CountryPeriod[];
   /** [year, people, certainty]: OWID estimates for the modern territory. */
@@ -34,20 +36,37 @@ export function periodsAt(periods: readonly CountryPeriod[], year: number): Coun
   return periods.filter((p) => p.start <= year && year <= p.end);
 }
 
+/** Share of the modern country a period's polity covers at `year` (0 outside its spans). */
+export function shareAt(p: Pick<CountryPeriod, 'coverage'>, year: number): number {
+  let best = 0;
+  for (const [s, e, f] of p.coverage) if (s <= year && year <= e && f > best) best = f;
+  return best;
+}
+
 /**
- * The ruling period at `year`: of the periods in force, the polity with the smallest territory
- * on the map now (a vassal or local dynasty inside an empire rules the place more directly; the
- * server's getCountryAt uses the same rule). Without areas, the one that began last.
+ * Periods in force at `year`, the main one first: the polity covering the largest share of
+ * the modern country now; ties go to the smaller territory on the map now (a local dynasty
+ * rules the place more directly than an empire around it), then to the one that began last.
+ * The server's getCountryAt uses the same rule.
  */
+export function rulingPeriods(
+  periods: readonly CountryPeriod[],
+  year: number,
+  areas?: ReadonlyMap<string, number>,
+): CountryPeriod[] {
+  const area = (p: CountryPeriod) => (p.polity ? areas?.get(p.polity) : undefined) ?? Infinity;
+  return periodsAt(periods, year).sort(
+    (a, b) => shareAt(b, year) - shareAt(a, year) || area(a) - area(b) || b.start - a.start,
+  );
+}
+
+/** The main ruling period at `year` (see rulingPeriods), or null. */
 export function rulingPeriod(
   periods: readonly CountryPeriod[],
   year: number,
   areas?: ReadonlyMap<string, number>,
 ): CountryPeriod | null {
-  const now = periodsAt(periods, year);
-  if (!now.length) return null;
-  const area = (p: CountryPeriod) => (p.polity ? areas?.get(p.polity) : undefined) ?? Infinity;
-  return [...now].sort((a, b) => area(a) - area(b) || b.start - a.start)[0]!;
+  return rulingPeriods(periods, year, areas)[0] ?? null;
 }
 
 /** Calendar year of a years-ago value (no year 0). */

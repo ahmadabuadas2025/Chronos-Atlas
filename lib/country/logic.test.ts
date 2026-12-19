@@ -1,3 +1,4 @@
+import { packPeriods } from '@/lib/country/periodRows';
 import { describe, expect, it } from 'vitest';
 import eventsJson from '@/data/events.json';
 import figuresJson from '@/data/figures.json';
@@ -9,6 +10,8 @@ import {
   figureInCountry,
   periodsAt,
   rulingPeriod,
+  rulingPeriods,
+  shareAt,
   type CountryPeriod,
 } from './logic';
 
@@ -17,13 +20,20 @@ const figures = figuresJson as unknown as Figure[];
 const ev = (id: string) => events.find((e) => e.id === id)!;
 const fig = (id: string) => figures.find((f) => f.id === id)!;
 
-const period = (id: string, polity: string, start: number, end: number): CountryPeriod => ({
+const period = (
+  id: string,
+  polity: string,
+  start: number,
+  end: number,
+  share = 0.5,
+): CountryPeriod => ({
   id,
   polity,
   name: { en: id, ar: null },
   start,
   end,
   certainty: 'medium',
+  coverage: [[start, end, share]],
   languages: [],
 });
 
@@ -43,8 +53,9 @@ const square: GeoJSON.Polygon = {
 
 describe('country ruling periods', () => {
   const periods = [
-    period('empire', 'big-empire', 100, 700),
-    period('vassal', 'local-kingdom', 300, 400),
+    period('empire', 'big-empire', 100, 700, 0.6),
+    period('vassal', 'local-kingdom', 300, 400, 0.6),
+    period('rival', 'rival-kingdom', 600, 650, 0.9),
   ];
 
   it('periods in force at a year', () => {
@@ -52,7 +63,7 @@ describe('country ruling periods', () => {
     expect(periodsAt(periods, 800)).toEqual([]);
   });
 
-  it('the smallest territory on the map rules; without areas the one that began last', () => {
+  it('largest share of the country rules; ties: smaller territory, then later start', () => {
     const areas = new Map([
       ['big-empire', 5_000_000],
       ['local-kingdom', 40_000],
@@ -60,15 +71,21 @@ describe('country ruling periods', () => {
     expect(rulingPeriod(periods, 350, areas)?.id).toBe('vassal');
     expect(rulingPeriod(periods, 350)?.id).toBe('vassal');
     expect(rulingPeriod(periods, 500, areas)?.id).toBe('empire');
+    expect(rulingPeriods(periods, 620, areas).map((p) => p.id)).toEqual(['rival', 'empire']);
+    expect(shareAt(periods[2]!, 620)).toBe(0.9);
+    expect(shareAt(periods[2]!, 700)).toBe(0);
     expect(rulingPeriod(periods, 50)).toBeNull();
   });
 
-  it('every deep-dive country has periods, and Egypt keeps its 49', () => {
+  it('every deep-dive country has periods, each covering at least 15% of it', () => {
     const iso = new Set((periodsJson as { iso: string }[]).map((p) => p.iso));
     expect([...iso].sort()).toEqual(
       ['chn', 'egy', 'ind', 'irn', 'irq', 'ita', 'mex', 'sau', 'syr', 'tur'].sort(),
     );
-    expect((periodsJson as { iso: string }[]).filter((p) => p.iso === 'egy')).toHaveLength(49);
+    const all = periodsJson as unknown as { iso: string; coverage: [number, number, number][] }[];
+    for (const p of all)
+      expect(Math.max(...p.coverage.map((c) => c[2]))).toBeGreaterThanOrEqual(0.15);
+    expect(all.filter((p) => p.iso === 'egy').length).toBeGreaterThan(30);
   });
 });
 
@@ -110,5 +127,52 @@ describe('country filters', () => {
   it('a person belongs when one of their polities ruled the country in their life', () => {
     expect(figureInCountry(fig('umar'), periods)).toBe(true);
     expect(figureInCountry(fig('trajan'), periods)).toBe(false);
+  });
+});
+
+describe('dynasty band rows', () => {
+  const sp = (id: string, start: number, end: number) => ({ id, start, end });
+
+  it('packs overlapping periods on parallel rows, stable in time', () => {
+    const rows = packPeriods([sp('a', 0, 100), sp('b', 50, 150), sp('c', 101, 200)], 3);
+    expect(rows.map((r) => [r.kind === 'period' ? r.period.id : 'more', r.row])).toEqual([
+      ['a', 0],
+      ['c', 0],
+      ['b', 1],
+    ]);
+  });
+
+  it('collapses what does not fit in three rows into one +N group on the last row', () => {
+    const rows = packPeriods(
+      [
+        sp('a', 0, 100),
+        sp('b', 0, 100),
+        sp('c', 0, 50),
+        sp('d', 10, 60),
+        sp('e', 200, 300),
+        sp('f', 210, 220),
+      ],
+      3,
+    );
+    const more = rows.filter((r) => r.kind === 'more');
+    expect(more).toHaveLength(1);
+    expect(more[0]).toMatchObject({ row: 2, start: 0, end: 60 });
+    expect(more[0]!.kind === 'more' && more[0]!.periods.map((p) => p.id)).toEqual(['c', 'd']);
+    // Nothing on a row overlaps anything else on that row.
+    for (const r of rows)
+      for (const q of rows)
+        if (r !== q && r.row === q.row) expect(r.start > q.end || q.start > r.end).toBe(true);
+    expect(rows.every((r) => r.row < 3)).toBe(true);
+  });
+
+  it('real data: at most three rows in every country', () => {
+    const all = periodsJson as { id: string; iso: string; valid: { start: number; end: number } }[];
+    for (const iso of new Set(all.map((p) => p.iso))) {
+      const rows = packPeriods(
+        all.filter((p) => p.iso === iso).map((p) => ({ id: p.id, ...p.valid })),
+        3,
+      );
+      expect(Math.max(...rows.map((r) => r.row))).toBeLessThan(3);
+    }
   });
 });

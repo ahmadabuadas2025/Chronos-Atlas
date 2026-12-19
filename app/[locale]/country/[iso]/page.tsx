@@ -42,6 +42,7 @@ export default async function CountryPage({
       start: p.valid.start,
       end: p.valid.end,
       certainty: p.certainty,
+      coverage: p.coverage,
       languages: (p.polity_id ? (polities.get(p.polity_id)?.languages ?? []) : []).map((l) => ({
         qid: l.qid,
         name: { en: l.name.en, ar: l.name.ar },

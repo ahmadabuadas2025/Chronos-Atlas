@@ -336,6 +336,11 @@ export const event = z
             ]),
             source_id: slug,
             feature: z.string().min(1),
+            /**
+             * `outline`: a boundary drawn by the source. `hull`: the concave hull of the places
+             * the source assigns to the region (al-Ṯurayyā provinces), an approximation.
+             */
+            method: z.enum(['outline', 'hull']).default('outline'),
           })
           .strict()
           .nullable()
@@ -467,6 +472,13 @@ export const countryPeriod = z
     polity_id: slug.nullable(),
     name: importedName,
     valid: yearSpan,
+    /**
+     * Share of the modern country's area the polity covered, per Cliopatria row:
+     * [start, end, share 0…1] (scripts/data/country-coverage.mjs, turf at the coarse level).
+     */
+    coverage: z
+      .array(z.tuple([z.number().int(), z.number().int(), z.number().min(0).max(1)]))
+      .min(1),
     summary: localized.nullable(),
     ...sourcedFields,
   })

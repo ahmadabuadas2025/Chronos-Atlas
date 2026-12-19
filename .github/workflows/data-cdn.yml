@@ -1,0 +1,100 @@
+# Builds the map's border files and publishes them, with the overlay packs, to Cloudflare R2
+# (S3-compatible), served at DATA_CDN_URL (the bucket's custom domain). Paths carry the content
+# version (scripts/data/data-version.mjs), so files are uploaded once and cached forever; a
+# version already in the bucket is skipped. The Vercel build never builds these files.
+#
+# Repository secrets (Settings → Secrets and variables → Actions):
+#   R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET
+# Without them the workflow does nothing (a notice, not a failure).
+name: data-cdn
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/data/build-geo.mjs'
+      - 'scripts/data/cliopatria.mjs'
+      - 'scripts/data/data-version.mjs'
+      - 'public/data/overlays/**'
+      - 'lib/data/cdn.generated.json'
+      - '.github/workflows/data-cdn.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: data-cdn
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+      BUCKET: ${{ secrets.R2_BUCKET }}
+      CACHE: public, max-age=31536000, immutable
+    steps:
+      - name: R2 configured?
+        id: cfg
+        run: |
+          if [ -n "$BUCKET" ] && [ -n "$AWS_ACCESS_KEY_ID" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
+          else echo "::notice::R2 secrets are not set; nothing published."; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.cfg.outputs.ok == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.cfg.outputs.ok == 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - if: steps.cfg.outputs.ok == 'true'
+        run: npm ci
+
+      - name: Versions (and check the committed ones are current)
+        if: steps.cfg.outputs.ok == 'true'
+        id: v
+        run: |
+          node scripts/data/data-version.mjs --check
+          node scripts/data/data-version.mjs --print | tr ' ' '\n' >> "$GITHUB_OUTPUT"
+
+      - name: Already published?
+        if: steps.cfg.outputs.ok == 'true'
+        id: have
+        run: |
+          has() { aws s3api head-object --endpoint-url "$ENDPOINT" --bucket "$BUCKET" --key "$1" >/dev/null 2>&1 && echo true || echo false; }
+          echo "geo=$(has geo/${{ steps.v.outputs.geo }}/manifest.json)" >> "$GITHUB_OUTPUT"
+          echo "overlays=$(has overlays/${{ steps.v.outputs.overlays }}/manifest.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Cliopatria download
+        if: steps.cfg.outputs.ok == 'true' && steps.have.outputs.geo == 'false'
+        uses: actions/cache@v4
+        with:
+          path: data/raw/cliopatria
+          key: cliopatria-${{ hashFiles('scripts/data/cliopatria.mjs') }}
+
+      - name: Build border files
+        if: steps.cfg.outputs.ok == 'true' && steps.have.outputs.geo == 'false'
+        run: node --max-old-space-size=12288 scripts/data/build-geo.mjs
+
+      # manifest.json last: its presence marks a complete upload.
+      - name: Upload border files
+        if: steps.cfg.outputs.ok == 'true' && steps.have.outputs.geo == 'false'
+        run: |
+          dest="s3://$BUCKET/geo/${{ steps.v.outputs.geo }}"
+          aws s3 sync public/data/geo "$dest" --endpoint-url "$ENDPOINT" --exclude manifest.json \
+            --content-type application/json --cache-control "$CACHE" --only-show-errors
+          aws s3 cp public/data/geo/manifest.json "$dest/manifest.json" --endpoint-url "$ENDPOINT" \
+            --content-type application/json --cache-control "$CACHE"
+
+      - name: Upload overlay packs
+        if: steps.cfg.outputs.ok == 'true' && steps.have.outputs.overlays == 'false'
+        run: |
+          dest="s3://$BUCKET/overlays/${{ steps.v.outputs.overlays }}"
+          aws s3 sync public/data/overlays "$dest" --endpoint-url "$ENDPOINT" --exclude manifest.json \
+            --content-type application/json --cache-control "$CACHE" --only-show-errors
+          aws s3 cp public/data/overlays/manifest.json "$dest/manifest.json" --endpoint-url "$ENDPOINT" \
+            --content-type application/json --cache-control "$CACHE"

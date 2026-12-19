@@ -1,4 +1,9 @@
 import { expect, test, type Page } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+
+const EGY_PERIODS = (
+  JSON.parse(readFileSync('data/country_periods.json', 'utf8')) as { iso: string }[]
+).filter((p) => p.iso === 'egy').length;
 
 /** Phase 9: the country view. */
 
@@ -94,13 +99,27 @@ for (const locale of ['en', 'ar'] as const) {
     await page.screenshot({ path: `docs/screenshots/country-${locale}-egy-640.png` });
   });
 
-  test(`Egypt dynasty band (${locale}): 49 periods, labels apart, click → start`, async ({
+  test(`Egypt dynasty band (${locale}): every period, ≤ 3 rows, labels apart, click → start`, async ({
     page,
   }) => {
     await page.goto(`/${locale}/country/egy?t=-1500`);
     await ready(page);
     await page.locator('[data-zone="history"]').click();
-    await expect(page.locator('[data-period]')).toHaveCount(49);
+    // Every period is a band or counted in a "+N" group, on at most three rows.
+    const shown = await page.evaluate(() => {
+      const lane = document.querySelector('[data-testid="lane-periods"]')!;
+      const bands = lane.querySelectorAll('[data-period]').length;
+      const grouped = [...lane.querySelectorAll<HTMLElement>('[data-period-more]')].reduce(
+        (n, el) => n + Number(el.dataset.periodMore),
+        0,
+      );
+      const rows = [...lane.querySelectorAll<HTMLElement>('button[data-row]')].map((el) =>
+        Number(el.dataset.row),
+      );
+      return { total: bands + grouped, maxRow: Math.max(...rows) };
+    });
+    expect(shown.total).toBe(EGY_PERIODS);
+    expect(shown.maxRow).toBeLessThan(3);
     expect(await expectPeriodLabelsApart(page)).toBeGreaterThan(0);
     for (let i = 0; i < 3; i++) {
       await page

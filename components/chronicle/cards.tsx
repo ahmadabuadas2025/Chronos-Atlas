@@ -1,5 +1,6 @@
 'use client';
 
+import { visibleRegion } from '@/lib/map/regions';
 import { motion } from 'motion/react';
 import { useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
@@ -99,6 +100,7 @@ export function EventCard({
 }) {
   const t = useTranslations('chronicle');
   const place = event.place;
+  const region = visibleRegion(place);
   return (
     <article
       className={`${card} ${detail ? 'border-(--accent)' : ''}`}
@@ -139,6 +141,13 @@ export function EventCard({
           {place.certainty ? (
             <span className="ms-2 inline-block align-middle" data-testid="event-place-certainty">
               {t('placeCertainty', { level: t(`placeCertaintyLevel.${place.certainty}`) })}
+            </span>
+          ) : null}
+          {region ? (
+            <span className="block" data-testid="event-region-note" data-method={region.method}>
+              {t(region.method === 'hull' ? 'regionHull' : 'regionOutline', {
+                source: sources.get(region.source_id)?.title ?? region.source_id,
+              })}
             </span>
           ) : null}
         </p>

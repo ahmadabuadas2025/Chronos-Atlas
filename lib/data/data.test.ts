@@ -201,7 +201,9 @@ describe('StaticJsonSource', () => {
   it('getCountryAt(egy, …) follows Egypt through its rulers, and says nothing before the data', async () => {
     const at = async (year: number) =>
       (await drafts.getCountryAt('egy', { kind: 'year', year })).period?.polity_id ?? null;
-    expect(await at(-2400)).toBe('old-kingdom-of-egypt');
+    // Area rule (≥ 15% of today's Egypt): Cliopatria's Old Kingdom is the Nile valley, 9%.
+    expect(await at(-2400)).toBeNull();
+    expect(await at(-1700)).toBe('middle-kingdom-of-egypt');
     expect(await at(-100)).toBe('ptolemaic-kingdom');
     expect(await at(500)).toBe('eastern-roman-empire');
     expect(await at(650)).toBe('rashidun-caliphate');

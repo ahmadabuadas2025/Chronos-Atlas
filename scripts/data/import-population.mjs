@@ -18,14 +18,26 @@ const RAW = join(ROOT, 'data', 'raw', 'owid', 'population.csv');
 const URL_CSV =
   'https://ourworldindata.org/grapher/population.csv?country=~OWID_WRL&v=1&csvType=full&useColumnShortNames=true';
 const TODAY = new Date().toISOString().slice(0, 10);
-const AGENT = { created_by: 'agent', agent_model: 'claude-opus-5-5', verified_by: null, review_status: 'draft', updated_at: TODAY };
+const AGENT = {
+  created_by: 'agent',
+  agent_model: 'claude-opus-5-5',
+  verified_by: null,
+  review_status: 'draft',
+  updated_at: TODAY,
+};
 
 const SOURCES = [
   {
     id: 'owid-population',
     kind: 'dataset',
-    title: 'Population (historical estimates), Our World in Data, based on HYDE 3.3, Gapminder and UN World Population Prospects',
-    authors: ['Our World in Data', 'Klein Goldewijk, K. (HYDE)', 'Gapminder', 'United Nations, DESA, Population Division'],
+    title:
+      'Population (historical estimates), Our World in Data, based on HYDE 3.3, Gapminder and UN World Population Prospects',
+    authors: [
+      'Our World in Data',
+      'Klein Goldewijk, K. (HYDE)',
+      'Gapminder',
+      'United Nations, DESA, Population Division',
+    ],
     year: 2024,
     publisher: 'Our World in Data',
     url: 'https://ourworldindata.org/grapher/population',
@@ -83,13 +95,19 @@ async function main() {
   });
 
   const statsPath = join(ROOT, 'data', 'stats.json');
-  const others = JSON.parse(readFileSync(statsPath, 'utf8')).filter((/** @type {any} */ s) => !s.id.startsWith('population-world-'));
+  const others = JSON.parse(readFileSync(statsPath, 'utf8')).filter(
+    (/** @type {any} */ s) => !s.id.startsWith('population-world-'),
+  );
   writeFileSync(statsPath, JSON.stringify([...stats, ...others], null, 2) + '\n');
 
   const sourcesPath = join(ROOT, 'data', 'sources.json');
-  const sources = JSON.parse(readFileSync(sourcesPath, 'utf8')).filter((/** @type {any} */ s) => !SOURCES.some((n) => n.id === s.id));
+  const sources = JSON.parse(readFileSync(sourcesPath, 'utf8')).filter(
+    (/** @type {any} */ s) => !SOURCES.some((n) => n.id === s.id),
+  );
   writeFileSync(sourcesPath, JSON.stringify([...sources, ...SOURCES], null, 2) + '\n');
-  console.log(`world population: ${stats.length} estimates (${world[0]?.year} … ${world.at(-1)?.year})`);
+  console.log(
+    `world population: ${stats.length} estimates (${world[0]?.year} … ${world.at(-1)?.year})`,
+  );
 }
 
 await main();

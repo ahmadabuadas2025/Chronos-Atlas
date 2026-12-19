@@ -17,6 +17,7 @@ import { DISABLED_SOURCES } from '@/lib/flags';
 import type { Bounds } from '@/lib/map/geoIndex';
 import {
   creditedSources,
+  OVERLAY_BASE,
   packsFor,
   populationYear,
   type OverlayKind,
@@ -141,7 +142,7 @@ export class OverlayLayers {
     private map: MLMap,
     private onSources: (ids: string[]) => void,
   ) {
-    fetch('/data/overlays/manifest.json')
+    fetch(`${OVERLAY_BASE}/manifest.json`)
       .then((r) => (r.ok ? (r.json() as Promise<OverlayManifest>) : null))
       .then((m) => {
         // Datasets turned off by a flag are never loaded or credited.
@@ -268,7 +269,11 @@ export class OverlayLayers {
   }
 
   private add(p: Pack) {
-    this.map.addSource(p.id, { type: 'geojson', data: p.url });
+    // Pack urls in the manifest are site paths; deployed, the packs live on the CDN.
+    this.map.addSource(p.id, {
+      type: 'geojson',
+      data: p.url.replace(/^\/data\/overlays/, OVERLAY_BASE),
+    });
     const before = this.map.getLayer(BEFORE) ? BEFORE : undefined;
     // Cities go just below the capitals; routes just below the first city layer, so every
     // marker sits above every road.

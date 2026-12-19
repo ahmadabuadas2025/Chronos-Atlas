@@ -16,15 +16,22 @@
  * Every feature: i id, p polity, s/e first/last year, c certainty (0 low, 1 medium, 2 high),
  * a area (km², Cliopatria), l label point [lon, lat] (most interior point), g polygons.
  */
-import { createHash } from 'node:crypto';
+import { ENCODING_VERSION, geoVersion } from './data-version.mjs';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import mapshaper from 'mapshaper';
-import { certaintyFor, CLIOPATRIA, ensureRaw, loadRows, nextYear, prevYear, ROOT } from './cliopatria.mjs';
+import {
+  certaintyFor,
+  CLIOPATRIA,
+  ensureRaw,
+  loadRows,
+  nextYear,
+  prevYear,
+  ROOT,
+} from './cliopatria.mjs';
 
 const OUT = join(ROOT, 'public', 'data', 'geo');
-const ENCODING_VERSION = 1;
 const LODS = [
   { lod: 0, minzoom: 0, simplify: '-simplify 5% keep-shapes', scale: 100 },
   { lod: 1, minzoom: 3, simplify: '-simplify 25% keep-shapes', scale: 1000 },
@@ -38,7 +45,10 @@ export function encodeRing(/** @type {number[][]} */ ring, /** @type {number} */
   const out = [];
   let px = 0;
   let py = 0;
-  const pts = ring.length > 1 && ring[0]?.[0] === ring.at(-1)?.[0] && ring[0]?.[1] === ring.at(-1)?.[1] ? ring.slice(0, -1) : ring;
+  const pts =
+    ring.length > 1 && ring[0]?.[0] === ring.at(-1)?.[0] && ring[0]?.[1] === ring.at(-1)?.[1]
+      ? ring.slice(0, -1)
+      : ring;
   for (const [x, y] of pts) {
     const qx = Math.round(/** @type {number} */ (x) * scale);
     const qy = Math.round(/** @type {number} */ (y) * scale);
@@ -52,16 +62,20 @@ export function encodeRing(/** @type {number[][]} */ ring, /** @type {number} */
 
 /** GeoJSON geometry -> array of polygons, each an array of encoded rings. */
 export function encodeGeometry(/** @type {any} */ g, /** @type {number} */ scale) {
-  const polys = g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : [];
+  const polys =
+    g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : [];
   return polys
-    .map((/** @type {number[][][]} */ p) => p.map((r) => encodeRing(r, scale)).filter((r) => r.length >= 6))
+    .map((/** @type {number[][][]} */ p) =>
+      p.map((r) => encodeRing(r, scale)).filter((r) => r.length >= 6),
+    )
     .filter((/** @type {number[][]} */ p) => p.length > 0);
 }
 
 function bboxOf(/** @type {any} */ g) {
   let b = [Infinity, Infinity, -Infinity, -Infinity];
   const walk = (/** @type {any} */ a) => {
-    if (typeof a[0] === 'number') b = [Math.min(b[0], a[0]), Math.min(b[1], a[1]), Math.max(b[2], a[0]), Math.max(b[3], a[1])];
+    if (typeof a[0] === 'number')
+      b = [Math.min(b[0], a[0]), Math.min(b[1], a[1]), Math.max(b[2], a[0]), Math.max(b[3], a[1])];
     else a.forEach(walk);
   };
   if (g) walk(g.coordinates);
@@ -72,10 +86,19 @@ const century = (/** @type {number} */ y) => Math.floor(y / 100);
 
 async function main() {
   const ifMissing = process.argv.includes('--if-missing');
-  const self = readFileSync(new URL(import.meta.url), 'utf8') + readFileSync(join(ROOT, 'scripts', 'data', 'cliopatria.mjs'), 'utf8');
-  const inputs = createHash('sha256').update(`${CLIOPATRIA.sha256}|${ENCODING_VERSION}|${self}`).digest('hex').slice(0, 16);
+  // Deployed builds read the border files from the CDN (DATA_CDN_URL), where CI puts them
+  // (.github/workflows/data-cdn.yml): never build them there.
+  if (ifMissing && process.env.DATA_CDN_URL) {
+    console.log('Border files come from DATA_CDN_URL; not built here.');
+    return;
+  }
+  const inputs = geoVersion();
   const manifestPath = join(OUT, 'manifest.json');
-  if (ifMissing && existsSync(manifestPath) && JSON.parse(readFileSync(manifestPath, 'utf8')).inputs === inputs) {
+  if (
+    ifMissing &&
+    existsSync(manifestPath) &&
+    JSON.parse(readFileSync(manifestPath, 'utf8')).inputs === inputs
+  ) {
     console.log('Border files are up to date.');
     return;
   }
@@ -85,10 +108,17 @@ async function main() {
   const byId = new Map(rows.map((r) => [r.id, r]));
   const fc = JSON.stringify({
     type: 'FeatureCollection',
-    features: rows.map((r) => ({ type: 'Feature', properties: { id: r.id }, geometry: r.geometry })),
+    features: rows.map((r) => ({
+      type: 'Feature',
+      properties: { id: r.id },
+      geometry: r.geometry,
+    })),
   });
   console.log(`${rows.length} snapshots; label points …`);
-  const pts = await mapshaper.applyCommands('-i in.json -simplify 25% keep-shapes -points inner -o out.json format=geojson precision=0.01', { 'in.json': fc });
+  const pts = await mapshaper.applyCommands(
+    '-i in.json -simplify 25% keep-shapes -points inner -o out.json format=geojson precision=0.01',
+    { 'in.json': fc },
+  );
   /** @type {Map<string, number[]>} */
   const labelAt = new Map(
     JSON.parse(pts['out.json'])
@@ -109,7 +139,10 @@ async function main() {
 
   for (const L of LODS) {
     console.log(`lod${L.lod} …`);
-    const out = await mapshaper.applyCommands(`-i in.json ${L.simplify} -o out.json format=geojson`, { 'in.json': fc });
+    const out = await mapshaper.applyCommands(
+      `-i in.json ${L.simplify} -o out.json format=geojson`,
+      { 'in.json': fc },
+    );
     const feats = JSON.parse(out['out.json']).features.map((/** @type {any} */ f) => {
       const r = /** @type {any} */ (byId.get(f.properties.id));
       const c = certaintyFor(r.end);
@@ -128,9 +161,14 @@ async function main() {
 
     if (L.lod === 0) {
       // Time buckets: split at snapshot changes, each file under the budget.
-      const cuts = [...new Set(feats.flatMap((/** @type {any} */ f) => [f.s, nextYear(f.e)]))].sort((a, b) => a - b);
+      const cuts = [...new Set(feats.flatMap((/** @type {any} */ f) => [f.s, nextYear(f.e)]))].sort(
+        (a, b) => a - b,
+      );
       const sizeOf = (/** @type {number} */ a, /** @type {number} */ b) =>
-        feats.reduce((n, /** @type {any} */ f) => (f.s <= b && f.e >= a ? n + f.body.length + 1 : n), 30);
+        feats.reduce(
+          (n, /** @type {any} */ f) => (f.s <= b && f.e >= a ? n + f.body.length + 1 : n),
+          30,
+        );
       let a = cuts[0];
       mkdirSync(join(OUT, 'lod0'), { recursive: true });
       for (let k = 1; k < cuts.length; k++) {
@@ -155,14 +193,25 @@ async function main() {
         writeFileSync(join(OUT, `lod${L.lod}`, `${f.id}.json`), body);
         total += body.length;
         for (let c = century(f.s); c <= century(f.e); c++)
-          (chunks.get(c) ?? chunks.set(c, []).get(c))?.push([f.id, f.polity, f.s, f.e, ...f.bbox, body.length]);
+          (chunks.get(c) ?? chunks.set(c, []).get(c))?.push([
+            f.id,
+            f.polity,
+            f.s,
+            f.e,
+            ...f.bbox,
+            body.length,
+          ]);
       }
-      for (const [c, entries] of chunks) writeFileSync(join(OUT, `lod${L.lod}`, 'index', `${c}.json`), JSON.stringify(entries));
-      console.log(`  ${feats.length} files, ${(total / 1e6).toFixed(1)} MB, ${chunks.size} century indexes`);
+      for (const [c, entries] of chunks)
+        writeFileSync(join(OUT, `lod${L.lod}`, 'index', `${c}.json`), JSON.stringify(entries));
+      console.log(
+        `  ${feats.length} files, ${(total / 1e6).toFixed(1)} MB, ${chunks.size} century indexes`,
+      );
     }
   }
   writeFileSync(manifestPath, JSON.stringify(manifest));
   console.log('Border files written to public/data/geo/.');
 }
 
-if (process.argv[1] && resolve(fileURLToPath(import.meta.url)) === resolve(process.argv[1])) await main();
+if (process.argv[1] && resolve(fileURLToPath(import.meta.url)) === resolve(process.argv[1]))
+  await main();

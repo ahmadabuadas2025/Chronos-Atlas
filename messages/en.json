@@ -174,7 +174,9 @@
       "medium": "medium",
       "low": "low",
       "traditional": "traditional"
-    }
+    },
+    "regionOutline": "Region outline: {source}",
+    "regionHull": "Approximate outline: the places {source} assigns to this province"
   },
   "timeline": {
     "label": "Timeline",
@@ -210,8 +212,12 @@
       "population": "Population (modern borders)",
       "populationNote": "Estimate for {year} · {source}",
       "language": "Official language",
-      "languageNote": "Wikidata P37 of the ruling polity"
-    }
+      "languageNote": "Wikidata P37 of the ruling polity",
+      "share": "{pct}% of today's area",
+      "others": "+{count} more"
+    },
+    "more": "+{count}",
+    "moreLabel": "{count} more periods here: {names}"
   },
   "deepTime": {
     "title": "Deep time",

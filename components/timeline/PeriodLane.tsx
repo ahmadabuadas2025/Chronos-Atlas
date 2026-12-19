@@ -5,7 +5,7 @@ import { memo, useMemo } from 'react';
 import type { Locale } from '@/i18n/routing';
 import { useCountry } from '@/lib/country/context';
 import { colors } from '@/lib/design/tokens';
-import { stackLabels } from '@/lib/figures/keyFigures';
+import { packPeriods } from '@/lib/country/periodRows';
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { useAtlasStoreApi } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
@@ -19,10 +19,11 @@ const LABEL_PAD = 4;
 const yearPos = (y: number) => toPosition({ kind: 'year', year: y });
 
 /**
- * Country view: the country's ruling periods on the timeline's own scale (Egypt has 49), one
- * band per period in the polity's colour. Labels stack on three rows and never overlap
- * (`stackLabels`, as the people lanes); a period whose label does not fit keeps its band,
- * focusable and named. Choosing one moves time to its start.
+ * Country view: the country's ruling periods on the timeline's own scale, one band per period
+ * in the polity's colour. Overlapping periods sit on parallel rows (at most three; beyond that
+ * a "+N" group, lib/country/periodRows.ts). A label shows only where it fits before the next
+ * band on its row, so labels never overlap; a period without one keeps its band, focusable
+ * and named. Choosing one moves time to its start.
  */
 export const PeriodLane = memo(function PeriodLane({
   view,
@@ -41,30 +42,28 @@ export const PeriodLane = memo(function PeriodLane({
   const meta = useMapMeta();
   const store = useAtlasStoreApi();
 
+  const rows = useMemo(() => (country ? packPeriods(country.periods, PERIOD_ROWS) : []), [country]);
   const placed = useMemo(() => {
-    if (!country || width <= 0) return [];
-    const xs = country.periods.flatMap((p) => {
-      const a = toViewFraction(view, yearPos(p.start)) * width;
-      const z = toViewFraction(view, yearPos(p.end)) * width;
+    if (width <= 0) return [];
+    const xs = rows.flatMap((it) => {
+      const a = toViewFraction(view, yearPos(it.start)) * width;
+      const z = toViewFraction(view, yearPos(it.end)) * width;
       if (z < 0 || a > width) return [];
       const m0 = Math.max(0, a);
       const m1 = Math.min(width, Math.max(z, a + 3));
-      const text = (locale === 'ar' ? p.name.ar : null) ?? p.name.en;
-      const lw = Math.ceil(measure(text)) + LABEL_PAD;
-      const lx = Math.max(0, Math.min(m0, width - lw));
-      return [{ p, text, m0, m1, lx, lw }];
+      const text =
+        it.kind === 'more'
+          ? t('more', { count: it.periods.length })
+          : ((locale === 'ar' ? it.period.name.ar : null) ?? it.period.name.en);
+      return [{ it, text, m0, m1, lw: Math.ceil(measure(text)) + LABEL_PAD }];
     });
-    const stack = stackLabels(
-      xs.map((x) => ({
-        id: x.p.id,
-        x0: Math.min(x.lx, x.m0),
-        x1: x.m1,
-        labelWidth: x.lx + x.lw - Math.min(x.lx, x.m0),
-      })),
-      PERIOD_ROWS,
-    );
-    return xs.map((x) => ({ ...x, ...stack.get(x.p.id)! }));
-  }, [country, view, width, measure, locale]);
+    // A label starts at its band and shows only if it ends before the next band on its row.
+    return xs.map((x, k) => {
+      const next = xs.slice(k + 1).find((y) => y.it.row === x.it.row);
+      const limit = Math.min(width, next ? next.m0 : width);
+      return { ...x, label: x.m0 + x.lw <= limit };
+    });
+  }, [rows, view, width, measure, locale, t]);
 
   if (!country) return null;
   return (
@@ -76,22 +75,38 @@ export const PeriodLane = memo(function PeriodLane({
       ) : null}
       <ul className="relative h-full overflow-hidden" aria-label={t('periods')}>
         {placed.map((x) => {
-          const color = x.p.polity
-            ? colors[meta?.polities[x.p.polity]?.[2] ?? 'bronze']
-            : colors.bronze;
-          const span = `${formatTime({ kind: 'year', year: x.p.start }, locale)} – ${formatTime({ kind: 'year', year: x.p.end }, locale)}`;
-          const name = `${x.text}, ${span}`;
-          const x0 = x.label ? Math.min(x.lx, x.m0) : x.m0;
-          const x1 = x.label ? Math.max(x.lx + x.lw, x.m1) : Math.max(x.m1, x.m0 + 12);
+          const { it } = x;
+          const range = (a: number, b: number) =>
+            `${formatTime({ kind: 'year', year: a }, locale)} – ${formatTime({ kind: 'year', year: b }, locale)}`;
+          const span = range(it.start, it.end);
+          const more = it.kind === 'more';
+          const name = more
+            ? t('moreLabel', {
+                count: it.periods.length,
+                names: it.periods
+                  .map(
+                    (p) =>
+                      `${(locale === 'ar' ? p.name.ar : null) ?? p.name.en} (${range(p.start, p.end)})`,
+                  )
+                  .join('; '),
+              })
+            : `${x.text}, ${span}`;
+          const color = more
+            ? colors.bronze
+            : it.period.polity
+              ? colors[meta?.polities[it.period.polity]?.[2] ?? 'bronze']
+              : colors.bronze;
+          const x1 = Math.max(x.m1, x.m0 + 12, x.label ? x.m0 + x.lw : 0);
+          const key = more ? `more-${it.start}` : it.period.id;
           return (
             <li
-              key={x.p.id}
+              key={key}
               data-marker
               className="absolute"
               style={{
-                insetInlineStart: x0,
-                top: x.row * LANE_ROW,
-                width: x1 - x0,
+                insetInlineStart: x.m0,
+                top: it.row * LANE_ROW,
+                width: x1 - x.m0,
                 height: LANE_ROW,
               }}
             >
@@ -99,21 +114,22 @@ export const PeriodLane = memo(function PeriodLane({
                 type="button"
                 className="group absolute inset-0"
                 aria-label={name}
-                title={x.label ? span : name}
+                title={name}
                 onClick={() => {
                   const s = store.getState();
                   s.setPlaying(false);
-                  s.setTime({ kind: 'year', year: x.p.start });
+                  s.setTime({ kind: 'year', year: it.start });
                 }}
-                data-period={x.p.id}
+                data-period={more ? undefined : it.period.id}
+                data-period-more={more ? it.periods.length : undefined}
+                data-row={it.row}
               >
                 {x.label ? (
                   <span
-                    className="t-caption absolute top-0 leading-[17px] whitespace-nowrap text-(--fg) group-hover:text-(--accent-strong)"
-                    style={{ insetInlineStart: x.lx - x0 }}
-                    lang={locale === 'ar' && !x.p.name.ar ? 'en' : undefined}
+                    className="t-caption absolute top-0 start-0 leading-[17px] whitespace-nowrap text-(--fg) group-hover:text-(--accent-strong)"
+                    lang={!more && locale === 'ar' && !it.period.name.ar ? 'en' : undefined}
                     data-lane-label
-                    data-row={x.row}
+                    data-row={it.row}
                     aria-hidden="true"
                   >
                     {x.text}
@@ -121,12 +137,12 @@ export const PeriodLane = memo(function PeriodLane({
                 ) : null}
                 <span
                   aria-hidden="true"
-                  className="absolute h-1.5 border-x border-obsidian opacity-90 group-hover:opacity-100"
+                  className={`absolute h-1.5 border-x border-obsidian opacity-90 group-hover:opacity-100 ${more ? 'bg-[repeating-linear-gradient(90deg,currentColor_0_3px,transparent_3px_5px)]' : ''}`}
                   style={{
-                    insetInlineStart: x.m0 - x0,
+                    insetInlineStart: 0,
                     width: x.m1 - x.m0,
                     top: MARK_TOP,
-                    backgroundColor: color,
+                    ...(more ? { color } : { backgroundColor: color }),
                   }}
                 />
               </button>

@@ -138,26 +138,37 @@ export function contains(/** @type {any} */ g, /** @type {[number, number]} */ [
   );
 }
 
+/** A polity counts for a country when its territory covers at least this share of it. */
+export const COVERAGE_MIN = 0.15;
+
 /**
- * A modern country's ruling periods: the Cliopatria rows whose territory contains the country's
- * modern capital (Natural Earth), in time order; consecutive rows of one polity merge.
- * Overlaps stay (a vassal inside an empire): the app shows the smallest-area one as ruling.
+ * Ruling periods of a modern country by area: every Cliopatria row whose territory covers at
+ * least COVERAGE_MIN of the country's modern area (`share(row)`, 0…1, computed by the caller
+ * with turf at the coarse zoom level), merged per polity while consecutive. Overlapping
+ * polities (an empire and a rival, two kingdoms sharing the land) each get a period.
+ * `coverage` keeps the share per row span ([start, end, share]) so the UI can tell which one
+ * held the most at any moment.
+ *
  * @param {Row[]} rows
- * @param {string} iso lowercase ISO alpha-3
- * @param {[number, number]} point [lon, lat]
+ * @param {string} iso
+ * @param {(r: Row) => number} share
  * @param {(polityId: string) => any} nameOf
- * @param {Record<string, unknown>} agent provenance fields
+ * @param {Record<string, unknown>} agent
  */
-export function countryPeriods(rows, iso, point, nameOf, agent) {
+export function countryPeriods(rows, iso, share, nameOf, agent) {
   /** @type {any[]} */
   const periods = [];
-  for (const r of rows
-    .filter((r) => contains(r.geometry, point))
-    .sort((a, b) => a.start - b.start || a.end - b.end)) {
+  const covering = rows
+    .map((r) => ({ r, f: share(r) }))
+    .filter((x) => x.f >= COVERAGE_MIN)
+    .sort((a, b) => a.r.start - b.r.start || a.r.end - b.r.end);
+  for (const { r, f } of covering) {
+    const pct = Math.round(f * 100) / 100;
     const last = periods.findLast((x) => x.polity_id === r.polityId);
     if (last && r.start <= nextYear(last.valid.end)) {
       last.valid.end = Math.max(last.valid.end, r.end);
       last.certainty = certaintyFor(last.valid.end);
+      last.coverage.push([r.start, r.end, pct]);
       continue;
     }
     periods.push({
@@ -166,6 +177,7 @@ export function countryPeriods(rows, iso, point, nameOf, agent) {
       polity_id: r.polityId,
       name: { ...nameOf(r.polityId) },
       valid: { start: r.start, end: r.end },
+      coverage: [[r.start, r.end, pct]],
       summary: null,
       ...agent,
       certainty: certaintyFor(r.end),
@@ -173,4 +185,14 @@ export function countryPeriods(rows, iso, point, nameOf, agent) {
     });
   }
   return periods;
+}
+
+/** Keep `updated_at` of records whose content did not change (no churn on re-runs). */
+export function keepDates(/** @type {any[]} */ next, /** @type {any[]} */ prev) {
+  const old = new Map(prev.map((r) => [r.id, r]));
+  const strip = (/** @type {any} */ r) => JSON.stringify({ ...r, updated_at: null });
+  return next.map((r) => {
+    const o = old.get(r.id);
+    return o && strip(o) === strip(r) ? { ...r, updated_at: o.updated_at } : r;
+  });
 }

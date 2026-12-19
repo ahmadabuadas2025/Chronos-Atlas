@@ -2,6 +2,7 @@
  * StaticJsonSource: the DataSource over the JSON tables in /data (validated with Zod at load).
  * Server-side only (pages and server components); clients get the small results as props.
  */
+import { shareAt } from '@/lib/country/logic';
 import borderSnapshots from '@/data/border_snapshots.json';
 import countryPeriods from '@/data/country_periods.json';
 import documents from '@/data/documents.json';
@@ -132,7 +133,14 @@ export class StaticJsonSource implements DataSource {
       c,
       at: c.polity_id ? this.polityAt(t.year, c.polity_id) : null,
     }));
-    scored.sort((a, b) => (a.at?.area?.value ?? Infinity) - (b.at?.area?.value ?? Infinity));
+    // Same rule as lib/country/logic.ts rulingPeriods: largest share of the country now,
+    // then the smaller territory, then the later start.
+    scored.sort(
+      (a, b) =>
+        shareAt({ coverage: b.c.coverage }, t.year) - shareAt({ coverage: a.c.coverage }, t.year) ||
+        (a.at?.area?.value ?? Infinity) - (b.at?.area?.value ?? Infinity) ||
+        b.c.valid.start - a.c.valid.start,
+    );
     const best = scored[0]!;
     return {
       iso,

@@ -10,6 +10,8 @@ const nextConfig: NextConfig = {
   // Data flags (lib/flags.ts), inlined at build time.
   env: {
     ENABLE_ALTHURAYYA: process.env.ENABLE_ALTHURAYYA ?? (dev ? '1' : '0'),
+    // Object storage for the border and overlay files (lib/data/cdn.ts); empty = public/data.
+    DATA_CDN_URL: process.env.DATA_CDN_URL ?? '',
   },
 };
 

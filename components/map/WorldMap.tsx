@@ -1,10 +1,11 @@
 'use client';
 
+import { visibleRegion } from '@/lib/map/regions';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useCountry } from '@/lib/country/context';
-import { rulingPeriod } from '@/lib/country/logic';
+import { rulingPeriods } from '@/lib/country/logic';
 import type { Locale } from '@/i18n/routing';
 import { Link } from '@/i18n/navigation';
 import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
@@ -398,24 +399,25 @@ export function WorldMap() {
     };
   }, [meta, locale, store, country]);
 
-  // Country view: who rules the country now (smallest territory among the periods in force).
+  // Country view: who rules the country now (lib/country/logic.ts rulingPeriods, main first).
   const year = view?.year ?? null;
   const shown = view?.shown;
-  const ruling = useMemo(() => {
-    if (!country || year === null) return null;
-    return rulingPeriod(country.periods, year, new Map((shown ?? []).map((p) => [p.p, p.a])));
+  const rulingKey = useMemo(() => {
+    if (!country || year === null) return '';
+    const now = rulingPeriods(country.periods, year, new Map((shown ?? []).map((p) => [p.p, p.a])));
+    return [...new Set(now.flatMap((p) => (p.polity ? [p.polity] : [])))].join(' ');
   }, [country, year, shown]);
-  const rulingPolity = ruling?.polity ?? null;
   useEffect(() => {
-    ctl.current?.setRuling(rulingPolity);
-  }, [rulingPolity, meta]);
+    ctl.current?.setRuling(rulingKey ? rulingKey.split(' ') : []);
+  }, [rulingKey, meta]);
 
   useEffect(() => ctl.current?.setReducedMotion(reduced), [reduced]);
 
   // The event open in the Chronicle: outline its region while it stays open.
   const selectedEvent = useAtlas((s) => s.selectedEvent);
   const chronicle = useChronicleData();
-  const regionId = chronicle?.events.find((e) => e.id === selectedEvent)?.place?.region?.id ?? null;
+  const regionId =
+    visibleRegion(chronicle?.events.find((e) => e.id === selectedEvent)?.place)?.id ?? null;
   useEffect(() => {
     let live = true;
     const show = (gj: GeoJSON.FeatureCollection | null) => {
@@ -448,7 +450,8 @@ export function WorldMap() {
       className="absolute inset-0"
       data-testid="world-map"
       data-status={status}
-      data-ruling={country ? (rulingPolity ?? '') : undefined}
+      data-ruling={country ? rulingKey.split(' ')[0] : undefined}
+      data-ruling-all={country ? rulingKey : undefined}
     >
       <div className="absolute inset-0">
         <div ref={box} className="h-full w-full" />

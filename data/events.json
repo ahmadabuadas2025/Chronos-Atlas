@@ -808,7 +808,18 @@
         "property": "P276"
       },
       "scale": "region",
-      "region": null
+      "region": {
+        "id": "althurayya-sham",
+        "bbox": [
+          34.259,
+          29.572,
+          38.779,
+          36.96
+        ],
+        "source_id": "althurayya",
+        "feature": "Sham (200 places)",
+        "method": "hull"
+      }
     },
     "color": null,
     "wikidata_qid": "Q3651751",
@@ -1435,7 +1446,8 @@
           31.069
         ],
         "source_id": "natural-earth",
-        "feature": "ARABIAN PENINSULA"
+        "feature": "ARABIAN PENINSULA",
+        "method": "outline"
       }
     },
     "color": null,
@@ -1499,7 +1511,18 @@
         "property": "P276"
       },
       "scale": "region",
-      "region": null
+      "region": {
+        "id": "althurayya-khurasan",
+        "bbox": [
+          56.269,
+          33.244,
+          72.31,
+          39.068
+        ],
+        "source_id": "althurayya",
+        "feature": "Khurasan (175 places)",
+        "method": "hull"
+      }
     },
     "color": null,
     "wikidata_qid": "Q887684",
@@ -1932,7 +1955,8 @@
           31.069
         ],
         "source_id": "natural-earth",
-        "feature": "ARABIAN PENINSULA"
+        "feature": "ARABIAN PENINSULA",
+        "method": "outline"
       }
     },
     "color": null,
@@ -2220,7 +2244,8 @@
           37.108
         ],
         "source_id": "natural-earth",
-        "feature": "Mesopotamia"
+        "feature": "Mesopotamia",
+        "method": "outline"
       }
     },
     "color": null,

@@ -507,26 +507,27 @@ export class MapController {
     if (this.map.getLayer('event-region-line')) this.map.moveLayer('event-region-line');
   }
 
-  private ruling: string | null = null;
+  private ruling: string[] | null = null;
 
   /**
-   * Country view: the ruling polity's extent in gold, the others faded. A paint change only
-   * when the ruling polity changes (never per frame).
+   * Country view: the polities ruling (part of) the country in gold, the main one (first)
+   * strongest, all others faded. A paint change only when that list changes (never per frame).
    */
-  setRuling(polity: string | null) {
-    this.ruling = polity;
+  setRuling(polities: string[]) {
+    this.ruling = polities;
     if (!this.ready) return;
-    const is: ExpressionSpecification = ['==', ['get', 'p'], polity ?? ''];
+    const main: ExpressionSpecification = ['==', ['get', 'p'], polities[0] ?? ''];
+    const other: ExpressionSpecification = ['in', ['get', 'p'], ['literal', polities.slice(1)]];
     for (const s of ['pa', 'pb'] as const) {
       this.map.setPaintProperty(`${s}-fill`, 'fill-color', [
         'case',
-        is,
+        ['any', main, other],
         colors.gold,
         ['get', 'k'],
       ] as ExpressionSpecification);
       this.map.setPaintProperty(`${s}-fill`, 'fill-opacity', [
         '*',
-        ['case', is, 0.8, 0.3],
+        ['case', main, 0.8, other, 0.5, 0.3],
         vis,
       ] as ExpressionSpecification);
     }

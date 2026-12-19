@@ -17,7 +17,9 @@ export type IndexEntry = [string, string, number, number, number, number, number
 
 export type Bounds = [west: number, south: number, east: number, north: number];
 
-export const GEO_BASE = '/data/geo';
+import { GEO_BASE } from '@/lib/data/cdn';
+
+export { GEO_BASE };
 
 export function lodForZoom(manifest: Manifest, zoom: number): number {
   let lod = 0;

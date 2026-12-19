@@ -1,7 +1,7 @@
 // @ts-check
 /**
  * Import the world's polities from Cliopatria (CC BY 4.0) into the data tables: polities
- * (with Wikidata names and capitals), border snapshots, areas and Egypt's country periods.
+ * (with Wikidata names and capitals), border snapshots, areas (country periods: scripts/data/build-countries.mjs).
  * The map's border files are built separately (npm run geo:build) from the same rows.
  *
  *   npm run data:import:cliopatria
@@ -12,7 +12,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { certaintyFor, countryPeriods, ensureRaw, loadRows, ROOT } from './cliopatria.mjs';
+import { certaintyFor, ensureRaw, keepDates, loadRows, ROOT } from './cliopatria.mjs';
 import { capitals as fetchCapitals, labels as fetchLabels } from './wikidata.mjs';
 
 const CACHE = join(ROOT, 'data', 'raw', 'wd');
@@ -183,7 +183,6 @@ async function main() {
       source_ids: capitals.length || ar ? [SOURCE, 'wikidata'] : [SOURCE],
     };
   });
-  const polityById = new Map(polities.map((p) => [p.id, p]));
 
   const snapshots = rows.map((r) => ({
     id: r.id,
@@ -208,24 +207,12 @@ async function main() {
     source_ids: [SOURCE],
   }));
 
-  // Ruling periods of the deep-dive countries: rows containing each modern capital
-  // (lib/country/countries.generated.json, from scripts/data/build-countries.mjs).
-  const COUNTRY_META = join(ROOT, 'lib', 'country', 'countries.generated.json');
-  if (!existsSync(COUNTRY_META)) throw new Error('run node scripts/data/build-countries.mjs first');
-  /** @type {Record<string, { capital: { lon: number; lat: number } }>} */
-  const countryMeta = JSON.parse(readFileSync(COUNTRY_META, 'utf8'));
-  const periods = Object.entries(countryMeta).flatMap(([iso, c]) =>
-    countryPeriods(
-      rows,
-      iso,
-      [c.capital.lon, c.capital.lat],
-      (id) => polityById.get(id)?.name,
-      AGENT,
-    ),
-  );
-
-  const write = (/** @type {string} */ table, /** @type {unknown[]} */ data) =>
-    writeFileSync(join(ROOT, 'data', `${table}.json`), JSON.stringify(data, null, 2) + '\n');
+  // Country ruling periods are written by scripts/data/build-countries.mjs.
+  const write = (/** @type {string} */ table, /** @type {any[]} */ data) => {
+    const path = join(ROOT, 'data', `${table}.json`);
+    const prev = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : [];
+    writeFileSync(path, JSON.stringify(keepDates(data, prev), null, 2) + '\n');
+  };
   write(
     'polities',
     polities.sort((a, b) => a.id.localeCompare(b.id)),
@@ -236,10 +223,9 @@ async function main() {
     (/** @type {any} */ s) => !s.source_ids.includes(SOURCE),
   );
   write('stats', [...otherStats, ...stats]);
-  write('country_periods', periods);
   const noAr = polities.filter((p) => !p.name.ar).length;
   console.log(
-    `polities ${polities.length} (${noAr} without an Arabic label), snapshots ${snapshots.length}, country periods ${periods.length}`,
+    `polities ${polities.length} (${noAr} without an Arabic label), snapshots ${snapshots.length}`,
   );
   console.log(
     `capitals: ${polities.filter((p) => p.capitals.length).length} polities have a dated or single capital`,

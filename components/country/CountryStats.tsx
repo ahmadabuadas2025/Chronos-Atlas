@@ -5,11 +5,12 @@ import { useMemo } from 'react';
 import { formatPopulation, PlaceName } from '@/components/map/WorldMap';
 import type { Locale } from '@/i18n/routing';
 import { useCountry } from '@/lib/country/context';
-import { rulingPeriod } from '@/lib/country/logic';
+import { rulingPeriods, shareAt } from '@/lib/country/logic';
 import { capitalsAt, populationAt, rulersAt } from '@/lib/map/meta';
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { useAtlas } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
+import { formatNumber } from '@/lib/i18n/text';
 
 /**
  * Country view stat cards: ruler, capital, ruling polity, population of the modern territory
@@ -23,14 +24,15 @@ export function CountryStats() {
   const view = useAtlas((s) => s.mapView);
   const year = view?.year ?? null;
   const shown = view?.shown;
-  // Same rule as the map's gold fill: of the periods in force, the smallest territory now.
-  const ruling = useMemo(
+  // Same rule as the map's gold fill: the largest share of the country now, main first.
+  const now = useMemo(
     () =>
       country && year !== null
-        ? rulingPeriod(country.periods, year, new Map((shown ?? []).map((p) => [p.p, p.a])))
-        : null,
+        ? rulingPeriods(country.periods, year, new Map((shown ?? []).map((p) => [p.p, p.a])))
+        : [],
     [country, year, shown],
   );
+  const ruling = now[0] ?? null;
   const t = useTranslations('country.stats');
   const ts = useTranslations('stats');
   const tRoot = useTranslations();
@@ -105,7 +107,9 @@ export function CountryStats() {
                 {formatTime({ kind: 'year', year: ruling.start }, locale)} –{' '}
                 {formatTime({ kind: 'year', year: ruling.end }, locale)}
               </bdi>{' '}
-              · Cliopatria
+              ·{' '}
+              {t('share', { pct: formatNumber(Math.round(shareAt(ruling, year!) * 100), locale) })}
+              {now.length > 1 ? <> · {t('others', { count: now.length - 1 })}</> : null}
             </p>
           </>
         ) : (

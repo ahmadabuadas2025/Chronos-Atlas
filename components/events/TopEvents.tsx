@@ -1,5 +1,6 @@
 'use client';
 
+import { visibleRegion } from '@/lib/map/regions';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useLocale, useTranslations } from 'next-intl';
 import { memo, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
@@ -208,7 +209,8 @@ const Cards = memo(function Cards({
     const s = store.getState();
     s.setPlaying(false);
     s.setTime(eventStart(e));
-    if (e.place?.region) s.fitBounds(e.place.region.bbox);
+    const region = visibleRegion(e.place);
+    if (region) s.fitBounds(region.bbox);
     else if (e.place) s.flyTo(e.place.lon, e.place.lat);
     s.openEvent(e.id);
   };

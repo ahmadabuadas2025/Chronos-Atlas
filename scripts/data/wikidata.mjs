@@ -110,7 +110,12 @@ export async function labels(qids) {
   const out = {};
   for (let i = 0; i < qids.length; i += 50) {
     const batch = qids.slice(i, i + 50);
-    const json = await call({ action: 'wbgetentities', ids: batch.join('|'), props: 'labels', languages: 'en|ar' });
+    const json = await call({
+      action: 'wbgetentities',
+      ids: batch.join('|'),
+      props: 'labels',
+      languages: 'en|ar',
+    });
     for (const q of batch) {
       const e = json.entities?.[q];
       out[q] = { en: e?.labels?.en?.value ?? null, ar: e?.labels?.ar?.value ?? null };
@@ -139,21 +144,44 @@ export async function capitals(qids) {
             const t = c.qualifiers?.[prop]?.[0]?.datavalue?.value?.time;
             return t ? parseWikidataYear(t) : null;
           };
-          return { qid: c.mainsnak.datavalue.value.id, start: qual('P580'), end: qual('P582'), rank: c.rank };
+          return {
+            qid: c.mainsnak.datavalue.value.id,
+            start: qual('P580'),
+            end: qual('P582'),
+            rank: c.rank,
+          };
         });
     }
   }
-  const capQids = [...new Set(Object.values(byItem).flat().map((c) => c.qid))];
+  const capQids = [
+    ...new Set(
+      Object.values(byItem)
+        .flat()
+        .map((c) => c.qid),
+    ),
+  ];
   /** @type {Record<string, { en: string | null; ar: string | null; lat: number; lon: number } | null>} */
   const places = {};
   for (let i = 0; i < capQids.length; i += 50) {
     const batch = capQids.slice(i, i + 50);
-    const json = await call({ action: 'wbgetentities', ids: batch.join('|'), props: 'labels|claims', languages: 'en|ar' });
+    const json = await call({
+      action: 'wbgetentities',
+      ids: batch.join('|'),
+      props: 'labels|claims',
+      languages: 'en|ar',
+    });
     for (const q of batch) {
       const e = json.entities?.[q];
-      const co = e?.claims?.P625?.find((/** @type {any} */ c) => c.rank !== 'deprecated' && c.mainsnak?.datavalue)?.mainsnak.datavalue.value;
+      const co = e?.claims?.P625?.find(
+        (/** @type {any} */ c) => c.rank !== 'deprecated' && c.mainsnak?.datavalue,
+      )?.mainsnak.datavalue.value;
       places[q] = co
-        ? { en: e.labels?.en?.value ?? null, ar: e.labels?.ar?.value ?? null, lat: co.latitude, lon: co.longitude }
+        ? {
+            en: e.labels?.en?.value ?? null,
+            ar: e.labels?.ar?.value ?? null,
+            lat: co.latitude,
+            lon: co.longitude,
+          }
         : null;
     }
   }

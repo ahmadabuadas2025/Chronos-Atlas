@@ -762,6 +762,18 @@
         "reviewed": false,
         "notes": "Needs translation."
       }
+    },
+    "regionOutline": {
+      "en": "Region outline: {source}",
+      "ar": "حدود الإقليم: {source}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "regionHull": {
+      "en": "Approximate outline: the places {source} assigns to this province",
+      "ar": "حدود تقريبية: الأماكن التي ينسبها {source} إلى هذا الإقليم",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "timeline": {
@@ -933,7 +945,31 @@
         "ar": "خاصية P37 في ويكي بيانات للدولة الحاكمة",
         "reviewed": false,
         "notes": "Needs translation."
+      },
+      "share": {
+        "en": "{pct}% of today's area",
+        "ar": "{pct}٪ من مساحة البلد اليوم",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "others": {
+        "en": "+{count} more",
+        "ar": "+{count} أخرى",
+        "reviewed": false,
+        "notes": "Needs translation."
       }
+    },
+    "more": {
+      "en": "+{count}",
+      "ar": "+{count}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "moreLabel": {
+      "en": "{count} more periods here: {names}",
+      "ar": "{count} فترات أخرى هنا: {names}",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "deepTime": {
