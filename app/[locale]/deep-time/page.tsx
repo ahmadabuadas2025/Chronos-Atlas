@@ -1,6 +1,16 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { DeepTimeScale } from '@/components/deepTime/DeepTimeScale';
+import { SacredLane } from '@/components/deepTime/SacredLane';
 import { AppShell } from '@/components/shell/AppShell';
+import type { Locale } from '@/i18n/routing';
+import { getDataSource } from '@/lib/data/static';
+import { deepTimeLane } from '@/lib/data/timelineLane';
+import { redirect } from '@/i18n/navigation';
 import { initialStateFrom, type SearchParamsRecord } from '@/lib/url/server';
+import { serializeTime } from '@/lib/url/state';
+
+/** The deep-time view opens at the Big Bang unless the URL names a moment. */
+const BIG_BANG = { kind: 'ago', yearsAgo: 13_800_000_000 } as const;
 
 export default async function DeepTimePage({
   params,
@@ -12,11 +22,41 @@ export default async function DeepTimePage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('deepTime');
+  const raw = await searchParams;
+  // Without a moment in the URL the view opens at the Big Bang, written into the URL so the
+  // page, its state sync and a shared link all agree.
+  if (raw.t === undefined) {
+    const query = new URLSearchParams(
+      Object.entries(raw).flatMap(([k, v]) => (typeof v === 'string' ? [[k, v]] : [])),
+    );
+    query.set('t', serializeTime(BIG_BANG));
+    redirect({ href: `/deep-time?${query}`, locale });
+  }
+  const initial = await initialStateFrom(Promise.resolve(raw));
+
+  const data = getDataSource();
+  const deepEvents = await data.getDeepTimeEvents();
+  const lane = deepTimeLane(
+    deepEvents,
+    await data.getSources([...new Set(deepEvents.flatMap((e) => e.source_ids))]),
+  );
+  const steps = await data.getSacredSequence();
+  const stepSources = await data.getSources([...new Set(steps.flatMap((s) => s.source_ids))]);
+
   return (
     <AppShell
-      initialState={await initialStateFrom(searchParams)}
+      initialState={initial}
       title={t('title')}
       subtitle={t('subtitle')}
+      timelineZone="deep"
+      stage={<DeepTimeScale eras={lane.eras} markers={lane.markers} />}
+      aside={
+        <SacredLane
+          steps={steps}
+          locale={locale as Locale}
+          sourceTitles={Object.fromEntries(stepSources.map((s) => [s.id, s.title]))}
+        />
+      }
     />
   );
 }

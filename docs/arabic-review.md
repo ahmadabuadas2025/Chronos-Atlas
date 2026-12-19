@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 408 reviewed
-- Data strings: 1 of 3480 reviewed
+- UI strings: 0 of 428 reviewed
+- Data strings: 1 of 3494 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -161,6 +161,7 @@ sets the entry back to unreviewed.
 | `chronicle.placeCertaintyLevel.traditional` | traditional | تقليدية | Needs translation. |
 | `chronicle.regionOutline` | Region outline: {source} | حدود الإقليم: {source} | Needs translation. |
 | `chronicle.regionHull` | Approximate outline: the places {source} assigns to this province | حدود تقريبية: الأماكن التي ينسبها {source} إلى هذا الإقليم | Needs translation. |
+| `chronicle.range` | Range | المدى | Needs translation. |
 | `timeline.label` | Timeline | الخط الزمني |  |
 | `timeline.earlier` | Earlier | أقدم |  |
 | `timeline.later` | Later | أحدث |  |
@@ -198,6 +199,23 @@ sets the entry back to unreviewed.
 | `country.moreLabel` | {count} more periods here: {names} | {count} فترات أخرى هنا: {names} | Needs translation. |
 | `deepTime.title` | Deep time | الزمن السحيق |  |
 | `deepTime.subtitle` | From the Big Bang to the dawn of recorded history | من الانفجار العظيم إلى فجر التاريخ المدوَّن |  |
+| `deepTime.scaleLabel` | Deep time on a logarithmic scale, from 13.82 billion years ago to 5000 BCE | الزمن السحيق على مقياس لوغاريتمي، من ١٣٫٨٢ مليار سنة مضت إلى ٥٠٠٠ ق.م | Needs translation. |
+| `deepTime.eons` | Eons and eras | الدهور والحقب | Needs translation. |
+| `deepTime.markers` | Sourced markers | معالم موثقة | Needs translation. |
+| `deepTime.zoomIn` | Zoom in | تكبير | Needs translation. |
+| `deepTime.zoomOut` | Zoom out | تصغير | Needs translation. |
+| `deepTime.whole` | Whole span | المدى كله | Needs translation. |
+| `deepTime.cluster` | {count} markers: {names}. Zoom in to separate them. | {count} معالم: {names}. كبّر للفصل بينها. | Needs translation. |
+| `deepTime.toHistory` | Into recorded history (5000 BCE) | إلى التاريخ المدوَّن (٥٠٠٠ ق.م) | Needs translation. |
+| `deepTime.inHistory` | This moment is in recorded history. | هذه اللحظة من التاريخ المدوَّن. | Needs translation. |
+| `deepTime.openWorld` | Open the world map | افتح خريطة العالم | Needs translation. |
+| `deepTime.sacredTitle` | Sacred history | التاريخ المقدس | Needs translation. |
+| `deepTime.sacredNote` | Ordered, not dated: scripture gives no calendar date for these events, so they are not placed on the scientific scale. | مرتّب لا مؤرَّخ: لا تذكر النصوص المقدسة تاريخًا تقويميًا لهذه الأحداث، فلا توضع على المقياس العلمي. | Needs translation. |
+| `deepTime.sacredEmpty` | No entry has passed scholarly review yet. | لم يجتز أي مدخل المراجعة العلمية بعد. | Needs translation. |
+| `deepTime.sacredDraft` | Draft, awaiting scholarly review | مسودة بانتظار المراجعة العلمية | Needs translation. |
+| `deepTime.quranRefs` | Qur'an | القرآن | Needs translation. |
+| `deepTime.tradition` | From tradition, not named in the Qur'an | من التراث، ولم يُذكر في القرآن | Needs translation. |
+| `deepTime.step` | Step {n} | الخطوة {n} | Needs translation. |
 | `noData` | [NO DATA] | [لا توجد بيانات] |  |
 | `styleguide.title` | Style guide | دليل التصميم |  |
 | `styleguide.intro` | Tokens and components of the Chronos Atlas design system. Every component is shown in English and Arabic, on the dark and the parchment surface. Sample values are placeholders for layout, not historical data. | رموز التصميم ومكوّنات نظام أطلس الزمن. يظهر كل مكوّن بالإنجليزية والعربية، على الخلفية الداكنة وعلى الرَّق. القيم التجريبية لأغراض التخطيط فقط وليست بيانات تاريخية. |  |
@@ -422,6 +440,8 @@ sets the entry back to unreviewed.
 | `topEvents.title` | Top events | أبرز الأحداث |  |
 | `topEvents.none` | No published events in this window. | لا أحداث منشورة في هذه النافذة. |  |
 | `topEvents.position` | Where the selected moment sits in the window | موضع اللحظة المختارة في النافذة |  |
+| `intro.label` | Opening: from the Big Bang to the Earth | افتتاحية: من الانفجار العظيم إلى الأرض | Needs translation. |
+| `intro.skip` | Skip intro | تخطَّ المقدمة | Needs translation. |
 
 ## Data strings (data/*.json; key = table/id field)
 
@@ -585,8 +605,18 @@ sets the entry back to unreviewed.
 | `figures/isa summary` | Prophet, son of Maryam, in Islamic belief. | نبي، ابن مريم، في العقيدة الإسلامية. |  |
 | `figures/muawiya name` | Mu'awiya ibn Abi Sufyan | معاوية بن أبي سفيان |  |
 | `figures/muawiya summary` | Governor of Syria under the Rashidun caliphs and founder of the Umayyad Caliphate (661–680), ruling from Damascus. | والي الشام في عهد الخلفاء الراشدين ومؤسس الدولة الأموية (٦٦١–٦٨٠)، وحكم من دمشق. |  |
+| `figures/shith name` | Seth (Shith) | شيث |  |
+| `figures/shith summary` | Son of Adam, counted among the prophets in Islamic tradition (hadith and stories-of-the-prophets literature); not named in the Qur'an. | ابن آدم، يعدّه التراث الإسلامي من الأنبياء (في الحديث وكتب قصص الأنبياء)، ولم يُذكر اسمه في القرآن. |  |
+| `figures/idris name` | Idris | إدريس |  |
+| `figures/idris summary` | A truthful prophet whom God raised to a high station. | نبي صدّيق رفعه الله مكانًا عليًّا. |  |
+| `sacred_sequence/sacred-creation title` | Creation of the heavens and the earth | خلق السماوات والأرض |  |
+| `sacred_sequence/sacred-creation summary` | God creates the heavens and the earth in six days. | خلق الله السماوات والأرض في ستة أيام. |  |
 | `sacred_sequence/sacred-adam title` | Adam | آدم |  |
 | `sacred_sequence/sacred-adam summary` | Creation of Adam and his descent to earth. | خلق آدم وهبوطه إلى الأرض. |  |
+| `sacred_sequence/sacred-shith title` | Shith | شيث |  |
+| `sacred_sequence/sacred-shith summary` | Adam's son and successor; known from hadith and the stories-of-the-prophets literature, not from the Qur'an. | ابن آدم وخليفته؛ يُعرف من الحديث وكتب قصص الأنبياء، لا من القرآن. |  |
+| `sacred_sequence/sacred-idris title` | Idris | إدريس |  |
+| `sacred_sequence/sacred-idris summary` | A truthful prophet, raised to a high station. | نبي صدّيق رُفع مكانًا عليًّا. |  |
 | `sacred_sequence/sacred-nuh title` | Nuh | نوح |  |
 | `sacred_sequence/sacred-nuh summary` | Nuh calls his people; the flood and the ark. | دعوة نوح قومه، والطوفان والسفينة. |  |
 | `sacred_sequence/sacred-ibrahim title` | Ibrahim | إبراهيم |  |
@@ -3907,3 +3937,7 @@ sets the entry back to unreviewed.
 | `images/img-harsha alt` | Coin of Harsha | عملة للملك هارشا |  |
 | `images/img-trajan alt` | Marble bust of Trajan | تمثال نصفي رخامي لتراجان |  |
 | `images/img-hadrian alt` | Marble bust of Hadrian | تمثال نصفي رخامي لهادريان |  |
+| `images/img-big-bang alt` | Diagram of the history of the universe from the Big Bang to today (NASA/WMAP) | رسم بياني لتاريخ الكون من الانفجار العظيم حتى اليوم (ناسا/WMAP) |  |
+| `images/img-k-pg alt` | Artist's impression of an asteroid striking the Earth | تصور فني لاصطدام كويكب بالأرض |  |
+| `images/img-stone-tools alt` | Satellite photo of Lake Turkana, Kenya; the Lomekwi site lies on its western shore | صورة فضائية لبحيرة توركانا في كينيا؛ يقع موقع لوميكوي على شاطئها الغربي |  |
+| `images/img-homo-sapiens alt` | Map showing the location of Jebel Irhoud in Morocco | خريطة تبين موقع جبل إيغود في المغرب |  |

@@ -142,7 +142,7 @@ export function validateDataset(
   for (const s of data.stats)
     if (s.scope.kind === 'polity') ref('polities', `stats/${s.id}`, 'scope.id', s.scope.id);
   for (const s of data.sacred_sequence)
-    ref('figures', `sacred_sequence/${s.id}`, 'figure_id', s.figure_id);
+    if (s.figure_id) ref('figures', `sacred_sequence/${s.id}`, 'figure_id', s.figure_id);
 
   // 4. Border snapshots: inside their polity's validity, never overlapping per polity.
   const polityById = new Map(data.polities.map((p) => [p.id, p]));

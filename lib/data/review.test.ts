@@ -14,7 +14,7 @@ describe('review queue', () => {
     expect(queue(data, 'events', 'pending').length).toBeGreaterThan(40);
     const arabic = queue(data, 'events', 'arabic');
     expect(arabic.find((q) => q.id === 'kitos-war')!.unreviewedArabic).toEqual(['summary']);
-    expect(counts(data).sacred_sequence.pending).toBe(6);
+    expect(counts(data).sacred_sequence.pending).toBe(9);
   });
 });
 

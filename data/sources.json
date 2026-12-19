@@ -545,5 +545,25 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-19"
+  },
+  {
+    "id": "ibn-kathir-qisas",
+    "kind": "book",
+    "title": "Qaṣaṣ al-Anbiyāʾ (Stories of the Prophets)",
+    "authors": [
+      "Ibn Kathīr, Ismāʿīl ibn ʿUmar"
+    ],
+    "year": null,
+    "publisher": "OpenITI corpus",
+    "url": "https://github.com/OpenITI/0775AH/tree/master/data/0774IbnKathir/0774IbnKathir.QisasAnbiya",
+    "doi": null,
+    "license": null,
+    "version": "0774IbnKathir.QisasAnbiya.Shamela0000932-ara1",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19"
   }
 ]

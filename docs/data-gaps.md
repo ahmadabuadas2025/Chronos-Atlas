@@ -27,12 +27,27 @@ Last updated 2026-12-18.
 
 ## Needs human review (included as drafts)
 
-- **All religious records** (9 events, 13 figures, 3 documents, 6 sacred-lane entries) are
+- **All religious records** (9 events, 15 figures, 3 documents, 9 sacred-lane entries) are
   `review_status: draft`. `StaticJsonSource` hides them unless `ATLAS_SHOW_DRAFTS=1`, so nothing
   religious is published before approval. The sacred lane also needs `reviewed_by`.
 - **Sacred-lane Qur'an references** (Adam 2:30-38; Nuh 71:1-28, 11:25-49; Ibrahim 6:74-83,
-  14:35-41; Musa 20:9-98, 28:3-46; Isa 19:16-36, 3:45-59; Muhammad ﷺ 33:40, 48:29) were chosen by
-  Claude and need a scholar's check.
+  14:35-41; Musa 20:9-98, 28:3-46; Isa 19:16-36, 3:45-59; Muhammad ﷺ 33:40, 48:29; phase 10 added
+  Creation 7:54, 41:9-12 and Idris 19:56-57, 21:85-86, each checked against the alquran.cloud API
+  for the named word in the cited verse) were chosen by Claude and need a scholar's check.
+- **Shith** is not named in the Qur'an: his step has `basis: tradition`, no Qur'an references, and
+  cites Ibn Kathīr's Qaṣaṣ al-Anbiyāʾ (OpenITI `0774IbnKathir.QisasAnbiya`, whose text has the
+  section on Adam's bequest to Shith). Whether to show him, and with which source, is the
+  reviewer's call.
+- **Sacred lane order** after Nuh lists only the prophets that already had records (Ibrahim, Musa,
+  Isa, Muhammad ﷺ). The other prophets named in the Qur'an (Hud, Salih, Lut, Ismail, Ishaq, Yaqub,
+  Yusuf, Ayyub, Shuayb, Harun, Dhul-Kifl, Dawud, Sulayman, Ilyas, al-Yasa, Yunus, Zakariyya,
+  Yahya) are not added: their relative order is partly a matter of scholarly opinion, so the
+  owner or a reviewer should choose the sequence and its source first.
+- **Deep-time pictures**: Wikidata P18 images, public domain, with credit (Big Bang: NASA/WMAP
+  timeline; K–Pg: an artist's impression; stone tools: a satellite photo of Lake Turkana, where
+  Lomekwi lies; Homo sapiens: a locator map of Jebel Irhoud). No picture for the Solar System,
+  the Cambrian and the Great Oxidation Event (no P18) or the Earth's formation (its P18 is a 2025
+  photo of today's Earth, not used); first life has no Wikidata item.
 - **Arabic**: every data string has `ar_reviewed: false` (listed in `docs/arabic-review.md`).
   Polity names come from Wikidata's Arabic labels, except 8 written by Claude where the Wikidata item
   Cliopatria links is not the polity itself (British Africa, Harsha's Empire, Lower Egypt,

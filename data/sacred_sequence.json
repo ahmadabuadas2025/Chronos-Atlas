@@ -1,8 +1,40 @@
 [
   {
-    "id": "sacred-adam",
+    "id": "sacred-creation",
     "order": 1,
+    "figure_id": null,
+    "basis": "quran",
+    "title": {
+      "en": "Creation of the heavens and the earth",
+      "ar": "خلق السماوات والأرض",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "7:54",
+      "41:9-12"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "God creates the heavens and the earth in six days.",
+      "ar": "خلق الله السماوات والأرض في ستة أيام.",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran"
+    ]
+  },
+  {
+    "id": "sacred-adam",
+    "order": 2,
     "figure_id": "adam",
+    "basis": "quran",
     "title": {
       "en": "Adam",
       "ar": "آدم",
@@ -22,7 +54,66 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran"
+    ]
+  },
+  {
+    "id": "sacred-shith",
+    "order": 3,
+    "figure_id": "shith",
+    "basis": "tradition",
+    "title": {
+      "en": "Shith",
+      "ar": "شيث",
+      "ar_reviewed": false
+    },
+    "quran_refs": [],
+    "religious": true,
+    "summary": {
+      "en": "Adam's son and successor; known from hadith and the stories-of-the-prophets literature, not from the Qur'an.",
+      "ar": "ابن آدم وخليفته؛ يُعرف من الحديث وكتب قصص الأنبياء، لا من القرآن.",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "traditional",
+    "source_ids": [
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-idris",
+    "order": 4,
+    "figure_id": "idris",
+    "basis": "quran",
+    "title": {
+      "en": "Idris",
+      "ar": "إدريس",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "19:56-57",
+      "21:85-86"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "A truthful prophet, raised to a high station.",
+      "ar": "نبي صدّيق رُفع مكانًا عليًّا.",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
     "certainty": "traditional",
     "source_ids": [
       "quran"
@@ -30,8 +121,9 @@
   },
   {
     "id": "sacred-nuh",
-    "order": 2,
+    "order": 5,
     "figure_id": "nuh",
+    "basis": "quran",
     "title": {
       "en": "Nuh",
       "ar": "نوح",
@@ -52,7 +144,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "certainty": "traditional",
     "source_ids": [
       "quran"
@@ -60,8 +152,9 @@
   },
   {
     "id": "sacred-ibrahim",
-    "order": 3,
+    "order": 6,
     "figure_id": "ibrahim",
+    "basis": "quran",
     "title": {
       "en": "Ibrahim",
       "ar": "إبراهيم",
@@ -82,7 +175,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "certainty": "traditional",
     "source_ids": [
       "quran"
@@ -90,8 +183,9 @@
   },
   {
     "id": "sacred-musa",
-    "order": 4,
+    "order": 7,
     "figure_id": "musa",
+    "basis": "quran",
     "title": {
       "en": "Musa",
       "ar": "موسى",
@@ -112,7 +206,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "certainty": "traditional",
     "source_ids": [
       "quran"
@@ -120,8 +214,9 @@
   },
   {
     "id": "sacred-isa",
-    "order": 5,
+    "order": 8,
     "figure_id": "isa",
+    "basis": "quran",
     "title": {
       "en": "Isa",
       "ar": "عيسى",
@@ -142,7 +237,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "certainty": "traditional",
     "source_ids": [
       "quran"
@@ -150,8 +245,9 @@
   },
   {
     "id": "sacred-muhammad",
-    "order": 6,
+    "order": 9,
     "figure_id": "muhammad",
+    "basis": "quran",
     "title": {
       "en": "Muhammad ﷺ",
       "ar": "محمد ﷺ",
@@ -172,7 +268,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "certainty": "traditional",
     "source_ids": [
       "quran"

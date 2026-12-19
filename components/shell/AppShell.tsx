@@ -10,7 +10,9 @@ import { CountryHeader } from '@/components/country/CountryHeader';
 import { CountryProvider } from '@/lib/country/context';
 import type { CountryInfo } from '@/lib/country/logic';
 import { AtlasStoreProvider } from '@/lib/store/provider';
+import type { ZoneView } from '@/lib/time/view';
 import type { UrlState } from '@/lib/url/state';
+import { IntroGate } from '@/components/intro/IntroGate';
 import { Header } from './Header';
 import { TimeLabel } from './TimeLabel';
 import { UrlStateSync } from './UrlStateSync';
@@ -28,6 +30,10 @@ interface AppShellProps {
   sidebar?: ReactNode;
   /** Country view: the map, panels and timeline follow this country. */
   country?: CountryInfo;
+  /** Replaces the Key figures panel beside the stage (the deep-time view's sacred lane). */
+  aside?: ReactNode;
+  /** The timeline's starting zoom (deep time for the deep-time view). */
+  timelineZone?: ZoneView;
 }
 
 export async function AppShell({
@@ -38,6 +44,8 @@ export async function AppShell({
   stage,
   sidebar,
   country,
+  aside,
+  timelineZone,
 }: AppShellProps) {
   const t = await getTranslations();
   const data = getDataSource();
@@ -53,6 +61,7 @@ export async function AppShell({
         <Suspense fallback={null}>
           <UrlStateSync />
         </Suspense>
+        {country ? null : <IntroGate />}
         <div className="grid min-h-dvh grid-rows-[auto_1fr]">
           <Header />
           <div className="grid min-h-0 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_24rem]">
@@ -91,14 +100,12 @@ export async function AppShell({
                 </section>
                 {/* Key figures beside the map (below it on narrower screens). A fixed box: the
                   list scrolls inside it, so who is listed never resizes the map canvas. */}
-                <div className="relative h-80 xl:h-auto xl:w-80">
-                  <KeyFigures />
-                </div>
+                <div className="relative h-80 xl:h-auto xl:w-80">{aside ?? <KeyFigures />}</div>
               </div>
 
               <TopEvents />
 
-              <Timeline deepEras={lane.eras} markers={lane.markers} />
+              <Timeline deepEras={lane.eras} markers={lane.markers} initialZone={timelineZone} />
             </main>
 
             <aside

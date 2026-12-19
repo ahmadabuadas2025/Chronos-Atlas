@@ -40,6 +40,8 @@ export interface TimelineProps {
   /** Deep-time eras and markers: events from the DataSource (see lib/data/timelineLane.ts). */
   deepEras: TimelineEra[];
   markers: TimelineMarker[];
+  /** Starting zoom preset. */
+  initialZone?: ZoneView;
 }
 
 // Axis, eras, deep-time markers, Prophets (2 label rows), Rulers (3 label rows): see FigureLane.
@@ -67,7 +69,7 @@ const pct = (f: number) => `${f * 100}%`;
  * strip with the zoom lens, an axis with non-overlapping ticks, and lanes.
  * The handle is a WAI-ARIA slider; dragging updates the store at most once per frame.
  */
-export function Timeline({ deepEras, markers }: TimelineProps) {
+export function Timeline({ deepEras, markers, initialZone = 'all' }: TimelineProps) {
   const locale = useLocale() as Locale;
   const dir = dirFor(locale);
   const t = useTranslations('timeline');
@@ -105,7 +107,7 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
     return () => cancelAnimationFrame(raf);
   }, [playing, store]);
 
-  const [view, setView] = useState<View>(ZONE_VIEWS.all);
+  const [view, setView] = useState<View>(ZONE_VIEWS[initialZone]);
   // Set once React has attached the handlers (tests wait for it before pressing keys).
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);

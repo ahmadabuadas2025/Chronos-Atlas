@@ -261,6 +261,9 @@ const ChronicleView = memo(function ChronicleView({
   else if (tab === 'overview') {
     const rulers = sel.figures.filter((f) => reigningAt(f, shownTime));
     const opened = openEvent ? eventsById.get(openEvent) : undefined;
+    // Pictures of events (deep-time markers), never of prophets or companions (select.ts).
+    const pictureOf = (id: string) =>
+      data.images.find((i) => i.subject.kind === 'event' && i.subject.id === id) ?? null;
     body = (
       <div className="flex flex-col gap-4">
         {opened ? (
@@ -282,7 +285,13 @@ const ChronicleView = memo(function ChronicleView({
             >
               {t('backToOverview')}
             </button>
-            <EventCard event={opened} sources={sources} locale={locale} detail />
+            <EventCard
+              event={opened}
+              sources={sources}
+              locale={locale}
+              detail
+              picture={pictureOf(opened.id)}
+            />
           </section>
         ) : null}
         {overviewExtra}

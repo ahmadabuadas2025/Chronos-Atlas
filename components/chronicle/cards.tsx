@@ -44,6 +44,27 @@ export function WhenText({ when, locale }: { when: When; locale: Locale }) {
 
 const text = (l: { en: string; ar: string }, locale: Locale) => (locale === 'ar' ? l.ar : l.en);
 
+/** The published range of a moment (earliest – latest), when the source gives one. */
+function RangeText({ when, locale, label }: { when: When; locale: Locale; label: string }) {
+  const values = when.kind === 'point' ? [when.at] : [when.start, when.end];
+  const ranged = values.filter((v) => v.earliest !== undefined && v.latest !== undefined);
+  if (!ranged.length) return null;
+  const at = (v: TimeValue, k: 'earliest' | 'latest'): TimePoint =>
+    'ago' in v ? { kind: 'ago', yearsAgo: v[k]! } : { kind: 'year', year: v[k]! };
+  return (
+    <p className="t-caption mt-1 text-(--fg-muted)" data-testid="event-range">
+      {label}:{' '}
+      {ranged.map((v, i) => (
+        <span key={i}>
+          {i ? ' · ' : null}
+          <bdi>{formatTime(at(v, 'earliest'), locale)}</bdi> –{' '}
+          <bdi>{formatTime(at(v, 'latest'), locale)}</bdi>
+        </span>
+      ))}
+    </p>
+  );
+}
+
 /** Certainty and a source count that opens to the list of sources. */
 export function RecordMeta({
   certainty,
@@ -91,12 +112,15 @@ export function EventCard({
   sources,
   locale,
   detail = false,
+  picture = null,
 }: {
   event: AtlasEvent;
   sources: ReadonlyMap<string, SourceRef>;
   locale: Locale;
   /** Opened from the Top events window: focusable title, place shown. */
   detail?: boolean;
+  /** A licensed picture of the event (deep-time markers), shown with credit and licence. */
+  picture?: AtlasImage | null;
 }) {
   const t = useTranslations('chronicle');
   const place = event.place;
@@ -118,6 +142,12 @@ export function EventCard({
         {text(event.title, locale)}
       </h4>
       <p className="t-body-sm mt-1">{text(event.summary, locale)}</p>
+      <RangeText when={event.when} locale={locale} label={t('range')} />
+      {picture ? (
+        <div className="mt-2">
+          <ImageCard image={picture} locale={locale} />
+        </div>
+      ) : null}
       {detail && place ? (
         <p className="t-caption mt-1 text-(--fg-muted)" data-testid="event-place">
           {t('place')}:{' '}

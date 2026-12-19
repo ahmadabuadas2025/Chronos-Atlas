@@ -18,6 +18,16 @@ export default defineConfig({
   ],
   use: {
     baseURL: `http://localhost:${PORT}`,
+    // Every test starts with the first-visit intro already seen (e2e/intro.spec.ts clears it).
+    storageState: {
+      cookies: [],
+      origins: [
+        {
+          origin: `http://localhost:${PORT}`,
+          localStorage: [{ name: 'chronos-intro-seen', value: '1' }],
+        },
+      ],
+    },
     trace: 'retain-on-failure',
     video: 'retain-on-failure',
     // Use the hardware GPU when there is one: software GL draws the map at ~2 fps, which

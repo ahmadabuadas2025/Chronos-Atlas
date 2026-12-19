@@ -411,7 +411,7 @@
     "figure_ids": [],
     "place": null,
     "color": null,
-    "wikidata_qid": null,
+    "wikidata_qid": "Q323",
     "summary": {
       "en": "The universe begins; the cosmic microwave background dates it to 13.787 ± 0.020 billion years ago.",
       "ar": "بداية الكون؛ يحدّد إشعاعُ الخلفية الكونية الميكروي عمرَه بنحو ١٣٫٧٨٧ ± ٠٫٠٢٠ مليار سنة.",
@@ -422,7 +422,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "certainty": "high",
     "source_ids": [
       "planck-2018"
@@ -621,7 +621,7 @@
     "figure_ids": [],
     "place": null,
     "color": null,
-    "wikidata_qid": null,
+    "wikidata_qid": "Q55811",
     "summary": {
       "en": "A mass extinction at the Cretaceous–Paleogene boundary, 66.0 million years ago, ends the non-avian dinosaurs; an asteroid impact occurred within 33,000 years of it.",
       "ar": "انقراض جماعي عند الحد الطباشيري-الباليوجيني قبل ٦٦ مليون سنة أنهى الديناصورات غير الطائرة، ووقع اصطدام كويكب في حدود ٣٣ ألف سنة منه.",
@@ -632,7 +632,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "certainty": "high",
     "source_ids": [
       "ics-chart",
@@ -662,7 +662,7 @@
     "figure_ids": [],
     "place": null,
     "color": null,
-    "wikidata_qid": null,
+    "wikidata_qid": "Q19833854",
     "summary": {
       "en": "Stone tools from Lomekwi 3 in Kenya, about 3.3 million years old, are the oldest known.",
       "ar": "أدوات حجرية من موقع لومكوي ٣ في كينيا عمرها نحو ٣٫٣ مليون سنة، وهي الأقدم المعروفة.",
@@ -673,7 +673,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "certainty": "medium",
     "source_ids": [
       "harmand-2015"
@@ -704,7 +704,7 @@
     "figure_ids": [],
     "place": null,
     "color": null,
-    "wikidata_qid": null,
+    "wikidata_qid": "Q846913",
     "summary": {
       "en": "Fossils from Jebel Irhoud, Morocco, dated to 315 ± 34 thousand years ago, are the earliest known Homo sapiens.",
       "ar": "أحافير جبل إيغود في المغرب، المؤرخة بـ٣١٥ ± ٣٤ ألف سنة، هي أقدم ما يُعرف من الإنسان العاقل.",
@@ -715,7 +715,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "certainty": "medium",
     "source_ids": [
       "richter-2017",

@@ -4,7 +4,11 @@ A bilingual (English + Arabic) interactive world-history simulator, from the Big
 One global timeline drives a map of civilizations, empires, borders, trade routes and stats, plus a Chronicle
 of events, primary sources and key figures. Every fact shows its certainty and sources.
 
-**Status:** phase 9 (Country view) done: `/en/country/egy` (and nine more) zooms to the country,
+**Status:** phase 10 (Deep time) done: `/en/deep-time` shows a log scale from 13.82 billion years
+ago to 5000 BCE (eons, spans, sourced markers that cluster and split as you zoom, cards with
+ranges and licensed pictures), the sacred-history lane (ordered, undated, reviewed records only)
+and a zoom into recorded history at 5000 BCE; a skippable first-visit intro (react-three-fiber).
+Phase 9 (Country view): `/en/country/egy` (and nine more) zooms to the country,
 draws its modern border, rivers and the ruling polity in gold, with stat cards (ruler, capital,
 ruling polity, population, language), a dynasty band on the timeline (Egypt: 49 periods), and the
 Chronicle, figures and top events filtered to the country. Phase 8 added the Top events window and
@@ -36,6 +40,8 @@ npm run dev        # http://localhost:3000 -> /en
 | `node scripts/data/fetch-pleiades-ar.mjs`      | Arabic labels from Wikidata for Pleiades places (run before `data:import:overlays`)                                                                                   |
 | `node scripts/data/build-countries.mjs`        | Country view data: Natural Earth borders, capitals and rivers; ruling periods; OWID population; Wikidata languages                                                    |
 | `node scripts/data/build-event-regions.mjs`    | Natural Earth outlines for region-scale event places (after `fetch-event-places.mjs`)                                                                                 |
+| `node scripts/data/fetch-deep-time-images.mjs` | Licensed (PD/CC) Wikidata P18 pictures for deep-time markers, with credit                                                                                             |
+| `npm run data:version`                         | Content versions of the CDN data files (`lib/data/cdn.generated.json`; CI publishes to R2)                                                                            |
 | `node scripts/data/fetch-event-places.mjs`     | Event locations from Wikidata (P625, else P276 → P625; conflicts left empty)                                                                                          |
 | `node scripts/data/fetch-figure-sitelinks.mjs` | Wikidata sitelink counts for figures (orders the Key figures panel)                                                                                                   |
 | `npm run i18n`                                 | Sync `messages/ar.json` and regenerate the review sheet                                                                                                               |

@@ -201,5 +201,121 @@
     "source_ids": [
       "wikimedia-commons"
     ]
+  },
+  {
+    "id": "img-big-bang",
+    "file": "CMB Timeline300 no WMAP.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:CMB_Timeline300_no_WMAP.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/CMB_Timeline300_no_WMAP.jpg/960px-CMB_Timeline300_no_WMAP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Diagram of the history of the universe from the Big Bang to today (NASA/WMAP)",
+      "ar": "رسم بياني لتاريخ الكون من الانفجار العظيم حتى اليوم (ناسا/WMAP)",
+      "ar_reviewed": false
+    },
+    "credit": "NASA/WMAP Science Team",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "event",
+      "id": "big-bang"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-k-pg",
+    "file": "KT-impact.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:KT-impact.jpg",
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/KT-impact.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": {
+      "en": "Artist's impression of an asteroid striking the Earth",
+      "ar": "تصور فني لاصطدام كويكب بالأرض",
+      "ar_reviewed": false
+    },
+    "credit": "Unknown author",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "event",
+      "id": "k-pg"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-stone-tools",
+    "file": "Lake turkana satellite.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Lake_turkana_satellite.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Lake_turkana_satellite.jpg/960px-Lake_turkana_satellite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Satellite photo of Lake Turkana, Kenya; the Lomekwi site lies on its western shore",
+      "ar": "صورة فضائية لبحيرة توركانا في كينيا؛ يقع موقع لوميكوي على شاطئها الغربي",
+      "ar_reviewed": false
+    },
+    "credit": "Photograph: NASA",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "event",
+      "id": "stone-tools"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-homo-sapiens",
+    "file": "Jebel-Irhoud.png",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Jebel-Irhoud.png",
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Jebel-Irhoud.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": {
+      "en": "Map showing the location of Jebel Irhoud in Morocco",
+      "ar": "خريطة تبين موقع جبل إيغود في المغرب",
+      "ar_reviewed": false
+    },
+    "credit": "José-Manuel Benito Álvarez —&gt; Locutus Borg",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "event",
+      "id": "homo-sapiens"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
   }
 ]

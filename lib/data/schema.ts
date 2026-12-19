@@ -489,10 +489,17 @@ export const sacredEntry = z
   .object({
     id: slug,
     order: z.number().int().positive(),
-    figure_id: slug,
+    /** The person of this step; null for an event such as the Creation. */
+    figure_id: slug.nullable(),
+    /**
+     * `quran`: told in the Qur'an (quran_refs required). `tradition`: known from hadith or
+     * the stories-of-the-prophets literature, not the Qur'an (e.g. Shith); needs a source
+     * other than the Qur'an and no Qur'an references.
+     */
+    basis: z.enum(['quran', 'tradition']).default('quran'),
     title: localized,
     /** No dates: the sacred lane is ordered, not dated. */
-    quran_refs: z.array(quranRef).min(1),
+    quran_refs: z.array(quranRef),
     religious: z.literal(true),
     summary: localized,
     /** Scholar who reviewed the entry; required before it is published. */
@@ -500,7 +507,29 @@ export const sacredEntry = z
     ...sourcedFields,
   })
   .strict()
-  .superRefine(checkProvenance);
+  .superRefine(checkProvenance)
+  .superRefine((s, ctx) => {
+    if (s.basis === 'quran' && !s.quran_refs.length)
+      ctx.addIssue({
+        code: 'custom',
+        path: ['quran_refs'],
+        message: "a Qur'an-based step needs quran_refs",
+      });
+    if (s.basis === 'tradition') {
+      if (s.quran_refs.length)
+        ctx.addIssue({
+          code: 'custom',
+          path: ['quran_refs'],
+          message: "a tradition-based step cites no Qur'an refs",
+        });
+      if (!s.source_ids.some((id) => id !== 'quran'))
+        ctx.addIssue({
+          code: 'custom',
+          path: ['source_ids'],
+          message: "a tradition-based step needs a non-Qur'an source",
+        });
+    }
+  });
 
 /**
  * Retrieval chunks of source texts (designed, not populated yet; see docs/rag-plan.md).

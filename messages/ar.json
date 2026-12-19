@@ -774,6 +774,12 @@
       "ar": "حدود تقريبية: الأماكن التي ينسبها {source} إلى هذا الإقليم",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "range": {
+      "en": "Range",
+      "ar": "المدى",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "timeline": {
@@ -982,6 +988,108 @@
       "en": "From the Big Bang to the dawn of recorded history",
       "ar": "من الانفجار العظيم إلى فجر التاريخ المدوَّن",
       "reviewed": false
+    },
+    "scaleLabel": {
+      "en": "Deep time on a logarithmic scale, from 13.82 billion years ago to 5000 BCE",
+      "ar": "الزمن السحيق على مقياس لوغاريتمي، من ١٣٫٨٢ مليار سنة مضت إلى ٥٠٠٠ ق.م",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "eons": {
+      "en": "Eons and eras",
+      "ar": "الدهور والحقب",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "markers": {
+      "en": "Sourced markers",
+      "ar": "معالم موثقة",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "zoomIn": {
+      "en": "Zoom in",
+      "ar": "تكبير",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "zoomOut": {
+      "en": "Zoom out",
+      "ar": "تصغير",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "whole": {
+      "en": "Whole span",
+      "ar": "المدى كله",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "cluster": {
+      "en": "{count} markers: {names}. Zoom in to separate them.",
+      "ar": "{count} معالم: {names}. كبّر للفصل بينها.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "toHistory": {
+      "en": "Into recorded history (5000 BCE)",
+      "ar": "إلى التاريخ المدوَّن (٥٠٠٠ ق.م)",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "inHistory": {
+      "en": "This moment is in recorded history.",
+      "ar": "هذه اللحظة من التاريخ المدوَّن.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "openWorld": {
+      "en": "Open the world map",
+      "ar": "افتح خريطة العالم",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "sacredTitle": {
+      "en": "Sacred history",
+      "ar": "التاريخ المقدس",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "sacredNote": {
+      "en": "Ordered, not dated: scripture gives no calendar date for these events, so they are not placed on the scientific scale.",
+      "ar": "مرتّب لا مؤرَّخ: لا تذكر النصوص المقدسة تاريخًا تقويميًا لهذه الأحداث، فلا توضع على المقياس العلمي.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "sacredEmpty": {
+      "en": "No entry has passed scholarly review yet.",
+      "ar": "لم يجتز أي مدخل المراجعة العلمية بعد.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "sacredDraft": {
+      "en": "Draft, awaiting scholarly review",
+      "ar": "مسودة بانتظار المراجعة العلمية",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "quranRefs": {
+      "en": "Qur'an",
+      "ar": "القرآن",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "tradition": {
+      "en": "From tradition, not named in the Qur'an",
+      "ar": "من التراث، ولم يُذكر في القرآن",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "step": {
+      "en": "Step {n}",
+      "ar": "الخطوة {n}",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "noData": {
@@ -2196,6 +2304,20 @@
       "en": "Where the selected moment sits in the window",
       "ar": "موضع اللحظة المختارة في النافذة",
       "reviewed": false
+    }
+  },
+  "intro": {
+    "label": {
+      "en": "Opening: from the Big Bang to the Earth",
+      "ar": "افتتاحية: من الانفجار العظيم إلى الأرض",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "skip": {
+      "en": "Skip intro",
+      "ar": "تخطَّ المقدمة",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   }
 }

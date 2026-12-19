@@ -176,7 +176,8 @@
       "traditional": "traditional"
     },
     "regionOutline": "Region outline: {source}",
-    "regionHull": "Approximate outline: the places {source} assigns to this province"
+    "regionHull": "Approximate outline: the places {source} assigns to this province",
+    "range": "Range"
   },
   "timeline": {
     "label": "Timeline",
@@ -221,7 +222,24 @@
   },
   "deepTime": {
     "title": "Deep time",
-    "subtitle": "From the Big Bang to the dawn of recorded history"
+    "subtitle": "From the Big Bang to the dawn of recorded history",
+    "scaleLabel": "Deep time on a logarithmic scale, from 13.82 billion years ago to 5000 BCE",
+    "eons": "Eons and eras",
+    "markers": "Sourced markers",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "whole": "Whole span",
+    "cluster": "{count} markers: {names}. Zoom in to separate them.",
+    "toHistory": "Into recorded history (5000 BCE)",
+    "inHistory": "This moment is in recorded history.",
+    "openWorld": "Open the world map",
+    "sacredTitle": "Sacred history",
+    "sacredNote": "Ordered, not dated: scripture gives no calendar date for these events, so they are not placed on the scientific scale.",
+    "sacredEmpty": "No entry has passed scholarly review yet.",
+    "sacredDraft": "Draft, awaiting scholarly review",
+    "quranRefs": "Qur'an",
+    "tradition": "From tradition, not named in the Qur'an",
+    "step": "Step {n}"
   },
   "noData": "[NO DATA]",
   "styleguide": {
@@ -500,5 +518,9 @@
     "title": "Top events",
     "none": "No published events in this window.",
     "position": "Where the selected moment sits in the window"
+  },
+  "intro": {
+    "label": "Opening: from the Big Bang to the Earth",
+    "skip": "Skip intro"
   }
 }

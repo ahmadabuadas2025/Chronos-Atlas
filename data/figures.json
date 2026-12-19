@@ -1189,5 +1189,89 @@
       "count": 91,
       "retrieved": "2026-12-18"
     }
+  },
+  {
+    "id": "shith",
+    "name": {
+      "en": "Seth (Shith)",
+      "ar": "شيث",
+      "ar_reviewed": false
+    },
+    "kind": "prophet",
+    "is_companion": false,
+    "roles": [
+      "prophet"
+    ],
+    "gender": "male",
+    "born": null,
+    "died": null,
+    "dating": "traditional",
+    "polity_ids": [],
+    "reigns": [],
+    "tags": [
+      "prophets"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q107626",
+    "openiti_id": null,
+    "summary": {
+      "en": "Son of Adam, counted among the prophets in Islamic tradition (hadith and stories-of-the-prophets literature); not named in the Qur'an.",
+      "ar": "ابن آدم، يعدّه التراث الإسلامي من الأنبياء (في الحديث وكتب قصص الأنبياء)، ولم يُذكر اسمه في القرآن.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "idris",
+    "name": {
+      "en": "Idris",
+      "ar": "إدريس",
+      "ar_reviewed": false
+    },
+    "kind": "prophet",
+    "is_companion": false,
+    "roles": [
+      "prophet"
+    ],
+    "gender": "male",
+    "born": null,
+    "died": null,
+    "dating": "traditional",
+    "polity_ids": [],
+    "reigns": [],
+    "tags": [
+      "prophets"
+    ],
+    "image_id": null,
+    "religious": true,
+    "wikidata_qid": "Q327375",
+    "openiti_id": null,
+    "summary": {
+      "en": "A truthful prophet whom God raised to a high station.",
+      "ar": "نبي صدّيق رفعه الله مكانًا عليًّا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "traditional",
+    "source_ids": [
+      "wikidata",
+      "quran"
+    ]
   }
 ]

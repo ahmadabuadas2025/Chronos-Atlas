@@ -149,7 +149,7 @@ describe('validateDataset catches broken data', () => {
 
   it('a Qur’an reference that is not a reference', () => {
     const d = clone();
-    d.sacred_sequence[0]!.quran_refs = ['In the beginning'];
+    d.sacred_sequence.find((s) => s.id === 'sacred-adam')!.quran_refs = ['In the beginning'];
     expect(errorsOf(d).join('\n')).toMatch(/sacred_sequence\/sacred-adam: quran_refs/);
   });
 });
@@ -247,15 +247,21 @@ describe('StaticJsonSource', () => {
 
   it('getSacredSequence is ordered, and empty when publishing until a scholar reviews it', async () => {
     const seq = await drafts.getSacredSequence();
+    // Creation (no person), then Adam, Shith, Idris, Nuh … Muhammad.
     expect(seq.map((s) => s.figure_id)).toEqual([
+      null,
       'adam',
+      'shith',
+      'idris',
       'nuh',
       'ibrahim',
       'musa',
       'isa',
       'muhammad',
     ]);
-    expect(honorificFor(seq[0]!.figure!)).toBe('as');
+    expect(seq[0]!.figure).toBeNull();
+    expect(honorificFor(seq[1]!.figure!)).toBe('as');
+    expect(honorificFor(seq[2]!.figure!)).toBe('as');
     expect(honorificFor(seq.at(-1)!.figure!)).toBe('pbuh');
     expect(await published.getSacredSequence()).toEqual([]);
   });
