@@ -144,6 +144,12 @@ export class StaticJsonSource implements DataSource {
     };
   }
 
+  async getCountryPeriods(iso: string) {
+    return this.d.country_periods
+      .filter((c) => c.iso === iso)
+      .sort((a, b) => a.valid.start - b.valid.start || a.valid.end - b.valid.end);
+  }
+
   async getEventsInWindow(t: TimePoint, window: TimeWindow, filters: EventFilters = {}) {
     const now = yearsAgo(t);
     const older = now + window.before;

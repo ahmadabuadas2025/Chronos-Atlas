@@ -1,0 +1,10 @@
+# Vercel CLI uploads (Hobby: at most 15,000 files and 100 MB). Rebuilt or not needed on Vercel:
+data/raw/
+public/data/geo/
+.next/
+node_modules/
+test-results/
+playwright-report/
+docs/screenshots/
+.env*
+!.env.example

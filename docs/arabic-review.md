@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 385 reviewed
-- Data strings: 1 of 2942 reviewed
+- UI strings: 0 of 402 reviewed
+- Data strings: 1 of 3360 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -153,6 +153,12 @@ sets the entry back to unreviewed.
 | `chronicle.place` | Place | المكان |  |
 | `chronicle.placeSource` | Coordinates: Wikidata {property} | الإحداثيات: ويكي بيانات {property} |  |
 | `chronicle.backToOverview` | Back to overview | العودة إلى النظرة العامة |  |
+| `chronicle.placeSourceCited` | Location: {source} | الموقع: {source} | Needs translation. |
+| `chronicle.placeCertainty` | (location certainty: {level}) | (درجة الثقة في الموقع: {level}) | Needs translation. |
+| `chronicle.placeCertaintyLevel.high` | high | عالية | Needs translation. |
+| `chronicle.placeCertaintyLevel.medium` | medium | متوسطة | Needs translation. |
+| `chronicle.placeCertaintyLevel.low` | low | منخفضة | Needs translation. |
+| `chronicle.placeCertaintyLevel.traditional` | traditional | تقليدية | Needs translation. |
 | `timeline.label` | Timeline | الخط الزمني |  |
 | `timeline.earlier` | Earlier | أقدم |  |
 | `timeline.later` | Later | أحدث |  |
@@ -173,6 +179,17 @@ sets the entry back to unreviewed.
 | `timeline.pause` | Pause | إيقاف مؤقت |  |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
+| `country.backToWorld` | Back to world | العودة إلى العالم | Needs translation. |
+| `country.now` | Moment | اللحظة | Needs translation. |
+| `country.periods` | Ruling periods | فترات الحكم | Needs translation. |
+| `country.noPeriods` | No ruling periods in this range. | لا فترات حكم في هذا النطاق. | Needs translation. |
+| `country.stats.ruler` | Ruler | الحاكم | Needs translation. |
+| `country.stats.capital` | Capital | العاصمة | Needs translation. |
+| `country.stats.polity` | Ruling polity | الدولة الحاكمة | Needs translation. |
+| `country.stats.population` | Population (modern borders) | السكان (بالحدود الحديثة) | Needs translation. |
+| `country.stats.populationNote` | Estimate for {year} · {source} | تقدير لعام {year} · {source} | Needs translation. |
+| `country.stats.language` | Official language | اللغة الرسمية | Needs translation. |
+| `country.stats.languageNote` | Wikidata P37 of the ruling polity | خاصية P37 في ويكي بيانات للدولة الحاكمة | Needs translation. |
 | `deepTime.title` | Deep time | الزمن السحيق |  |
 | `deepTime.subtitle` | From the Big Bang to the dawn of recorded history | من الانفجار العظيم إلى فجر التاريخ المدوَّن |  |
 | `noData` | [NO DATA] | [لا توجد بيانات] |  |
@@ -491,6 +508,7 @@ sets the entry back to unreviewed.
 | `events/arab-conquest-of-egypt place.name` | Roman Egypt | مصر |  |
 | `events/arab-conquest-of-egypt summary` | Muslim armies take Byzantine Egypt, including Alexandria. | فتحت الجيوش الإسلامية مصر البيزنطية بما فيها الإسكندرية. |  |
 | `events/battle-of-nahavand title` | Battle of Nahavand | معركة نهاوند |  |
+| `events/battle-of-nahavand place.name` | Nahavand | نهاوند |  |
 | `events/battle-of-nahavand summary` | The last great Sasanian field army is defeated in western Iran. | هُزم آخر جيش ساساني كبير في غرب إيران. |  |
 | `events/assassination-of-uthman title` | Assassination of Uthman | مقتل عثمان بن عفان |  |
 | `events/assassination-of-uthman place.name` | Medina Province | منطقة المدينة المنورة |  |
@@ -587,7 +605,9 @@ sets the entry back to unreviewed.
 | `polities/abbasid-caliphate capitals.0.name` | Samarra | سامراء |  |
 | `polities/abbasid-caliphate capitals.1.name` | Baghdad | بغداد |  |
 | `polities/abbasid-caliphate capitals.2.name` | Baghdad | بغداد |  |
+| `polities/abbasid-caliphate languages.0.name` | Arabic | العربية |  |
 | `polities/abbasid-caliphate-buyid-dynasty name` | Abbasid Caliphate/Buyid Dynasty | **MISSING** |  |
+| `polities/abbasid-caliphate-buyid-dynasty languages.0.name` | Arabic | العربية |  |
 | `polities/achaean-league name` | Achaean League | اتحاد آخاين |  |
 | `polities/achaean-league capitals.0.name` | Aigio | إيغيو |  |
 | `polities/achaemenid-empire name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
@@ -600,6 +620,7 @@ sets the entry back to unreviewed.
 | `polities/afghanistan-mujahideen name` | Afghanistan Mujahideen | **MISSING** |  |
 | `polities/afsharid-iran name` | Afsharid Iran | الدولة الأفشارية |  |
 | `polities/afsharid-iran capitals.0.name` | Mashhad | مشهد |  |
+| `polities/afsharid-iran languages.0.name` | Persian | الفارسية |  |
 | `polities/aghlabid-dynasty name` | Aghlabid Dynasty | الدولة الأغلبية |  |
 | `polities/aghlabid-dynasty capitals.0.name` | Kairouan | القيروان |  |
 | `polities/ahi-republic name` | Ahi Republic | آخية |  |
@@ -607,6 +628,7 @@ sets the entry back to unreviewed.
 | `polities/ahmadnagar-sultanate capitals.0.name` | Ahilyanagar | أحمد نكر |  |
 | `polities/ai-viet name` | Đại Việt | **MISSING** |  |
 | `polities/akkadian-empire name` | Akkadian Empire | الإمبراطورية الأكدية |  |
+| `polities/akkadian-empire languages.0.name` | Akkadian | الأكدية |  |
 | `polities/alans name` | Alans | ألانز |  |
 | `polities/albania name` | Albania | ألبانيا |  |
 | `polities/albania capitals.0.name` | Tirana | تيرانا |  |
@@ -633,11 +655,14 @@ sets the entry back to unreviewed.
 | `polities/aq-qoyunlu capitals.0.name` | Diyarbakır | ديار بكر |  |
 | `polities/aq-qoyunlu capitals.1.name` | Tabriz | تبريز |  |
 | `polities/aq-qoyunlu capitals.2.name` | Baghdad | بغداد |  |
+| `polities/aq-qoyunlu languages.0.name` | Persian | الفارسية |  |
 | `polities/aquitaine name` | Aquitaine | أقطانية |  |
 | `polities/aquitaine capitals.0.name` | Bordeaux | بوردو |  |
 | `polities/arab-federation name` | Arab Federation | الاتحاد العربي |  |
 | `polities/arab-federation capitals.0.name` | Baghdad | بغداد |  |
+| `polities/arab-federation languages.0.name` | Arabic | العربية |  |
 | `polities/arab-republic-of-egypt name` | Arab Republic of Egypt | جمهورية مصر العربية |  |
+| `polities/arab-republic-of-egypt languages.0.name` | Arabic | العربية |  |
 | `polities/argentine-confederation name` | Argentine Confederation | الكونفدرالية الأرجنتينية |  |
 | `polities/argentine-confederation capitals.0.name` | Paraná | بارانا، انتري ريوس |  |
 | `polities/argentine-republic name` | Argentine Republic | الأرجنتين |  |
@@ -652,6 +677,9 @@ sets the entry back to unreviewed.
 | `polities/ashikaga-shogunate name` | Ashikaga Shogunate | شوغونية أشيكاغا |  |
 | `polities/ashikaga-shogunate capitals.0.name` | Heian-kyō | **MISSING** |  |
 | `polities/assyria name` | Assyria | آشور |  |
+| `polities/assyria languages.0.name` | Aramaic | الآرامية |  |
+| `polities/assyria languages.1.name` | Akkadian | الأكدية |  |
+| `polities/assyria languages.2.name` | Sumerian | السومرية |  |
 | `polities/assyrian-egypt name` | Assyrian Egypt | مصر تحت الحكم الآشوري |  |
 | `polities/astrakhan-khanate name` | Astrakhan Khanate | خانية أستراخان |  |
 | `polities/astrakhan-khanate capitals.0.name` | Xacitarxan | حاج ترخان |  |
@@ -671,11 +699,13 @@ sets the entry back to unreviewed.
 | `polities/ayutthaya-kingdom capitals.0.name` | Historic City of Ayutthaya | **MISSING** |  |
 | `polities/ayyubid-sultanate name` | Ayyubid Sultanate | الدولة الأيوبية |  |
 | `polities/ayyubid-sultanate capitals.0.name` | Cairo | القاهرة |  |
+| `polities/ayyubid-sultanate languages.0.name` | Arabic | العربية |  |
 | `polities/azerbaijan-democratic-republic name` | Azerbaijan Democratic Republic | جمهورية أذربيجان الديمقراطية |  |
 | `polities/azerbaijan-democratic-republic capitals.0.name` | Ganja | كنجه |  |
 | `polities/azerbaijan-democratic-republic capitals.1.name` | Baku | باكو |  |
 | `polities/aztec-triple-alliance name` | Aztec Triple Alliance | إمبراطورية الآزتيك |  |
 | `polities/aztec-triple-alliance capitals.0.name` | Tenochtitlan | تينوتشتيتلان |  |
+| `polities/aztec-triple-alliance languages.0.name` | Classical Nahuatl | **MISSING** |  |
 | `polities/babylonia name` | Babylonia | بلاد بابل |  |
 | `polities/babylonia capitals.0.name` | Babylon | بابل |  |
 | `polities/baekje name` | Baekje | بايكجي |  |
@@ -750,15 +780,18 @@ sets the entry back to unreviewed.
 | `polities/british-ceylon name` | British Ceylon | سيلان البريطانية |  |
 | `polities/british-ceylon capitals.0.name` | Colombo | كولمبو |  |
 | `polities/british-colonial-empire name` | British Colonial Empire | **MISSING** |  |
+| `polities/british-colonial-empire languages.0.name` | English | الإنجليزية |  |
 | `polities/british-east-india-company name` | British East India Company | شركة الهند الشرقية |  |
 | `polities/british-empire name` | British Empire | الإمبراطورية البريطانية |  |
 | `polities/british-empire capitals.0.name` | London | لندن |  |
+| `polities/british-empire languages.0.name` | English | الإنجليزية |  |
 | `polities/british-gold-coast name` | British Gold Coast | ساحل الذهب الإنجليزي |  |
 | `polities/british-gold-coast capitals.0.name` | Accra | أكرا |  |
 | `polities/british-overseas-territories name` | British Overseas Territories | إقليم ما وراء البحار البريطانية |  |
 | `polities/british-raj name` | British Raj | الراج البريطاني |  |
 | `polities/british-raj capitals.0.name` | Kolkata | كلكتا |  |
 | `polities/british-raj capitals.1.name` | New Delhi | نيو دلهي |  |
+| `polities/british-raj languages.0.name` | English | الإنجليزية |  |
 | `polities/brythons name` | Brythons | بريطونيون كلتيون |  |
 | `polities/burgundian-kingdom name` | Burgundian Kingdom | **MISSING** |  |
 | `polities/burgundian-kingdom capitals.0.name` | Worms | فورمس |  |
@@ -767,9 +800,14 @@ sets the entry back to unreviewed.
 | `polities/burkina-faso capitals.0.name` | Ouagadougou | واغادوغو |  |
 | `polities/burma name` | Burma | **MISSING** |  |
 | `polities/buyid-dynasty name` | Buyid Dynasty | الدولة البويهية |  |
+| `polities/buyid-dynasty languages.0.name` | Mazanderani | المازندرانية |  |
+| `polities/buyid-dynasty languages.1.name` | Arabic | العربية |  |
+| `polities/buyid-dynasty languages.2.name` | Middle Persian | الفهلوية |  |
 | `polities/byeonhan-confederacy name` | Byeonhan confederacy | كونفدرالية بيونهان |  |
 | `polities/byzantine-empire name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
 | `polities/byzantine-empire capitals.0.name` | Constantinople | القسطنطينية |  |
+| `polities/byzantine-empire languages.0.name` | medieval Latin | لاتينية العصور الوسطى |  |
+| `polities/byzantine-empire languages.1.name` | medieval Greek | الرومية |  |
 | `polities/cai name` | Cai | ولاية تساي |  |
 | `polities/california-republic name` | California Republic | جمهورية كاليفورنيا |  |
 | `polities/california-republic capitals.0.name` | Sonoma | سونوما |  |
@@ -800,6 +838,7 @@ sets the entry back to unreviewed.
 | `polities/central-african-republic capitals.0.name` | Bangui | بنغي |  |
 | `polities/centralist-republic-of-mexico name` | Centralist Republic of Mexico | جمهورية المكسيك المركزية |  |
 | `polities/centralist-republic-of-mexico capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/centralist-republic-of-mexico languages.0.name` | Spanish | الإسبانية |  |
 | `polities/ceylon-kingdoms name` | Ceylon kingdoms | **MISSING** |  |
 | `polities/chagatai-khanate name` | Chagatai Khanate | خانية جغتاي |  |
 | `polities/chalukya-dynasty name` | Chalukya Dynasty | سلالة تشالوكيا الحاكمة |  |
@@ -1090,6 +1129,7 @@ sets the entry back to unreviewed.
 | `polities/dutch-east-india-company name` | Dutch East India Company | شركة الهند الشرقية الهولندية |  |
 | `polities/dutch-east-indies name` | Dutch East Indies | الهند الشرقية الهولندية |  |
 | `polities/dutch-east-indies capitals.0.name` | Batavia | باتافيا |  |
+| `polities/dutch-east-indies languages.0.name` | Dutch | الهولندية |  |
 | `polities/dutch-gold-coast name` | Dutch Gold Coast | الشاطئ الهولندي الذهبي |  |
 | `polities/dutch-gold-coast capitals.0.name` | Fort Nassau | **MISSING** |  |
 | `polities/dutch-republic name` | Dutch Republic | جمهورية هولندا |  |
@@ -1120,8 +1160,12 @@ sets the entry back to unreviewed.
 | `polities/eastern-hungarian-kingdom capitals.2.name` | Buda | بودا |  |
 | `polities/eastern-kara-khanids name` | Eastern Kara-Khanids | **MISSING** |  |
 | `polities/eastern-kushans name` | Eastern Kushans | **MISSING** |  |
+| `polities/eastern-kushans languages.0.name` | Bactrian | اللغة الباخترية |  |
+| `polities/eastern-kushans languages.1.name` | Greek | اليونانية |  |
 | `polities/eastern-moghulistan name` | Eastern Moghulistan | **MISSING** |  |
 | `polities/eastern-roman-empire name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
+| `polities/eastern-roman-empire languages.0.name` | medieval Latin | لاتينية العصور الوسطى |  |
+| `polities/eastern-roman-empire languages.1.name` | medieval Greek | الرومية |  |
 | `polities/eastern-wei name` | Eastern Wei | سلالة وي الشرقية |  |
 | `polities/eastern-wei capitals.0.name` | Luoyang | لويانغ |  |
 | `polities/eastern-wu name` | Eastern Wu | مملكة وو الشرقية |  |
@@ -1160,14 +1204,17 @@ sets the entry back to unreviewed.
 | `polities/emirate-of-crete capitals.0.name` | Heraklion | كاندية |  |
 | `polities/emirate-of-diriyah name` | Emirate of Diriyah | الدولة السعودية الأولى |  |
 | `polities/emirate-of-diriyah capitals.0.name` | Diriyah | الدرعية |  |
+| `polities/emirate-of-diriyah languages.0.name` | Arabic | العربية |  |
 | `polities/emirate-of-granada name` | Emirate of Granada | مملكة غرناطة |  |
 | `polities/emirate-of-granada capitals.0.name` | Granada | غرناطة |  |
 | `polities/emirate-of-jabal-shammar name` | Emirate of Jabal Shammar | إمارة آل رشيد |  |
 | `polities/emirate-of-jabal-shammar capitals.0.name` | Ha'il | حائل |  |
+| `polities/emirate-of-jabal-shammar languages.0.name` | Arabic | العربية |  |
 | `polities/emirate-of-kuwait name` | Emirate of Kuwait | إمارة الكويت |  |
 | `polities/emirate-of-kuwait capitals.0.name` | Kuwait City | مدينة الكويت |  |
 | `polities/emirate-of-nejd name` | Emirate of Nejd | الدولة السعودية الثانية |  |
 | `polities/emirate-of-nejd capitals.0.name` | Riyadh | الرياض |  |
+| `polities/emirate-of-nejd languages.0.name` | Arabic | العربية |  |
 | `polities/emirate-of-nekor name` | Emirate of Nekor | إمارة نكور |  |
 | `polities/emirate-of-nekor capitals.0.name` | Temsamane | تمسمان |  |
 | `polities/emirate-of-nekor capitals.1.name` | Nekor | نقور |  |
@@ -1177,11 +1224,13 @@ sets the entry back to unreviewed.
 | `polities/empire-of-brazil capitals.0.name` | Rio de Janeiro | ريو دي جانيرو |  |
 | `polities/empire-of-china name` | Empire of China | إمبراطورية الصين |  |
 | `polities/empire-of-china capitals.0.name` | Beijing | بكين |  |
+| `polities/empire-of-china languages.0.name` | Chinese | الصينية |  |
 | `polities/empire-of-haiti name` | Empire of Haiti | إمبراطورية هايتي الأولى |  |
 | `polities/empire-of-haiti capitals.0.name` | Port-au-Prince | بورت أو برانس |  |
 | `polities/empire-of-japan name` | Empire of Japan | إمبراطورية اليابان |  |
 | `polities/empire-of-japan capitals.0.name` | Tokyo City | بلدة طوكيو |  |
 | `polities/empire-of-japan capitals.1.name` | Tokyo | طوكيو |  |
+| `polities/empire-of-japan languages.0.name` | Japanese | اليابانية |  |
 | `polities/empire-of-kanem name` | Empire of Kanem | **MISSING** |  |
 | `polities/empire-of-thessalonica name` | Empire of Thessalonica | إمبراطورية ثيسالونيكة |  |
 | `polities/empire-of-thessalonica capitals.0.name` | Thessaloniki | سالونيك |  |
@@ -1207,6 +1256,7 @@ sets the entry back to unreviewed.
 | `polities/fatimid-caliphate capitals.0.name` | Mahdia | المهدية |  |
 | `polities/fatimid-caliphate capitals.1.name` | Al-Mansuriya | المنصورية |  |
 | `polities/fatimid-caliphate capitals.2.name` | Cairo | القاهرة |  |
+| `polities/fatimid-caliphate languages.0.name` | Arabic | العربية |  |
 | `polities/federal-league name` | Federal League | الرابطة الفيدرالية (1815-1820) |  |
 | `polities/federal-league capitals.0.name` | Montevideo | مونتفيدو |  |
 | `polities/federal-republic-of-germany name` | Federal Republic of Germany | ألمانيا الغربية |  |
@@ -1233,10 +1283,12 @@ sets the entry back to unreviewed.
 | `polities/first-french-colonial-empire capitals.0.name` | Paris | باريس |  |
 | `polities/first-french-empire name` | First French Empire | الإمبراطورية الفرنسية الأولى |  |
 | `polities/first-french-empire capitals.0.name` | Paris | باريس |  |
+| `polities/first-french-empire languages.0.name` | French | الفرنسية |  |
 | `polities/first-hellenic-republic name` | First Hellenic Republic | الجمهورية اليونانية الأولى |  |
 | `polities/first-hellenic-republic capitals.0.name` | Nafplio | نافبليو |  |
 | `polities/first-mexican-empire name` | First Mexican Empire | الإمبراطورية المكسيكية الأولى |  |
 | `polities/first-mexican-empire capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/first-mexican-empire languages.0.name` | Spanish | الإسبانية |  |
 | `polities/first-sealand-dynasty name` | First Sealand Dynasty | سلالة القطر البحري |  |
 | `polities/first-spanish-republic name` | First Spanish Republic | الجمهورية الإسبانية الأولى |  |
 | `polities/first-spanish-republic capitals.0.name` | Madrid | مدريد |  |
@@ -1295,6 +1347,7 @@ sets the entry back to unreviewed.
 | `polities/french-mandate-for-syria-and-lebanon name` | French Mandate for Syria and Lebanon | الانتداب الفرنسي على سوريا ولبنان |  |
 | `polities/french-mandate-for-syria-and-lebanon capitals.0.name` | Aleppo | حلب |  |
 | `polities/french-mandate-for-syria-and-lebanon capitals.1.name` | Damascus | دمشق |  |
+| `polities/french-mandate-for-syria-and-lebanon languages.0.name` | French | الفرنسية |  |
 | `polities/french-second-republic name` | French Second Republic | الجمهورية الفرنسية الثانية |  |
 | `polities/french-second-republic capitals.0.name` | Paris | باريس |  |
 | `polities/french-third-republic name` | French Third Republic | الجمهورية الفرنسية الثالثة |  |
@@ -1334,6 +1387,7 @@ sets the entry back to unreviewed.
 | `polities/ghassanids capitals.0.name` | Jabiyah | الجابية |  |
 | `polities/ghaznavid-empire name` | Ghaznavid Empire | الدولة الغزنوية |  |
 | `polities/ghaznavid-empire capitals.0.name` | Ghazni | غزنة |  |
+| `polities/ghaznavid-empire languages.0.name` | Arabic | العربية |  |
 | `polities/ghurid-dynasty name` | Ghurid Dynasty | غوريون |  |
 | `polities/giudicato-of-arborea name` | Giudicato of Arborea | جوديكاتو دي أربوريا |  |
 | `polities/giudicato-of-cagliari name` | Giudicato of Cagliari | جيوديكاتو كلياري |  |
@@ -1393,6 +1447,9 @@ sets the entry back to unreviewed.
 | `polities/great-moravia name` | Great Moravia | مورافيا العظمى |  |
 | `polities/great-principality-of-duklja name` | Great Principality of Duklja | **MISSING** |  |
 | `polities/great-seljuk-empire name` | Great Seljuk Empire | الدولة السلجوقية |  |
+| `polities/great-seljuk-empire languages.0.name` | Arabic | العربية |  |
+| `polities/great-seljuk-empire languages.1.name` | Proto-Oghuz | الغزية العتيقة |  |
+| `polities/great-seljuk-empire languages.2.name` | Persian | الفارسية |  |
 | `polities/great-socialist-peoples-libyan-arab-jamahiriya name` | Great Socialist People's Libyan Arab Jamahiriya | الجماهيرية العربية الليبية الشعبية الاشتراكية العظمى |  |
 | `polities/great-socialist-peoples-libyan-arab-jamahiriya capitals.0.name` | Tripoli | طرابلس |  |
 | `polities/greco-bactrian-kingdom name` | Greco-Bactrian Kingdom | مملكة إغريقية بخترية |  |
@@ -1412,6 +1469,7 @@ sets the entry back to unreviewed.
 | `polities/guinea capitals.0.name` | Conakry | كوناكري |  |
 | `polities/gupta-empire name` | Gupta Empire | إمبراطورية جوبتا |  |
 | `polities/gupta-empire capitals.0.name` | Pataliputra | باتاليبوترا |  |
+| `polities/gupta-empire languages.0.name` | Sanskrit | السنسكريتية |  |
 | `polities/gurjara-pratihara-dynasty name` | Gurjara-Pratihara Dynasty | سلالة غورجارا براتيهارا |  |
 | `polities/gurjara-pratihara-dynasty capitals.0.name` | Kannauj | قنوج |  |
 | `polities/gutian-dynasty name` | Gutian Dynasty | سلالة الجوتيين في سومر |  |
@@ -1465,6 +1523,7 @@ sets the entry back to unreviewed.
 | `polities/honduras capitals.0.name` | Tegucigalpa | تيغوسيغالبا |  |
 | `polities/hotaki-dynasty name` | Hotaki Dynasty | الدولة الهوتكية |  |
 | `polities/hotaki-dynasty capitals.0.name` | Kandahar | قندهار |  |
+| `polities/hotaki-dynasty languages.0.name` | Pashto | البشتوية |  |
 | `polities/house-of-anjou-sicily name` | House of Anjou-Sicily | **MISSING** |  |
 | `polities/house-of-ascania name` | House of Ascania | أسرة أسكانيا |  |
 | `polities/house-of-bourbon name` | House of Bourbon | آل بوربون |  |
@@ -1506,6 +1565,7 @@ sets the entry back to unreviewed.
 | `polities/ifat-sultanate name` | Ifat Sultanate | سلطنة عفت |  |
 | `polities/ifat-sultanate capitals.0.name` | Zeila | زيلع |  |
 | `polities/ilkhanate name` | Ilkhanate | الدولة الإلخانية |  |
+| `polities/ilkhanate languages.0.name` | Persian | الفارسية |  |
 | `polities/illyrian-kingdom name` | Illyrian Kingdom | **MISSING** |  |
 | `polities/illyrian-kingdom capitals.0.name` | Scodra | **MISSING** |  |
 | `polities/imamate-of-oman name` | Imamate of Oman | إمامة عمان |  |
@@ -1517,6 +1577,7 @@ sets the entry back to unreviewed.
 | `polities/independent-state-of-croatia capitals.0.name` | Zagreb | زغرب |  |
 | `polities/indo-greeks name` | Indo-Greeks | المملكة الهندية الإغريقية |  |
 | `polities/indo-greeks capitals.0.name` | Alexandria on the Caucasus | **MISSING** |  |
+| `polities/indo-greeks languages.0.name` | Koine Greek | اليونانية العامية المختلطة |  |
 | `polities/indo-parthians name` | Indo-Parthians | المملكة الهندو بارثية |  |
 | `polities/indo-parthians capitals.0.name` | Taxila | تاكسيلا |  |
 | `polities/indo-sasanian-empire name` | Indo-Sasanian Empire | مملكة كوشانو-الساسانية |  |
@@ -1526,12 +1587,15 @@ sets the entry back to unreviewed.
 | `polities/injuids name` | Injuids | إنجيون |  |
 | `polities/injuids capitals.0.name` | Shiraz | شيراز |  |
 | `polities/iraqi-republic name` | Iraqi Republic | **MISSING** |  |
+| `polities/iraqi-republic languages.0.name` | Arabic | العربية |  |
+| `polities/iraqi-republic languages.1.name` | Kurdish language | الكردية |  |
 | `polities/irish-catholic-confederation name` | Irish Catholic Confederation | الحلف الإيرلندي الكاثوليكي |  |
 | `polities/irish-catholic-confederation capitals.0.name` | Kilkenny | كيلكيني |  |
 | `polities/irish-free-state name` | Irish Free State | الدولة الأيرلندية الحرة |  |
 | `polities/irish-free-state capitals.0.name` | Dublin | دبلن |  |
 | `polities/islamic-republic-of-iran name` | Islamic Republic of Iran | إيران |  |
 | `polities/islamic-republic-of-iran capitals.0.name` | Tehran | طهران |  |
+| `polities/islamic-republic-of-iran languages.0.name` | Persian | الفارسية |  |
 | `polities/islamic-republic-of-pakistan name` | Islamic Republic of Pakistan | باكستان |  |
 | `polities/islamic-republic-of-pakistan capitals.0.name` | Rawalpindi | راولبندي |  |
 | `polities/isle-of-man name` | Isle of Man | جزيرة مان |  |
@@ -1676,6 +1740,9 @@ sets the entry back to unreviewed.
 | `polities/khazaria name` | Khazaria | خزر |  |
 | `polities/khedivate-of-egypt name` | Khedivate of Egypt | الخديوية المصرية |  |
 | `polities/khedivate-of-egypt capitals.0.name` | Cairo | القاهرة |  |
+| `polities/khedivate-of-egypt languages.0.name` | English | الإنجليزية |  |
+| `polities/khedivate-of-egypt languages.1.name` | Egyptian Arabic | العامية المصرية |  |
+| `polities/khedivate-of-egypt languages.2.name` | Ottoman Turkish | العثمانية |  |
 | `polities/khmer-empire name` | Khmer Empire | إمبراطورية الخمير |  |
 | `polities/khmer-empire capitals.0.name` | Koh Ker | **MISSING** |  |
 | `polities/khmer-rouge name` | Khmer Rouge | الخمير الحمر |  |
@@ -1683,6 +1750,7 @@ sets the entry back to unreviewed.
 | `polities/khoshut-khanate capitals.0.name` | Lhasa | لاسا |  |
 | `polities/khwarezmid-dynasty name` | Khwarezmid Dynasty | سلالة أنوشتكين |  |
 | `polities/khwarezmid-empire name` | Khwarezmid Empire | الدولة الخوارزمية |  |
+| `polities/khwarezmid-empire languages.0.name` | Persian | الفارسية |  |
 | `polities/kidarites name` | Kidarites | كيداريون |  |
 | `polities/kievan-rus name` | Kievan Rus' | روسيا الكييفية |  |
 | `polities/kievan-rus capitals.0.name` | Kyiv | كييف |  |
@@ -1702,6 +1770,9 @@ sets the entry back to unreviewed.
 | `polities/kingdom-of-arles name` | Kingdom of Arles | **MISSING** |  |
 | `polities/kingdom-of-arles capitals.0.name` | Arles | آرل |  |
 | `polities/kingdom-of-armenia name` | Kingdom of Armenia | مملكة أرمينيا |  |
+| `polities/kingdom-of-armenia languages.0.name` | Aramaic | الآرامية |  |
+| `polities/kingdom-of-armenia languages.1.name` | Armenian | الأرمنية |  |
+| `polities/kingdom-of-armenia languages.2.name` | Greek | اليونانية |  |
 | `polities/kingdom-of-asturias name` | Kingdom of Asturias | مملكة أشتوريش |  |
 | `polities/kingdom-of-axum name` | Kingdom of Axum | مملكة أكسوم |  |
 | `polities/kingdom-of-axum capitals.0.name` | Axum | أكسوم |  |
@@ -1759,6 +1830,7 @@ sets the entry back to unreviewed.
 | `polities/kingdom-of-east-anglia name` | Kingdom of East Anglia | مملكة أنجليا الشرقية |  |
 | `polities/kingdom-of-egypt name` | Kingdom of Egypt | المملكة المصرية |  |
 | `polities/kingdom-of-egypt capitals.0.name` | Cairo | القاهرة |  |
+| `polities/kingdom-of-egypt languages.0.name` | Arabic | العربية |  |
 | `polities/kingdom-of-england name` | Kingdom of England | مملكة إنجلترا |  |
 | `polities/kingdom-of-england capitals.0.name` | Winchester | ونشستر |  |
 | `polities/kingdom-of-england capitals.1.name` | London | لندن |  |
@@ -1807,6 +1879,7 @@ sets the entry back to unreviewed.
 | `polities/kingdom-of-hawaii capitals.5.name` | Lahaina | لاهاينا |  |
 | `polities/kingdom-of-hejaz name` | Kingdom of Hejaz | مملكة الحجاز |  |
 | `polities/kingdom-of-hejaz capitals.0.name` | Mecca | مكة المكرمة |  |
+| `polities/kingdom-of-hejaz languages.0.name` | Arabic | العربية |  |
 | `polities/kingdom-of-hejaz-and-nejd name` | Kingdom of Hejaz and Nejd | **MISSING** |  |
 | `polities/kingdom-of-henan name` | Kingdom of Henan | **MISSING** |  |
 | `polities/kingdom-of-hungary name` | Kingdom of Hungary | مملكة المجر |  |
@@ -1823,11 +1896,13 @@ sets the entry back to unreviewed.
 | `polities/kingdom-of-imereti capitals.0.name` | Kutaisi | كوتايسي |  |
 | `polities/kingdom-of-iraq name` | Kingdom of Iraq | المملكة العراقية |  |
 | `polities/kingdom-of-iraq capitals.0.name` | Baghdad | بغداد |  |
+| `polities/kingdom-of-iraq languages.0.name` | Arabic | العربية |  |
 | `polities/kingdom-of-israel name` | Kingdom of Israel | مملكة إسرائيل |  |
 | `polities/kingdom-of-italy name` | Kingdom of Italy | مملكة إيطاليا |  |
 | `polities/kingdom-of-italy capitals.0.name` | Turin | تورينو |  |
 | `polities/kingdom-of-italy capitals.1.name` | Florence | فلورنسا |  |
 | `polities/kingdom-of-italy capitals.2.name` | Rome | روما |  |
+| `polities/kingdom-of-italy languages.0.name` | Italian | الإيطالية |  |
 | `polities/kingdom-of-italy-napoleonic name` | Kingdom of Italy (Napoleonic) | مملكة إيطاليا النابوليونية |  |
 | `polities/kingdom-of-italy-napoleonic capitals.0.name` | Milan | ميلانو |  |
 | `polities/kingdom-of-janggala name` | Kingdom of Janggala | **MISSING** |  |
@@ -1906,6 +1981,7 @@ sets the entry back to unreviewed.
 | `polities/kingdom-of-pontus name` | Kingdom of Pontus | مملكة البنطس |  |
 | `polities/kingdom-of-pontus capitals.0.name` | Amasya | أماسية |  |
 | `polities/kingdom-of-pontus capitals.1.name` | Sinop | سينوب |  |
+| `polities/kingdom-of-pontus languages.0.name` | Ancient Greek | الإغريقية |  |
 | `polities/kingdom-of-portugal name` | Kingdom of Portugal | مملكة البرتغال |  |
 | `polities/kingdom-of-portugal capitals.0.name` | Coimbra | قلمرية |  |
 | `polities/kingdom-of-portugal capitals.1.name` | Lisbon | لشبونة |  |
@@ -1930,6 +2006,7 @@ sets the entry back to unreviewed.
 | `polities/kingdom-of-sardinia name` | Kingdom of Sardinia | مملكة سردينيا (1720 - 1861) |  |
 | `polities/kingdom-of-saudi-arabia name` | Kingdom of Saudi Arabia | السعودية |  |
 | `polities/kingdom-of-saudi-arabia capitals.0.name` | Riyadh | الرياض |  |
+| `polities/kingdom-of-saudi-arabia languages.0.name` | Arabic | العربية |  |
 | `polities/kingdom-of-saxony name` | Kingdom of Saxony | مملكة سكسونيا |  |
 | `polities/kingdom-of-saxony capitals.0.name` | Dresden | درسدن |  |
 | `polities/kingdom-of-scotland name` | Kingdom of Scotland | مملكة إسكتلندا |  |
@@ -1995,6 +2072,8 @@ sets the entry back to unreviewed.
 | `polities/kuomintang name` | Kuomintang | الكومينتانغ |  |
 | `polities/kushan-empire name` | Kushan Empire | الإمبراطورية الكوشانية |  |
 | `polities/kushan-empire capitals.0.name` | Bagram | بكرام |  |
+| `polities/kushan-empire languages.0.name` | Bactrian | اللغة الباخترية |  |
+| `polities/kushan-empire languages.1.name` | Greek | اليونانية |  |
 | `polities/kutai-kingdom name` | Kutai Kingdom | **MISSING** |  |
 | `polities/kyrgyzstan name` | Kyrgyzstan | قرغيزستان |  |
 | `polities/kyrgyzstan capitals.0.name` | Bishkek | بيشكك |  |
@@ -2024,6 +2103,7 @@ sets the entry back to unreviewed.
 | `polities/later-shu capitals.0.name` | Chengdu | تشنغدو |  |
 | `polities/later-tang name` | Later Tang | سلالة تانغ المتأخرة الحاكمة |  |
 | `polities/later-tang capitals.0.name` | Daming County | **MISSING** |  |
+| `polities/later-tang languages.0.name` | Chinese | الصينية |  |
 | `polities/later-western-liang name` | Later Western Liang | **MISSING** |  |
 | `polities/later-western-liang capitals.0.name` | Jiangling County | **MISSING** |  |
 | `polities/later-yan name` | Later Yan | سلالة يان المتأخرة |  |
@@ -2046,6 +2126,9 @@ sets the entry back to unreviewed.
 | `polities/liang-dynasty capitals.1.name` | Nanjing | نانجينغ |  |
 | `polities/liao-dynasty name` | Liao Dynasty | مملكة لياو |  |
 | `polities/liao-dynasty capitals.0.name` | Lindong Town | **MISSING** |  |
+| `polities/liao-dynasty languages.0.name` | Khitan | **MISSING** |  |
+| `polities/liao-dynasty languages.1.name` | Middle Chinese | الصينية الوسطى |  |
+| `polities/liao-dynasty languages.2.name` | Jurchen | **MISSING** |  |
 | `polities/liaodong name` | Liaodong | **MISSING** |  |
 | `polities/libyan-arab-republic name` | Libyan Arab Republic | الجمهورية العربية الليبية |  |
 | `polities/libyan-arab-republic capitals.0.name` | Tripoli | طرابلس |  |
@@ -2058,6 +2141,7 @@ sets the entry back to unreviewed.
 | `polities/livonian-conference name` | Livonian Conference | الليفونية |  |
 | `polities/lodi-dynasty name` | Lodi Dynasty | لودهيون |  |
 | `polities/lodi-dynasty capitals.0.name` | Delhi | دلهي |  |
+| `polities/lodi-dynasty languages.0.name` | Persian | الفارسية |  |
 | `polities/lohara-dynasty name` | Lohara Dynasty | سلالة لوهارا |  |
 | `polities/lombards name` | Lombards | لومبارديون |  |
 | `polities/los-altos name` | Los Altos | لوس ألتوس |  |
@@ -2072,8 +2156,11 @@ sets the entry back to unreviewed.
 | `polities/luxembourg capitals.0.name` | Luxembourg | مدينة لوكسمبورغ |  |
 | `polities/lydia name` | Lydia | لوذية |  |
 | `polities/lydia capitals.0.name` | Sardis | سارد |  |
+| `polities/lydia languages.0.name` | Lydian | اللوذية |  |
 | `polities/mac-dynasty name` | Mạc Dynasty | **MISSING** |  |
 | `polities/macedonian-empire name` | Macedonian Empire | مملكة مقدونيا |  |
+| `polities/macedonian-empire languages.0.name` | Ancient Greek | الإغريقية |  |
+| `polities/macedonian-empire languages.1.name` | Ancient Macedonian | اللغة المقدونية القديمة |  |
 | `polities/madagascar name` | Madagascar | مدغشقر |  |
 | `polities/madagascar capitals.0.name` | Antananarivo | أنتانانريفو |  |
 | `polities/magadha-haryanka-dynasty name` | Magadha - Haryanka Dynasty | **MISSING** |  |
@@ -2112,6 +2199,8 @@ sets the entry back to unreviewed.
 | `polities/mamluk-dynasty capitals.0.name` | Delhi | دلهي |  |
 | `polities/mamluk-sultanate name` | Mamluk Sultanate | الدولة المملوكية |  |
 | `polities/mamluk-sultanate capitals.0.name` | Cairo | القاهرة |  |
+| `polities/mamluk-sultanate languages.0.name` | Arabic | العربية |  |
+| `polities/mamluk-sultanate languages.1.name` | Mamluk-Kipchak | لغة المماليك القفجاق |  |
 | `polities/maratha-empire name` | Maratha Empire | إمبراطورية ماراثا |  |
 | `polities/maratha-empire capitals.0.name` | Raigad Fort | **MISSING** |  |
 | `polities/margraviate-of-brandenburg name` | Margraviate of Brandenburg | مرغريفية براندنبورغ |  |
@@ -2134,6 +2223,7 @@ sets the entry back to unreviewed.
 | `polities/mauritius name` | Mauritius | موريشيوس |  |
 | `polities/mauritius capitals.0.name` | Port Louis | بورت لويس |  |
 | `polities/maurya-empire name` | Maurya Empire | الإمبراطورية الماورية |  |
+| `polities/maurya-empire languages.0.name` | Prakrit | براكريت |  |
 | `polities/mayan-city-states name` | Mayan City-States | دويلات المايا |  |
 | `polities/maynila name` | Maynila | کوتا سلودوڠ |  |
 | `polities/median-kingdom name` | Median Kingdom | المملكة الميدية |  |
@@ -2144,6 +2234,9 @@ sets the entry back to unreviewed.
 | `polities/mexicans name` | Mexicans | مكسيكيون |  |
 | `polities/mexico name` | Mexico | المكسيك |  |
 | `polities/mexico capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/mexico languages.0.name` | Spanish | الإسبانية |  |
+| `polities/mexico languages.1.name` | Nahuatl | ناواتل |  |
+| `polities/mexico languages.2.name` | Yucatec Maya | لغة المايا اليوكاتية |  |
 | `polities/michoacan name` | Michoacán | دولة تاراسكان |  |
 | `polities/michoacan capitals.0.name` | Tzintzuntzan | **MISSING** |  |
 | `polities/micronesia name` | Micronesia | ولايات ميكرونيسيا المتحدة |  |
@@ -2159,6 +2252,7 @@ sets the entry back to unreviewed.
 | `polities/ming-dynasty capitals.1.name` | Yingtian Fu | **MISSING** |  |
 | `polities/ming-dynasty capitals.2.name` | Shuntian Fu | **MISSING** |  |
 | `polities/ming-dynasty capitals.3.name` | Shuntian Fu | **MISSING** |  |
+| `polities/ming-dynasty languages.0.name` | Chinese | الصينية |  |
 | `polities/minoan-civilization name` | Minoan civilization | حضارة مينوسية |  |
 | `polities/minyue name` | Minyue | **MISSING** |  |
 | `polities/mitanni name` | Mitanni | ميتاني |  |
@@ -2169,6 +2263,7 @@ sets the entry back to unreviewed.
 | `polities/mongol-empire capitals.0.name` | Avarga | أفارجا |  |
 | `polities/mongol-empire capitals.1.name` | Karakorum | قراقورم |  |
 | `polities/mongol-empire capitals.2.name` | Khanbaliq | خانباليق |  |
+| `polities/mongol-empire languages.0.name` | Mongolic | لغات منغولية |  |
 | `polities/mongolia name` | Mongolia | منغوليا |  |
 | `polities/mongolia capitals.0.name` | Ulaanbaatar | أولان باتور |  |
 | `polities/mongolian-peoples-republic name` | Mongolian People's Republic | الجمهورية الشعبية المنغولية |  |
@@ -2187,6 +2282,7 @@ sets the entry back to unreviewed.
 | `polities/mughal-empire capitals.0.name` | Agra | أغرة |  |
 | `polities/mughal-empire capitals.1.name` | Fatehpur Sikri | فتحبور سيكري |  |
 | `polities/mughal-empire capitals.2.name` | Old Delhi | دلهي القديمة |  |
+| `polities/mughal-empire languages.0.name` | Persian | الفارسية |  |
 | `polities/muhammad-ali-dynasty name` | Muhammad Ali Dynasty | الأسرة العلوية |  |
 | `polities/muzaffarids name` | Muzaffarids | آل مظفر |  |
 | `polities/mycenaean-greece name` | Mycenaean Greece | يونان الموكيانية |  |
@@ -2226,6 +2322,7 @@ sets the entry back to unreviewed.
 | `polities/neo-assyrian-empire capitals.0.name` | Assur | آشور |  |
 | `polities/neo-babylonian-empire name` | Neo-Babylonian Empire | الإمبراطورية البابلية الحديثة |  |
 | `polities/neo-babylonian-empire capitals.0.name` | Babylon | بابل |  |
+| `polities/neo-babylonian-empire languages.0.name` | Akkadian | الأكدية |  |
 | `polities/neo-hittite-states name` | Neo-Hittite states | سور-حيثية |  |
 | `polities/nepal name` | Nepal | نيبال |  |
 | `polities/nepal capitals.0.name` | Kathmandu | كتمندو |  |
@@ -2289,6 +2386,8 @@ sets the entry back to unreviewed.
 | `polities/northern-song name` | Northern Song | **MISSING** |  |
 | `polities/northern-wei name` | Northern Wei | وي الشمالية |  |
 | `polities/northern-wei capitals.0.name` | Pingcheng District | **MISSING** |  |
+| `polities/northern-wei languages.0.name` | Classical Chinese | الصينية الكلاسيكية |  |
+| `polities/northern-wei languages.1.name` | Tuoba | **MISSING** |  |
 | `polities/northern-yan name` | Northern Yan | **MISSING** |  |
 | `polities/northern-yuan name` | Northern Yuan | سلالة يوان الشمالية |  |
 | `polities/northern-yuan capitals.0.name` | Shangdu | زانادو |  |
@@ -2311,6 +2410,8 @@ sets the entry back to unreviewed.
 | `polities/oriental-republic-of-uruguay name` | Oriental Republic of Uruguay | الأوروغواي |  |
 | `polities/oriental-republic-of-uruguay capitals.0.name` | Montevideo | مونتفيدو |  |
 | `polities/ostrogothic-kingdom name` | Ostrogothic Kingdom | مملكة القوط الشرقيين |  |
+| `polities/ostrogothic-kingdom languages.0.name` | Gothic | لغة قوطية |  |
+| `polities/ostrogothic-kingdom languages.1.name` | Latin | اللاتينية |  |
 | `polities/ostrogoths name` | Ostrogoths | قوط شرقيون |  |
 | `polities/ottoman-empire name` | Ottoman Empire | الدولة العثمانية |  |
 | `polities/ottoman-empire capitals.0.name` | Söğüt | سكود |  |
@@ -2318,6 +2419,7 @@ sets the entry back to unreviewed.
 | `polities/ottoman-empire capitals.2.name` | Edirne | أدرنة |  |
 | `polities/ottoman-empire capitals.3.name` | Constantinople | القسطنطينية |  |
 | `polities/ottoman-empire capitals.4.name` | Didymoteicho | ديموتيقة |  |
+| `polities/ottoman-empire languages.0.name` | Ottoman Turkish | العثمانية |  |
 | `polities/ottoman-tripolitania name` | Ottoman Tripolitania | ولاية طرابلس الغرب |  |
 | `polities/ottoman-tripolitania capitals.0.name` | Tripoli | طرابلس |  |
 | `polities/oyo-empire name` | Oyo Empire | إمبراطورية الأويو |  |
@@ -2327,6 +2429,7 @@ sets the entry back to unreviewed.
 | `polities/pahang-kingdom name` | Pahang Kingdom | **MISSING** |  |
 | `polities/pahlavi-dynasty name` | Pahlavi Dynasty | السلالة البهلوية |  |
 | `polities/pahlavi-dynasty capitals.0.name` | Tehran | طهران |  |
+| `polities/pahlavi-dynasty languages.0.name` | Persian | الفارسية |  |
 | `polities/pala-empire name` | Pala Empire | إمبراطورية بالا |  |
 | `polities/pala-empire capitals.0.name` | Pataliputra | باتاليبوترا |  |
 | `polities/palau name` | Palau | بالاو |  |
@@ -2335,12 +2438,14 @@ sets the entry back to unreviewed.
 | `polities/palestinians name` | Palestinians | فلسطينيون |  |
 | `polities/palmyrene-empire name` | Palmyrene Empire | مملكة تدمر |  |
 | `polities/palmyrene-empire capitals.0.name` | Palmyra | تدمر |  |
+| `polities/palmyrene-empire languages.0.name` | Palmyrene Aramaic | اللهجة الآرامية التدمرية |  |
 | `polities/pandya-dynasty name` | Pandya Dynasty | المادوريون |  |
 | `polities/pandya-dynasty capitals.0.name` | Madurai | مادوراي |  |
 | `polities/pandya-empire name` | Pandya Empire | **MISSING** |  |
 | `polities/panthay-rebellion name` | Panthay Rebellion | تمرد بانثاي |  |
 | `polities/papal-states name` | Papal States | الدولة البابوية |  |
 | `polities/papal-states capitals.0.name` | Rome | روما |  |
+| `polities/papal-states languages.0.name` | Latin | اللاتينية |  |
 | `polities/paphlagonia name` | Paphlagonia | بفلاغونيا |  |
 | `polities/papua-new-guinea name` | Papua New Guinea | بابوا غينيا الجديدة |  |
 | `polities/papua-new-guinea capitals.0.name` | Port Moresby | بورت مورسبي |  |
@@ -2348,6 +2453,11 @@ sets the entry back to unreviewed.
 | `polities/paraguay capitals.0.name` | Asunción | أسونسيون |  |
 | `polities/paramara-dynasty name` | Paramara Dynasty | دولة برمار |  |
 | `polities/parthian-empire name` | Parthian Empire | الإمبراطورية الفرثية |  |
+| `polities/parthian-empire languages.0.name` | Koine Greek | اليونانية العامية المختلطة |  |
+| `polities/parthian-empire languages.1.name` | Parthian | لغة فرثية |  |
+| `polities/parthian-empire languages.2.name` | Aramaic | الآرامية |  |
+| `polities/parthian-empire languages.3.name` | Middle Persian | الفهلوية |  |
+| `polities/parthian-empire languages.4.name` | Babylonian | البابلية |  |
 | `polities/patani-kingdom name` | Patani Kingdom | مملكة فطاني |  |
 | `polities/patriarchate-of-aquileia name` | Patriarchate of Aquileia | **MISSING** |  |
 | `polities/peloponnesian-league name` | Peloponnesian League | الاتحاد البيلوبونيزي |  |
@@ -2363,6 +2473,7 @@ sets the entry back to unreviewed.
 | `polities/peoples-republic-of-bulgaria capitals.0.name` | Sofia | صوفيا |  |
 | `polities/peoples-republic-of-china name` | People's Republic of China | الصين |  |
 | `polities/peoples-republic-of-china capitals.0.name` | Beijing | بكين |  |
+| `polities/peoples-republic-of-china languages.0.name` | Putonghua | **MISSING** |  |
 | `polities/peoples-republic-of-kampuchea name` | People's Republic of Kampuchea | جمهورية كمبوتشيا الشعبية |  |
 | `polities/peoples-republic-of-kampuchea capitals.0.name` | Phnom Penh | بنوم بنه |  |
 | `polities/peoples-republic-of-zanzibar name` | People's Republic of Zanzibar | جمهورية زنجبار الشعبية |  |
@@ -2506,6 +2617,7 @@ sets the entry back to unreviewed.
 | `polities/pyu-city-states name` | Pyu City-States | دول مدينة بيو |  |
 | `polities/qajar-dynasty name` | Qajar Dynasty | القاجاريون |  |
 | `polities/qara-qoyunlu name` | Qara Qoyunlu | قره قويونلو |  |
+| `polities/qara-qoyunlu languages.0.name` | Persian | الفارسية |  |
 | `polities/qarmatians name` | Qarmatians | القرامطة |  |
 | `polities/qasim-khanate name` | Qasim Khanate | خانية قاسم |  |
 | `polities/qasim-khanate capitals.0.name` | Kasimov | كاسيموف |  |
@@ -2520,11 +2632,16 @@ sets the entry back to unreviewed.
 | `polities/qi-kingdom name` | Qi Kingdom | **MISSING** |  |
 | `polities/qin name` | Qin | تشين |  |
 | `polities/qin capitals.0.name` | Xianyang | **MISSING** |  |
+| `polities/qin languages.0.name` | Old Chinese | الصينية القديمة |  |
 | `polities/qin-dynasty name` | Qin Dynasty | سلالة تشين الحاكمة |  |
 | `polities/qin-dynasty capitals.0.name` | Xianyang | **MISSING** |  |
 | `polities/qing-dynasty name` | Qing Dynasty | سلالة تشينغ الحاكمة |  |
 | `polities/qing-dynasty capitals.0.name` | Shuntian Fu | **MISSING** |  |
 | `polities/qing-dynasty capitals.1.name` | Fengtian Fu | **MISSING** |  |
+| `polities/qing-dynasty languages.0.name` | Manchu | لغة المانشو |  |
+| `polities/qing-dynasty languages.1.name` | Tibetan | التبتية |  |
+| `polities/qing-dynasty languages.2.name` | Chinese | الصينية |  |
+| `polities/qing-dynasty languages.3.name` | Mongolian | المغولية |  |
 | `polities/qocho-kingdom name` | Qocho Kingdom | **MISSING** |  |
 | `polities/qocho-kingdom capitals.0.name` | Beiting | بشباليق |  |
 | `polities/rajahnate-of-cebu name` | Rajahnate of Cebu | **MISSING** |  |
@@ -2533,6 +2650,7 @@ sets the entry back to unreviewed.
 | `polities/rashidun-caliphate name` | Rashidun Caliphate | الخلافة الراشدة |  |
 | `polities/rashidun-caliphate capitals.0.name` | Medina | المدينة المنورة |  |
 | `polities/rashidun-caliphate capitals.1.name` | Kufa | الكوفة |  |
+| `polities/rashidun-caliphate languages.0.name` | Arabic | العربية |  |
 | `polities/rashtrakuta-dynasty name` | Rashtrakuta Dynasty | سلالة راشتراكوتا |  |
 | `polities/rashtrakuta-dynasty capitals.0.name` | Manyakheta | **MISSING** |  |
 | `polities/rasulid-dynasty name` | Rasulid Dynasty | الدولة الرسولية |  |
@@ -2583,6 +2701,8 @@ sets the entry back to unreviewed.
 | `polities/republic-of-china capitals.6.name` | Kuang-chou | **MISSING** |  |
 | `polities/republic-of-china capitals.7.name` | Beijing | بكين |  |
 | `polities/republic-of-china capitals.8.name` | Nan-ching | **MISSING** |  |
+| `polities/republic-of-china languages.0.name` | Old National Pronunciation | **MISSING** |  |
+| `polities/republic-of-china languages.1.name` | Standard Taiwanese Mandarin | المندرينية التايوانية القياسية |  |
 | `polities/republic-of-colombia name` | Republic of Colombia | كولومبيا |  |
 | `polities/republic-of-colombia capitals.0.name` | Bogotá | بوغوتا |  |
 | `polities/republic-of-costa-rica name` | Republic of Costa Rica | كوستاريكا |  |
@@ -2601,6 +2721,7 @@ sets the entry back to unreviewed.
 | `polities/republic-of-ecuador capitals.0.name` | Quito | كيتو |  |
 | `polities/republic-of-egypt name` | Republic of Egypt | جمهورية مصر |  |
 | `polities/republic-of-egypt capitals.0.name` | Cairo | القاهرة |  |
+| `polities/republic-of-egypt languages.0.name` | Arabic | العربية |  |
 | `polities/republic-of-el-salvador name` | Republic of El Salvador | السلفادور |  |
 | `polities/republic-of-el-salvador capitals.0.name` | San Salvador | سان سلفادور |  |
 | `polities/republic-of-estonia name` | Republic of Estonia | **MISSING** |  |
@@ -2621,14 +2742,19 @@ sets the entry back to unreviewed.
 | `polities/republic-of-iceland capitals.0.name` | Reykjavík | ريكيافيك |  |
 | `polities/republic-of-india name` | Republic of India | الهند |  |
 | `polities/republic-of-india capitals.0.name` | New Delhi | نيو دلهي |  |
+| `polities/republic-of-india languages.0.name` | Hindi | الهندية |  |
+| `polities/republic-of-india languages.1.name` | English | الإنجليزية |  |
 | `polities/republic-of-indonesia name` | Republic of Indonesia | إندونيسيا |  |
 | `polities/republic-of-indonesia capitals.0.name` | Jakarta | جاكرتا |  |
 | `polities/republic-of-indonesia capitals.1.name` | Bukittinggi | بوكيتنغي |  |
 | `polities/republic-of-indonesia capitals.2.name` | Yogyakarta | يوغياكارتا |  |
 | `polities/republic-of-indonesia capitals.3.name` | Jakarta | جاكرتا |  |
 | `polities/republic-of-iraq name` | Republic of Iraq | **MISSING** |  |
+| `polities/republic-of-iraq languages.0.name` | Arabic | العربية |  |
+| `polities/republic-of-iraq languages.1.name` | Kurdish language | الكردية |  |
 | `polities/republic-of-italy name` | Republic of Italy | إيطاليا |  |
 | `polities/republic-of-italy capitals.0.name` | Rome | روما |  |
+| `polities/republic-of-italy languages.0.name` | Italian | الإيطالية |  |
 | `polities/republic-of-kenya name` | Republic of Kenya | كينيا |  |
 | `polities/republic-of-kenya capitals.0.name` | Nairobi | نيروبي |  |
 | `polities/republic-of-korea name` | Republic of Korea | كوريا الجنوبية |  |
@@ -2673,6 +2799,7 @@ sets the entry back to unreviewed.
 | `polities/republic-of-suriname capitals.0.name` | Paramaribo | باراماريبو |  |
 | `polities/republic-of-syria name` | Republic of Syria | سوريا |  |
 | `polities/republic-of-syria capitals.0.name` | Damascus | دمشق |  |
+| `polities/republic-of-syria languages.0.name` | Arabic | العربية |  |
 | `polities/republic-of-tajikistan name` | Republic of Tajikistan | طاجيكستان |  |
 | `polities/republic-of-tajikistan capitals.0.name` | Dushanbe | دوشنبة |  |
 | `polities/republic-of-texas name` | Republic of Texas | جمهورية تكساس |  |
@@ -2696,6 +2823,7 @@ sets the entry back to unreviewed.
 | `polities/republic-of-tunisia capitals.0.name` | Tunis | تونس |  |
 | `polities/republic-of-turkey name` | Republic of Turkey | تركيا |  |
 | `polities/republic-of-turkey capitals.0.name` | Ankara | أنقرة |  |
+| `polities/republic-of-turkey languages.0.name` | Turkish | التركية |  |
 | `polities/republic-of-uganda name` | Republic of Uganda | أوغندا |  |
 | `polities/republic-of-uganda capitals.0.name` | Kampala | كامبالا |  |
 | `polities/republic-of-uryankhay name` | Republic of Uryankhay | **MISSING** |  |
@@ -2717,6 +2845,8 @@ sets the entry back to unreviewed.
 | `polities/republics-of-the-soviet-union name` | Republics of the Soviet Union | جمهوريات الاتحاد السوفيتي |  |
 | `polities/revolutionary-roman-republic name` | Revolutionary Roman Republic | الجمهورية الرومانية |  |
 | `polities/revolutionary-roman-republic capitals.0.name` | Rome | روما |  |
+| `polities/revolutionary-roman-republic languages.0.name` | French | الفرنسية |  |
+| `polities/revolutionary-roman-republic languages.1.name` | Italian | الإيطالية |  |
 | `polities/rhodes name` | Rhodes | رودس |  |
 | `polities/rhodesia name` | Rhodesia | رودسيا |  |
 | `polities/rhodesia capitals.0.name` | Harare | هراري |  |
@@ -2728,8 +2858,11 @@ sets the entry back to unreviewed.
 | `polities/roman-empire name` | Roman Empire | الإمبراطورية الرومانية |  |
 | `polities/roman-empire capitals.0.name` | Rome | روما |  |
 | `polities/roman-empire capitals.1.name` | ancient Roma | **MISSING** |  |
+| `polities/roman-empire languages.0.name` | Ancient Greek | الإغريقية |  |
+| `polities/roman-empire languages.1.name` | Latin | اللاتينية |  |
 | `polities/roman-kingdom name` | Roman Kingdom | المملكة الرومانية |  |
 | `polities/roman-republic name` | Roman Republic | الجمهورية الرومانية |  |
+| `polities/roman-republic languages.0.name` | Latin | اللاتينية |  |
 | `polities/romania name` | Romania | رومانيا |  |
 | `polities/romania capitals.0.name` | Bucharest | بوخارست |  |
 | `polities/rouran-khaganate name` | Rouran Khaganate | خاقانية روران |  |
@@ -2756,6 +2889,8 @@ sets the entry back to unreviewed.
 | `polities/saadi-sultanate capitals.0.name` | Fez | فاس |  |
 | `polities/sabaeans name` | Sabaeans | مملكة سبأ |  |
 | `polities/safavid-dynasty name` | Safavid Dynasty | السلالة الصفوية |  |
+| `polities/safavid-dynasty languages.0.name` | Turkic | الأتراكية |  |
+| `polities/safavid-dynasty languages.1.name` | Persian | الفارسية |  |
 | `polities/saffarid-dynasty name` | Saffarid Dynasty | الدولة الصفارية |  |
 | `polities/saffarid-dynasty capitals.0.name` | Zaranj | زرنج |  |
 | `polities/sagaing-kingdom name` | Sagaing Kingdom | مملكة ساجينغ |  |
@@ -2775,6 +2910,7 @@ sets the entry back to unreviewed.
 | `polities/samanid-empire name` | Samanid Empire | الدولة السامانية |  |
 | `polities/samanid-empire capitals.0.name` | Bukhara | بخارى |  |
 | `polities/samanid-empire capitals.1.name` | Samarkand | سمرقند |  |
+| `polities/samanid-empire languages.0.name` | Arabic | العربية |  |
 | `polities/samos-empire name` | Samo's Empire | **MISSING** |  |
 | `polities/samos-empire capitals.0.name` | Devín | ديفين |  |
 | `polities/samtskhe-saatabago name` | Samtskhe-Saatabago | أتابكية صامتسيخه |  |
@@ -2784,6 +2920,10 @@ sets the entry back to unreviewed.
 | `polities/sao-tome-and-principe capitals.0.name` | São Tomé | ساو تومي |  |
 | `polities/sarbadars name` | Sarbadars | سربداريون |  |
 | `polities/sasanian-empire name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `polities/sasanian-empire languages.0.name` | Koine Greek | اليونانية العامية المختلطة |  |
+| `polities/sasanian-empire languages.1.name` | Parthian | لغة فرثية |  |
+| `polities/sasanian-empire languages.2.name` | Aramaic | الآرامية |  |
+| `polities/sasanian-empire languages.3.name` | Middle Persian | الفهلوية |  |
 | `polities/satavahana-dynasty name` | Satavahana Dynasty | ساتافاهانا |  |
 | `polities/satavahana-dynasty capitals.0.name` | Amaravathi | أمراوتي |  |
 | `polities/saxe-altenburg name` | Saxe-Altenburg | دوقية سكسونيا ألتنبورغ |  |
@@ -2808,12 +2948,14 @@ sets the entry back to unreviewed.
 | `polities/second-hellenic-republic capitals.0.name` | Athens | أثينا |  |
 | `polities/second-mexican-empire name` | Second Mexican Empire | الإمبراطورية المكسيكية الثانية |  |
 | `polities/second-mexican-empire capitals.0.name` | Mexico City | مدينة مكسيكو |  |
+| `polities/second-mexican-empire languages.0.name` | Spanish | الإسبانية |  |
 | `polities/second-polish-republic name` | Second Polish Republic | الجمهورية البولندية الثانية |  |
 | `polities/second-polish-republic capitals.0.name` | Warsaw | وارسو |  |
 | `polities/second-republic-of-austria name` | Second Republic of Austria | تاريخ النمسا |  |
 | `polities/second-spanish-republic name` | Second Spanish Republic | الجمهورية الإسبانية الثانية |  |
 | `polities/second-syrian-republic name` | Second Syrian Republic | الجمهورية السورية الثانية |  |
 | `polities/second-syrian-republic capitals.0.name` | Damascus | دمشق |  |
+| `polities/second-syrian-republic languages.0.name` | Arabic | العربية |  |
 | `polities/seleucid-empire name` | Seleucid Empire | الإمبراطورية السلوقية |  |
 | `polities/seleucid-empire capitals.0.name` | Seleucia | سلوقية |  |
 | `polities/seleucid-empire capitals.1.name` | Babylon | بابل |  |
@@ -2842,6 +2984,7 @@ sets the entry back to unreviewed.
 | `polities/shun-dynasty capitals.0.name` | Xi'an | شيان |  |
 | `polities/shunga-empire name` | Shunga Empire | إمبراطورية شونغا |  |
 | `polities/shunga-empire capitals.0.name` | Pataliputra | باتاليبوترا |  |
+| `polities/shunga-empire languages.0.name` | Sanskrit | السنسكريتية |  |
 | `polities/shunten-dynasty name` | Shunten Dynasty | **MISSING** |  |
 | `polities/sierra-leone name` | Sierra Leone | سيراليون |  |
 | `polities/sierra-leone capitals.0.name` | Freetown | فريتاون |  |
@@ -2903,6 +3046,7 @@ sets the entry back to unreviewed.
 | `polities/sovereign-principality-of-the-united-netherlands capitals.0.name` | Amsterdam | أمستردام |  |
 | `polities/spanish-empire name` | Spanish Empire | الإمبراطورية الإسبانية |  |
 | `polities/spanish-empire capitals.0.name` | Madrid city | مجريط |  |
+| `polities/spanish-empire languages.0.name` | Spanish | الإسبانية |  |
 | `polities/spanish-nationalists name` | Spanish Nationalists | الجبهة القومية |  |
 | `polities/sri-lanka name` | Sri Lanka | سريلانكا |  |
 | `polities/srivijaya name` | Srivijaya | سريفيجايا |  |
@@ -2922,6 +3066,7 @@ sets the entry back to unreviewed.
 | `polities/strathclyde capitals.0.name` | Dumbarton | دمبارتون |  |
 | `polities/sui-dynasty name` | Sui Dynasty | مملكة سوي |  |
 | `polities/sui-dynasty capitals.0.name` | Chang'an | تشانغآن |  |
+| `polities/sui-dynasty languages.0.name` | Chinese | الصينية |  |
 | `polities/sukhothai-kingdom name` | Sukhothai Kingdom | مملكة سوكوتاي |  |
 | `polities/sulayhid-dynasty name` | Sulayhid Dynasty | الدولة الصليحية |  |
 | `polities/sultan-of-yogyakarta name` | Sultan of Yogyakarta | سلطنة يوجياكرتا |  |
@@ -2962,6 +3107,7 @@ sets the entry back to unreviewed.
 | `polities/sultanate-of-rum name` | Sultanate of Rum | دولة سلاجقة الروم |  |
 | `polities/sultanate-of-rum capitals.0.name` | Konya | قونية |  |
 | `polities/sultanate-of-rum capitals.1.name` | Nicaea | نيقية |  |
+| `polities/sultanate-of-rum languages.0.name` | Persian | الفارسية |  |
 | `polities/sultanate-of-sambaliung name` | Sultanate of Sambaliung | **MISSING** |  |
 | `polities/sultanate-of-sambas name` | Sultanate of Sambas | سلطنة سمباس |  |
 | `polities/sultanate-of-sambas capitals.0.name` | Sambas | **MISSING** |  |
@@ -3082,6 +3228,8 @@ sets the entry back to unreviewed.
 | `polities/tibetans name` | Tibetans | شعب التبت |  |
 | `polities/timurid-empire name` | Timurid Empire | الدولة التيمورية |  |
 | `polities/timurid-empire capitals.0.name` | Herat | هراة |  |
+| `polities/timurid-empire languages.0.name` | Chagatai | الجغتائية |  |
+| `polities/timurid-empire languages.1.name` | Persian | الفارسية |  |
 | `polities/togo name` | Togo | توغو |  |
 | `polities/togo capitals.0.name` | Lomé | لومي |  |
 | `polities/tokugawa-shogunate name` | Tokugawa Shogunate | شوغونية توكوغاوا |  |
@@ -3125,6 +3273,7 @@ sets the entry back to unreviewed.
 | `polities/umayyad-caliphate name` | Umayyad Caliphate | الدولة الأموية |  |
 | `polities/umayyad-caliphate capitals.0.name` | Damascus | دمشق |  |
 | `polities/umayyad-caliphate capitals.1.name` | Harran | حران |  |
+| `polities/umayyad-caliphate languages.0.name` | Arabic | العربية |  |
 | `polities/unified-silla name` | Unified Silla | مملكة شلا اللاحقة |  |
 | `polities/unified-silla capitals.0.name` | Gyeongju | غيونغجو |  |
 | `polities/union-of-myanmar name` | Union of Myanmar | **MISSING** |  |
@@ -3136,6 +3285,7 @@ sets the entry back to unreviewed.
 | `polities/united-arab-emirates capitals.0.name` | Abu Dhabi | أبو ظبي |  |
 | `polities/united-arab-republic name` | United Arab Republic | الجمهورية العربية المتحدة |  |
 | `polities/united-arab-republic capitals.0.name` | Cairo | القاهرة |  |
+| `polities/united-arab-republic languages.0.name` | Arabic | العربية |  |
 | `polities/united-kingdom name` | United Kingdom | المملكة المتحدة |  |
 | `polities/united-kingdom capitals.0.name` | London | لندن |  |
 | `polities/united-kingdoms-of-sweden-and-norway name` | United Kingdoms of Sweden and Norway | الاتحاد بين السويد والنرويج |  |
@@ -3150,11 +3300,17 @@ sets the entry back to unreviewed.
 | `polities/united-states-of-america capitals.0.name` | Washington, D.C. | واشنطن العاصمة |  |
 | `polities/united-states-of-america capitals.1.name` | Philadelphia | فيلادلفيا |  |
 | `polities/united-states-of-america capitals.2.name` | New York City | نيويورك |  |
+| `polities/united-states-of-america languages.0.name` | Spanish | الإسبانية |  |
+| `polities/united-states-of-america languages.1.name` | Carolinian | **MISSING** |  |
+| `polities/united-states-of-america languages.2.name` | Chamorro | لغة تشاموروية |  |
+| `polities/united-states-of-america languages.3.name` | Hawaiian | هاوائية |  |
+| `polities/united-states-of-america languages.4.name` | Samoan | الساموية |  |
 | `polities/united-states-of-colombia name` | United States of Colombia | الولايات المتحدة الكولومبية |  |
 | `polities/united-states-of-colombia capitals.0.name` | Bogotá | بوغوتا |  |
 | `polities/upper-burgundy name` | Upper Burgundy | **MISSING** |  |
 | `polities/upper-egypt name` | Upper Egypt | صعيد مصر |  |
 | `polities/uqaylid-dynasty name` | Uqaylid Dynasty | الدولة العقيلية |  |
+| `polities/uqaylid-dynasty languages.0.name` | Arabic | العربية |  |
 | `polities/usfurids name` | Usfurids | الدولة العصفورية |  |
 | `polities/utpala-dynasty name` | Utpala Dynasty | **MISSING** |  |
 | `polities/utpala-dynasty capitals.0.name` | Awantipora | **MISSING** |  |
@@ -3212,6 +3368,7 @@ sets the entry back to unreviewed.
 | `polities/western-roman-empire name` | Western Roman Empire | الإمبراطورية الرومانية الغربية |  |
 | `polities/western-roman-empire capitals.0.name` | Mediolanum | ميديولانوم |  |
 | `polities/western-roman-empire capitals.1.name` | Ravenna | **MISSING** |  |
+| `polities/western-roman-empire languages.0.name` | Latin | اللاتينية |  |
 | `polities/western-satraps name` | Western Satraps | **MISSING** |  |
 | `polities/western-satraps capitals.0.name` | Ujjain | أوجاين |  |
 | `polities/western-wei name` | Western Wei | **MISSING** |  |
@@ -3238,6 +3395,8 @@ sets the entry back to unreviewed.
 | `polities/xin-dynasty name` | Xin Dynasty | سلالة شين الحاكمة |  |
 | `polities/xin-dynasty capitals.0.name` | Chang'an | تشانغآن |  |
 | `polities/xiongnu name` | Xiongnu | شيونغنو |  |
+| `polities/xiongnu languages.0.name` | Hunnic | **MISSING** |  |
+| `polities/xiongnu languages.1.name` | Mongolian | المغولية |  |
 | `polities/xionites name` | Xionites | **MISSING** |  |
 | `polities/xu name` | Xu | **MISSING** |  |
 | `polities/yadava-dynasty name` | Yadava Dynasty | سلالة سيونا |  |
@@ -3268,6 +3427,7 @@ sets the entry back to unreviewed.
 | `polities/zambia capitals.0.name` | Lusaka | لوساكا |  |
 | `polities/zand-dynasty name` | Zand Dynasty | الدولة الزندية |  |
 | `polities/zand-dynasty capitals.0.name` | Shiraz | شيراز |  |
+| `polities/zand-dynasty languages.0.name` | Persian | الفارسية |  |
 | `polities/zaporozhian-cossacks name` | Zaporozhian Cossacks | قوزاق زاباروجيون |  |
 | `polities/zapotec-civilization name` | Zapotec Civilization | حضارة الزابوتيك |  |
 | `polities/zaydi-alid-dynasties name` | Zaydi Alid dynasties | علويو مزندران |  |
@@ -3280,6 +3440,7 @@ sets the entry back to unreviewed.
 | `polities/zheng capitals.0.name` | Huazhou District | مقاطعة هواجو |  |
 | `polities/zhongshan name` | Zhongshan | **MISSING** |  |
 | `polities/zhou-dynasty name` | Zhou Dynasty | سلالة تشو |  |
+| `polities/zhou-dynasty languages.0.name` | Old Chinese | الصينية القديمة |  |
 | `polities/zhu name` | Zhu | **MISSING** |  |
 | `polities/zimbabwe-rhodesia name` | Zimbabwe Rhodesia | **MISSING** |  |
 | `polities/zimbabwe-rhodesia capitals.0.name` | Harare | هراري |  |
@@ -3339,6 +3500,280 @@ sets the entry back to unreviewed.
 | `country_periods/egy-republic-of-egypt-1953 name` | Republic of Egypt | جمهورية مصر |  |
 | `country_periods/egy-united-arab-republic-1958 name` | United Arab Republic | الجمهورية العربية المتحدة |  |
 | `country_periods/egy-arab-republic-of-egypt-1973 name` | Arab Republic of Egypt | جمهورية مصر العربية |  |
+| `country_periods/irq-sumerian-city-states-2500bce name` | Sumerian City-States | سومر |  |
+| `country_periods/irq-akkadian-empire-2300bce name` | Akkadian Empire | الإمبراطورية الأكدية |  |
+| `country_periods/irq-babylonia-1750bce name` | Babylonia | بلاد بابل |  |
+| `country_periods/irq-assyria-1240bce name` | Assyria | آشور |  |
+| `country_periods/irq-neo-assyrian-empire-900bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
+| `country_periods/irq-assyrian-egypt-650bce name` | Assyrian Egypt | مصر تحت الحكم الآشوري |  |
+| `country_periods/irq-babylonia-615bce name` | Babylonia | بلاد بابل |  |
+| `country_periods/irq-neo-babylonian-empire-600bce name` | Neo-Babylonian Empire | الإمبراطورية البابلية الحديثة |  |
+| `country_periods/irq-achaemenid-empire-530bce name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
+| `country_periods/irq-ptolemaic-kingdom-326bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
+| `country_periods/irq-macedonian-empire-323bce name` | Macedonian Empire | مملكة مقدونيا |  |
+| `country_periods/irq-seleucid-empire-301bce name` | Seleucid Empire | الإمبراطورية السلوقية |  |
+| `country_periods/irq-parthian-empire-126bce name` | Parthian Empire | الإمبراطورية الفرثية |  |
+| `country_periods/irq-roman-empire-117 name` | Roman Empire | الإمبراطورية الرومانية |  |
+| `country_periods/irq-parthian-empire-127 name` | Parthian Empire | الإمبراطورية الفرثية |  |
+| `country_periods/irq-sasanian-empire-238 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `country_periods/irq-rashidun-caliphate-638 name` | Rashidun Caliphate | الخلافة الراشدة |  |
+| `country_periods/irq-umayyad-caliphate-666 name` | Umayyad Caliphate | الدولة الأموية |  |
+| `country_periods/irq-umayyad-caliphate-692 name` | Umayyad Caliphate | الدولة الأموية |  |
+| `country_periods/irq-abbasid-caliphate-751 name` | Abbasid Caliphate | الدولة العباسية |  |
+| `country_periods/irq-abbasid-caliphate-buyid-dynasty-947 name` | Abbasid Caliphate/Buyid Dynasty | **MISSING** |  |
+| `country_periods/irq-buyid-dynasty-970 name` | Buyid Dynasty | الدولة البويهية |  |
+| `country_periods/irq-great-seljuk-empire-1056 name` | Great Seljuk Empire | الدولة السلجوقية |  |
+| `country_periods/irq-abbasid-caliphate-1202 name` | Abbasid Caliphate | الدولة العباسية |  |
+| `country_periods/irq-mongol-empire-1260 name` | Mongol Empire | إمبراطورية المغول |  |
+| `country_periods/irq-ilkhanate-1294 name` | Ilkhanate | الدولة الإلخانية |  |
+| `country_periods/irq-jalayirid-sultanate-1344 name` | Jalayirid Sultanate | الدولة الجلائرية |  |
+| `country_periods/irq-timurid-empire-1402 name` | Timurid Empire | الدولة التيمورية |  |
+| `country_periods/irq-qara-qoyunlu-1415 name` | Qara Qoyunlu | قره قويونلو |  |
+| `country_periods/irq-aq-qoyunlu-1468 name` | Aq Qoyunlu | آق قويونلو |  |
+| `country_periods/irq-safavid-dynasty-1512 name` | Safavid Dynasty | السلالة الصفوية |  |
+| `country_periods/irq-ottoman-empire-1534 name` | Ottoman Empire | الدولة العثمانية |  |
+| `country_periods/irq-safavid-dynasty-1609 name` | Safavid Dynasty | السلالة الصفوية |  |
+| `country_periods/irq-ottoman-empire-1612 name` | Ottoman Empire | الدولة العثمانية |  |
+| `country_periods/irq-safavid-dynasty-1626 name` | Safavid Dynasty | السلالة الصفوية |  |
+| `country_periods/irq-ottoman-empire-1640 name` | Ottoman Empire | الدولة العثمانية |  |
+| `country_periods/irq-british-colonial-empire-1917 name` | British Colonial Empire | **MISSING** |  |
+| `country_periods/irq-british-africa-1919 name` | British Africa | أفريقيا البريطانية |  |
+| `country_periods/irq-british-colonial-empire-1920 name` | British Colonial Empire | **MISSING** |  |
+| `country_periods/irq-british-africa-1922 name` | British Africa | أفريقيا البريطانية |  |
+| `country_periods/irq-kingdom-of-iraq-1932 name` | Kingdom of Iraq | المملكة العراقية |  |
+| `country_periods/irq-british-empire-1943 name` | British Empire | الإمبراطورية البريطانية |  |
+| `country_periods/irq-kingdom-of-iraq-1947 name` | Kingdom of Iraq | المملكة العراقية |  |
+| `country_periods/irq-arab-federation-1958 name` | Arab Federation | الاتحاد العربي |  |
+| `country_periods/irq-iraqi-republic-1960 name` | Iraqi Republic | **MISSING** |  |
+| `country_periods/irq-united-states-of-america-2006 name` | United States of America | الولايات المتحدة |  |
+| `country_periods/irq-republic-of-iraq-2014 name` | Republic of Iraq | **MISSING** |  |
+| `country_periods/irn-median-kingdom-615bce name` | Median Kingdom | المملكة الميدية |  |
+| `country_periods/irn-achaemenid-empire-550bce name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
+| `country_periods/irn-ptolemaic-kingdom-326bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
+| `country_periods/irn-macedonian-empire-323bce name` | Macedonian Empire | مملكة مقدونيا |  |
+| `country_periods/irn-seleucid-empire-307bce name` | Seleucid Empire | الإمبراطورية السلوقية |  |
+| `country_periods/irn-parthian-empire-164bce name` | Parthian Empire | الإمبراطورية الفرثية |  |
+| `country_periods/irn-sasanian-empire-238 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `country_periods/irn-rashidun-caliphate-644 name` | Rashidun Caliphate | الخلافة الراشدة |  |
+| `country_periods/irn-umayyad-caliphate-666 name` | Umayyad Caliphate | الدولة الأموية |  |
+| `country_periods/irn-abbasid-caliphate-750 name` | Abbasid Caliphate | الدولة العباسية |  |
+| `country_periods/irn-zaydi-alid-dynasties-870 name` | Zaydi Alid dynasties | علويو مزندران |  |
+| `country_periods/irn-abbasid-caliphate-875 name` | Abbasid Caliphate | الدولة العباسية |  |
+| `country_periods/irn-samanid-empire-911 name` | Samanid Empire | الدولة السامانية |  |
+| `country_periods/irn-buyid-dynasty-970 name` | Buyid Dynasty | الدولة البويهية |  |
+| `country_periods/irn-ghaznavid-empire-1028 name` | Ghaznavid Empire | الدولة الغزنوية |  |
+| `country_periods/irn-great-seljuk-empire-1040 name` | Great Seljuk Empire | الدولة السلجوقية |  |
+| `country_periods/irn-khwarezmid-empire-1202 name` | Khwarezmid Empire | الدولة الخوارزمية |  |
+| `country_periods/irn-mongol-empire-1236 name` | Mongol Empire | إمبراطورية المغول |  |
+| `country_periods/irn-ilkhanate-1294 name` | Ilkhanate | الدولة الإلخانية |  |
+| `country_periods/irn-jalayirid-sultanate-1344 name` | Jalayirid Sultanate | الدولة الجلائرية |  |
+| `country_periods/irn-timurid-empire-1395 name` | Timurid Empire | الدولة التيمورية |  |
+| `country_periods/irn-aq-qoyunlu-1475 name` | Aq Qoyunlu | آق قويونلو |  |
+| `country_periods/irn-safavid-dynasty-1507 name` | Safavid Dynasty | السلالة الصفوية |  |
+| `country_periods/irn-hotaki-dynasty-1727 name` | Hotaki Dynasty | الدولة الهوتكية |  |
+| `country_periods/irn-afsharid-iran-1734 name` | Afsharid Iran | الدولة الأفشارية |  |
+| `country_periods/irn-zand-dynasty-1757 name` | Zand Dynasty | الدولة الزندية |  |
+| `country_periods/irn-qajar-dynasty-1788 name` | Qajar Dynasty | القاجاريون |  |
+| `country_periods/irn-dutch-east-indies-1895 name` | Dutch East Indies | الهند الشرقية الهولندية |  |
+| `country_periods/irn-qajar-dynasty-1898 name` | Qajar Dynasty | القاجاريون |  |
+| `country_periods/irn-pahlavi-dynasty-1924 name` | Pahlavi Dynasty | السلالة البهلوية |  |
+| `country_periods/irn-british-colonial-empire-1942 name` | British Colonial Empire | **MISSING** |  |
+| `country_periods/irn-british-empire-1943 name` | British Empire | الإمبراطورية البريطانية |  |
+| `country_periods/irn-pahlavi-dynasty-1946 name` | Pahlavi Dynasty | السلالة البهلوية |  |
+| `country_periods/irn-islamic-republic-of-iran-1979 name` | Islamic Republic of Iran | إيران |  |
+| `country_periods/sau-rashidun-caliphate-633 name` | Rashidun Caliphate | الخلافة الراشدة |  |
+| `country_periods/sau-umayyad-caliphate-666 name` | Umayyad Caliphate | الدولة الأموية |  |
+| `country_periods/sau-abbasid-caliphate-751 name` | Abbasid Caliphate | الدولة العباسية |  |
+| `country_periods/sau-emirate-of-diriyah-1788 name` | Emirate of Diriyah | الدولة السعودية الأولى |  |
+| `country_periods/sau-ottoman-empire-1820 name` | Ottoman Empire | الدولة العثمانية |  |
+| `country_periods/sau-emirate-of-nejd-1825 name` | Emirate of Nejd | الدولة السعودية الثانية |  |
+| `country_periods/sau-muhammad-ali-dynasty-1840 name` | Muhammad Ali Dynasty | الأسرة العلوية |  |
+| `country_periods/sau-emirate-of-jabal-shammar-1842 name` | Emirate of Jabal Shammar | إمارة آل رشيد |  |
+| `country_periods/sau-emirate-of-nejd-1846 name` | Emirate of Nejd | الدولة السعودية الثانية |  |
+| `country_periods/sau-emirate-of-jabal-shammar-1895 name` | Emirate of Jabal Shammar | إمارة آل رشيد |  |
+| `country_periods/sau-third-saudi-state-1905 name` | Third Saudi State | الدولة السعودية الثالثة |  |
+| `country_periods/sau-kingdom-of-hejaz-and-nejd-1926 name` | Kingdom of Hejaz and Nejd | **MISSING** |  |
+| `country_periods/sau-kingdom-of-saudi-arabia-1936 name` | Kingdom of Saudi Arabia | السعودية |  |
+| `country_periods/syr-hyksos-1700bce name` | Hyksos | هكسوس |  |
+| `country_periods/syr-new-kingdom-of-egypt-1500bce name` | New Kingdom of Egypt | الإمبراطورية المصرية |  |
+| `country_periods/syr-neo-assyrian-empire-800bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
+| `country_periods/syr-assyrian-egypt-650bce name` | Assyrian Egypt | مصر تحت الحكم الآشوري |  |
+| `country_periods/syr-neo-assyrian-empire-615bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
+| `country_periods/syr-neo-babylonian-empire-600bce name` | Neo-Babylonian Empire | الإمبراطورية البابلية الحديثة |  |
+| `country_periods/syr-achaemenid-empire-530bce name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
+| `country_periods/syr-ptolemaic-kingdom-331bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
+| `country_periods/syr-laomedon-323bce name` | Laomedon | **MISSING** |  |
+| `country_periods/syr-macedonian-empire-318bce name` | Macedonian Empire | مملكة مقدونيا |  |
+| `country_periods/syr-ptolemaic-kingdom-301bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
+| `country_periods/syr-seleucid-empire-218bce name` | Seleucid Empire | الإمبراطورية السلوقية |  |
+| `country_periods/syr-ptolemaic-kingdom-216bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
+| `country_periods/syr-seleucid-empire-197bce name` | Seleucid Empire | الإمبراطورية السلوقية |  |
+| `country_periods/syr-kingdom-of-armenia-77bce name` | Kingdom of Armenia | مملكة أرمينيا |  |
+| `country_periods/syr-nabataeans-66bce name` | Nabataeans | الأنباط |  |
+| `country_periods/syr-roman-republic-63bce name` | Roman Republic | الجمهورية الرومانية |  |
+| `country_periods/syr-parthian-empire-40bce name` | Parthian Empire | الإمبراطورية الفرثية |  |
+| `country_periods/syr-roman-republic-36bce name` | Roman Republic | الجمهورية الرومانية |  |
+| `country_periods/syr-ptolemaic-kingdom-31bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
+| `country_periods/syr-roman-empire-30bce name` | Roman Empire | الإمبراطورية الرومانية |  |
+| `country_periods/syr-palmyrene-empire-261 name` | Palmyrene Empire | مملكة تدمر |  |
+| `country_periods/syr-roman-empire-270 name` | Roman Empire | الإمبراطورية الرومانية |  |
+| `country_periods/syr-eastern-roman-empire-395 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
+| `country_periods/syr-sasanian-empire-617 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `country_periods/syr-eastern-roman-empire-627 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
+| `country_periods/syr-byzantine-empire-633 name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
+| `country_periods/syr-rashidun-caliphate-634 name` | Rashidun Caliphate | الخلافة الراشدة |  |
+| `country_periods/syr-umayyad-caliphate-656 name` | Umayyad Caliphate | الدولة الأموية |  |
+| `country_periods/syr-abbasid-caliphate-751 name` | Abbasid Caliphate | الدولة العباسية |  |
+| `country_periods/syr-tulunids-878 name` | Tulunids | السلالة الطولونية |  |
+| `country_periods/syr-abbasid-caliphate-911 name` | Abbasid Caliphate | الدولة العباسية |  |
+| `country_periods/syr-fatimid-caliphate-970 name` | Fatimid Caliphate | الدولة الفاطمية |  |
+| `country_periods/syr-uqaylid-dynasty-1028 name` | Uqaylid Dynasty | الدولة العقيلية |  |
+| `country_periods/syr-great-seljuk-empire-1072 name` | Great Seljuk Empire | الدولة السلجوقية |  |
+| `country_periods/syr-zengid-dynasty-1139 name` | Zengid Dynasty | الدولة الزنكية |  |
+| `country_periods/syr-ayyubid-sultanate-1177 name` | Ayyubid Sultanate | الدولة الأيوبية |  |
+| `country_periods/syr-mamluk-sultanate-1241 name` | Mamluk Sultanate | الدولة المملوكية |  |
+| `country_periods/syr-mongol-empire-1260 name` | Mongol Empire | إمبراطورية المغول |  |
+| `country_periods/syr-mamluk-sultanate-1272 name` | Mamluk Sultanate | الدولة المملوكية |  |
+| `country_periods/syr-ottoman-empire-1519 name` | Ottoman Empire | الدولة العثمانية |  |
+| `country_periods/syr-muhammad-ali-dynasty-1834 name` | Muhammad Ali Dynasty | الأسرة العلوية |  |
+| `country_periods/syr-ottoman-empire-1842 name` | Ottoman Empire | الدولة العثمانية |  |
+| `country_periods/syr-kingdom-of-hejaz-1918 name` | Kingdom of Hejaz | مملكة الحجاز |  |
+| `country_periods/syr-french-mandate-for-syria-and-lebanon-1920 name` | French Mandate for Syria and Lebanon | الانتداب الفرنسي على سوريا ولبنان |  |
+| `country_periods/syr-second-syrian-republic-1946 name` | Second Syrian Republic | الجمهورية السورية الثانية |  |
+| `country_periods/syr-united-arab-republic-1958 name` | United Arab Republic | الجمهورية العربية المتحدة |  |
+| `country_periods/syr-republic-of-syria-1961 name` | Republic of Syria | سوريا |  |
+| `country_periods/syr-syrian-arab-republic-1963 name` | Syrian Arab Republic | سوريا البعثية |  |
+| `country_periods/tur-hittites-1300bce name` | Hittites | حيثيون |  |
+| `country_periods/tur-phrygia-900bce name` | Phrygia | فريجيا |  |
+| `country_periods/tur-lydia-630bce name` | Lydia | لوذية |  |
+| `country_periods/tur-achaemenid-empire-540bce name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
+| `country_periods/tur-macedonian-empire-333bce name` | Macedonian Empire | مملكة مقدونيا |  |
+| `country_periods/tur-ptolemaic-kingdom-331bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
+| `country_periods/tur-macedonian-empire-323bce name` | Macedonian Empire | مملكة مقدونيا |  |
+| `country_periods/tur-kingdom-of-lysimachus-301bce name` | Kingdom of Lysimachus | ليسيماخوس |  |
+| `country_periods/tur-seleucid-empire-281bce name` | Seleucid Empire | الإمبراطورية السلوقية |  |
+| `country_periods/tur-galatia-279bce name` | Galatia | غلاطية |  |
+| `country_periods/tur-kingdom-of-pontus-126bce name` | Kingdom of Pontus | مملكة البنطس |  |
+| `country_periods/tur-galatia-77bce name` | Galatia | غلاطية |  |
+| `country_periods/tur-roman-empire-25bce name` | Roman Empire | الإمبراطورية الرومانية |  |
+| `country_periods/tur-palmyrene-empire-261 name` | Palmyrene Empire | مملكة تدمر |  |
+| `country_periods/tur-roman-empire-270 name` | Roman Empire | الإمبراطورية الرومانية |  |
+| `country_periods/tur-eastern-roman-empire-395 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
+| `country_periods/tur-sasanian-empire-617 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `country_periods/tur-eastern-roman-empire-627 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
+| `country_periods/tur-byzantine-empire-633 name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
+| `country_periods/tur-great-seljuk-empire-1085 name` | Great Seljuk Empire | الدولة السلجوقية |  |
+| `country_periods/tur-sultanate-of-rum-1094 name` | Sultanate of Rum | دولة سلاجقة الروم |  |
+| `country_periods/tur-mongol-empire-1260 name` | Mongol Empire | إمبراطورية المغول |  |
+| `country_periods/tur-ilkhanate-1294 name` | Ilkhanate | الدولة الإلخانية |  |
+| `country_periods/tur-germiyanids-1363 name` | Germiyanids | كرمايان |  |
+| `country_periods/tur-timurid-empire-1402 name` | Timurid Empire | الدولة التيمورية |  |
+| `country_periods/tur-germiyanids-1407 name` | Germiyanids | كرمايان |  |
+| `country_periods/tur-aq-qoyunlu-1440 name` | Aq Qoyunlu | آق قويونلو |  |
+| `country_periods/tur-ottoman-empire-1463 name` | Ottoman Empire | الدولة العثمانية |  |
+| `country_periods/tur-republic-of-turkey-1924 name` | Republic of Turkey | تركيا |  |
+| `country_periods/chn-zhou-dynasty-1000bce name` | Zhou Dynasty | سلالة تشو |  |
+| `country_periods/chn-yan-750bce name` | Yan | يان |  |
+| `country_periods/chn-zhao-404bce name` | Zhao | تشاو |  |
+| `country_periods/chn-zhongshan-366bce name` | Zhongshan | **MISSING** |  |
+| `country_periods/chn-wei-291bce name` | Wei | **MISSING** |  |
+| `country_periods/chn-qin-222bce name` | Qin | تشين |  |
+| `country_periods/chn-qin-dynasty-218bce name` | Qin Dynasty | سلالة تشين الحاكمة |  |
+| `country_periods/chn-xiongnu-208bce name` | Xiongnu | شيونغنو |  |
+| `country_periods/chn-yan-206bce name` | Yan | يان |  |
+| `country_periods/chn-han-dynasty-203bce name` | Han Dynasty | سلالة هان الحاكمة |  |
+| `country_periods/chn-han-dynasty-30 name` | Han Dynasty | سلالة هان الحاكمة |  |
+| `country_periods/chn-cao-wei-224 name` | Cao Wei | مملكة تساو واي |  |
+| `country_periods/chn-western-jin-265 name` | Western Jin | أسرة جين |  |
+| `country_periods/chn-former-yan-337 name` | Former Yan | سلالة يان السابقة |  |
+| `country_periods/chn-former-qin-371 name` | Former Qin | سلالة تشين السابقة |  |
+| `country_periods/chn-later-yan-387 name` | Later Yan | سلالة يان المتأخرة |  |
+| `country_periods/chn-northern-wei-402 name` | Northern Wei | وي الشمالية |  |
+| `country_periods/chn-eastern-wei-534 name` | Eastern Wei | سلالة وي الشرقية |  |
+| `country_periods/chn-northern-qi-555 name` | Northern Qi | تشي الشمالية |  |
+| `country_periods/chn-northern-zhou-577 name` | Northern Zhou | زو الشمالية |  |
+| `country_periods/chn-sui-dynasty-587 name` | Sui Dynasty | مملكة سوي |  |
+| `country_periods/chn-gao-kaidao-623 name` | Gao Kaidao | **MISSING** |  |
+| `country_periods/chn-tang-dynasty-626 name` | Tang Dynasty | سلالة تانغ الحاكمة |  |
+| `country_periods/chn-yan-kingdom-911 name` | Yan Kingdom | **MISSING** |  |
+| `country_periods/chn-former-jin-922 name` | Former Jin | **MISSING** |  |
+| `country_periods/chn-later-tang-926 name` | Later Tang | سلالة تانغ المتأخرة الحاكمة |  |
+| `country_periods/chn-liao-dynasty-936 name` | Liao Dynasty | مملكة لياو |  |
+| `country_periods/chn-great-jin-1126 name` | Great Jin | سلالة جين الحاكمة |  |
+| `country_periods/chn-mongol-empire-1216 name` | Mongol Empire | إمبراطورية المغول |  |
+| `country_periods/chn-yuan-dynasty-1294 name` | Yuan Dynasty | سلالة يوان الحاكمة |  |
+| `country_periods/chn-ming-dynasty-1375 name` | Ming Dynasty | سلالة مينغ الحاكمة |  |
+| `country_periods/chn-qing-dynasty-1645 name` | Qing Dynasty | سلالة تشينغ الحاكمة |  |
+| `country_periods/chn-republic-of-china-1912 name` | Republic of China | جمهورية الصين |  |
+| `country_periods/chn-empire-of-china-1916 name` | Empire of China | إمبراطورية الصين |  |
+| `country_periods/chn-kuomintang-1917 name` | Kuomintang | الكومينتانغ |  |
+| `country_periods/chn-kuomintang-1928 name` | Kuomintang | الكومينتانغ |  |
+| `country_periods/chn-republic-of-china-1930 name` | Republic of China | جمهورية الصين |  |
+| `country_periods/chn-empire-of-japan-1938 name` | Empire of Japan | إمبراطورية اليابان |  |
+| `country_periods/chn-republic-of-china-1946 name` | Republic of China | جمهورية الصين |  |
+| `country_periods/chn-communist-party-of-china-1949 name` | Communist Party of China | **MISSING** |  |
+| `country_periods/chn-peoples-republic-of-china-1950 name` | People's Republic of China | الصين |  |
+| `country_periods/ind-janapada-of-kuru-600bce name` | Janapada of Kuru | **MISSING** |  |
+| `country_periods/ind-nanda-empire-333bce name` | Nanda Empire | إمبراطورية ناندا |  |
+| `country_periods/ind-maurya-empire-318bce name` | Maurya Empire | الإمبراطورية الماورية |  |
+| `country_periods/ind-mahameghavahana-dynasty-170bce name` | Mahameghavahana Dynasty | **MISSING** |  |
+| `country_periods/ind-greco-bactrian-kingdom-164bce name` | Greco-Bactrian Kingdom | مملكة إغريقية بخترية |  |
+| `country_periods/ind-indo-greeks-126bce name` | Indo-Greeks | المملكة الهندية الإغريقية |  |
+| `country_periods/ind-shunga-empire-91bce name` | Shunga Empire | إمبراطورية شونغا |  |
+| `country_periods/ind-kanva-dynasty-66bce name` | Kanva Dynasty | **MISSING** |  |
+| `country_periods/ind-kushan-empire-91 name` | Kushan Empire | الإمبراطورية الكوشانية |  |
+| `country_periods/ind-eastern-kushans-238 name` | Eastern Kushans | **MISSING** |  |
+| `country_periods/ind-yaudheya-republic-306 name` | Yaudheya Republic | **MISSING** |  |
+| `country_periods/ind-gupta-empire-378 name` | Gupta Empire | إمبراطورية جوبتا |  |
+| `country_periods/ind-harshas-empire-612 name` | Harsha's Empire | إمبراطورية هارشا |  |
+| `country_periods/ind-kannauj-varman-dynasty-732 name` | Kannauj-Varman Dynasty | **MISSING** |  |
+| `country_periods/ind-pala-empire-825 name` | Pala Empire | إمبراطورية بالا |  |
+| `country_periods/ind-ghaznavid-empire-1028 name` | Ghaznavid Empire | الدولة الغزنوية |  |
+| `country_periods/ind-ghurid-dynasty-1192 name` | Ghurid Dynasty | غوريون |  |
+| `country_periods/ind-mamluk-dynasty-1210 name` | Mamluk Dynasty | مماليك الهند |  |
+| `country_periods/ind-khalji-dynasty-1294 name` | Khalji Dynasty | الدولة الخلجية |  |
+| `country_periods/ind-tughlaq-dynasty-1326 name` | Tughlaq Dynasty | الدولة التغلقية |  |
+| `country_periods/ind-timurid-empire-1402 name` | Timurid Empire | الدولة التيمورية |  |
+| `country_periods/ind-tughlaq-dynasty-1407 name` | Tughlaq Dynasty | الدولة التغلقية |  |
+| `country_periods/ind-sayyid-dynasty-1415 name` | Sayyid Dynasty | بنو سيد |  |
+| `country_periods/ind-lodi-dynasty-1453 name` | Lodi Dynasty | لودهيون |  |
+| `country_periods/ind-mughal-empire-1529 name` | Mughal Empire | سلطنة مغول الهند |  |
+| `country_periods/ind-sur-empire-1540 name` | Sur Empire | صوريون |  |
+| `country_periods/ind-mughal-empire-1556 name` | Mughal Empire | سلطنة مغول الهند |  |
+| `country_periods/ind-afsharid-iran-1741 name` | Afsharid Iran | الدولة الأفشارية |  |
+| `country_periods/ind-mughal-empire-1744 name` | Mughal Empire | سلطنة مغول الهند |  |
+| `country_periods/ind-british-raj-1859 name` | British Raj | الراج البريطاني |  |
+| `country_periods/ind-republic-of-india-1947 name` | Republic of India | الهند |  |
+| `country_periods/ita-etruscans-750bce name` | Etruscans | إترورية |  |
+| `country_periods/ita-roman-republic-337bce name` | Roman Republic | الجمهورية الرومانية |  |
+| `country_periods/ita-roman-empire-31bce name` | Roman Empire | الإمبراطورية الرومانية |  |
+| `country_periods/ita-western-roman-empire-395 name` | Western Roman Empire | الإمبراطورية الرومانية الغربية |  |
+| `country_periods/ita-visigoths-407 name` | Visigoths | قوط غربيون |  |
+| `country_periods/ita-western-roman-empire-414 name` | Western Roman Empire | الإمبراطورية الرومانية الغربية |  |
+| `country_periods/ita-vandal-kingdom-455 name` | Vandal Kingdom | المملكة الوندالية |  |
+| `country_periods/ita-western-roman-empire-458 name` | Western Roman Empire | الإمبراطورية الرومانية الغربية |  |
+| `country_periods/ita-ostrogothic-kingdom-500 name` | Ostrogothic Kingdom | مملكة القوط الشرقيين |  |
+| `country_periods/ita-eastern-roman-empire-540 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
+| `country_periods/ita-ostrogothic-kingdom-546 name` | Ostrogothic Kingdom | مملكة القوط الشرقيين |  |
+| `country_periods/ita-eastern-roman-empire-555 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
+| `country_periods/ita-byzantine-empire-633 name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
+| `country_periods/ita-papal-states-755 name` | Papal States | الدولة البابوية |  |
+| `country_periods/ita-revolutionary-roman-republic-1799 name` | Revolutionary Roman Republic | الجمهورية الرومانية |  |
+| `country_periods/ita-papal-states-1800 name` | Papal States | الدولة البابوية |  |
+| `country_periods/ita-first-french-empire-1809 name` | First French Empire | الإمبراطورية الفرنسية الأولى |  |
+| `country_periods/ita-papal-states-1814 name` | Papal States | الدولة البابوية |  |
+| `country_periods/ita-kingdom-of-italy-1871 name` | Kingdom of Italy | مملكة إيطاليا |  |
+| `country_periods/ita-kingdom-of-italy-1945 name` | Kingdom of Italy | مملكة إيطاليا |  |
+| `country_periods/ita-republic-of-italy-1946 name` | Republic of Italy | إيطاليا |  |
+| `country_periods/mex-aztec-triple-alliance-1450 name` | Aztec Triple Alliance | إمبراطورية الآزتيك |  |
+| `country_periods/mex-spanish-empire-1521 name` | Spanish Empire | الإمبراطورية الإسبانية |  |
+| `country_periods/mex-first-mexican-empire-1822 name` | First Mexican Empire | الإمبراطورية المكسيكية الأولى |  |
+| `country_periods/mex-federated-republic-of-mexico-1824 name` | Federated Republic of Mexico | الجمهورية المكسيكية الأولى |  |
+| `country_periods/mex-centralist-republic-of-mexico-1836 name` | Centralist Republic of Mexico | جمهورية المكسيك المركزية |  |
+| `country_periods/mex-second-federal-republic-of-mexico-1846 name` | Second Federal Republic of Mexico | جمهورية المكسيك الاتحادية الثانية |  |
+| `country_periods/mex-second-mexican-empire-1865 name` | Second Mexican Empire | الإمبراطورية المكسيكية الثانية |  |
+| `country_periods/mex-mexico-1868 name` | Mexico | المكسيك |  |
+| `country_periods/mex-mexico-1920 name` | Mexico | المكسيك |  |
 | `images/img-heraclius alt` | Gold solidus of Heraclius with his son Heraclius Constantine | دينار ذهبي لهرقل مع ابنه هرقل قسطنطين |  |
 | `images/img-khosrow-ii alt` | Gold coin of Khosrow II | عملة ذهبية لكسرى الثاني |  |
 | `images/img-yazdegerd-iii alt` | Silver coin of Yazdegerd III | عملة فضية ليزدجرد الثالث |  |

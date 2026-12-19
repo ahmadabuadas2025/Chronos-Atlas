@@ -1174,5 +1174,6581 @@
     "source_ids": [
       "cliopatria"
     ]
+  },
+  {
+    "id": "irq-sumerian-city-states-2500bce",
+    "iso": "irq",
+    "polity_id": "sumerian-city-states",
+    "name": {
+      "en": "Sumerian City-States",
+      "ar": "سومر",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2500,
+      "end": -2301
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-akkadian-empire-2300bce",
+    "iso": "irq",
+    "polity_id": "akkadian-empire",
+    "name": {
+      "en": "Akkadian Empire",
+      "ar": "الإمبراطورية الأكدية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2300,
+      "end": -2101
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-babylonia-1750bce",
+    "iso": "irq",
+    "polity_id": "babylonia",
+    "name": {
+      "en": "Babylonia",
+      "ar": "بلاد بابل",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1750,
+      "end": -1241
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-assyria-1240bce",
+    "iso": "irq",
+    "polity_id": "assyria",
+    "name": {
+      "en": "Assyria",
+      "ar": "آشور",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1240,
+      "end": -1001
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-neo-assyrian-empire-900bce",
+    "iso": "irq",
+    "polity_id": "neo-assyrian-empire",
+    "name": {
+      "en": "Neo-Assyrian Empire",
+      "ar": "الإمبراطورية الآشورية الحديثة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -900,
+      "end": -651
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-assyrian-egypt-650bce",
+    "iso": "irq",
+    "polity_id": "assyrian-egypt",
+    "name": {
+      "en": "Assyrian Egypt",
+      "ar": "مصر تحت الحكم الآشوري",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -650,
+      "end": -616
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-babylonia-615bce",
+    "iso": "irq",
+    "polity_id": "babylonia",
+    "name": {
+      "en": "Babylonia",
+      "ar": "بلاد بابل",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -615,
+      "end": -601
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-neo-babylonian-empire-600bce",
+    "iso": "irq",
+    "polity_id": "neo-babylonian-empire",
+    "name": {
+      "en": "Neo-Babylonian Empire",
+      "ar": "الإمبراطورية البابلية الحديثة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -600,
+      "end": -531
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-achaemenid-empire-530bce",
+    "iso": "irq",
+    "polity_id": "achaemenid-empire",
+    "name": {
+      "en": "Achaemenid Empire",
+      "ar": "الإمبراطورية الأخمينية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -530,
+      "end": -327
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-ptolemaic-kingdom-326bce",
+    "iso": "irq",
+    "polity_id": "ptolemaic-kingdom",
+    "name": {
+      "en": "Ptolemaic Kingdom",
+      "ar": "المملكة البطلمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -326,
+      "end": -324
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-macedonian-empire-323bce",
+    "iso": "irq",
+    "polity_id": "macedonian-empire",
+    "name": {
+      "en": "Macedonian Empire",
+      "ar": "مملكة مقدونيا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -323,
+      "end": -302
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-seleucid-empire-301bce",
+    "iso": "irq",
+    "polity_id": "seleucid-empire",
+    "name": {
+      "en": "Seleucid Empire",
+      "ar": "الإمبراطورية السلوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -301,
+      "end": -127
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-parthian-empire-126bce",
+    "iso": "irq",
+    "polity_id": "parthian-empire",
+    "name": {
+      "en": "Parthian Empire",
+      "ar": "الإمبراطورية الفرثية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -126,
+      "end": 116
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-roman-empire-117",
+    "iso": "irq",
+    "polity_id": "roman-empire",
+    "name": {
+      "en": "Roman Empire",
+      "ar": "الإمبراطورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 117,
+      "end": 126
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-parthian-empire-127",
+    "iso": "irq",
+    "polity_id": "parthian-empire",
+    "name": {
+      "en": "Parthian Empire",
+      "ar": "الإمبراطورية الفرثية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 127,
+      "end": 237
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-sasanian-empire-238",
+    "iso": "irq",
+    "polity_id": "sasanian-empire",
+    "name": {
+      "en": "Sasanian Empire",
+      "ar": "الإمبراطورية الساسانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 238,
+      "end": 637
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-rashidun-caliphate-638",
+    "iso": "irq",
+    "polity_id": "rashidun-caliphate",
+    "name": {
+      "en": "Rashidun Caliphate",
+      "ar": "الخلافة الراشدة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 638,
+      "end": 665
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-umayyad-caliphate-666",
+    "iso": "irq",
+    "polity_id": "umayyad-caliphate",
+    "name": {
+      "en": "Umayyad Caliphate",
+      "ar": "الدولة الأموية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 666,
+      "end": 681
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-umayyad-caliphate-692",
+    "iso": "irq",
+    "polity_id": "umayyad-caliphate",
+    "name": {
+      "en": "Umayyad Caliphate",
+      "ar": "الدولة الأموية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 692,
+      "end": 750
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-abbasid-caliphate-751",
+    "iso": "irq",
+    "polity_id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 751,
+      "end": 946
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-abbasid-caliphate-buyid-dynasty-947",
+    "iso": "irq",
+    "polity_id": "abbasid-caliphate-buyid-dynasty",
+    "name": {
+      "en": "Abbasid Caliphate/Buyid Dynasty",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 947,
+      "end": 969
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-buyid-dynasty-970",
+    "iso": "irq",
+    "polity_id": "buyid-dynasty",
+    "name": {
+      "en": "Buyid Dynasty",
+      "ar": "الدولة البويهية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 970,
+      "end": 1055
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-great-seljuk-empire-1056",
+    "iso": "irq",
+    "polity_id": "great-seljuk-empire",
+    "name": {
+      "en": "Great Seljuk Empire",
+      "ar": "الدولة السلجوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1056,
+      "end": 1201
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-abbasid-caliphate-1202",
+    "iso": "irq",
+    "polity_id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1202,
+      "end": 1259
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-mongol-empire-1260",
+    "iso": "irq",
+    "polity_id": "mongol-empire",
+    "name": {
+      "en": "Mongol Empire",
+      "ar": "إمبراطورية المغول",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1260,
+      "end": 1293
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-ilkhanate-1294",
+    "iso": "irq",
+    "polity_id": "ilkhanate",
+    "name": {
+      "en": "Ilkhanate",
+      "ar": "الدولة الإلخانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1294,
+      "end": 1343
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-jalayirid-sultanate-1344",
+    "iso": "irq",
+    "polity_id": "jalayirid-sultanate",
+    "name": {
+      "en": "Jalayirid Sultanate",
+      "ar": "الدولة الجلائرية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1344,
+      "end": 1401
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-timurid-empire-1402",
+    "iso": "irq",
+    "polity_id": "timurid-empire",
+    "name": {
+      "en": "Timurid Empire",
+      "ar": "الدولة التيمورية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1402,
+      "end": 1414
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-qara-qoyunlu-1415",
+    "iso": "irq",
+    "polity_id": "qara-qoyunlu",
+    "name": {
+      "en": "Qara Qoyunlu",
+      "ar": "قره قويونلو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1415,
+      "end": 1467
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-aq-qoyunlu-1468",
+    "iso": "irq",
+    "polity_id": "aq-qoyunlu",
+    "name": {
+      "en": "Aq Qoyunlu",
+      "ar": "آق قويونلو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1468,
+      "end": 1511
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-safavid-dynasty-1512",
+    "iso": "irq",
+    "polity_id": "safavid-dynasty",
+    "name": {
+      "en": "Safavid Dynasty",
+      "ar": "السلالة الصفوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1512,
+      "end": 1533
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-ottoman-empire-1534",
+    "iso": "irq",
+    "polity_id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1534,
+      "end": 1608
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-safavid-dynasty-1609",
+    "iso": "irq",
+    "polity_id": "safavid-dynasty",
+    "name": {
+      "en": "Safavid Dynasty",
+      "ar": "السلالة الصفوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1609,
+      "end": 1611
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-ottoman-empire-1612",
+    "iso": "irq",
+    "polity_id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1612,
+      "end": 1625
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-safavid-dynasty-1626",
+    "iso": "irq",
+    "polity_id": "safavid-dynasty",
+    "name": {
+      "en": "Safavid Dynasty",
+      "ar": "السلالة الصفوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1626,
+      "end": 1639
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-ottoman-empire-1640",
+    "iso": "irq",
+    "polity_id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1640,
+      "end": 1916
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-british-colonial-empire-1917",
+    "iso": "irq",
+    "polity_id": "british-colonial-empire",
+    "name": {
+      "en": "British Colonial Empire",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1917,
+      "end": 1918
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-british-africa-1919",
+    "iso": "irq",
+    "polity_id": "british-africa",
+    "name": {
+      "en": "British Africa",
+      "ar": "أفريقيا البريطانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1919,
+      "end": 1919
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-british-colonial-empire-1920",
+    "iso": "irq",
+    "polity_id": "british-colonial-empire",
+    "name": {
+      "en": "British Colonial Empire",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1920,
+      "end": 1921
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-british-africa-1922",
+    "iso": "irq",
+    "polity_id": "british-africa",
+    "name": {
+      "en": "British Africa",
+      "ar": "أفريقيا البريطانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1922,
+      "end": 1931
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-kingdom-of-iraq-1932",
+    "iso": "irq",
+    "polity_id": "kingdom-of-iraq",
+    "name": {
+      "en": "Kingdom of Iraq",
+      "ar": "المملكة العراقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1932,
+      "end": 1942
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-british-empire-1943",
+    "iso": "irq",
+    "polity_id": "british-empire",
+    "name": {
+      "en": "British Empire",
+      "ar": "الإمبراطورية البريطانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1943,
+      "end": 1946
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-kingdom-of-iraq-1947",
+    "iso": "irq",
+    "polity_id": "kingdom-of-iraq",
+    "name": {
+      "en": "Kingdom of Iraq",
+      "ar": "المملكة العراقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1947,
+      "end": 1957
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-arab-federation-1958",
+    "iso": "irq",
+    "polity_id": "arab-federation",
+    "name": {
+      "en": "Arab Federation",
+      "ar": "الاتحاد العربي",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1958,
+      "end": 1959
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-iraqi-republic-1960",
+    "iso": "irq",
+    "polity_id": "iraqi-republic",
+    "name": {
+      "en": "Iraqi Republic",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1960,
+      "end": 2005
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-united-states-of-america-2006",
+    "iso": "irq",
+    "polity_id": "united-states-of-america",
+    "name": {
+      "en": "United States of America",
+      "ar": "الولايات المتحدة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 2006,
+      "end": 2013
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irq-republic-of-iraq-2014",
+    "iso": "irq",
+    "polity_id": "republic-of-iraq",
+    "name": {
+      "en": "Republic of Iraq",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 2014,
+      "end": 2024
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-median-kingdom-615bce",
+    "iso": "irn",
+    "polity_id": "median-kingdom",
+    "name": {
+      "en": "Median Kingdom",
+      "ar": "المملكة الميدية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -615,
+      "end": -551
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-achaemenid-empire-550bce",
+    "iso": "irn",
+    "polity_id": "achaemenid-empire",
+    "name": {
+      "en": "Achaemenid Empire",
+      "ar": "الإمبراطورية الأخمينية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -550,
+      "end": -327
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-ptolemaic-kingdom-326bce",
+    "iso": "irn",
+    "polity_id": "ptolemaic-kingdom",
+    "name": {
+      "en": "Ptolemaic Kingdom",
+      "ar": "المملكة البطلمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -326,
+      "end": -324
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-macedonian-empire-323bce",
+    "iso": "irn",
+    "polity_id": "macedonian-empire",
+    "name": {
+      "en": "Macedonian Empire",
+      "ar": "مملكة مقدونيا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -323,
+      "end": -308
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-seleucid-empire-307bce",
+    "iso": "irn",
+    "polity_id": "seleucid-empire",
+    "name": {
+      "en": "Seleucid Empire",
+      "ar": "الإمبراطورية السلوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -307,
+      "end": -165
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-parthian-empire-164bce",
+    "iso": "irn",
+    "polity_id": "parthian-empire",
+    "name": {
+      "en": "Parthian Empire",
+      "ar": "الإمبراطورية الفرثية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -164,
+      "end": 237
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-sasanian-empire-238",
+    "iso": "irn",
+    "polity_id": "sasanian-empire",
+    "name": {
+      "en": "Sasanian Empire",
+      "ar": "الإمبراطورية الساسانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 238,
+      "end": 643
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-rashidun-caliphate-644",
+    "iso": "irn",
+    "polity_id": "rashidun-caliphate",
+    "name": {
+      "en": "Rashidun Caliphate",
+      "ar": "الخلافة الراشدة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 644,
+      "end": 665
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-umayyad-caliphate-666",
+    "iso": "irn",
+    "polity_id": "umayyad-caliphate",
+    "name": {
+      "en": "Umayyad Caliphate",
+      "ar": "الدولة الأموية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 666,
+      "end": 749
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-abbasid-caliphate-750",
+    "iso": "irn",
+    "polity_id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 750,
+      "end": 869
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-zaydi-alid-dynasties-870",
+    "iso": "irn",
+    "polity_id": "zaydi-alid-dynasties",
+    "name": {
+      "en": "Zaydi Alid dynasties",
+      "ar": "علويو مزندران",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 870,
+      "end": 874
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-abbasid-caliphate-875",
+    "iso": "irn",
+    "polity_id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 875,
+      "end": 910
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-samanid-empire-911",
+    "iso": "irn",
+    "polity_id": "samanid-empire",
+    "name": {
+      "en": "Samanid Empire",
+      "ar": "الدولة السامانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 911,
+      "end": 969
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-buyid-dynasty-970",
+    "iso": "irn",
+    "polity_id": "buyid-dynasty",
+    "name": {
+      "en": "Buyid Dynasty",
+      "ar": "الدولة البويهية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 970,
+      "end": 1027
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-ghaznavid-empire-1028",
+    "iso": "irn",
+    "polity_id": "ghaznavid-empire",
+    "name": {
+      "en": "Ghaznavid Empire",
+      "ar": "الدولة الغزنوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1028,
+      "end": 1039
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-great-seljuk-empire-1040",
+    "iso": "irn",
+    "polity_id": "great-seljuk-empire",
+    "name": {
+      "en": "Great Seljuk Empire",
+      "ar": "الدولة السلجوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1040,
+      "end": 1201
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-khwarezmid-empire-1202",
+    "iso": "irn",
+    "polity_id": "khwarezmid-empire",
+    "name": {
+      "en": "Khwarezmid Empire",
+      "ar": "الدولة الخوارزمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1202,
+      "end": 1235
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-mongol-empire-1236",
+    "iso": "irn",
+    "polity_id": "mongol-empire",
+    "name": {
+      "en": "Mongol Empire",
+      "ar": "إمبراطورية المغول",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1236,
+      "end": 1293
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-ilkhanate-1294",
+    "iso": "irn",
+    "polity_id": "ilkhanate",
+    "name": {
+      "en": "Ilkhanate",
+      "ar": "الدولة الإلخانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1294,
+      "end": 1343
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-jalayirid-sultanate-1344",
+    "iso": "irn",
+    "polity_id": "jalayirid-sultanate",
+    "name": {
+      "en": "Jalayirid Sultanate",
+      "ar": "الدولة الجلائرية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1344,
+      "end": 1394
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-timurid-empire-1395",
+    "iso": "irn",
+    "polity_id": "timurid-empire",
+    "name": {
+      "en": "Timurid Empire",
+      "ar": "الدولة التيمورية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1395,
+      "end": 1474
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-aq-qoyunlu-1475",
+    "iso": "irn",
+    "polity_id": "aq-qoyunlu",
+    "name": {
+      "en": "Aq Qoyunlu",
+      "ar": "آق قويونلو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1475,
+      "end": 1506
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-safavid-dynasty-1507",
+    "iso": "irn",
+    "polity_id": "safavid-dynasty",
+    "name": {
+      "en": "Safavid Dynasty",
+      "ar": "السلالة الصفوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1507,
+      "end": 1726
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-hotaki-dynasty-1727",
+    "iso": "irn",
+    "polity_id": "hotaki-dynasty",
+    "name": {
+      "en": "Hotaki Dynasty",
+      "ar": "الدولة الهوتكية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1727,
+      "end": 1733
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-afsharid-iran-1734",
+    "iso": "irn",
+    "polity_id": "afsharid-iran",
+    "name": {
+      "en": "Afsharid Iran",
+      "ar": "الدولة الأفشارية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1734,
+      "end": 1756
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-zand-dynasty-1757",
+    "iso": "irn",
+    "polity_id": "zand-dynasty",
+    "name": {
+      "en": "Zand Dynasty",
+      "ar": "الدولة الزندية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1757,
+      "end": 1787
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-qajar-dynasty-1788",
+    "iso": "irn",
+    "polity_id": "qajar-dynasty",
+    "name": {
+      "en": "Qajar Dynasty",
+      "ar": "القاجاريون",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1788,
+      "end": 1894
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-dutch-east-indies-1895",
+    "iso": "irn",
+    "polity_id": "dutch-east-indies",
+    "name": {
+      "en": "Dutch East Indies",
+      "ar": "الهند الشرقية الهولندية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1895,
+      "end": 1897
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-qajar-dynasty-1898",
+    "iso": "irn",
+    "polity_id": "qajar-dynasty",
+    "name": {
+      "en": "Qajar Dynasty",
+      "ar": "القاجاريون",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1898,
+      "end": 1923
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-pahlavi-dynasty-1924",
+    "iso": "irn",
+    "polity_id": "pahlavi-dynasty",
+    "name": {
+      "en": "Pahlavi Dynasty",
+      "ar": "السلالة البهلوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1924,
+      "end": 1941
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-british-colonial-empire-1942",
+    "iso": "irn",
+    "polity_id": "british-colonial-empire",
+    "name": {
+      "en": "British Colonial Empire",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1942,
+      "end": 1942
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-british-empire-1943",
+    "iso": "irn",
+    "polity_id": "british-empire",
+    "name": {
+      "en": "British Empire",
+      "ar": "الإمبراطورية البريطانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1943,
+      "end": 1945
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-pahlavi-dynasty-1946",
+    "iso": "irn",
+    "polity_id": "pahlavi-dynasty",
+    "name": {
+      "en": "Pahlavi Dynasty",
+      "ar": "السلالة البهلوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1946,
+      "end": 1978
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "irn-islamic-republic-of-iran-1979",
+    "iso": "irn",
+    "polity_id": "islamic-republic-of-iran",
+    "name": {
+      "en": "Islamic Republic of Iran",
+      "ar": "إيران",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1979,
+      "end": 2024
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-rashidun-caliphate-633",
+    "iso": "sau",
+    "polity_id": "rashidun-caliphate",
+    "name": {
+      "en": "Rashidun Caliphate",
+      "ar": "الخلافة الراشدة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 633,
+      "end": 665
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-umayyad-caliphate-666",
+    "iso": "sau",
+    "polity_id": "umayyad-caliphate",
+    "name": {
+      "en": "Umayyad Caliphate",
+      "ar": "الدولة الأموية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 666,
+      "end": 750
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-abbasid-caliphate-751",
+    "iso": "sau",
+    "polity_id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 751,
+      "end": 898
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-emirate-of-diriyah-1788",
+    "iso": "sau",
+    "polity_id": "emirate-of-diriyah",
+    "name": {
+      "en": "Emirate of Diriyah",
+      "ar": "الدولة السعودية الأولى",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1788,
+      "end": 1819
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-ottoman-empire-1820",
+    "iso": "sau",
+    "polity_id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1820,
+      "end": 1824
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-emirate-of-nejd-1825",
+    "iso": "sau",
+    "polity_id": "emirate-of-nejd",
+    "name": {
+      "en": "Emirate of Nejd",
+      "ar": "الدولة السعودية الثانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1825,
+      "end": 1839
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-muhammad-ali-dynasty-1840",
+    "iso": "sau",
+    "polity_id": "muhammad-ali-dynasty",
+    "name": {
+      "en": "Muhammad Ali Dynasty",
+      "ar": "الأسرة العلوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1840,
+      "end": 1841
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-emirate-of-jabal-shammar-1842",
+    "iso": "sau",
+    "polity_id": "emirate-of-jabal-shammar",
+    "name": {
+      "en": "Emirate of Jabal Shammar",
+      "ar": "إمارة آل رشيد",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1842,
+      "end": 1845
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-emirate-of-nejd-1846",
+    "iso": "sau",
+    "polity_id": "emirate-of-nejd",
+    "name": {
+      "en": "Emirate of Nejd",
+      "ar": "الدولة السعودية الثانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1846,
+      "end": 1894
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-emirate-of-jabal-shammar-1895",
+    "iso": "sau",
+    "polity_id": "emirate-of-jabal-shammar",
+    "name": {
+      "en": "Emirate of Jabal Shammar",
+      "ar": "إمارة آل رشيد",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1895,
+      "end": 1904
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-third-saudi-state-1905",
+    "iso": "sau",
+    "polity_id": "third-saudi-state",
+    "name": {
+      "en": "Third Saudi State",
+      "ar": "الدولة السعودية الثالثة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1905,
+      "end": 1925
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-kingdom-of-hejaz-and-nejd-1926",
+    "iso": "sau",
+    "polity_id": "kingdom-of-hejaz-and-nejd",
+    "name": {
+      "en": "Kingdom of Hejaz and Nejd",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1926,
+      "end": 1935
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "sau-kingdom-of-saudi-arabia-1936",
+    "iso": "sau",
+    "polity_id": "kingdom-of-saudi-arabia",
+    "name": {
+      "en": "Kingdom of Saudi Arabia",
+      "ar": "السعودية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1936,
+      "end": 2024
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-hyksos-1700bce",
+    "iso": "syr",
+    "polity_id": "hyksos",
+    "name": {
+      "en": "Hyksos",
+      "ar": "هكسوس",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1700,
+      "end": -1501
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-new-kingdom-of-egypt-1500bce",
+    "iso": "syr",
+    "polity_id": "new-kingdom-of-egypt",
+    "name": {
+      "en": "New Kingdom of Egypt",
+      "ar": "الإمبراطورية المصرية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1500,
+      "end": -1151
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-neo-assyrian-empire-800bce",
+    "iso": "syr",
+    "polity_id": "neo-assyrian-empire",
+    "name": {
+      "en": "Neo-Assyrian Empire",
+      "ar": "الإمبراطورية الآشورية الحديثة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -800,
+      "end": -651
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-assyrian-egypt-650bce",
+    "iso": "syr",
+    "polity_id": "assyrian-egypt",
+    "name": {
+      "en": "Assyrian Egypt",
+      "ar": "مصر تحت الحكم الآشوري",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -650,
+      "end": -616
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-neo-assyrian-empire-615bce",
+    "iso": "syr",
+    "polity_id": "neo-assyrian-empire",
+    "name": {
+      "en": "Neo-Assyrian Empire",
+      "ar": "الإمبراطورية الآشورية الحديثة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -615,
+      "end": -601
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-neo-babylonian-empire-600bce",
+    "iso": "syr",
+    "polity_id": "neo-babylonian-empire",
+    "name": {
+      "en": "Neo-Babylonian Empire",
+      "ar": "الإمبراطورية البابلية الحديثة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -600,
+      "end": -531
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-achaemenid-empire-530bce",
+    "iso": "syr",
+    "polity_id": "achaemenid-empire",
+    "name": {
+      "en": "Achaemenid Empire",
+      "ar": "الإمبراطورية الأخمينية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -530,
+      "end": -332
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-ptolemaic-kingdom-331bce",
+    "iso": "syr",
+    "polity_id": "ptolemaic-kingdom",
+    "name": {
+      "en": "Ptolemaic Kingdom",
+      "ar": "المملكة البطلمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -331,
+      "end": -324
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-laomedon-323bce",
+    "iso": "syr",
+    "polity_id": "laomedon",
+    "name": {
+      "en": "Laomedon",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -323,
+      "end": -319
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-macedonian-empire-318bce",
+    "iso": "syr",
+    "polity_id": "macedonian-empire",
+    "name": {
+      "en": "Macedonian Empire",
+      "ar": "مملكة مقدونيا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -318,
+      "end": -302
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-ptolemaic-kingdom-301bce",
+    "iso": "syr",
+    "polity_id": "ptolemaic-kingdom",
+    "name": {
+      "en": "Ptolemaic Kingdom",
+      "ar": "المملكة البطلمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -301,
+      "end": -219
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-seleucid-empire-218bce",
+    "iso": "syr",
+    "polity_id": "seleucid-empire",
+    "name": {
+      "en": "Seleucid Empire",
+      "ar": "الإمبراطورية السلوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -218,
+      "end": -217
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-ptolemaic-kingdom-216bce",
+    "iso": "syr",
+    "polity_id": "ptolemaic-kingdom",
+    "name": {
+      "en": "Ptolemaic Kingdom",
+      "ar": "المملكة البطلمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -216,
+      "end": -198
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-seleucid-empire-197bce",
+    "iso": "syr",
+    "polity_id": "seleucid-empire",
+    "name": {
+      "en": "Seleucid Empire",
+      "ar": "الإمبراطورية السلوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -197,
+      "end": -78
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-kingdom-of-armenia-77bce",
+    "iso": "syr",
+    "polity_id": "kingdom-of-armenia",
+    "name": {
+      "en": "Kingdom of Armenia",
+      "ar": "مملكة أرمينيا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -77,
+      "end": -67
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-nabataeans-66bce",
+    "iso": "syr",
+    "polity_id": "nabataeans",
+    "name": {
+      "en": "Nabataeans",
+      "ar": "الأنباط",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -66,
+      "end": -64
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-roman-republic-63bce",
+    "iso": "syr",
+    "polity_id": "roman-republic",
+    "name": {
+      "en": "Roman Republic",
+      "ar": "الجمهورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -63,
+      "end": -41
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-parthian-empire-40bce",
+    "iso": "syr",
+    "polity_id": "parthian-empire",
+    "name": {
+      "en": "Parthian Empire",
+      "ar": "الإمبراطورية الفرثية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -40,
+      "end": -37
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-roman-republic-36bce",
+    "iso": "syr",
+    "polity_id": "roman-republic",
+    "name": {
+      "en": "Roman Republic",
+      "ar": "الجمهورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -36,
+      "end": -32
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-ptolemaic-kingdom-31bce",
+    "iso": "syr",
+    "polity_id": "ptolemaic-kingdom",
+    "name": {
+      "en": "Ptolemaic Kingdom",
+      "ar": "المملكة البطلمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -31,
+      "end": -31
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-roman-empire-30bce",
+    "iso": "syr",
+    "polity_id": "roman-empire",
+    "name": {
+      "en": "Roman Empire",
+      "ar": "الإمبراطورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -30,
+      "end": 260
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-palmyrene-empire-261",
+    "iso": "syr",
+    "polity_id": "palmyrene-empire",
+    "name": {
+      "en": "Palmyrene Empire",
+      "ar": "مملكة تدمر",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 261,
+      "end": 269
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-roman-empire-270",
+    "iso": "syr",
+    "polity_id": "roman-empire",
+    "name": {
+      "en": "Roman Empire",
+      "ar": "الإمبراطورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 270,
+      "end": 394
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-eastern-roman-empire-395",
+    "iso": "syr",
+    "polity_id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "ar": "الإمبراطورية الرومانية الشرقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 395,
+      "end": 616
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-sasanian-empire-617",
+    "iso": "syr",
+    "polity_id": "sasanian-empire",
+    "name": {
+      "en": "Sasanian Empire",
+      "ar": "الإمبراطورية الساسانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 617,
+      "end": 626
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-eastern-roman-empire-627",
+    "iso": "syr",
+    "polity_id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "ar": "الإمبراطورية الرومانية الشرقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 627,
+      "end": 632
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-byzantine-empire-633",
+    "iso": "syr",
+    "polity_id": "byzantine-empire",
+    "name": {
+      "en": "Byzantine Empire",
+      "ar": "الإمبراطورية البيزنطية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 633,
+      "end": 633
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-rashidun-caliphate-634",
+    "iso": "syr",
+    "polity_id": "rashidun-caliphate",
+    "name": {
+      "en": "Rashidun Caliphate",
+      "ar": "الخلافة الراشدة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 634,
+      "end": 655
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-umayyad-caliphate-656",
+    "iso": "syr",
+    "polity_id": "umayyad-caliphate",
+    "name": {
+      "en": "Umayyad Caliphate",
+      "ar": "الدولة الأموية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 656,
+      "end": 750
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-abbasid-caliphate-751",
+    "iso": "syr",
+    "polity_id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 751,
+      "end": 877
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-tulunids-878",
+    "iso": "syr",
+    "polity_id": "tulunids",
+    "name": {
+      "en": "Tulunids",
+      "ar": "السلالة الطولونية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 878,
+      "end": 910
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-abbasid-caliphate-911",
+    "iso": "syr",
+    "polity_id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 911,
+      "end": 969
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-fatimid-caliphate-970",
+    "iso": "syr",
+    "polity_id": "fatimid-caliphate",
+    "name": {
+      "en": "Fatimid Caliphate",
+      "ar": "الدولة الفاطمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 970,
+      "end": 1027
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-uqaylid-dynasty-1028",
+    "iso": "syr",
+    "polity_id": "uqaylid-dynasty",
+    "name": {
+      "en": "Uqaylid Dynasty",
+      "ar": "الدولة العقيلية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1028,
+      "end": 1071
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-great-seljuk-empire-1072",
+    "iso": "syr",
+    "polity_id": "great-seljuk-empire",
+    "name": {
+      "en": "Great Seljuk Empire",
+      "ar": "الدولة السلجوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1072,
+      "end": 1138
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-zengid-dynasty-1139",
+    "iso": "syr",
+    "polity_id": "zengid-dynasty",
+    "name": {
+      "en": "Zengid Dynasty",
+      "ar": "الدولة الزنكية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1139,
+      "end": 1176
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-ayyubid-sultanate-1177",
+    "iso": "syr",
+    "polity_id": "ayyubid-sultanate",
+    "name": {
+      "en": "Ayyubid Sultanate",
+      "ar": "الدولة الأيوبية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1177,
+      "end": 1240
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-mamluk-sultanate-1241",
+    "iso": "syr",
+    "polity_id": "mamluk-sultanate",
+    "name": {
+      "en": "Mamluk Sultanate",
+      "ar": "الدولة المملوكية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1241,
+      "end": 1259
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-mongol-empire-1260",
+    "iso": "syr",
+    "polity_id": "mongol-empire",
+    "name": {
+      "en": "Mongol Empire",
+      "ar": "إمبراطورية المغول",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1260,
+      "end": 1271
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-mamluk-sultanate-1272",
+    "iso": "syr",
+    "polity_id": "mamluk-sultanate",
+    "name": {
+      "en": "Mamluk Sultanate",
+      "ar": "الدولة المملوكية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1272,
+      "end": 1518
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-ottoman-empire-1519",
+    "iso": "syr",
+    "polity_id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1519,
+      "end": 1833
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-muhammad-ali-dynasty-1834",
+    "iso": "syr",
+    "polity_id": "muhammad-ali-dynasty",
+    "name": {
+      "en": "Muhammad Ali Dynasty",
+      "ar": "الأسرة العلوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1834,
+      "end": 1841
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-ottoman-empire-1842",
+    "iso": "syr",
+    "polity_id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1842,
+      "end": 1917
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-kingdom-of-hejaz-1918",
+    "iso": "syr",
+    "polity_id": "kingdom-of-hejaz",
+    "name": {
+      "en": "Kingdom of Hejaz",
+      "ar": "مملكة الحجاز",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1918,
+      "end": 1919
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-french-mandate-for-syria-and-lebanon-1920",
+    "iso": "syr",
+    "polity_id": "french-mandate-for-syria-and-lebanon",
+    "name": {
+      "en": "French Mandate for Syria and Lebanon",
+      "ar": "الانتداب الفرنسي على سوريا ولبنان",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1920,
+      "end": 1945
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-second-syrian-republic-1946",
+    "iso": "syr",
+    "polity_id": "second-syrian-republic",
+    "name": {
+      "en": "Second Syrian Republic",
+      "ar": "الجمهورية السورية الثانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1946,
+      "end": 1957
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-united-arab-republic-1958",
+    "iso": "syr",
+    "polity_id": "united-arab-republic",
+    "name": {
+      "en": "United Arab Republic",
+      "ar": "الجمهورية العربية المتحدة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1958,
+      "end": 1960
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-republic-of-syria-1961",
+    "iso": "syr",
+    "polity_id": "republic-of-syria",
+    "name": {
+      "en": "Republic of Syria",
+      "ar": "سوريا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1961,
+      "end": 1962
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "syr-syrian-arab-republic-1963",
+    "iso": "syr",
+    "polity_id": "syrian-arab-republic",
+    "name": {
+      "en": "Syrian Arab Republic",
+      "ar": "سوريا البعثية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1963,
+      "end": 2024
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-hittites-1300bce",
+    "iso": "tur",
+    "polity_id": "hittites",
+    "name": {
+      "en": "Hittites",
+      "ar": "حيثيون",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1300,
+      "end": -1151
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "low",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-phrygia-900bce",
+    "iso": "tur",
+    "polity_id": "phrygia",
+    "name": {
+      "en": "Phrygia",
+      "ar": "فريجيا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -900,
+      "end": -676
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-lydia-630bce",
+    "iso": "tur",
+    "polity_id": "lydia",
+    "name": {
+      "en": "Lydia",
+      "ar": "لوذية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -630,
+      "end": -541
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-achaemenid-empire-540bce",
+    "iso": "tur",
+    "polity_id": "achaemenid-empire",
+    "name": {
+      "en": "Achaemenid Empire",
+      "ar": "الإمبراطورية الأخمينية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -540,
+      "end": -334
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-macedonian-empire-333bce",
+    "iso": "tur",
+    "polity_id": "macedonian-empire",
+    "name": {
+      "en": "Macedonian Empire",
+      "ar": "مملكة مقدونيا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -333,
+      "end": -332
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-ptolemaic-kingdom-331bce",
+    "iso": "tur",
+    "polity_id": "ptolemaic-kingdom",
+    "name": {
+      "en": "Ptolemaic Kingdom",
+      "ar": "المملكة البطلمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -331,
+      "end": -324
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-macedonian-empire-323bce",
+    "iso": "tur",
+    "polity_id": "macedonian-empire",
+    "name": {
+      "en": "Macedonian Empire",
+      "ar": "مملكة مقدونيا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -323,
+      "end": -302
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-kingdom-of-lysimachus-301bce",
+    "iso": "tur",
+    "polity_id": "kingdom-of-lysimachus",
+    "name": {
+      "en": "Kingdom of Lysimachus",
+      "ar": "ليسيماخوس",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -301,
+      "end": -282
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-seleucid-empire-281bce",
+    "iso": "tur",
+    "polity_id": "seleucid-empire",
+    "name": {
+      "en": "Seleucid Empire",
+      "ar": "الإمبراطورية السلوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -281,
+      "end": -280
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-galatia-279bce",
+    "iso": "tur",
+    "polity_id": "galatia",
+    "name": {
+      "en": "Galatia",
+      "ar": "غلاطية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -279,
+      "end": -127
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-kingdom-of-pontus-126bce",
+    "iso": "tur",
+    "polity_id": "kingdom-of-pontus",
+    "name": {
+      "en": "Kingdom of Pontus",
+      "ar": "مملكة البنطس",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -126,
+      "end": -78
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-galatia-77bce",
+    "iso": "tur",
+    "polity_id": "galatia",
+    "name": {
+      "en": "Galatia",
+      "ar": "غلاطية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -77,
+      "end": -26
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-roman-empire-25bce",
+    "iso": "tur",
+    "polity_id": "roman-empire",
+    "name": {
+      "en": "Roman Empire",
+      "ar": "الإمبراطورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -25,
+      "end": 260
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-palmyrene-empire-261",
+    "iso": "tur",
+    "polity_id": "palmyrene-empire",
+    "name": {
+      "en": "Palmyrene Empire",
+      "ar": "مملكة تدمر",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 261,
+      "end": 269
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-roman-empire-270",
+    "iso": "tur",
+    "polity_id": "roman-empire",
+    "name": {
+      "en": "Roman Empire",
+      "ar": "الإمبراطورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 270,
+      "end": 394
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-eastern-roman-empire-395",
+    "iso": "tur",
+    "polity_id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "ar": "الإمبراطورية الرومانية الشرقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 395,
+      "end": 616
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-sasanian-empire-617",
+    "iso": "tur",
+    "polity_id": "sasanian-empire",
+    "name": {
+      "en": "Sasanian Empire",
+      "ar": "الإمبراطورية الساسانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 617,
+      "end": 626
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-eastern-roman-empire-627",
+    "iso": "tur",
+    "polity_id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "ar": "الإمبراطورية الرومانية الشرقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 627,
+      "end": 632
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-byzantine-empire-633",
+    "iso": "tur",
+    "polity_id": "byzantine-empire",
+    "name": {
+      "en": "Byzantine Empire",
+      "ar": "الإمبراطورية البيزنطية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 633,
+      "end": 1084
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-great-seljuk-empire-1085",
+    "iso": "tur",
+    "polity_id": "great-seljuk-empire",
+    "name": {
+      "en": "Great Seljuk Empire",
+      "ar": "الدولة السلجوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1085,
+      "end": 1093
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-sultanate-of-rum-1094",
+    "iso": "tur",
+    "polity_id": "sultanate-of-rum",
+    "name": {
+      "en": "Sultanate of Rum",
+      "ar": "دولة سلاجقة الروم",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1094,
+      "end": 1259
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-mongol-empire-1260",
+    "iso": "tur",
+    "polity_id": "mongol-empire",
+    "name": {
+      "en": "Mongol Empire",
+      "ar": "إمبراطورية المغول",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1260,
+      "end": 1293
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-ilkhanate-1294",
+    "iso": "tur",
+    "polity_id": "ilkhanate",
+    "name": {
+      "en": "Ilkhanate",
+      "ar": "الدولة الإلخانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1294,
+      "end": 1304
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-germiyanids-1363",
+    "iso": "tur",
+    "polity_id": "germiyanids",
+    "name": {
+      "en": "Germiyanids",
+      "ar": "كرمايان",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1363,
+      "end": 1401
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-timurid-empire-1402",
+    "iso": "tur",
+    "polity_id": "timurid-empire",
+    "name": {
+      "en": "Timurid Empire",
+      "ar": "الدولة التيمورية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1402,
+      "end": 1406
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-germiyanids-1407",
+    "iso": "tur",
+    "polity_id": "germiyanids",
+    "name": {
+      "en": "Germiyanids",
+      "ar": "كرمايان",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1407,
+      "end": 1439
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-aq-qoyunlu-1440",
+    "iso": "tur",
+    "polity_id": "aq-qoyunlu",
+    "name": {
+      "en": "Aq Qoyunlu",
+      "ar": "آق قويونلو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1440,
+      "end": 1462
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-ottoman-empire-1463",
+    "iso": "tur",
+    "polity_id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1463,
+      "end": 1923
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "tur-republic-of-turkey-1924",
+    "iso": "tur",
+    "polity_id": "republic-of-turkey",
+    "name": {
+      "en": "Republic of Turkey",
+      "ar": "تركيا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1924,
+      "end": 2024
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-zhou-dynasty-1000bce",
+    "iso": "chn",
+    "polity_id": "zhou-dynasty",
+    "name": {
+      "en": "Zhou Dynasty",
+      "ar": "سلالة تشو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1000,
+      "end": -751
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-yan-750bce",
+    "iso": "chn",
+    "polity_id": "yan",
+    "name": {
+      "en": "Yan",
+      "ar": "يان",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -750,
+      "end": -405
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-zhao-404bce",
+    "iso": "chn",
+    "polity_id": "zhao",
+    "name": {
+      "en": "Zhao",
+      "ar": "تشاو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -404,
+      "end": -367
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-zhongshan-366bce",
+    "iso": "chn",
+    "polity_id": "zhongshan",
+    "name": {
+      "en": "Zhongshan",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -366,
+      "end": -292
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-wei-291bce",
+    "iso": "chn",
+    "polity_id": "wei",
+    "name": {
+      "en": "Wei",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -291,
+      "end": -223
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-qin-222bce",
+    "iso": "chn",
+    "polity_id": "qin",
+    "name": {
+      "en": "Qin",
+      "ar": "تشين",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -222,
+      "end": -219
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-qin-dynasty-218bce",
+    "iso": "chn",
+    "polity_id": "qin-dynasty",
+    "name": {
+      "en": "Qin Dynasty",
+      "ar": "سلالة تشين الحاكمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -218,
+      "end": -209
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-xiongnu-208bce",
+    "iso": "chn",
+    "polity_id": "xiongnu",
+    "name": {
+      "en": "Xiongnu",
+      "ar": "شيونغنو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -208,
+      "end": -207
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-yan-206bce",
+    "iso": "chn",
+    "polity_id": "yan",
+    "name": {
+      "en": "Yan",
+      "ar": "يان",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -206,
+      "end": -204
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-han-dynasty-203bce",
+    "iso": "chn",
+    "polity_id": "han-dynasty",
+    "name": {
+      "en": "Han Dynasty",
+      "ar": "سلالة هان الحاكمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -203,
+      "end": -92
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-han-dynasty-30",
+    "iso": "chn",
+    "polity_id": "han-dynasty",
+    "name": {
+      "en": "Han Dynasty",
+      "ar": "سلالة هان الحاكمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 30,
+      "end": 223
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-cao-wei-224",
+    "iso": "chn",
+    "polity_id": "cao-wei",
+    "name": {
+      "en": "Cao Wei",
+      "ar": "مملكة تساو واي",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 224,
+      "end": 264
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-western-jin-265",
+    "iso": "chn",
+    "polity_id": "western-jin",
+    "name": {
+      "en": "Western Jin",
+      "ar": "أسرة جين",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 265,
+      "end": 336
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-former-yan-337",
+    "iso": "chn",
+    "polity_id": "former-yan",
+    "name": {
+      "en": "Former Yan",
+      "ar": "سلالة يان السابقة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 337,
+      "end": 370
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-former-qin-371",
+    "iso": "chn",
+    "polity_id": "former-qin",
+    "name": {
+      "en": "Former Qin",
+      "ar": "سلالة تشين السابقة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 371,
+      "end": 386
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-later-yan-387",
+    "iso": "chn",
+    "polity_id": "later-yan",
+    "name": {
+      "en": "Later Yan",
+      "ar": "سلالة يان المتأخرة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 387,
+      "end": 401
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-northern-wei-402",
+    "iso": "chn",
+    "polity_id": "northern-wei",
+    "name": {
+      "en": "Northern Wei",
+      "ar": "وي الشمالية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 402,
+      "end": 533
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-eastern-wei-534",
+    "iso": "chn",
+    "polity_id": "eastern-wei",
+    "name": {
+      "en": "Eastern Wei",
+      "ar": "سلالة وي الشرقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 534,
+      "end": 554
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-northern-qi-555",
+    "iso": "chn",
+    "polity_id": "northern-qi",
+    "name": {
+      "en": "Northern Qi",
+      "ar": "تشي الشمالية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 555,
+      "end": 576
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-northern-zhou-577",
+    "iso": "chn",
+    "polity_id": "northern-zhou",
+    "name": {
+      "en": "Northern Zhou",
+      "ar": "زو الشمالية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 577,
+      "end": 586
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-sui-dynasty-587",
+    "iso": "chn",
+    "polity_id": "sui-dynasty",
+    "name": {
+      "en": "Sui Dynasty",
+      "ar": "مملكة سوي",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 587,
+      "end": 622
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-gao-kaidao-623",
+    "iso": "chn",
+    "polity_id": "gao-kaidao",
+    "name": {
+      "en": "Gao Kaidao",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 623,
+      "end": 625
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-tang-dynasty-626",
+    "iso": "chn",
+    "polity_id": "tang-dynasty",
+    "name": {
+      "en": "Tang Dynasty",
+      "ar": "سلالة تانغ الحاكمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 626,
+      "end": 910
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-yan-kingdom-911",
+    "iso": "chn",
+    "polity_id": "yan-kingdom",
+    "name": {
+      "en": "Yan Kingdom",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 911,
+      "end": 921
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-former-jin-922",
+    "iso": "chn",
+    "polity_id": "former-jin",
+    "name": {
+      "en": "Former Jin",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 922,
+      "end": 925
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-later-tang-926",
+    "iso": "chn",
+    "polity_id": "later-tang",
+    "name": {
+      "en": "Later Tang",
+      "ar": "سلالة تانغ المتأخرة الحاكمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 926,
+      "end": 935
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-liao-dynasty-936",
+    "iso": "chn",
+    "polity_id": "liao-dynasty",
+    "name": {
+      "en": "Liao Dynasty",
+      "ar": "مملكة لياو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 936,
+      "end": 1125
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-great-jin-1126",
+    "iso": "chn",
+    "polity_id": "great-jin",
+    "name": {
+      "en": "Great Jin",
+      "ar": "سلالة جين الحاكمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1126,
+      "end": 1215
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-mongol-empire-1216",
+    "iso": "chn",
+    "polity_id": "mongol-empire",
+    "name": {
+      "en": "Mongol Empire",
+      "ar": "إمبراطورية المغول",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1216,
+      "end": 1293
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-yuan-dynasty-1294",
+    "iso": "chn",
+    "polity_id": "yuan-dynasty",
+    "name": {
+      "en": "Yuan Dynasty",
+      "ar": "سلالة يوان الحاكمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1294,
+      "end": 1374
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-ming-dynasty-1375",
+    "iso": "chn",
+    "polity_id": "ming-dynasty",
+    "name": {
+      "en": "Ming Dynasty",
+      "ar": "سلالة مينغ الحاكمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1375,
+      "end": 1644
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-qing-dynasty-1645",
+    "iso": "chn",
+    "polity_id": "qing-dynasty",
+    "name": {
+      "en": "Qing Dynasty",
+      "ar": "سلالة تشينغ الحاكمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1645,
+      "end": 1911
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-republic-of-china-1912",
+    "iso": "chn",
+    "polity_id": "republic-of-china",
+    "name": {
+      "en": "Republic of China",
+      "ar": "جمهورية الصين",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1912,
+      "end": 1915
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-empire-of-china-1916",
+    "iso": "chn",
+    "polity_id": "empire-of-china",
+    "name": {
+      "en": "Empire of China",
+      "ar": "إمبراطورية الصين",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1916,
+      "end": 1916
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-kuomintang-1917",
+    "iso": "chn",
+    "polity_id": "kuomintang",
+    "name": {
+      "en": "Kuomintang",
+      "ar": "الكومينتانغ",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1917,
+      "end": 1923
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-kuomintang-1928",
+    "iso": "chn",
+    "polity_id": "kuomintang",
+    "name": {
+      "en": "Kuomintang",
+      "ar": "الكومينتانغ",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1928,
+      "end": 1929
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-republic-of-china-1930",
+    "iso": "chn",
+    "polity_id": "republic-of-china",
+    "name": {
+      "en": "Republic of China",
+      "ar": "جمهورية الصين",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1930,
+      "end": 1937
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-empire-of-japan-1938",
+    "iso": "chn",
+    "polity_id": "empire-of-japan",
+    "name": {
+      "en": "Empire of Japan",
+      "ar": "إمبراطورية اليابان",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1938,
+      "end": 1945
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-republic-of-china-1946",
+    "iso": "chn",
+    "polity_id": "republic-of-china",
+    "name": {
+      "en": "Republic of China",
+      "ar": "جمهورية الصين",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1946,
+      "end": 1948
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-communist-party-of-china-1949",
+    "iso": "chn",
+    "polity_id": "communist-party-of-china",
+    "name": {
+      "en": "Communist Party of China",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1949,
+      "end": 1949
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "chn-peoples-republic-of-china-1950",
+    "iso": "chn",
+    "polity_id": "peoples-republic-of-china",
+    "name": {
+      "en": "People's Republic of China",
+      "ar": "الصين",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1950,
+      "end": 2024
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-janapada-of-kuru-600bce",
+    "iso": "ind",
+    "polity_id": "janapada-of-kuru",
+    "name": {
+      "en": "Janapada of Kuru",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -600,
+      "end": -405
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-nanda-empire-333bce",
+    "iso": "ind",
+    "polity_id": "nanda-empire",
+    "name": {
+      "en": "Nanda Empire",
+      "ar": "إمبراطورية ناندا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -333,
+      "end": -319
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-maurya-empire-318bce",
+    "iso": "ind",
+    "polity_id": "maurya-empire",
+    "name": {
+      "en": "Maurya Empire",
+      "ar": "الإمبراطورية الماورية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -318,
+      "end": -226
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-mahameghavahana-dynasty-170bce",
+    "iso": "ind",
+    "polity_id": "mahameghavahana-dynasty",
+    "name": {
+      "en": "Mahameghavahana Dynasty",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -170,
+      "end": -165
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-greco-bactrian-kingdom-164bce",
+    "iso": "ind",
+    "polity_id": "greco-bactrian-kingdom",
+    "name": {
+      "en": "Greco-Bactrian Kingdom",
+      "ar": "مملكة إغريقية بخترية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -164,
+      "end": -127
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-indo-greeks-126bce",
+    "iso": "ind",
+    "polity_id": "indo-greeks",
+    "name": {
+      "en": "Indo-Greeks",
+      "ar": "المملكة الهندية الإغريقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -126,
+      "end": -92
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-shunga-empire-91bce",
+    "iso": "ind",
+    "polity_id": "shunga-empire",
+    "name": {
+      "en": "Shunga Empire",
+      "ar": "إمبراطورية شونغا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -91,
+      "end": -67
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-kanva-dynasty-66bce",
+    "iso": "ind",
+    "polity_id": "kanva-dynasty",
+    "name": {
+      "en": "Kanva Dynasty",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -66,
+      "end": -28
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-kushan-empire-91",
+    "iso": "ind",
+    "polity_id": "kushan-empire",
+    "name": {
+      "en": "Kushan Empire",
+      "ar": "الإمبراطورية الكوشانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 91,
+      "end": 237
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-eastern-kushans-238",
+    "iso": "ind",
+    "polity_id": "eastern-kushans",
+    "name": {
+      "en": "Eastern Kushans",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 238,
+      "end": 269
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-yaudheya-republic-306",
+    "iso": "ind",
+    "polity_id": "yaudheya-republic",
+    "name": {
+      "en": "Yaudheya Republic",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 306,
+      "end": 377
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-gupta-empire-378",
+    "iso": "ind",
+    "polity_id": "gupta-empire",
+    "name": {
+      "en": "Gupta Empire",
+      "ar": "إمبراطورية جوبتا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 378,
+      "end": 554
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-harshas-empire-612",
+    "iso": "ind",
+    "polity_id": "harshas-empire",
+    "name": {
+      "en": "Harsha's Empire",
+      "ar": "إمبراطورية هارشا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 612,
+      "end": 646
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-kannauj-varman-dynasty-732",
+    "iso": "ind",
+    "polity_id": "kannauj-varman-dynasty",
+    "name": {
+      "en": "Kannauj-Varman Dynasty",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 732,
+      "end": 771
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-pala-empire-825",
+    "iso": "ind",
+    "polity_id": "pala-empire",
+    "name": {
+      "en": "Pala Empire",
+      "ar": "إمبراطورية بالا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 825,
+      "end": 829
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-ghaznavid-empire-1028",
+    "iso": "ind",
+    "polity_id": "ghaznavid-empire",
+    "name": {
+      "en": "Ghaznavid Empire",
+      "ar": "الدولة الغزنوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1028,
+      "end": 1176
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-ghurid-dynasty-1192",
+    "iso": "ind",
+    "polity_id": "ghurid-dynasty",
+    "name": {
+      "en": "Ghurid Dynasty",
+      "ar": "غوريون",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1192,
+      "end": 1209
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-mamluk-dynasty-1210",
+    "iso": "ind",
+    "polity_id": "mamluk-dynasty",
+    "name": {
+      "en": "Mamluk Dynasty",
+      "ar": "مماليك الهند",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1210,
+      "end": 1293
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-khalji-dynasty-1294",
+    "iso": "ind",
+    "polity_id": "khalji-dynasty",
+    "name": {
+      "en": "Khalji Dynasty",
+      "ar": "الدولة الخلجية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1294,
+      "end": 1325
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-tughlaq-dynasty-1326",
+    "iso": "ind",
+    "polity_id": "tughlaq-dynasty",
+    "name": {
+      "en": "Tughlaq Dynasty",
+      "ar": "الدولة التغلقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1326,
+      "end": 1401
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-timurid-empire-1402",
+    "iso": "ind",
+    "polity_id": "timurid-empire",
+    "name": {
+      "en": "Timurid Empire",
+      "ar": "الدولة التيمورية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1402,
+      "end": 1406
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-tughlaq-dynasty-1407",
+    "iso": "ind",
+    "polity_id": "tughlaq-dynasty",
+    "name": {
+      "en": "Tughlaq Dynasty",
+      "ar": "الدولة التغلقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1407,
+      "end": 1414
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-sayyid-dynasty-1415",
+    "iso": "ind",
+    "polity_id": "sayyid-dynasty",
+    "name": {
+      "en": "Sayyid Dynasty",
+      "ar": "بنو سيد",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1415,
+      "end": 1452
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-lodi-dynasty-1453",
+    "iso": "ind",
+    "polity_id": "lodi-dynasty",
+    "name": {
+      "en": "Lodi Dynasty",
+      "ar": "لودهيون",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1453,
+      "end": 1528
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-mughal-empire-1529",
+    "iso": "ind",
+    "polity_id": "mughal-empire",
+    "name": {
+      "en": "Mughal Empire",
+      "ar": "سلطنة مغول الهند",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1529,
+      "end": 1539
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-sur-empire-1540",
+    "iso": "ind",
+    "polity_id": "sur-empire",
+    "name": {
+      "en": "Sur Empire",
+      "ar": "صوريون",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1540,
+      "end": 1555
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-mughal-empire-1556",
+    "iso": "ind",
+    "polity_id": "mughal-empire",
+    "name": {
+      "en": "Mughal Empire",
+      "ar": "سلطنة مغول الهند",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1556,
+      "end": 1740
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-afsharid-iran-1741",
+    "iso": "ind",
+    "polity_id": "afsharid-iran",
+    "name": {
+      "en": "Afsharid Iran",
+      "ar": "الدولة الأفشارية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1741,
+      "end": 1743
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-mughal-empire-1744",
+    "iso": "ind",
+    "polity_id": "mughal-empire",
+    "name": {
+      "en": "Mughal Empire",
+      "ar": "سلطنة مغول الهند",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1744,
+      "end": 1858
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-british-raj-1859",
+    "iso": "ind",
+    "polity_id": "british-raj",
+    "name": {
+      "en": "British Raj",
+      "ar": "الراج البريطاني",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1859,
+      "end": 1946
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ind-republic-of-india-1947",
+    "iso": "ind",
+    "polity_id": "republic-of-india",
+    "name": {
+      "en": "Republic of India",
+      "ar": "الهند",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1947,
+      "end": 2024
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-etruscans-750bce",
+    "iso": "ita",
+    "polity_id": "etruscans",
+    "name": {
+      "en": "Etruscans",
+      "ar": "إترورية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -750,
+      "end": -551
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-roman-republic-337bce",
+    "iso": "ita",
+    "polity_id": "roman-republic",
+    "name": {
+      "en": "Roman Republic",
+      "ar": "الجمهورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -337,
+      "end": -32
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-roman-empire-31bce",
+    "iso": "ita",
+    "polity_id": "roman-empire",
+    "name": {
+      "en": "Roman Empire",
+      "ar": "الإمبراطورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -31,
+      "end": 394
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-western-roman-empire-395",
+    "iso": "ita",
+    "polity_id": "western-roman-empire",
+    "name": {
+      "en": "Western Roman Empire",
+      "ar": "الإمبراطورية الرومانية الغربية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 395,
+      "end": 406
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-visigoths-407",
+    "iso": "ita",
+    "polity_id": "visigoths",
+    "name": {
+      "en": "Visigoths",
+      "ar": "قوط غربيون",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 407,
+      "end": 413
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-western-roman-empire-414",
+    "iso": "ita",
+    "polity_id": "western-roman-empire",
+    "name": {
+      "en": "Western Roman Empire",
+      "ar": "الإمبراطورية الرومانية الغربية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 414,
+      "end": 454
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-vandal-kingdom-455",
+    "iso": "ita",
+    "polity_id": "vandal-kingdom",
+    "name": {
+      "en": "Vandal Kingdom",
+      "ar": "المملكة الوندالية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 455,
+      "end": 457
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-western-roman-empire-458",
+    "iso": "ita",
+    "polity_id": "western-roman-empire",
+    "name": {
+      "en": "Western Roman Empire",
+      "ar": "الإمبراطورية الرومانية الغربية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 458,
+      "end": 475
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-ostrogothic-kingdom-500",
+    "iso": "ita",
+    "polity_id": "ostrogothic-kingdom",
+    "name": {
+      "en": "Ostrogothic Kingdom",
+      "ar": "مملكة القوط الشرقيين",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 500,
+      "end": 539
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-eastern-roman-empire-540",
+    "iso": "ita",
+    "polity_id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "ar": "الإمبراطورية الرومانية الشرقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 540,
+      "end": 545
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-ostrogothic-kingdom-546",
+    "iso": "ita",
+    "polity_id": "ostrogothic-kingdom",
+    "name": {
+      "en": "Ostrogothic Kingdom",
+      "ar": "مملكة القوط الشرقيين",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 546,
+      "end": 554
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-eastern-roman-empire-555",
+    "iso": "ita",
+    "polity_id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "ar": "الإمبراطورية الرومانية الشرقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 555,
+      "end": 632
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-byzantine-empire-633",
+    "iso": "ita",
+    "polity_id": "byzantine-empire",
+    "name": {
+      "en": "Byzantine Empire",
+      "ar": "الإمبراطورية البيزنطية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 633,
+      "end": 754
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-papal-states-755",
+    "iso": "ita",
+    "polity_id": "papal-states",
+    "name": {
+      "en": "Papal States",
+      "ar": "الدولة البابوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 755,
+      "end": 1798
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-revolutionary-roman-republic-1799",
+    "iso": "ita",
+    "polity_id": "revolutionary-roman-republic",
+    "name": {
+      "en": "Revolutionary Roman Republic",
+      "ar": "الجمهورية الرومانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1799,
+      "end": 1799
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-papal-states-1800",
+    "iso": "ita",
+    "polity_id": "papal-states",
+    "name": {
+      "en": "Papal States",
+      "ar": "الدولة البابوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1800,
+      "end": 1808
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-first-french-empire-1809",
+    "iso": "ita",
+    "polity_id": "first-french-empire",
+    "name": {
+      "en": "First French Empire",
+      "ar": "الإمبراطورية الفرنسية الأولى",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1809,
+      "end": 1813
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-papal-states-1814",
+    "iso": "ita",
+    "polity_id": "papal-states",
+    "name": {
+      "en": "Papal States",
+      "ar": "الدولة البابوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1814,
+      "end": 1870
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-kingdom-of-italy-1871",
+    "iso": "ita",
+    "polity_id": "kingdom-of-italy",
+    "name": {
+      "en": "Kingdom of Italy",
+      "ar": "مملكة إيطاليا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1871,
+      "end": 1943
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-kingdom-of-italy-1945",
+    "iso": "ita",
+    "polity_id": "kingdom-of-italy",
+    "name": {
+      "en": "Kingdom of Italy",
+      "ar": "مملكة إيطاليا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1945,
+      "end": 1945
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "ita-republic-of-italy-1946",
+    "iso": "ita",
+    "polity_id": "republic-of-italy",
+    "name": {
+      "en": "Republic of Italy",
+      "ar": "إيطاليا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1946,
+      "end": 2024
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mex-aztec-triple-alliance-1450",
+    "iso": "mex",
+    "polity_id": "aztec-triple-alliance",
+    "name": {
+      "en": "Aztec Triple Alliance",
+      "ar": "إمبراطورية الآزتيك",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1450,
+      "end": 1520
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mex-spanish-empire-1521",
+    "iso": "mex",
+    "polity_id": "spanish-empire",
+    "name": {
+      "en": "Spanish Empire",
+      "ar": "الإمبراطورية الإسبانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1521,
+      "end": 1821
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mex-first-mexican-empire-1822",
+    "iso": "mex",
+    "polity_id": "first-mexican-empire",
+    "name": {
+      "en": "First Mexican Empire",
+      "ar": "الإمبراطورية المكسيكية الأولى",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1822,
+      "end": 1823
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mex-federated-republic-of-mexico-1824",
+    "iso": "mex",
+    "polity_id": "federated-republic-of-mexico",
+    "name": {
+      "en": "Federated Republic of Mexico",
+      "ar": "الجمهورية المكسيكية الأولى",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1824,
+      "end": 1835
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mex-centralist-republic-of-mexico-1836",
+    "iso": "mex",
+    "polity_id": "centralist-republic-of-mexico",
+    "name": {
+      "en": "Centralist Republic of Mexico",
+      "ar": "جمهورية المكسيك المركزية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1836,
+      "end": 1845
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mex-second-federal-republic-of-mexico-1846",
+    "iso": "mex",
+    "polity_id": "second-federal-republic-of-mexico",
+    "name": {
+      "en": "Second Federal Republic of Mexico",
+      "ar": "جمهورية المكسيك الاتحادية الثانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1846,
+      "end": 1863
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mex-second-mexican-empire-1865",
+    "iso": "mex",
+    "polity_id": "second-mexican-empire",
+    "name": {
+      "en": "Second Mexican Empire",
+      "ar": "الإمبراطورية المكسيكية الثانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1865,
+      "end": 1867
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mex-mexico-1868",
+    "iso": "mex",
+    "polity_id": "mexico",
+    "name": {
+      "en": "Mexico",
+      "ar": "المكسيك",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1868,
+      "end": 1912
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
+  },
+  {
+    "id": "mex-mexico-1920",
+    "iso": "mex",
+    "polity_id": "mexico",
+    "name": {
+      "en": "Mexico",
+      "ar": "المكسيك",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1920,
+      "end": 2024
+    },
+    "summary": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-19",
+    "certainty": "medium",
+    "source_ids": [
+      "cliopatria"
+    ]
   }
 ]

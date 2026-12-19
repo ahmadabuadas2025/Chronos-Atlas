@@ -166,7 +166,15 @@
     "circa": "c. {date}",
     "place": "Place",
     "placeSource": "Coordinates: Wikidata {property}",
-    "backToOverview": "Back to overview"
+    "backToOverview": "Back to overview",
+    "placeSourceCited": "Location: {source}",
+    "placeCertainty": "(location certainty: {level})",
+    "placeCertaintyLevel": {
+      "high": "high",
+      "medium": "medium",
+      "low": "low",
+      "traditional": "traditional"
+    }
   },
   "timeline": {
     "label": "Timeline",
@@ -190,7 +198,20 @@
   },
   "country": {
     "title": "Country view",
-    "notFound": "This country is not in the atlas yet."
+    "notFound": "This country is not in the atlas yet.",
+    "backToWorld": "Back to world",
+    "now": "Moment",
+    "periods": "Ruling periods",
+    "noPeriods": "No ruling periods in this range.",
+    "stats": {
+      "ruler": "Ruler",
+      "capital": "Capital",
+      "polity": "Ruling polity",
+      "population": "Population (modern borders)",
+      "populationNote": "Estimate for {year} · {source}",
+      "language": "Official language",
+      "languageNote": "Wikidata P37 of the ruling polity"
+    }
   },
   "deepTime": {
     "title": "Deep time",

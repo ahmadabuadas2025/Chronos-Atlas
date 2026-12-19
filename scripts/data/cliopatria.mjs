@@ -36,7 +36,8 @@ export async function ensureRaw() {
   }
   const zip = readFileSync(zipPath);
   const sha = createHash('sha256').update(zip).digest('hex');
-  if (sha !== CLIOPATRIA.sha256) throw new Error(`Cliopatria checksum mismatch (${sha}); refusing to use it`);
+  if (sha !== CLIOPATRIA.sha256)
+    throw new Error(`Cliopatria checksum mismatch (${sha}); refusing to use it`);
   const files = unzipSync(new Uint8Array(zip), { filter: (f) => f.name.endsWith('.geojson') });
   const entry = Object.values(files)[0];
   if (!entry) throw new Error('cliopatria.geojson not found in the zip');
@@ -73,8 +74,15 @@ export function loadRows() {
   /** @type {{ features: any[] }} */
   const raw = JSON.parse(readFileSync(RAW, 'utf8'));
   const base = raw.features
-    .filter((f) => f.properties.Type === 'POLITY' && f.geometry && !f.properties.Name.startsWith('('))
-    .map((f) => ({ p: f.properties, geometry: f.geometry, start: fixFrom(f.properties.FromYear), end: fixTo(f.properties.ToYear) }))
+    .filter(
+      (f) => f.properties.Type === 'POLITY' && f.geometry && !f.properties.Name.startsWith('('),
+    )
+    .map((f) => ({
+      p: f.properties,
+      geometry: f.geometry,
+      start: fixFrom(f.properties.FromYear),
+      end: fixTo(f.properties.ToYear),
+    }))
     .filter((r) => r.start <= r.end);
 
   /** @type {Map<string, any[]>} */
@@ -110,4 +118,59 @@ export function loadRows() {
         geometry: r.geometry,
       };
     });
+}
+
+/** Point in (multi)polygon, holes respected. */
+export function contains(/** @type {any} */ g, /** @type {[number, number]} */ [x, y]) {
+  const inRing = (/** @type {number[][]} */ r) => {
+    let c = false;
+    for (let i = 0, k = r.length - 1; i < r.length; k = i++) {
+      const [xi, yi] = /** @type {[number, number]} */ (r[i]);
+      const [xk, yk] = /** @type {[number, number]} */ (r[k]);
+      if (yi > y !== yk > y && x < ((xk - xi) * (y - yi)) / (yk - yi) + xi) c = !c;
+    }
+    return c;
+  };
+  const polys =
+    g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : [];
+  return polys.some(
+    (/** @type {number[][][]} */ p) => inRing(p[0] ?? []) && !p.slice(1).some(inRing),
+  );
+}
+
+/**
+ * A modern country's ruling periods: the Cliopatria rows whose territory contains the country's
+ * modern capital (Natural Earth), in time order; consecutive rows of one polity merge.
+ * Overlaps stay (a vassal inside an empire): the app shows the smallest-area one as ruling.
+ * @param {Row[]} rows
+ * @param {string} iso lowercase ISO alpha-3
+ * @param {[number, number]} point [lon, lat]
+ * @param {(polityId: string) => any} nameOf
+ * @param {Record<string, unknown>} agent provenance fields
+ */
+export function countryPeriods(rows, iso, point, nameOf, agent) {
+  /** @type {any[]} */
+  const periods = [];
+  for (const r of rows
+    .filter((r) => contains(r.geometry, point))
+    .sort((a, b) => a.start - b.start || a.end - b.end)) {
+    const last = periods.findLast((x) => x.polity_id === r.polityId);
+    if (last && r.start <= nextYear(last.valid.end)) {
+      last.valid.end = Math.max(last.valid.end, r.end);
+      last.certainty = certaintyFor(last.valid.end);
+      continue;
+    }
+    periods.push({
+      id: `${iso}-${r.polityId}-${yr(r.start)}`,
+      iso,
+      polity_id: r.polityId,
+      name: { ...nameOf(r.polityId) },
+      valid: { start: r.start, end: r.end },
+      summary: null,
+      ...agent,
+      certainty: certaintyFor(r.end),
+      source_ids: ['cliopatria'],
+    });
+  }
+  return periods;
 }

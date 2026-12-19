@@ -46,7 +46,9 @@ function values(e, prop) {
 
 const coord = (e) => {
   const v = values(e, 'P625').find((v) => v.globe === 'http://www.wikidata.org/entity/Q2');
-  return v ? { lon: Math.round(v.longitude * 1e4) / 1e4, lat: Math.round(v.latitude * 1e4) / 1e4 } : null;
+  return v
+    ? { lon: Math.round(v.longitude * 1e4) / 1e4, lat: Math.round(v.latitude * 1e4) / 1e4 }
+    : null;
 };
 const names = (e) =>
   e?.labels?.en
@@ -70,17 +72,26 @@ const loc = locIds.length ? await entities(locIds) : {};
 const today = new Date().toISOString().slice(0, 10);
 const report = [];
 for (const e of events) {
+  // A place cited from a scholarly source (e.g. Nahavand, Encyclopaedia Iranica) replaces
+  // Wikidata on purpose: never overwrite it.
+  if (e.place?.source?.source_id) {
+    report.push(`${e.id}: kept (cited: ${e.place.source.source_id})`);
+    continue;
+  }
   const item = e.wikidata_qid ? ev[e.wikidata_qid] : null;
   if (!item) {
     report.push(`${e.id}: no Wikidata item`);
     continue;
   }
-  const locations = values(item, 'P276').map((v) => loc[v.id]).filter(Boolean);
+  const locations = values(item, 'P276')
+    .map((v) => loc[v.id])
+    .filter(Boolean);
   const own = coord(item);
   let place = null;
   // The event's point and its location's point far apart: one is wrong. Leave it for review.
   const locPoint = locations.map((x) => coord(x)).find(Boolean);
   if (own && locPoint && km(own, locPoint) > DISAGREE_KM) {
+    if (e.place) e.updated_at = today;
     e.place = null;
     report.push(
       `${e.id}: DISAGREE P625 ${own.lat},${own.lon} vs P276 ${locPoint.lat},${locPoint.lon} (${Math.round(km(own, locPoint))} km), left null`,
@@ -89,15 +100,23 @@ for (const e of events) {
   }
   if (own) {
     // Name the point after the event's location when it has one.
-    place = { name: names(locations[0]), ...own, source: { wikidata: e.wikidata_qid, property: 'P625' } };
+    place = {
+      name: names(locations[0]),
+      ...own,
+      source: { wikidata: e.wikidata_qid, property: 'P625' },
+    };
   } else {
     const l = locations.find((x) => coord(x));
     if (l) place = { name: names(l), ...coord(l), source: { wikidata: l.id, property: 'P276' } };
   }
   if (place?.name && place.name.ar === null) place.name = { ...place.name, ar: null };
+  // Region outlines come from scripts/data/build-event-regions.mjs (run it after this one).
+  if (place) place = { ...place, scale: 'site', certainty: null, region: null };
   if (JSON.stringify(place) !== JSON.stringify(e.place)) e.updated_at = today;
   e.place = place;
-  report.push(`${e.id}: ${place ? `${place.source.property} ${place.lat},${place.lon} ${place.name?.en ?? ''}` : 'none'}`);
+  report.push(
+    `${e.id}: ${place ? `${place.source.property} ${place.lat},${place.lon} ${place.name?.en ?? ''}` : 'none'}`,
+  );
 }
 writeFileSync(FILE, JSON.stringify(events, null, 2) + '\n');
 console.log(report.join('\n'));

@@ -31,6 +31,8 @@ import { useElementWidth, useTextMeasure } from './hooks';
 import type { TimelineEra, TimelineMarker } from '@/lib/data/timelineLane';
 import { MarkerLane } from './MarkerLane';
 import { FigureLane, useRulerLaneTitle } from './FigureLane';
+import { PeriodLane } from './PeriodLane';
+import { useCountry } from '@/lib/country/context';
 
 export type { TimelineEra };
 
@@ -42,6 +44,8 @@ export interface TimelineProps {
 
 // Axis, eras, deep-time markers, Prophets (2 label rows), Rulers (3 label rows): see FigureLane.
 const ROWS = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem]';
+// Country view: plus the ruling periods (3 label rows).
+const ROWS_COUNTRY = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem_4.5rem]';
 const ZOOM_STEP = 2;
 /** Play speed: one timeline step every 120 ms. */
 const PLAY_MS = 120;
@@ -69,6 +73,9 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
   const t = useTranslations('timeline');
   const tf = useTranslations('figures.lanes');
   const rulersTitle = useRulerLaneTitle(locale);
+  const tc = useTranslations('country');
+  const country = useCountry();
+  const rows = country ? ROWS_COUNTRY : ROWS;
   const time = useAtlas((s) => s.time);
   const focus = useAtlas((s) => s.focus);
   const setTime = useAtlas((s) => s.setTime);
@@ -312,7 +319,7 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
         </div>
 
         {/* Lane labels */}
-        <div className={`t-caption hidden text-(--fg-muted) sm:grid ${ROWS}`}>
+        <div className={`t-caption hidden text-(--fg-muted) sm:grid ${rows}`}>
           <span />
           <span className="self-center">{t('laneEras')}</span>
           <span className="self-center">{t('laneMarkers')}</span>
@@ -320,12 +327,17 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
           <span className="self-start pt-0.5" data-testid="lane-rulers-title">
             {rulersTitle}
           </span>
+          {country ? (
+            <span className="self-start pt-0.5" data-testid="lane-periods-title">
+              {tc('periods')}
+            </span>
+          ) : null}
         </div>
 
         {/* Plot: axis + lanes + handle */}
         <div
           ref={plotRef}
-          className={`relative grid touch-none select-none ${ROWS} cursor-ew-resize overflow-visible`}
+          className={`relative grid touch-none select-none ${rows} cursor-ew-resize overflow-visible`}
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
           onPointerUp={endDrag}
@@ -412,6 +424,9 @@ export function Timeline({ deepEras, markers }: TimelineProps) {
           {/* People: Prophets and Rulers */}
           <FigureLane kind="prophets" view={view} width={width} locale={locale} measure={measure} />
           <FigureLane kind="rulers" view={view} width={width} locale={locale} measure={measure} />
+          {country ? (
+            <PeriodLane view={view} width={width} locale={locale} measure={measure} />
+          ) : null}
 
           {/* Handle: the slider */}
           {handleF >= 0 && handleF <= 1 ? (

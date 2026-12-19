@@ -159,6 +159,7 @@ const ChronicleView = memo(function ChronicleView({
   const [openEvent, setOpenEvent] = useState<string | null>(null);
   const focusEvent = useRef(false);
   const eventRequest = useAtlas((s) => s.eventRequest);
+  const closeEvent = useAtlas((s) => s.closeEvent);
   useEffect(() => {
     if (!eventRequest) return;
     setTab('overview');
@@ -268,6 +269,7 @@ const ChronicleView = memo(function ChronicleView({
               type="button"
               onClick={() => {
                 setOpenEvent(null);
+                closeEvent();
                 requestAnimationFrame(() =>
                   (
                     document.querySelector(

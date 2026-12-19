@@ -12,16 +12,21 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { certaintyFor, ensureRaw, loadRows, nextYear, ROOT, yr } from './cliopatria.mjs';
+import { certaintyFor, countryPeriods, ensureRaw, loadRows, ROOT } from './cliopatria.mjs';
 import { capitals as fetchCapitals, labels as fetchLabels } from './wikidata.mjs';
 
 const CACHE = join(ROOT, 'data', 'raw', 'wd');
 const TODAY = new Date().toISOString().slice(0, 10);
-const AGENT = { created_by: 'agent', agent_model: 'claude-opus-5-5', verified_by: null, review_status: 'draft', updated_at: TODAY };
+const AGENT = {
+  created_by: 'agent',
+  agent_model: 'claude-opus-5-5',
+  verified_by: null,
+  review_status: 'draft',
+  updated_at: TODAY,
+};
 const SOURCE = 'cliopatria';
 const MIN_YEAR = -5000;
 const MAX_YEAR = 2026;
-const EGYPT = { iso: 'egy', point: /** @type {[number, number]} */ ([31.24, 30.04]) };
 
 /** Colours chosen for the polities of the first screens; the rest get a palette colour by hash. */
 const COLORS = {
@@ -59,8 +64,10 @@ const AR_OVERRIDES = {
 };
 
 const clampYear = (/** @type {number} */ y) => Math.min(MAX_YEAR, Math.max(MIN_YEAR, y));
-const noYear0 = (/** @type {number} */ y, /** @type {'start'|'end'} */ side) => (y === 0 ? (side === 'start' ? 1 : -1) : y);
-const hash = (/** @type {string} */ s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+const noYear0 = (/** @type {number} */ y, /** @type {'start'|'end'} */ side) =>
+  y === 0 ? (side === 'start' ? 1 : -1) : y;
+const hash = (/** @type {string} */ s) =>
+  [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
 /** @param {string} name */
 function kindFor(name) {
@@ -76,20 +83,6 @@ function kindFor(name) {
 }
 
 /** Point in polygon (ray casting) for Polygon/MultiPolygon geometries. */
-function contains(/** @type {any} */ g, /** @type {[number, number]} */ [x, y]) {
-  const inRing = (/** @type {number[][]} */ r) => {
-    let c = false;
-    for (let i = 0, k = r.length - 1; i < r.length; k = i++) {
-      const [xi, yi] = /** @type {[number, number]} */ (r[i]);
-      const [xk, yk] = /** @type {[number, number]} */ (r[k]);
-      if (yi > y !== yk > y && x < ((xk - xi) * (y - yi)) / (yk - yi) + xi) c = !c;
-    }
-    return c;
-  };
-  const polys = g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : [];
-  return polys.some((/** @type {number[][][]} */ p) => inRing(p[0] ?? []) && !p.slice(1).some(inRing));
-}
-
 /** Cached JSON lookups so re-runs do not hit Wikidata again. */
 async function cached(/** @type {string} */ file, /** @type {() => Promise<any>} */ fetcher) {
   const path = join(CACHE, file);
@@ -107,7 +100,8 @@ async function main() {
 
   /** @type {Map<string, typeof rows>} */
   const byPolity = new Map();
-  for (const r of rows) (byPolity.get(r.polityId) ?? byPolity.set(r.polityId, []).get(r.polityId))?.push(r);
+  for (const r of rows)
+    (byPolity.get(r.polityId) ?? byPolity.set(r.polityId, []).get(r.polityId))?.push(r);
   /** Most frequent Wikidata id among a polity's rows. */
   const qidOf = (/** @type {typeof rows} */ rs) => {
     const n = new Map();
@@ -127,18 +121,36 @@ async function main() {
     const q = qidOf(rs);
     if (q) qidUse.set(q, (qidUse.get(q) ?? 0) + 1);
   }
-  const norm = (/** @type {string} */ x) => x.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  const norm = (/** @type {string} */ x) =>
+    x.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
 
+  /** @type {Map<string, any[]>} */
+  const previousLanguages = new Map(
+    existsSync(join(ROOT, 'data', 'polities.json'))
+      ? JSON.parse(readFileSync(join(ROOT, 'data', 'polities.json'), 'utf8')).map(
+          (/** @type {any} */ p) => [p.id, p.languages ?? []],
+        )
+      : [],
+  );
   const polities = [...byPolity].map(([id, rs]) => {
     const name = /** @type {string} */ (rs[0]?.name);
     const q0 = qidOf(rs);
     const usable = q0 && (qidUse.get(q0) === 1 || norm(labels[q0]?.en ?? '') === norm(name));
     const qid = usable ? q0 : null;
-    const valid = { start: Math.min(...rs.map((r) => r.start)), end: Math.max(...rs.map((r) => r.end)) };
-    const ar = /** @type {Record<string,string>} */ (AR_OVERRIDES)[id] ?? (qid ? labels[qid]?.ar : null) ?? null;
+    const valid = {
+      start: Math.min(...rs.map((r) => r.start)),
+      end: Math.max(...rs.map((r) => r.end)),
+    };
+    const ar =
+      /** @type {Record<string,string>} */ (AR_OVERRIDES)[id] ??
+      (qid ? labels[qid]?.ar : null) ??
+      null;
     const statements = (qid ? caps.byItem[qid] : null) ?? [];
     const capitals = statements
-      .filter((/** @type {any} */ c) => caps.places[c.qid] && (statements.length === 1 || c.start !== null || c.end !== null))
+      .filter(
+        (/** @type {any} */ c) =>
+          caps.places[c.qid] && (statements.length === 1 || c.start !== null || c.end !== null),
+      )
       .map((/** @type {any} */ c) => {
         const place = caps.places[c.qid];
         const s = Math.max(valid.start, clampYear(noYear0(c.start ?? valid.start, 'start')));
@@ -159,10 +171,13 @@ async function main() {
       name: { en: name, ar, ar_reviewed: false },
       kind: kindFor(name),
       valid,
-      color: /** @type {Record<string,string>} */ (COLORS)[id] ?? PALETTE[hash(id) % PALETTE.length],
+      color:
+        /** @type {Record<string,string>} */ (COLORS)[id] ?? PALETTE[hash(id) % PALETTE.length],
       capitals,
       wikidata_qid: q0,
       seshat_id: rs.find((r) => r.seshat)?.seshat ?? null,
+      // Kept from the last run (scripts/data/build-countries.mjs fills it from Wikidata P37).
+      languages: previousLanguages.get(id) ?? [],
       ...AGENT,
       certainty: 'medium',
       source_ids: capitals.length || ar ? [SOURCE, 'wikidata'] : [SOURCE],
@@ -193,31 +208,28 @@ async function main() {
     source_ids: [SOURCE],
   }));
 
-  // Egypt country periods: rows containing Cairo; consecutive rows of one polity merge.
-  /** @type {any[]} */
-  const periods = [];
-  for (const r of rows.filter((r) => contains(r.geometry, EGYPT.point)).sort((a, b) => a.start - b.start || a.end - b.end)) {
-    const last = periods.findLast((x) => x.polity_id === r.polityId);
-    if (last && r.start <= nextYear(last.valid.end)) {
-      last.valid.end = Math.max(last.valid.end, r.end);
-      continue;
-    }
-    periods.push({
-      id: `egy-${r.polityId}-${yr(r.start)}`,
-      iso: EGYPT.iso,
-      polity_id: r.polityId,
-      name: { ...polityById.get(r.polityId)?.name },
-      valid: { start: r.start, end: r.end },
-      summary: null,
-      ...AGENT,
-      certainty: certaintyFor(r.end),
-      source_ids: [SOURCE],
-    });
-  }
+  // Ruling periods of the deep-dive countries: rows containing each modern capital
+  // (lib/country/countries.generated.json, from scripts/data/build-countries.mjs).
+  const COUNTRY_META = join(ROOT, 'lib', 'country', 'countries.generated.json');
+  if (!existsSync(COUNTRY_META)) throw new Error('run node scripts/data/build-countries.mjs first');
+  /** @type {Record<string, { capital: { lon: number; lat: number } }>} */
+  const countryMeta = JSON.parse(readFileSync(COUNTRY_META, 'utf8'));
+  const periods = Object.entries(countryMeta).flatMap(([iso, c]) =>
+    countryPeriods(
+      rows,
+      iso,
+      [c.capital.lon, c.capital.lat],
+      (id) => polityById.get(id)?.name,
+      AGENT,
+    ),
+  );
 
   const write = (/** @type {string} */ table, /** @type {unknown[]} */ data) =>
     writeFileSync(join(ROOT, 'data', `${table}.json`), JSON.stringify(data, null, 2) + '\n');
-  write('polities', polities.sort((a, b) => a.id.localeCompare(b.id)));
+  write(
+    'polities',
+    polities.sort((a, b) => a.id.localeCompare(b.id)),
+  );
   write('border_snapshots', snapshots);
   // Keep stats from other sources (e.g. world population); replace Cliopatria areas.
   const otherStats = JSON.parse(readFileSync(join(ROOT, 'data', 'stats.json'), 'utf8')).filter(
@@ -226,8 +238,12 @@ async function main() {
   write('stats', [...otherStats, ...stats]);
   write('country_periods', periods);
   const noAr = polities.filter((p) => !p.name.ar).length;
-  console.log(`polities ${polities.length} (${noAr} without an Arabic label), snapshots ${snapshots.length}, egypt periods ${periods.length}`);
-  console.log(`capitals: ${polities.filter((p) => p.capitals.length).length} polities have a dated or single capital`);
+  console.log(
+    `polities ${polities.length} (${noAr} without an Arabic label), snapshots ${snapshots.length}, country periods ${periods.length}`,
+  );
+  console.log(
+    `capitals: ${polities.filter((p) => p.capitals.length).length} polities have a dated or single capital`,
+  );
 }
 
 await main();

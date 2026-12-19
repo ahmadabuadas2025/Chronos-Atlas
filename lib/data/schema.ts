@@ -249,6 +249,8 @@ export const polity = z
     capitals: z.array(capital).default([]),
     wikidata_qid: wikidataQid.nullable(),
     seshat_id: z.string().min(1).nullable(),
+    /** Official languages (Wikidata P37), for the country view; empty = [NO DATA]. */
+    languages: z.array(z.object({ qid: wikidataQid, name: importedName }).strict()).default([]),
     ...sourcedFields,
   })
   .strict()
@@ -300,16 +302,44 @@ export const event = z
     polity_ids: z.array(slug).default([]),
     figure_ids: z.array(slug).default([]),
     /**
-     * Where it happened (Wikidata: the event's P625, else its location's P276 → P625;
-     * scripts/data/fetch-event-places.mjs). `source` names the item that holds the point.
-     * Null when unknown, or when the two Wikidata points disagree (docs/data-gaps.md).
+     * Where it happened. From Wikidata (the event's P625, else its location's P276 → P625;
+     * scripts/data/fetch-event-places.mjs), or from a cited source (`source_id` + where in it
+     * the point is given) when Wikidata is wrong. Null when unknown, or when the two Wikidata
+     * points disagree (docs/data-gaps.md).
      */
     place: z
       .object({
         name: importedName.nullable(),
         lon: z.number().min(-180).max(180),
         lat: z.number().min(-90).max(90),
-        source: z.object({ wikidata: wikidataQid, property: z.enum(['P625', 'P276']) }).strict(),
+        /** `region`: the point stands for an area (Levant, Mesopotamia…), not a site. */
+        scale: z.enum(['site', 'region']).default('site'),
+        /** Certainty of the location itself, when it differs from the event's. */
+        certainty: certainty.nullable().default(null),
+        source: z.union([
+          z.object({ wikidata: wikidataQid, property: z.enum(['P625', 'P276']) }).strict(),
+          z.object({ source_id: slug, locator: z.string().min(1) }).strict(),
+        ]),
+        /**
+         * Outline of a region (public/data/regions/<id>.json, built by
+         * scripts/data/build-event-regions.mjs from a cited dataset). The camera fits `bbox`
+         * ([west, south, east, north]) and the map draws the outline while the event is open.
+         */
+        region: z
+          .object({
+            id: slug,
+            bbox: z.tuple([
+              z.number().min(-180).max(180),
+              z.number().min(-90).max(90),
+              z.number().min(-180).max(180),
+              z.number().min(-90).max(90),
+            ]),
+            source_id: slug,
+            feature: z.string().min(1),
+          })
+          .strict()
+          .nullable()
+          .default(null),
       })
       .strict()
       .nullable(),

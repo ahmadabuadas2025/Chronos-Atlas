@@ -26,11 +26,17 @@ test('playback shows skeletons once per burst and never flashes', async ({ page 
       (window as unknown as { staleLog: string[] }).staleLog.push(el.getAttribute('data-stale')!),
     ).observe(el, { attributes: true, attributeFilter: ['data-stale'] });
   });
-  await page.getByRole('slider').focus();
-  for (let i = 0; i < 25; i++) {
-    await page.keyboard.press('ArrowRight');
-    await page.waitForTimeout(60);
-  }
+  // 25 steps 60 ms apart, timed inside the page: driving them from the test runner put an IPC
+  // round trip into every gap, and under load one gap passed 300 ms, which the app rightly
+  // treats as the end of a burst (the test, not the app, was flaky).
+  await page.evaluate(async () => {
+    const slider = document.querySelector('[role="slider"]') as HTMLElement;
+    slider.focus();
+    for (let i = 0; i < 25; i++) {
+      slider.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true }));
+      await new Promise((r) => setTimeout(r, 60));
+    }
+  });
   await expect(chronicle(page)).toHaveAttribute('data-stale', 'false', { timeout: 5_000 });
   const log = await page.evaluate(() => (window as unknown as { staleLog: string[] }).staleLog);
   // One skeleton phase for the whole burst: true once, then false once.

@@ -724,6 +724,44 @@
       "en": "Back to overview",
       "ar": "العودة إلى النظرة العامة",
       "reviewed": false
+    },
+    "placeSourceCited": {
+      "en": "Location: {source}",
+      "ar": "الموقع: {source}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "placeCertainty": {
+      "en": "(location certainty: {level})",
+      "ar": "(درجة الثقة في الموقع: {level})",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "placeCertaintyLevel": {
+      "high": {
+        "en": "high",
+        "ar": "عالية",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "medium": {
+        "en": "medium",
+        "ar": "متوسطة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "low": {
+        "en": "low",
+        "ar": "منخفضة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "traditional": {
+        "en": "traditional",
+        "ar": "تقليدية",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
     }
   },
   "timeline": {
@@ -828,6 +866,74 @@
       "en": "This country is not in the atlas yet.",
       "ar": "هذه الدولة غير موجودة في الأطلس بعد.",
       "reviewed": false
+    },
+    "backToWorld": {
+      "en": "Back to world",
+      "ar": "العودة إلى العالم",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "now": {
+      "en": "Moment",
+      "ar": "اللحظة",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "periods": {
+      "en": "Ruling periods",
+      "ar": "فترات الحكم",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "noPeriods": {
+      "en": "No ruling periods in this range.",
+      "ar": "لا فترات حكم في هذا النطاق.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "stats": {
+      "ruler": {
+        "en": "Ruler",
+        "ar": "الحاكم",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "capital": {
+        "en": "Capital",
+        "ar": "العاصمة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "polity": {
+        "en": "Ruling polity",
+        "ar": "الدولة الحاكمة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "population": {
+        "en": "Population (modern borders)",
+        "ar": "السكان (بالحدود الحديثة)",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "populationNote": {
+        "en": "Estimate for {year} · {source}",
+        "ar": "تقدير لعام {year} · {source}",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "language": {
+        "en": "Official language",
+        "ar": "اللغة الرسمية",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "languageNote": {
+        "en": "Wikidata P37 of the ruling polity",
+        "ar": "خاصية P37 في ويكي بيانات للدولة الحاكمة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
     }
   },
   "deepTime": {

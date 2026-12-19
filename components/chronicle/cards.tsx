@@ -130,7 +130,17 @@ export function EventCard({
               {place.lat}, {place.lon}
             </bdi>
           )}{' '}
-          · {t('placeSource', { property: place.source.property })}
+          ·{' '}
+          {'property' in place.source
+            ? t('placeSource', { property: place.source.property })
+            : t('placeSourceCited', {
+                source: sources.get(place.source.source_id)?.title ?? place.source.source_id,
+              })}
+          {place.certainty ? (
+            <span className="ms-2 inline-block align-middle" data-testid="event-place-certainty">
+              {t('placeCertainty', { level: t(`placeCertaintyLevel.${place.certainty}`) })}
+            </span>
+          ) : null}
         </p>
       ) : null}
       {event.body ? (

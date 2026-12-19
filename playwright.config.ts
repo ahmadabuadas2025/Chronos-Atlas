@@ -1,6 +1,9 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const PORT = Number(process.env.E2E_PORT ?? 3100);
+// One results folder per run (traces, videos, screenshots of failures), so a later run never
+// overwrites the evidence of a flaky one. Set once in the runner; workers inherit it.
+process.env.E2E_RUN_ID ??= new Date().toISOString().replace(/[:.]/g, '-');
 
 /** End-to-end tests run against a production build: `npm run build && npm run test:e2e`. */
 export default defineConfig({
@@ -8,10 +11,15 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
-  reporter: [['list']],
+  outputDir: `test-results/${process.env.E2E_RUN_ID}`,
+  reporter: [
+    ['list'],
+    ['json', { outputFile: `test-results/${process.env.E2E_RUN_ID}/results.json` }],
+  ],
   use: {
     baseURL: `http://localhost:${PORT}`,
     trace: 'retain-on-failure',
+    video: 'retain-on-failure',
     // Use the hardware GPU when there is one: software GL draws the map at ~2 fps, which
     // distorts timing-sensitive tests. Falls back to software GL on machines without a GPU.
     launchOptions: { args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] },
@@ -30,6 +38,10 @@ export default defineConfig({
       name: 'perf',
       use: {
         ...devices['Desktop Chrome'],
+        // No video and no trace screenshots here: recording the screen captures every frame,
+        // which is exactly what these tests measure. Traces keep DOM snapshots and console.
+        video: 'off',
+        trace: { mode: 'retain-on-failure', screenshots: false, snapshots: true },
         launchOptions: { args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] },
       },
       testMatch: /-perf.spec.ts$/,

@@ -69,6 +69,8 @@ export interface SacredStep extends SacredEntry {
 export interface DataSource {
   getWorldAt(t: TimePoint): Promise<WorldAt>;
   getCountryAt(iso: string, t: TimePoint): Promise<CountryAt>;
+  /** A modern country's ruling periods, in time order. */
+  getCountryPeriods(iso: string): Promise<CountryPeriod[]>;
   getEventsInWindow(
     t: TimePoint,
     window: TimeWindow,

@@ -208,7 +208,8 @@ const Cards = memo(function Cards({
     const s = store.getState();
     s.setPlaying(false);
     s.setTime(eventStart(e));
-    if (e.place) s.flyTo(e.place.lon, e.place.lat);
+    if (e.place?.region) s.fitBounds(e.place.region.bbox);
+    else if (e.place) s.flyTo(e.place.lon, e.place.lat);
     s.openEvent(e.id);
   };
 

@@ -17,16 +17,26 @@ export interface AtlasState extends Omit<UrlState, 'polity'> {
   openFigure: (id: string) => void;
   /** An event to open in the Chronicle (seq changes on every request). */
   eventRequest: { id: string; seq: number } | null;
+  /** The event open in the Chronicle (the map outlines its region), until closed. */
+  selectedEvent: string | null;
   openEvent: (id: string) => void;
+  closeEvent: () => void;
   /** The timeline is playing (Play button): time advances one step at a time. */
   playing: boolean;
   setPlaying: (playing: boolean) => void;
   /** Where the map camera should fly (seq changes on every request). */
-  camera: { lon: number; lat: number; seq: number } | null;
+  camera: CameraRequest | null;
   flyTo: (lon: number, lat: number) => void;
+  /** Fit a region, [west, south, east, north]. */
+  fitBounds: (bbox: Bbox) => void;
   /** Replace URL-backed state, without notifying subscribers if nothing changed. */
   hydrate: (state: UrlState) => void;
 }
+
+export type Bbox = readonly [number, number, number, number];
+export type CameraRequest =
+  | { kind: 'point'; lon: number; lat: number; seq: number }
+  | { kind: 'bounds'; bbox: Bbox; seq: number };
 
 export type AtlasStore = ReturnType<typeof createAtlasStore>;
 
@@ -44,13 +54,21 @@ export function createAtlasStore(initial: UrlState) {
     figureRequest: null,
     openFigure: (id) => set({ figureRequest: { id, seq: (get().figureRequest?.seq ?? 0) + 1 } }),
     eventRequest: null,
-    openEvent: (id) => set({ eventRequest: { id, seq: (get().eventRequest?.seq ?? 0) + 1 } }),
+    selectedEvent: null,
+    openEvent: (id) =>
+      set({ eventRequest: { id, seq: (get().eventRequest?.seq ?? 0) + 1 }, selectedEvent: id }),
+    closeEvent: () => {
+      if (get().selectedEvent !== null) set({ selectedEvent: null });
+    },
     playing: false,
     setPlaying: (playing) => {
       if (get().playing !== playing) set({ playing });
     },
     camera: null,
-    flyTo: (lon, lat) => set({ camera: { lon, lat, seq: (get().camera?.seq ?? 0) + 1 } }),
+    flyTo: (lon, lat) =>
+      set({ camera: { kind: 'point', lon, lat, seq: (get().camera?.seq ?? 0) + 1 } }),
+    fitBounds: (bbox) =>
+      set({ camera: { kind: 'bounds', bbox, seq: (get().camera?.seq ?? 0) + 1 } }),
     setTime: (time) => {
       if (!timePointsEqual(get().time, time)) set({ time });
     },

@@ -1,9 +1,19 @@
 import { notFound } from 'next/navigation';
-import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
+import { PolityPanel } from '@/components/map/PolityPanel';
+import { WorldMap } from '@/components/map/WorldMap';
 import { AppShell } from '@/components/shell/AppShell';
 import type { Locale } from '@/i18n/routing';
 import { deepDiveCountries, isCountryIso } from '@/lib/countries';
+import generated from '@/lib/country/countries.generated.json';
+import type { CountryInfo } from '@/lib/country/logic';
+import { getDataSource } from '@/lib/data/static';
 import { initialStateFrom, type SearchParamsRecord } from '@/lib/url/server';
+
+type Generated = Record<
+  string,
+  { bbox: [number, number, number, number]; capital: { name: string; lon: number; lat: number } }
+>;
 
 export default async function CountryPage({
   params,
@@ -15,13 +25,45 @@ export default async function CountryPage({
   const { locale, iso } = await params;
   setRequestLocale(locale);
   const key = iso.toLowerCase();
-  if (!isCountryIso(key)) notFound();
-  const t = await getTranslations('country');
+  const geo = (generated as unknown as Generated)[key];
+  if (!isCountryIso(key) || !geo) notFound();
+
+  const ds = getDataSource();
+  const polities = new Map((await ds.getPolities()).map((p) => [p.id, p]));
+  const country: CountryInfo = {
+    iso: key,
+    name: deepDiveCountries[key],
+    bbox: geo.bbox,
+    capital: geo.capital,
+    periods: (await ds.getCountryPeriods(key)).map((p) => ({
+      id: p.id,
+      polity: p.polity_id,
+      name: { en: p.name.en, ar: p.name.ar },
+      start: p.valid.start,
+      end: p.valid.end,
+      certainty: p.certainty,
+      languages: (p.polity_id ? (polities.get(p.polity_id)?.languages ?? []) : []).map((l) => ({
+        qid: l.qid,
+        name: { en: l.name.en, ar: l.name.ar },
+      })),
+    })),
+    population: (await ds.getStats({ metric: 'population', scope: 'country' }))
+      .filter((s) => s.scope.id === key && s.at.kind === 'point' && 'year' in s.at.at)
+      .map((s): [number, number, CountryInfo['population'][number][2]] => [
+        s.at.kind === 'point' && 'year' in s.at.at ? s.at.at.year : 0,
+        s.value,
+        s.certainty,
+      ])
+      .sort((a, b) => a[0] - b[0]),
+  };
+
   return (
     <AppShell
       initialState={await initialStateFrom(searchParams)}
       title={deepDiveCountries[key][locale as Locale]}
-      subtitle={t('title')}
+      country={country}
+      stage={<WorldMap />}
+      sidebar={<PolityPanel />}
     />
   );
 }

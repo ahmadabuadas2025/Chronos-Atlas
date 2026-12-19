@@ -67,7 +67,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 | 6   | Chronicle sidebar                                                         | done   |
 | 7   | Key figures + Prophets/Rulers lanes                                       | done   |
 | 8   | Top events window                                                         | done   |
-| 9   | Country view                                                              | todo   |
+| 9   | Country view                                                              | done   |
 | 10  | Deep time view + sacred lane + cinematic intro                            | todo   |
 | 11  | Islamic focus + Hijri                                                     | todo   |
 | 12  | Advanced animation pass + story mode                                      | todo   |
@@ -185,6 +185,24 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 - **Figure dating**: `figures.dating` = `historical | traditional | null`; only `traditional` is drawn hollow in the Prophets lane. Muhammad ﷺ is historical ("c. 570–632 CE", `lib/figures/lifeRange.ts`).
 - **Ancient vs modern place names**: the importer uses a Wikidata Arabic label as the primary name only when its P31 is an ancient class (`WD_ANCIENT`); when it is the modern city (`WD_MODERN`) the tooltip shows it as "Today: …" (props `m`/`me`).
 - **Tests**: `lib/events/topEvents.test.ts`; `e2e/top-events.spec.ts` (EN + AR at 117 CE: range, order, highlight, diamond, keyboard, open → time/camera/Chronicle; no layout shift while playing; Hijri range; reduced motion); `e2e/map-perf.spec.ts` "60 fps while playing".
+
+## Country view (phase 9)
+
+- **Build** `scripts/data/build-countries.mjs` (run after the Cliopatria import; the importer reads its output): Natural Earth 1:50m borders → `public/data/countries/<iso>.json`, modern capital + bbox → `lib/country/countries.generated.json`, rivers → `public/data/base/rivers-50m.json`, ruling periods (`countryPeriods` in `scripts/data/cliopatria.mjs`: Cliopatria rows containing the modern capital; Egypt 49) → `data/country_periods.json`, OWID population per modern country → `data/stats.json` (scope `country`), Wikidata P37 → `polities.languages`. Unchanged records keep `updated_at`.
+- **Page** `app/[locale]/country/[iso]/page.tsx` builds `CountryInfo` (`lib/country/logic.ts`) on the server and passes it to `AppShell` → `CountryProvider` (`lib/country/context.tsx`, `useCountry`, `useCountryBorder`). Header `components/country/CountryHeader.tsx` (both names, Back to world with the same `t`/`focus`, current time).
+- **Map**: the controller starts fitted to the country's bbox, draws rivers and the modern border (dashed parchment), and `setRuling(polity)` fills the ruling polity gold, others at 30% (a paint change only when the ruler changes). Ruling = `rulingPeriod` (periods in force, smallest area on the map now; same rule as `getCountryAt`). `data-ruling` on the map box.
+- **Stats** `components/country/CountryStats.tsx`: ruler (reigns), capital (polity capitals at t), ruling polity, population (modern borders, OWID, never interpolated), language (P37); each [NO DATA] when missing.
+- **Dynasty band** `components/timeline/PeriodLane.tsx`: an extra timeline row (`ROWS_COUNTRY`) with the periods on the same scale, `stackLabels` on 3 rows; click → time to the period's start.
+- **Filtering**: `useChronicleData()` returns `filterBundle(all, border, periods)` in the country view (sites inside the modern border; region/no place → a polity of the event ruled then; people whose polity ruled in their life; their documents and images), so the Chronicle, Key figures, lanes and Top events follow. `useAllChronicleData()` is the unfiltered bundle.
+- **Events (phase 8 follow-ups)**: `place.scale` (`site | region`), `place.certainty`, `place.source` either Wikidata (`property`) or a cited source (`source_id` + `locator`, e.g. Nahavand from Encyclopaedia Iranica; `fetch-event-places.mjs` never overwrites those), `place.region` (`scripts/data/build-event-regions.mjs`: Natural Earth outline + bbox). Top events fit regions (`fitBounds`), the map outlines the open event's region (store `selectedEvent`, closed by the Chronicle's Back).
+- **Tests**: `lib/country/logic.test.ts`; `e2e/country.spec.ts` (10 countries × 5 moments without errors; Egypt EN + AR header/stats/ruling/filtering; 49 bands, labels apart at several zooms, click → start; Back keeps t and focus; screenshots `country-*`).
+
+## Test runs and perf
+
+- Each Playwright run writes to `test-results/<run id>/` (traces, videos and screenshots of failures, `results.json`); nothing is overwritten. Set `E2E_RUN_ID` to name a run.
+- The `perf` project records **no video and no trace screenshots**: screen capture runs every frame and was itself the cause of failed frame-time runs. Scrub test assertions: median < 18 ms, ≤ 20% of frames over 20 ms, p95 ≤ 34 ms (at most one missed vsync), no long task > 100 ms. Frame times snap to 16.7 / 33.3 ms, so a p90 limit flipped between runs. The Chronicle burst test times its key presses inside the page.
+- This development machine has ~12 GB RAM and often < 2 GB free; perf numbers vary a lot with memory pressure. Run perf tests with the browser and other apps closed.
+- Deploy: `.vercelignore` keeps `data/raw/` and the generated `public/data/geo/` out of the CLI upload (Hobby: 15,000 files, 100 MB); `prebuild` rebuilds the border files on Vercel.
 
 ## Data flags and audits
 

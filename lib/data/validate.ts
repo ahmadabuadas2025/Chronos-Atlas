@@ -107,6 +107,14 @@ export function validateDataset(
     if (name === 'sources') continue;
     for (const r of data[name] as { id: string; source_ids: string[] }[])
       for (const s of r.source_ids) ref('sources', `${name}/${r.id}`, 'source_ids', s);
+    // A place's own citation and its region's dataset must be known sources too.
+    for (const e of data.events) {
+      const p = e.place;
+      if (!p) continue;
+      if ('source_id' in p.source)
+        ref('sources', `events/${e.id}`, 'place.source', p.source.source_id);
+      if (p.region) ref('sources', `events/${e.id}`, 'place.region', p.region.source_id);
+    }
   }
   for (const s of data.border_snapshots)
     ref('polities', `border_snapshots/${s.id}`, 'polity_id', s.polity_id);

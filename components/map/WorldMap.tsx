@@ -2,7 +2,9 @@
 
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useLocale, useTranslations } from 'next-intl';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCountry } from '@/lib/country/context';
+import { rulingPeriod } from '@/lib/country/logic';
 import type { Locale } from '@/i18n/routing';
 import { Link } from '@/i18n/navigation';
 import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
@@ -12,7 +14,8 @@ import { useMapMeta } from '@/lib/map/useMapMeta';
 import { isDatasetKey, isPlaceType } from '@/lib/map/overlays';
 import { certaintyOf, type MapView } from '@/lib/map/view';
 import { prefersReducedMotion, useReducedMotion } from '@/lib/motion';
-import { useAtlasStoreApi } from '@/lib/store/provider';
+import { useChronicleData } from '@/lib/chronicle/useChronicleData';
+import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
 import type { TimePoint } from '@/lib/time/types';
 import { MapController, type MapHover } from './controller';
@@ -353,9 +356,11 @@ export function WorldMap() {
     routes: false,
   });
 
+  const country = useCountry();
   useEffect(() => {
     if (!meta || !box.current || !labels.current) return;
     const c = new MapController({
+      country: country ? { iso: country.iso, bbox: country.bbox } : null,
       container: box.current,
       labels: labels.current,
       meta,
@@ -376,8 +381,14 @@ export function WorldMap() {
       if (s.time !== prev.time) c.setYear(yearOf(s.time));
       if (s.polity !== prev.polity) c.setSelected(s.polity);
       if (s.camera && s.camera !== prev.camera) {
-        c.flyTo(s.camera.lon, s.camera.lat);
-        box.current?.setAttribute('data-fly-to', `${s.camera.lon},${s.camera.lat}`);
+        const cam = s.camera;
+        if (cam.kind === 'point') {
+          c.flyTo(cam.lon, cam.lat);
+          box.current?.setAttribute('data-fly-to', `${cam.lon},${cam.lat}`);
+        } else {
+          c.fitBounds(cam.bbox);
+          box.current?.setAttribute('data-fit-bounds', cam.bbox.join(','));
+        }
       }
     });
     return () => {
@@ -385,9 +396,44 @@ export function WorldMap() {
       c.destroy();
       ctl.current = null;
     };
-  }, [meta, locale, store]);
+  }, [meta, locale, store, country]);
+
+  // Country view: who rules the country now (smallest territory among the periods in force).
+  const year = view?.year ?? null;
+  const shown = view?.shown;
+  const ruling = useMemo(() => {
+    if (!country || year === null) return null;
+    return rulingPeriod(country.periods, year, new Map((shown ?? []).map((p) => [p.p, p.a])));
+  }, [country, year, shown]);
+  const rulingPolity = ruling?.polity ?? null;
+  useEffect(() => {
+    ctl.current?.setRuling(rulingPolity);
+  }, [rulingPolity, meta]);
 
   useEffect(() => ctl.current?.setReducedMotion(reduced), [reduced]);
+
+  // The event open in the Chronicle: outline its region while it stays open.
+  const selectedEvent = useAtlas((s) => s.selectedEvent);
+  const chronicle = useChronicleData();
+  const regionId = chronicle?.events.find((e) => e.id === selectedEvent)?.place?.region?.id ?? null;
+  useEffect(() => {
+    let live = true;
+    const show = (gj: GeoJSON.FeatureCollection | null) => {
+      if (!live) return;
+      ctl.current?.setRegion(gj);
+      if (gj && regionId) box.current?.setAttribute('data-region', regionId);
+      else box.current?.removeAttribute('data-region');
+    };
+    if (!regionId) show(null);
+    else
+      fetch(`/data/regions/${regionId}.json`)
+        .then((r) => (r.ok ? (r.json() as Promise<GeoJSON.FeatureCollection>) : null))
+        .then(show)
+        .catch(() => show(null));
+    return () => {
+      live = false;
+    };
+  }, [regionId, meta]);
   useEffect(() => {
     for (const k of Object.keys(layers) as LayerKey[]) ctl.current?.setLayer(k, layers[k]);
   }, [layers, meta]);
@@ -398,13 +444,19 @@ export function WorldMap() {
     'grid min-h-11 min-w-11 place-items-center border border-(--line) bg-panel/90 text-(--fg) hover:text-(--accent-strong)';
 
   return (
-    <div className="absolute inset-0" data-testid="world-map" data-status={status}>
+    <div
+      className="absolute inset-0"
+      data-testid="world-map"
+      data-status={status}
+      data-ruling={country ? (rulingPolity ?? '') : undefined}
+    >
       <div className="absolute inset-0">
         <div ref={box} className="h-full w-full" />
       </div>
       <div ref={labels} dir="ltr" className="map-labels pointer-events-none absolute inset-0" />
       <div className="pointer-events-none absolute inset-0">
-        {meta && view ? <Stats view={view} meta={meta} locale={locale} /> : null}
+        {/* The country view shows its stat cards above the map (CountryStats). */}
+        {meta && view && !country ? <Stats view={view} meta={meta} locale={locale} /> : null}
 
         <fieldset className="pointer-events-auto absolute end-3 top-3 border border-(--line) bg-panel/90 px-3 py-1">
           <legend className="t-caption px-1 text-(--fg-muted)">{t('layers')}</legend>

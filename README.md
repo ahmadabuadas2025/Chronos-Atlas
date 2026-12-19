@@ -4,11 +4,11 @@ A bilingual (English + Arabic) interactive world-history simulator, from the Big
 One global timeline drives a map of civilizations, empires, borders, trade routes and stats, plus a Chronicle
 of events, primary sources and key figures. Every fact shows its certainty and sources.
 
-**Status:** phase 8 (Top events window) done: above the timeline, the six most important events
-around the moment (window sized by era), in time order, the nearest in gold, with a bar and a "now"
-diamond; a card jumps time to the event, flies the camera to its place and opens it in the Chronicle.
-The timeline has a Play button. Phase 7 added the Key figures panel and Prophets/Rulers lanes, phase 6
-the Chronicle sidebar, phase 5 the world map with sourced roads and places, phase 4 the data layer.
+**Status:** phase 9 (Country view) done: `/en/country/egy` (and nine more) zooms to the country,
+draws its modern border, rivers and the ruling polity in gold, with stat cards (ruler, capital,
+ruling polity, population, language), a dynasty band on the timeline (Egypt: 49 periods), and the
+Chronicle, figures and top events filtered to the country. Phase 8 added the Top events window and
+Play, phase 7 Key figures and lanes, phase 6 the Chronicle, phase 5 the world map.
 See [CLAUDE.md](./CLAUDE.md) for the stack, conventions and phase plan.
 
 ## Stack
@@ -34,6 +34,8 @@ npm run dev        # http://localhost:3000 -> /en
 | `npm run data:import:population`               | World population estimates from Our World in Data                                                                                                                     |
 | `npm run data:import:overlays`                 | Roads and places for the map (Itiner-e, al-Ṯurayyā, Pažout, Pleiades; NASA SEDAC city populations once the file is in `data/raw/sedac/`) into `public/data/overlays/` |
 | `node scripts/data/fetch-pleiades-ar.mjs`      | Arabic labels from Wikidata for Pleiades places (run before `data:import:overlays`)                                                                                   |
+| `node scripts/data/build-countries.mjs`        | Country view data: Natural Earth borders, capitals and rivers; ruling periods; OWID population; Wikidata languages                                                    |
+| `node scripts/data/build-event-regions.mjs`    | Natural Earth outlines for region-scale event places (after `fetch-event-places.mjs`)                                                                                 |
 | `node scripts/data/fetch-event-places.mjs`     | Event locations from Wikidata (P625, else P276 → P625; conflicts left empty)                                                                                          |
 | `node scripts/data/fetch-figure-sitelinks.mjs` | Wikidata sitelink counts for figures (orders the Key figures panel)                                                                                                   |
 | `npm run i18n`                                 | Sync `messages/ar.json` and regenerate the review sheet                                                                                                               |
@@ -82,7 +84,7 @@ and unreviewed Arabic with their sources; Approve / Reject / Edit write back to 
 `docs/screenshots/map-{en,ar}-{117ce,632ce,1259bce}.png`, `map-en-117ce-tooltip.png`,
 `map-en-117ce-roads.png` and `map-ar-900ce-roads.png` are written by the Playwright map tests;
 `chronicle-{en,ar}-117ce-{overview,profile,images}.png` and `chronicle-en-632ce-documents.png` by the
-Chronicle tests; `figures-{en,ar}-117ce(-trajan).png` and `lanes-{en,ar}-roman.png` by the Key figures tests; `top-events-{en,ar}-117ce.png` and `top-events-{en,ar}-open.png` by the Top events tests.
+Chronicle tests; `figures-{en,ar}-117ce(-trajan).png` and `lanes-{en,ar}-roman.png` by the Key figures tests; `top-events-{en,ar}-117ce.png` and `top-events-{en,ar}-open.png` by the Top events tests; `country-{en,ar}-egy-{640,band}.png` by the country tests.
 
 Data flag: `ENABLE_ALTHURAYYA` (see `.env.example`) turns the al-Ṯurayyā roads and places on or off; it is
 off in production builds until the launch checklist item is done (`docs/launch-checklist.md`). Frame-time tests (`e2e/*-perf.spec.ts`) run alone after the others and need a

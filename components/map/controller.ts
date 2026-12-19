@@ -68,6 +68,11 @@ export interface ControllerOptions {
   onSelect: (polity: string | null) => void;
   /** Source ids of the routes and cities on screen (for the credit line). */
   onSources: (ids: string[]) => void;
+  /**
+   * Country view: start fitted to the country, draw its modern border (dashed) and rivers,
+   * and fill the ruling polity in gold (`setRuling`).
+   */
+  country?: { iso: string; bbox: readonly [number, number, number, number] } | null;
 }
 
 const EMPTY: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
@@ -287,6 +292,7 @@ export class MapController {
   private measure = document.createElement('canvas').getContext('2d')!;
   private textWidths = new Map<string, number>();
   private selected: string | null = null;
+  private region: GeoJSON.FeatureCollection | null = null;
   private capitalsKey = '';
   private destroyed = false;
 
@@ -306,8 +312,16 @@ export class MapController {
     this.map = new maplibregl.Map({
       container: o.container,
       style: style(),
-      center: [45, 32],
-      zoom: 1.4,
+      // The country view opens fitted to the country; the world view on the Middle East.
+      ...(o.country
+        ? {
+            bounds: [
+              [o.country.bbox[0], o.country.bbox[1]],
+              [o.country.bbox[2], o.country.bbox[3]],
+            ] as [[number, number], [number, number]],
+            fitBoundsOptions: { padding: 32 },
+          }
+        : { center: [45, 32] as [number, number], zoom: 1.4 }),
       minZoom: 0.8,
       maxZoom: 7,
       renderWorldCopies: false,
@@ -322,7 +336,23 @@ export class MapController {
     this.map.on('load', () => {
       this.map.addImage('hatch', hatchImage());
       this.overlays = new OverlayLayers(this.map, o.onSources);
+      // The open event's region (Natural Earth outline): a faint dashed gold line on top.
+      this.map.addSource('event-region', { type: 'geojson', data: EMPTY });
+      this.map.addLayer({
+        id: 'event-region-line',
+        type: 'line',
+        source: 'event-region',
+        paint: {
+          'line-color': '#f0d48a',
+          'line-opacity': 0.55,
+          'line-width': 1.5,
+          'line-dasharray': [3, 2],
+        },
+      });
+      if (this.region) this.setRegion(this.region);
+      if (o.country) this.addCountryLayers(o.country.iso);
       this.ready = true;
+      if (this.ruling !== null) this.setRuling(this.ruling);
       this.setSelected(this.selected);
       this.applyLayers();
       void this.apply();
@@ -427,6 +457,86 @@ export class MapController {
     const zoom = Math.max(this.map.getZoom(), 4);
     if (this.o.reducedMotion) this.map.jumpTo({ center: [lon, lat], zoom });
     else this.map.flyTo({ center: [lon, lat], zoom, duration: 1600, essential: false });
+  }
+
+  /** Fit a region ([west, south, east, north]). Jumps under reduced motion. */
+  fitBounds(bbox: readonly [number, number, number, number]) {
+    const bounds: [[number, number], [number, number]] = [
+      [bbox[0], bbox[1]],
+      [bbox[2], bbox[3]],
+    ];
+    this.map.fitBounds(bounds, {
+      padding: 48,
+      maxZoom: 6,
+      duration: this.o.reducedMotion ? 0 : 1600,
+      essential: false,
+    });
+  }
+
+  /** Rivers under the polity lines, the modern border dashed on top (country view). */
+  private addCountryLayers(iso: string) {
+    const before = this.map.getLayer('pa-line-2') ? 'pa-line-2' : undefined;
+    this.map.addSource('rivers', { type: 'geojson', data: '/data/base/rivers-50m.json' });
+    this.map.addLayer(
+      {
+        id: 'rivers',
+        type: 'line',
+        source: 'rivers',
+        layout: { 'line-join': 'round', 'line-cap': 'round' },
+        paint: {
+          'line-color': '#6f9cc4',
+          'line-opacity': 0.75,
+          'line-width': ['interpolate', ['linear'], ['zoom'], 2, 0.6, 6, 1.6],
+        },
+      },
+      before,
+    );
+    this.map.addSource('country-border', { type: 'geojson', data: `/data/countries/${iso}.json` });
+    this.map.addLayer({
+      id: 'country-border',
+      type: 'line',
+      source: 'country-border',
+      paint: {
+        'line-color': colors.parchment,
+        'line-opacity': 0.9,
+        'line-width': 1.2,
+        'line-dasharray': [3, 2],
+      },
+    });
+    // The open event's outline stays on top.
+    if (this.map.getLayer('event-region-line')) this.map.moveLayer('event-region-line');
+  }
+
+  private ruling: string | null = null;
+
+  /**
+   * Country view: the ruling polity's extent in gold, the others faded. A paint change only
+   * when the ruling polity changes (never per frame).
+   */
+  setRuling(polity: string | null) {
+    this.ruling = polity;
+    if (!this.ready) return;
+    const is: ExpressionSpecification = ['==', ['get', 'p'], polity ?? ''];
+    for (const s of ['pa', 'pb'] as const) {
+      this.map.setPaintProperty(`${s}-fill`, 'fill-color', [
+        'case',
+        is,
+        colors.gold,
+        ['get', 'k'],
+      ] as ExpressionSpecification);
+      this.map.setPaintProperty(`${s}-fill`, 'fill-opacity', [
+        '*',
+        ['case', is, 0.8, 0.3],
+        vis,
+      ] as ExpressionSpecification);
+    }
+  }
+
+  /** Outline a region (GeoJSON), or none. Kept until the map has loaded. */
+  setRegion(region: GeoJSON.FeatureCollection | null) {
+    this.region = region;
+    const src = this.map.getSource('event-region') as maplibregl.GeoJSONSource | undefined;
+    src?.setData(region ?? EMPTY);
   }
 
   /** The camera centre, [lon, lat] (for tests and the URL-less view state). */
