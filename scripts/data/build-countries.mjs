@@ -164,11 +164,16 @@ async function main() {
   const polityById = new Map(polities.map((/** @type {any} */ p) => [p.id, p]));
   const periodsPath = join(ROOT, 'data', 'country_periods.json');
   // Polities covering ≥ 15% of the modern country's area or holding one of its capitals
-  // (modern + data/historical_capitals.json; turf, cached).
-  const capitals = [
-    ...ISO.map((iso) => ({ id: `${iso}-modern-capital`, iso, ...meta[iso].capital })),
-    ...readJson(join(ROOT, 'data', 'historical_capitals.json')),
-  ].map(({ id, iso, lon, lat }) => ({ id, iso, lon, lat }));
+  // (data/historical_capitals.json, the modern capital included) while it was a capital
+  // (its capital_periods; owner's decision 2026-12-26). turf, cached.
+  const capitalRecords = readJson(join(ROOT, 'data', 'historical_capitals.json'));
+  const capitals = capitalRecords.map(({ id, iso, lon, lat }) => ({ id, iso, lon, lat }));
+  /** @type {Map<string, { start: number; end: number }[]>} */
+  const capitalPeriods = new Map(capitalRecords.map((c) => [c.id, c.capital_periods]));
+  const whileCapital = (
+    /** @type {{ start: number; end: number }} */ r,
+    /** @type {string} */ id,
+  ) => (capitalPeriods.get(id) ?? []).some((p) => p.start <= r.end && r.start <= p.end);
   const { shares, holds } = await countryCoverage(rows, ISO, capitals);
   const periods = ISO.flatMap((iso) =>
     countryPeriods(
@@ -177,7 +182,7 @@ async function main() {
       (r) => shares.get(iso)?.get(r.id) ?? 0,
       (id) => polityById.get(id)?.name,
       AGENT,
-      (r) => holds.get(iso)?.get(r.id) ?? [],
+      (r) => (holds.get(iso)?.get(r.id) ?? []).filter((id) => whileCapital(r, id)),
     ),
   );
   writeJson(periodsPath, keepDates(periods, readJson(periodsPath)));

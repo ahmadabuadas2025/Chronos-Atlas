@@ -24,6 +24,8 @@ export interface LaneBand {
   end: number;
   name: { en: string; ar: string | null };
   color: string;
+  /** Shown in the tooltip and read with the name (e.g. the Ayyubids' Hama branch). */
+  note?: { en: string; ar: string | null };
 }
 const MARK_TOP = 17;
 const LABEL_PAD = 4;
@@ -85,9 +87,12 @@ export const BandLane = memo(function BandLane({
   testId,
   label,
   empty,
+  handover = false,
 }: LaneProps & {
   bands: readonly LaneBand[];
   maxRows: number;
+  /** Bands written as handovers (one ends the year the next starts) may share a row. */
+  handover?: boolean;
   testId: string;
   label: string;
   empty: string;
@@ -96,7 +101,10 @@ export const BandLane = memo(function BandLane({
   const tRoot = useTranslations();
   const store = useAtlasStoreApi();
 
-  const rows = useMemo(() => packPeriods(bands, maxRows), [bands, maxRows]);
+  const rows = useMemo(
+    () => packPeriods(bands, maxRows, handover),
+    [bands, maxRows, handover],
+  );
   const placed = useMemo(() => {
     if (width <= 0) return [];
     const xs = rows.flatMap((it) => {
@@ -143,7 +151,11 @@ export const BandLane = memo(function BandLane({
                   )
                   .join('; '),
               })
-            : `${x.text}, ${span}`;
+            : `${x.text}, ${span}${
+                it.period.note
+                  ? `. ${(locale === 'ar' ? it.period.note.ar : null) ?? it.period.note.en}`
+                  : ''
+              }`;
           const color = more ? colors.bronze : it.period.color;
           const x1 = Math.max(x.m1, x.m0 + 12, x.label ? x.m0 + x.lw : 0);
           const key = more ? `more-${it.start}` : it.period.id;
@@ -170,6 +182,7 @@ export const BandLane = memo(function BandLane({
                   s.setTime({ kind: 'year', year: it.start });
                 }}
                 data-period={more ? undefined : it.period.id}
+                data-note={!more && it.period.note ? '' : undefined}
                 data-period-more={more ? it.periods.length : undefined}
                 data-row={it.row}
               >

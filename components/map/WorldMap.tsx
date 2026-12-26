@@ -177,6 +177,35 @@ function Tooltip({
   };
   if (hover.kind === 'place' || hover.kind === 'route')
     return <OverlayTooltip hover={hover} locale={locale} style={style} />;
+  if (hover.kind === 'focus-place') {
+    const f = hover.place;
+    return (
+      <div
+        role="tooltip"
+        dir={locale === 'ar' ? 'rtl' : 'ltr'}
+        style={style}
+        className="surface-dark pointer-events-none absolute start-0 top-0 z-20 w-72 border border-(--line) p-3 shadow-lg"
+        data-testid="map-tooltip"
+        data-kind="focus-place"
+        data-place={f.id}
+      >
+        <p className="t-body font-semibold text-(--accent-strong)" lang={locale}>
+          {locale === 'ar' ? f.ar : f.en}
+        </p>
+        <p className="t-caption mt-1 text-(--fg-muted)">
+          {t('placeShownFrom', { year: yearText(f.start, locale) })}
+        </p>
+        {f.note ? (
+          <p className="t-caption mt-1" data-testid="focus-place-note" lang={locale}>
+            {locale === 'ar' ? f.note[1] : f.note[0]}
+          </p>
+        ) : null}
+        <div className="mt-2">
+          <CertaintyBadge level={f.certainty} locale={locale} />
+        </div>
+      </div>
+    );
+  }
   const polityId = hover.kind === 'polity' ? hover.props.p : hover.polity;
   const p = meta.polities[polityId];
   if (!p) return null;

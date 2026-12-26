@@ -52,7 +52,9 @@ const PICKS = {
 const OK = /^(public domain|pd\b|cc0|cc by(-sa)? \d)/i;
 
 const res = await fetch(
-  `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${Object.values(PICKS)
+  `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${Object.values(
+    PICKS,
+  )
     .map((p) => p.qid)
     .join('|')}`,
   { headers: UA },
@@ -95,7 +97,9 @@ for (const [eventId, pick] of Object.entries(PICKS)) {
     source_ids: ['wikimedia-commons'],
   };
   const prev = byId.get(id);
-  const same = prev && JSON.stringify({ ...prev, updated_at: 0 }) === JSON.stringify({ ...next, updated_at: 0 });
+  const same =
+    prev &&
+    JSON.stringify({ ...prev, updated_at: 0 }) === JSON.stringify({ ...next, updated_at: 0 });
   byId.set(id, same ? prev : next);
   const ev = events.find((/** @type {any} */ e) => e.id === eventId);
   if (ev && !ev.wikidata_qid) {

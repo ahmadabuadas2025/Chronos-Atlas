@@ -11,10 +11,10 @@
     "lon": 39.8261,
     "lat": 21.4225,
     "wikidata_qid": "Q5806",
-    "start": 570,
+    "start": 501,
     "start_source": {
-      "source_id": "wikidata",
-      "detail": "Q9458 P19 (place of birth of the Prophet, c. 570); Wikidata gives Mecca no inception date"
+      "source_id": "morris-2018-macoraba",
+      "detail": "pp. 42–43: Arabic poetry of the sixth and seventh centuries is the earliest to refer to Mecca and its pilgrimage; Ptolemy's Macoraba (2nd century) as Mecca is conjecture, and no other ancient or Late Antique source names it. Shown from the start of the sixth century."
     },
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -23,8 +23,17 @@
     "updated_at": "2026-12-26",
     "certainty": "low",
     "source_ids": [
-      "wikidata"
-    ]
+      "wikidata",
+      "morris-2018-macoraba"
+    ],
+    "note": {
+      "text": {
+        "en": "Existed earlier; founding date unknown. Tradition links it to Ibrahim and Ismāʿīl (peace be upon them).",
+        "ar": "كانت قائمة قبل ذلك، وتاريخ تأسيسها غير معروف. وتربطها الرواية بإبراهيم وإسماعيل عليهما السلام.",
+        "ar_reviewed": false
+      },
+      "religious": true
+    }
   },
   {
     "id": "medina",

@@ -448,6 +448,7 @@ export function Timeline({
               measure={measure}
               bands={islamicEras}
               maxRows={ERA_ROWS}
+              handover
               testId="lane-islamic-eras"
               label={t('laneIslamicEras')}
               empty={t('noIslamicEras')}

@@ -14,6 +14,28 @@
       "Q79",
       "Q177819"
     ],
+    "capital_from": -2707,
+    "capital_to": -1069,
+    "capital_periods": [
+      {
+        "start": -2707,
+        "end": -2216,
+        "of": "Old Kingdom of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5715 ↔ Q177819 (Q177819 P571/P576)"
+        }
+      },
+      {
+        "start": -1213,
+        "end": -1069,
+        "of": "Egyptian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5715 ↔ Q180568 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -39,6 +61,37 @@
       "Q180568",
       "Q191324"
     ],
+    "capital_from": -2040,
+    "capital_to": 1279,
+    "capital_periods": [
+      {
+        "start": -2040,
+        "end": -1782,
+        "of": "Middle Kingdom of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q101583 ↔ Q191324 (Q191324 P571/P576)"
+        }
+      },
+      {
+        "start": -1550,
+        "end": -1352,
+        "of": "Egyptian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q101583 ↔ Q180568 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": -1336,
+        "end": 1279,
+        "of": "Egyptian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q101583 ↔ Q180568 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -63,6 +116,28 @@
     "capital_of": [
       "Q29943"
     ],
+    "capital_from": -305,
+    "capital_to": 827,
+    "capital_periods": [
+      {
+        "start": -305,
+        "end": -30,
+        "of": "Ptolemaic Kingdom",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q87 ↔ Q2320005 (Q2320005 P571/P576)"
+        }
+      },
+      {
+        "start": 816,
+        "end": 827,
+        "of": "Republic of Alexandria",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q87 ↔ Q20108771 (Q20108771 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -85,14 +160,28 @@
     "lon": 31.8225,
     "lat": 30.7862,
     "capital_of": [],
+    "capital_from": -1785,
+    "capital_to": -1580,
+    "capital_periods": [
+      {
+        "start": -1785,
+        "end": -1580,
+        "of": "Hyksos rule in Lower Egypt",
+        "source": {
+          "source_id": "wikipedia",
+          "detail": "en.wikipedia \"Avaris\", oldid 1391551564: infobox \"Capital of Egypt 1785 BC – 1580 BC\""
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-26",
-    "certainty": "high",
+    "certainty": "low",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "wikipedia"
     ]
   },
   {
@@ -109,6 +198,28 @@
     "capital_of": [
       "Q4147013",
       "Q11696332"
+    ],
+    "capital_from": 868,
+    "capital_to": 969,
+    "capital_periods": [
+      {
+        "start": 868,
+        "end": 905,
+        "of": "Tulunid Emirate of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q839456 ↔ Q4147013 (Q4147013 P571/P576)"
+        }
+      },
+      {
+        "start": 935,
+        "end": 969,
+        "of": "Ikhshidid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q839456 ↔ Q828665 (Q828665 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -133,6 +244,199 @@
     "lat": 30.0444,
     "capital_of": [
       "Q79"
+    ],
+    "capital_from": 868,
+    "capital_to": 2026,
+    "capital_periods": [
+      {
+        "start": 868,
+        "end": 905,
+        "of": "Tulunid Emirate of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q4119512 ↔ Q4147013 (Q4147013 P571/P576)"
+        }
+      },
+      {
+        "start": 868,
+        "end": 905,
+        "of": "Tulunids",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q4119512 ↔ Q726798 (Q726798 P571/P576)"
+        }
+      },
+      {
+        "start": 869,
+        "end": 879,
+        "of": "Tulunid Emirate of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q4119512 ↔ Q4147013 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 909,
+        "end": 1171,
+        "of": "Fatimid Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q160307 (Q160307 P571/P576)"
+        }
+      },
+      {
+        "start": 973,
+        "end": 1171,
+        "of": "Fatimid Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q160307 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1171,
+        "end": 1174,
+        "of": "Ayyubid Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q63135869 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1171,
+        "end": 1250,
+        "of": "Ayyubid Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q63135869 (Q63135869 P571/P576)"
+        }
+      },
+      {
+        "start": 1171,
+        "end": 1341,
+        "of": "Ayyubid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q180114 (Q180114 P571/P576)"
+        }
+      },
+      {
+        "start": 1218,
+        "end": 1250,
+        "of": "Ayyubid Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q63135869 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1250,
+        "end": 1517,
+        "of": "Mamluk Sultanate of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q282428 (Q282428 P571/P576)"
+        }
+      },
+      {
+        "start": 1260,
+        "end": 1543,
+        "of": "Abbasid Caliphate of Cairo",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q5740166 (Q5740166 P571/P576)"
+        }
+      },
+      {
+        "start": 1261,
+        "end": 1543,
+        "of": "Abbasid Caliphate of Cairo",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q5740166 (Q5740166 P571/P576)"
+        }
+      },
+      {
+        "start": 1867,
+        "end": 1914,
+        "of": "Khedivate of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q127861 (Q127861 P571/P576)"
+        }
+      },
+      {
+        "start": 1914,
+        "end": 1922,
+        "of": "Sultanate of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q370173 (Q370173 P571/P576)"
+        }
+      },
+      {
+        "start": 1922,
+        "end": 1953,
+        "of": "Kingdom of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q124943 (Q124943 P571/P576)"
+        }
+      },
+      {
+        "start": 1922,
+        "end": 2026,
+        "of": "Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q79 (Q79 P571/P576)"
+        }
+      },
+      {
+        "start": 1953,
+        "end": 1958,
+        "of": "Republic of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q3087763 (Q3087763 P571/P576)"
+        }
+      },
+      {
+        "start": 1956,
+        "end": 1958,
+        "of": "Republic of Egypt",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q3087763 (Q3087763 P571/P576)"
+        }
+      },
+      {
+        "start": 1958,
+        "end": 1961,
+        "of": "United Arab States",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q856843 (Q856843 P571/P576)"
+        }
+      },
+      {
+        "start": 1958,
+        "end": 1971,
+        "of": "United Arab Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q170468 (Q170468 P571/P576)"
+        }
+      },
+      {
+        "start": 1961,
+        "end": 1971,
+        "of": "United Arab Republic (1961-1971)",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q85 ↔ Q137583681 (Q137583681 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -161,6 +465,73 @@
       "Q624887",
       "Q733897"
     ],
+    "capital_from": -1901,
+    "capital_to": -305,
+    "capital_periods": [
+      {
+        "start": -1901,
+        "end": -539,
+        "of": "Babylonia",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5684 ↔ Q47690 (Q47690 P571/P576)"
+        }
+      },
+      {
+        "start": -1830,
+        "end": -1750,
+        "of": "Old Babylonian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5684 ↔ Q733897 (Q733897 P571/P576)"
+        }
+      },
+      {
+        "start": -626,
+        "end": -539,
+        "of": "Neo-Babylonian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5684 ↔ Q624887 (Q624887 P571/P576)"
+        }
+      },
+      {
+        "start": -609,
+        "end": -539,
+        "of": "Neo-Babylonian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5684 ↔ Q624887 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": -550,
+        "end": -330,
+        "of": "Achaemenid Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5684 ↔ Q389688 (Q389688 P571/P576)"
+        }
+      },
+      {
+        "start": -530,
+        "end": -330,
+        "of": "Achaemenid Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5684 ↔ Q389688 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": -312,
+        "end": -305,
+        "of": "Seleucid Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5684 ↔ Q93180 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -184,6 +555,19 @@
     "lat": 36.3594,
     "capital_of": [
       "Q41137"
+    ],
+    "capital_from": -2025,
+    "capital_to": -609,
+    "capital_periods": [
+      {
+        "start": -2025,
+        "end": -609,
+        "of": "Assyrian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5680 ↔ Q41137 (Q41137 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -211,6 +595,55 @@
       "Q12642600",
       "Q22948607"
     ],
+    "capital_from": -2025,
+    "capital_to": -609,
+    "capital_periods": [
+      {
+        "start": -2025,
+        "end": -1750,
+        "of": "Old Assyrian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q200200 ↔ Q22948607 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": -2025,
+        "end": -609,
+        "of": "Assyrian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q200200 ↔ Q41137 (Q41137 P571/P576)"
+        }
+      },
+      {
+        "start": -1363,
+        "end": -1050,
+        "of": "Middle Assyrian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q200200 ↔ Q12642600 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": -1363,
+        "end": -912,
+        "of": "Middle Assyrian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q200200 ↔ Q12642600 (Q12642600 P571/P576)"
+        }
+      },
+      {
+        "start": -911,
+        "end": -609,
+        "of": "Neo-Assyrian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q200200 ↔ Q10914393 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -237,6 +670,28 @@
       "Q1986139",
       "Q3627700"
     ],
+    "capital_from": -247,
+    "capital_to": 651,
+    "capital_periods": [
+      {
+        "start": -247,
+        "end": 224,
+        "of": "Parthian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q192541 ↔ Q1986139 (Q1986139 P571/P576)"
+        }
+      },
+      {
+        "start": 224,
+        "end": 651,
+        "of": "Sasanian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q192541 ↔ Q83891 (Q83891 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -261,6 +716,145 @@
     "capital_of": [
       "Q796"
     ],
+    "capital_from": 750,
+    "capital_to": 2026,
+    "capital_periods": [
+      {
+        "start": 750,
+        "end": 1258,
+        "of": "Abbasid Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q12536 (Q12536 P571/P576)"
+        }
+      },
+      {
+        "start": 763,
+        "end": 836,
+        "of": "Abbasid Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q12536 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 892,
+        "end": 1258,
+        "of": "Abbasid Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q12536 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 934,
+        "end": 1062,
+        "of": "Buyid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q273874 (Q273874 P571/P576)"
+        }
+      },
+      {
+        "start": 1335,
+        "end": 1432,
+        "of": "Jalayirid Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q866716 (Q866716 P571/P576)"
+        }
+      },
+      {
+        "start": 1378,
+        "end": 1508,
+        "of": "Aq Qoyunlu",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q555994 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1704,
+        "end": 1831,
+        "of": "Mamluk rule in Iraq",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q6745731 (Q6745731 P571/P576)"
+        }
+      },
+      {
+        "start": 1920,
+        "end": 1932,
+        "of": "Mandatory Iraq",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q146720 (Q146720 P571/P576)"
+        }
+      },
+      {
+        "start": 1921,
+        "end": 1958,
+        "of": "Kingdom of Iraq",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q149805 (Q149805 P571/P576)"
+        }
+      },
+      {
+        "start": 1932,
+        "end": 2026,
+        "of": "Iraq",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q796 (Q796 P571/P576)"
+        }
+      },
+      {
+        "start": 1958,
+        "end": 1958,
+        "of": "Arab Federation",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q146713 (Q146713 P571/P576)"
+        }
+      },
+      {
+        "start": 1958,
+        "end": 1968,
+        "of": "First Republic of Iraq",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q3041595 (Q3041595 P571/P576)"
+        }
+      },
+      {
+        "start": 1963,
+        "end": 1968,
+        "of": "Second Iraqi Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q132690253 (Q132690253 P571/P576)"
+        }
+      },
+      {
+        "start": 1968,
+        "end": 2003,
+        "of": "Ba'athist Iraq",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q3108185 (Q3108185 P571/P576)"
+        }
+      },
+      {
+        "start": 2003,
+        "end": 2004,
+        "of": "Coalition Provisional Authority",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1530 ↔ Q965174 (Q965174 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -284,6 +878,28 @@
     "lat": 34.1959,
     "capital_of": [
       "Q12536"
+    ],
+    "capital_from": 750,
+    "capital_to": 1258,
+    "capital_periods": [
+      {
+        "start": 750,
+        "end": 1258,
+        "of": "Abbasid Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q170047 ↔ Q12536 (Q12536 P571/P576)"
+        }
+      },
+      {
+        "start": 836,
+        "end": 892,
+        "of": "Abbasid Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q170047 ↔ Q12536 (P580/P582 on the claim)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -312,6 +928,37 @@
       "Q1275158",
       "Q2369687"
     ],
+    "capital_from": -2700,
+    "capital_to": 224,
+    "capital_periods": [
+      {
+        "start": -2700,
+        "end": -539,
+        "of": "Elam",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q180773 ↔ Q128904 (Q128904 P571/P576)"
+        }
+      },
+      {
+        "start": -550,
+        "end": -330,
+        "of": "Achaemenid Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q180773 ↔ Q389688 (Q389688 P571/P576)"
+        }
+      },
+      {
+        "start": -147,
+        "end": 224,
+        "of": "Elymais",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q180773 ↔ Q1275158 (Q1275158 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -337,6 +984,37 @@
       "Q389688",
       "Q3746183"
     ],
+    "capital_from": -550,
+    "capital_to": -330,
+    "capital_periods": [
+      {
+        "start": -550,
+        "end": -330,
+        "of": "Achaemenid Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q129072 ↔ Q389688 (Q389688 P571/P576)"
+        }
+      },
+      {
+        "start": -511,
+        "end": -330,
+        "of": "Achaemenid Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q129072 ↔ Q389688 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": -330,
+        "end": -330,
+        "of": "Persis",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q129072 ↔ Q3746183 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -360,6 +1038,19 @@
     "lat": 30.2,
     "capital_of": [
       "Q389688"
+    ],
+    "capital_from": -550,
+    "capital_to": -330,
+    "capital_periods": [
+      {
+        "start": -550,
+        "end": -330,
+        "of": "Achaemenid Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q230025 ↔ Q389688 (Q389688 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -385,6 +1076,28 @@
     "capital_of": [
       "Q8735",
       "Q20437507"
+    ],
+    "capital_from": -678,
+    "capital_to": -330,
+    "capital_periods": [
+      {
+        "start": -678,
+        "end": -550,
+        "of": "Median Kingdom",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q696193 ↔ Q20437507 (Q20437507 P571/P576)"
+        }
+      },
+      {
+        "start": -550,
+        "end": -330,
+        "of": "Achaemenid Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q696193 ↔ Q389688 (Q389688 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -413,6 +1126,64 @@
       "Q1282082",
       "Q1367759",
       "Q18234383"
+    ],
+    "capital_from": 930,
+    "capital_to": 1736,
+    "capital_periods": [
+      {
+        "start": 930,
+        "end": 1090,
+        "of": "Ziyarid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q42053 ↔ Q207044 (Q207044 P571/P576)"
+        }
+      },
+      {
+        "start": 931,
+        "end": 935,
+        "of": "Ziyarid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q42053 ↔ Q207044 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1008,
+        "end": 1051,
+        "of": "Kakuyids",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q42053 ↔ Q928936 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1008,
+        "end": 1141,
+        "of": "Kakuyids",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q42053 ↔ Q928936 (Q928936 P571/P576)"
+        }
+      },
+      {
+        "start": 1037,
+        "end": 1194,
+        "of": "Seljuk Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q42053 ↔ Q3708094 (Q3708094 P571/P576)"
+        }
+      },
+      {
+        "start": 1598,
+        "end": 1736,
+        "of": "Safavid Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q42053 ↔ Q18234383 (P580/P582 on the claim)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -445,6 +1216,127 @@
       "Q7418448",
       "Q18234383"
     ],
+    "capital_from": 1136,
+    "capital_to": 1946,
+    "capital_periods": [
+      {
+        "start": 1136,
+        "end": 1225,
+        "of": "Eldiguzid state",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q7418448 (Q7418448 P571/P576)"
+        }
+      },
+      {
+        "start": 1136,
+        "end": 1225,
+        "of": "Eldiguzids",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q428400 (Q428400 P571/P576)"
+        }
+      },
+      {
+        "start": 1256,
+        "end": 1335,
+        "of": "Ilkhanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q178084 (Q178084 P571/P576)"
+        }
+      },
+      {
+        "start": 1335,
+        "end": 1357,
+        "of": "Chobanids",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q1089675 (Q1089675 P571/P576)"
+        }
+      },
+      {
+        "start": 1358,
+        "end": 1388,
+        "of": "Jalayirid Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q866716 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1375,
+        "end": 1468,
+        "of": "Qara Qoyunlu",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q324470 (Q324470 P571/P576)"
+        }
+      },
+      {
+        "start": 1378,
+        "end": 1501,
+        "of": "Aq Qoyunlu",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q555994 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1378,
+        "end": 1508,
+        "of": "Aq Qoyunlu",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q555994 (Q555994 P571/P576)"
+        }
+      },
+      {
+        "start": 1501,
+        "end": 1555,
+        "of": "Safavid Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q18234383 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1501,
+        "end": 1736,
+        "of": "Safavid Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q18234383 (Q18234383 P571/P576)"
+        }
+      },
+      {
+        "start": 1747,
+        "end": 1802,
+        "of": "Tabriz khanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q4453628 (Q4453628 P571/P576)"
+        }
+      },
+      {
+        "start": 1920,
+        "end": 1920,
+        "of": "Azadistan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q2506068 (Q2506068 P571/P576)"
+        }
+      },
+      {
+        "start": 1945,
+        "end": 1946,
+        "of": "Azerbaijan People's Government",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q80053 ↔ Q2305337 (Q2305337 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -471,6 +1363,37 @@
       "Q1291731",
       "Q5060923",
       "Q18234383"
+    ],
+    "capital_from": 1501,
+    "capital_to": 1804,
+    "capital_periods": [
+      {
+        "start": 1501,
+        "end": 1736,
+        "of": "Safavid Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q181578 ↔ Q18234383 (Q18234383 P571/P576)"
+        }
+      },
+      {
+        "start": 1555,
+        "end": 1598,
+        "of": "Safavid Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q181578 ↔ Q18234383 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1747,
+        "end": 1804,
+        "of": "Qazvin Khanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q181578 ↔ Q20583621 (Q20583621 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -500,6 +1423,114 @@
       "Q1067513",
       "Q2422280"
     ],
+    "capital_from": 934,
+    "capital_to": 1794,
+    "capital_periods": [
+      {
+        "start": 934,
+        "end": 1062,
+        "of": "Buyid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6397066 ↔ Q273874 (Q273874 P571/P576)"
+        }
+      },
+      {
+        "start": 1314,
+        "end": 1393,
+        "of": "Muzaffarids of Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6397066 ↔ Q877670 (Q877670 P571/P576)"
+        }
+      },
+      {
+        "start": 1335,
+        "end": 1357,
+        "of": "Injuids",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6397066 ↔ Q1067513 (Q1067513 P571/P576)"
+        }
+      },
+      {
+        "start": 1751,
+        "end": 1794,
+        "of": "Zand Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6397066 ↔ Q146597 (Q146597 P571/P576)"
+        }
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irn-tehran",
+    "iso": "irn",
+    "name": {
+      "en": "Tehran",
+      "ar": "طهران",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q3616",
+    "lon": 51.3897,
+    "lat": 35.6889,
+    "capital_of": [
+      "Q794",
+      "Q590866",
+      "Q643031",
+      "Q63158027",
+      "Q107258515"
+    ],
+    "capital_from": 1789,
+    "capital_to": 2026,
+    "capital_periods": [
+      {
+        "start": 1789,
+        "end": 1925,
+        "of": "Qajar Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3616 ↔ Q63158027 (Q63158027 P571/P576)"
+        }
+      },
+      {
+        "start": 1925,
+        "end": 1979,
+        "of": "Pahlavi dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3616 ↔ Q207991 (Q207991 P571/P576)"
+        }
+      },
+      {
+        "start": 1925,
+        "end": 1979,
+        "of": "Pahlavi Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3616 ↔ Q107258515 (Q107258515 P571/P576)"
+        }
+      },
+      {
+        "start": 1979,
+        "end": 2026,
+        "of": "Iran",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3616 ↔ Q794 (Q794 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -526,6 +1557,55 @@
       "Q956357",
       "Q1756546",
       "Q96176836"
+    ],
+    "capital_from": 968,
+    "capital_to": 1932,
+    "capital_periods": [
+      {
+        "start": 968,
+        "end": 1925,
+        "of": "Sharifate of Mecca",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5806 ↔ Q4121369 (Q4121369 P571/P576)"
+        }
+      },
+      {
+        "start": 1916,
+        "end": 1925,
+        "of": "Kingdom of Hejaz",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5806 ↔ Q956357 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1916,
+        "end": 1926,
+        "of": "Kingdom of Hejaz",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5806 ↔ Q956357 (Q956357 P571/P576)"
+        }
+      },
+      {
+        "start": 1924,
+        "end": 1931,
+        "of": "Sharifian Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5806 ↔ Q7489715 (Q7489715 P571/P576)"
+        }
+      },
+      {
+        "start": 1926,
+        "end": 1932,
+        "of": "Kingdom of Nejd and Hejaz",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5806 ↔ Q1756546 (P580/P582 on the claim)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -554,6 +1634,28 @@
       "Q76821846",
       "Q97307705"
     ],
+    "capital_from": 622,
+    "capital_to": 656,
+    "capital_periods": [
+      {
+        "start": 622,
+        "end": 632,
+        "of": "first Islamic state",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q35484 ↔ Q76821846 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 632,
+        "end": 656,
+        "of": "Rashidun Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q35484 ↔ Q12490507 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -579,6 +1681,73 @@
       "Q146871",
       "Q10729198",
       "Q56885910"
+    ],
+    "capital_from": 1446,
+    "capital_to": 1923,
+    "capital_periods": [
+      {
+        "start": 1446,
+        "end": 1743,
+        "of": "Emirate of Diriyah",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q277505 ↔ Q56885910 (Q56885910 P571/P576)"
+        }
+      },
+      {
+        "start": 1446,
+        "end": 1744,
+        "of": "Emirate of Diriyah",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q277505 ↔ Q56885910 (Q56885910 P571/P576)"
+        }
+      },
+      {
+        "start": 1447,
+        "end": 1743,
+        "of": "Emirate of Diriyah",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q277505 ↔ Q56885910 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1447,
+        "end": 1744,
+        "of": "Emirate of Diriyah",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q277505 ↔ Q56885910 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1727,
+        "end": 1818,
+        "of": "Saudi Arabia",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q277505 ↔ Q851 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1744,
+        "end": 1818,
+        "of": "First Saudi State",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q277505 ↔ Q146871 (Q146871 P571/P576)"
+        }
+      },
+      {
+        "start": 1801,
+        "end": 1923,
+        "of": "Q3724590",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q277505 ↔ Q3724590 (Q3724590 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -606,6 +1775,46 @@
       "Q1249255",
       "Q97302281"
     ],
+    "capital_from": 1819,
+    "capital_to": 2026,
+    "capital_periods": [
+      {
+        "start": 1819,
+        "end": 1891,
+        "of": "Second Saudi State",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3692 ↔ Q146862 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1819,
+        "end": 2026,
+        "of": "Saudi Arabia",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3692 ↔ Q851 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1902,
+        "end": 1921,
+        "of": "Emirate of Nejd and Hasa",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3692 ↔ Q96028967 (Q96028967 P571/P576)"
+        }
+      },
+      {
+        "start": 1926,
+        "end": 1932,
+        "of": "Kingdom of Nejd and Hejaz",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3692 ↔ Q1756546 (Q1756546 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -629,6 +1838,181 @@
     "lat": 33.5131,
     "capital_of": [
       "Q858"
+    ],
+    "capital_from": -1201,
+    "capital_to": 2026,
+    "capital_periods": [
+      {
+        "start": -1201,
+        "end": -734,
+        "of": "Aram-Damascus",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q625649 (Q625649 P571/P576)"
+        }
+      },
+      {
+        "start": 661,
+        "end": 744,
+        "of": "Umayyad Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q8575586 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 661,
+        "end": 750,
+        "of": "Umayyad Caliphate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q8575586 (Q8575586 P571/P576)"
+        }
+      },
+      {
+        "start": 1127,
+        "end": 1250,
+        "of": "Zengid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q189545 (Q189545 P571/P576)"
+        }
+      },
+      {
+        "start": 1171,
+        "end": 1250,
+        "of": "Ayyubid Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q63135869 (Q63135869 P571/P576)"
+        }
+      },
+      {
+        "start": 1174,
+        "end": 1218,
+        "of": "Ayyubid Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q63135869 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1920,
+        "end": 1920,
+        "of": "Arab Kingdom of Syria",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q146600 (Q146600 P571/P576)"
+        }
+      },
+      {
+        "start": 1920,
+        "end": 1925,
+        "of": "State of Damascus",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q146562 (Q146562 P571/P576)"
+        }
+      },
+      {
+        "start": 1920,
+        "end": 2026,
+        "of": "Syria",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q858 (Q858 P571/P576)"
+        }
+      },
+      {
+        "start": 1923,
+        "end": 1925,
+        "of": "Syrian Federation",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q12183911 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1923,
+        "end": 1946,
+        "of": "French Mandate for Syria and the Lebanon",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q139708 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1925,
+        "end": 1930,
+        "of": "State of Syria",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q146880 (Q146880 P571/P576)"
+        }
+      },
+      {
+        "start": 1930,
+        "end": 1946,
+        "of": "Syrian Republic under French mandate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q108868568 (Q108868568 P571/P576)"
+        }
+      },
+      {
+        "start": 1930,
+        "end": 1950,
+        "of": "First Syrian Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q26234937 (Q26234937 P571/P576)"
+        }
+      },
+      {
+        "start": 1930,
+        "end": 1958,
+        "of": "Second Syrian Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q146885 (Q146885 P571/P576)"
+        }
+      },
+      {
+        "start": 1930,
+        "end": 1963,
+        "of": "Second Syrian Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q146885 (Q146885 P571/P576)"
+        }
+      },
+      {
+        "start": 1945,
+        "end": 2026,
+        "of": "Syria",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q858 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1946,
+        "end": 1950,
+        "of": "independent First Syrian Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q108868572 (Q108868572 P571/P576)"
+        }
+      },
+      {
+        "start": 1963,
+        "end": 2024,
+        "of": "Ba'athist Syria",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3766 ↔ Q131404661 (Q131404661 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -663,6 +2047,82 @@
       "Q12183911",
       "Q63135869"
     ],
+    "capital_from": -2004,
+    "capital_to": 1925,
+    "capital_periods": [
+      {
+        "start": -2004,
+        "end": -1595,
+        "of": "Yamhad",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q41183 ↔ Q617218 (Q617218 P571/P576)"
+        }
+      },
+      {
+        "start": 890,
+        "end": 1004,
+        "of": "Hamdanid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q41183 ↔ Q837187 (Q837187 P571/P576)"
+        }
+      },
+      {
+        "start": 1127,
+        "end": 1250,
+        "of": "Zengid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q41183 ↔ Q189545 (Q189545 P571/P576)"
+        }
+      },
+      {
+        "start": 1171,
+        "end": 1250,
+        "of": "Ayyubid Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q41183 ↔ Q63135869 (Q63135869 P571/P576)"
+        }
+      },
+      {
+        "start": 1250,
+        "end": 1250,
+        "of": "Ayyubid Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q41183 ↔ Q63135869 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1920,
+        "end": 1925,
+        "of": "State of Aleppo",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q41183 ↔ Q146872 (Q146872 P571/P576)"
+        }
+      },
+      {
+        "start": 1922,
+        "end": 1923,
+        "of": "Syrian Federation",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q41183 ↔ Q12183911 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1923,
+        "end": 1923,
+        "of": "French Mandate for Syria and the Lebanon",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q41183 ↔ Q139708 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -690,6 +2150,19 @@
       "Q4703126",
       "Q12247298"
     ],
+    "capital_from": 1920,
+    "capital_to": 1921,
+    "capital_periods": [
+      {
+        "start": 1920,
+        "end": 1921,
+        "of": "Independent State of Raqqa",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q283368 ↔ Q123592443 (Q123592443 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -712,6 +2185,19 @@
     "lon": 40.89,
     "lat": 34.5494,
     "capital_of": [],
+    "capital_from": -2900,
+    "capital_to": -1758,
+    "capital_periods": [
+      {
+        "start": -2900,
+        "end": -1758,
+        "of": "kingdom of Mari",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q244762 P571/P576 (a city-state, seat of its own kingdom)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -734,6 +2220,19 @@
     "lon": 36.7986,
     "lat": 35.7981,
     "capital_of": [],
+    "capital_from": -2999,
+    "capital_to": -2239,
+    "capital_periods": [
+      {
+        "start": -2999,
+        "end": -2239,
+        "of": "kingdom of Ebla",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5743 P571/P576 (a city-state, seat of its own kingdom)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -757,6 +2256,28 @@
     "lat": 34.5504,
     "capital_of": [
       "Q877875"
+    ],
+    "capital_from": 260,
+    "capital_to": 273,
+    "capital_periods": [
+      {
+        "start": 260,
+        "end": 270,
+        "of": "Kingdom of Palmyra",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5747 ↔ Q136702067 (Q136702067 P571/P576)"
+        }
+      },
+      {
+        "start": 270,
+        "end": 273,
+        "of": "Palmyrene Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5747 ↔ Q877875 (Q877875 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -783,6 +2304,73 @@
       "Q12560",
       "Q534799"
     ],
+    "capital_from": 330,
+    "capital_to": 1922,
+    "capital_periods": [
+      {
+        "start": 330,
+        "end": 395,
+        "of": "Roman Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16869 ↔ Q2277 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 395,
+        "end": 1204,
+        "of": "Byzantine Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16869 ↔ Q12544 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 395,
+        "end": 1453,
+        "of": "Byzantine Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16869 ↔ Q12544 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1204,
+        "end": 1261,
+        "of": "Latin Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16869 ↔ Q178897 (Q178897 P571/P576)"
+        }
+      },
+      {
+        "start": 1261,
+        "end": 1453,
+        "of": "Byzantine Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16869 ↔ Q12544 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1299,
+        "end": 1922,
+        "of": "Ottoman Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q406 ↔ Q12560 (Q12560 P571/P576)"
+        }
+      },
+      {
+        "start": 1453,
+        "end": 1922,
+        "of": "Ottoman Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q406 ↔ Q12560 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -807,6 +2395,28 @@
     "capital_of": [
       "Q4496560",
       "Q12406731"
+    ],
+    "capital_from": -1650,
+    "capital_to": -1178,
+    "capital_periods": [
+      {
+        "start": -1650,
+        "end": -1500,
+        "of": "Old Hittite Kingdom",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q181007 ↔ Q12406731 (Q12406731 P571/P576)"
+        }
+      },
+      {
+        "start": -1650,
+        "end": -1178,
+        "of": "Hatti",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q181007 ↔ Q4496560 (Q4496560 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -833,6 +2443,19 @@
       "Q12560",
       "Q43690"
     ],
+    "capital_from": 1329,
+    "capital_to": 1365,
+    "capital_periods": [
+      {
+        "start": 1329,
+        "end": 1365,
+        "of": "Ottoman Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q40738 ↔ Q12560 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -857,6 +2480,19 @@
     "capital_of": [
       "Q12560",
       "Q1311980"
+    ],
+    "capital_from": 1365,
+    "capital_to": 1453,
+    "capital_periods": [
+      {
+        "start": 1365,
+        "end": 1453,
+        "of": "Ottoman Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q43387 ↔ Q12560 (P580/P582 on the claim)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -883,6 +2519,37 @@
       "Q81551",
       "Q975405"
     ],
+    "capital_from": 1096,
+    "capital_to": 1487,
+    "capital_periods": [
+      {
+        "start": 1096,
+        "end": 1307,
+        "of": "Sultanate of Rum",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q79857 ↔ Q975405 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1098,
+        "end": 1307,
+        "of": "Sultanate of Rum",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q79857 ↔ Q975405 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1255,
+        "end": 1487,
+        "of": "Karamanids",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q79857 ↔ Q1469100 (Q1469100 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -906,6 +2573,19 @@
     "lat": 38.4883,
     "capital_of": [
       "Q620765"
+    ],
+    "capital_from": -1200,
+    "capital_to": -546,
+    "capital_periods": [
+      {
+        "start": -1200,
+        "end": -546,
+        "of": "Lydia",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q232615 ↔ Q620765 (Q620765 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -932,6 +2612,19 @@
       "Q43",
       "Q2297724"
     ],
+    "capital_from": 1923,
+    "capital_to": 2026,
+    "capital_periods": [
+      {
+        "start": 1923,
+        "end": 2026,
+        "of": "Turkey",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3640 ↔ Q43 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -955,6 +2648,136 @@
     "lat": 34.2611,
     "capital_of": [
       "Q47974"
+    ],
+    "capital_from": -206,
+    "capital_to": 1644,
+    "capital_periods": [
+      {
+        "start": -206,
+        "end": 220,
+        "of": "Han dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q7209 (Q7209 P571/P576)"
+        }
+      },
+      {
+        "start": -202,
+        "end": 9,
+        "of": "Han dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q7209 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": -202,
+        "end": 9,
+        "of": "Western Han",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q1072949 (Q1072949 P571/P576)"
+        }
+      },
+      {
+        "start": 9,
+        "end": 23,
+        "of": "Xin dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q504769 (Q504769 P571/P576)"
+        }
+      },
+      {
+        "start": 190,
+        "end": 195,
+        "of": "Han dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q7209 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 190,
+        "end": 196,
+        "of": "Eastern Han",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q1147037 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 350,
+        "end": 394,
+        "of": "Former Qin",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q1471995 (Q1471995 P571/P576)"
+        }
+      },
+      {
+        "start": 384,
+        "end": 394,
+        "of": "Western Yan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q1149230 (Q1149230 P571/P576)"
+        }
+      },
+      {
+        "start": 384,
+        "end": 417,
+        "of": "Later Qin",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q1730130 (Q1730130 P571/P576)"
+        }
+      },
+      {
+        "start": 535,
+        "end": 557,
+        "of": "Western Wei",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q1143164 (Q1143164 P571/P576)"
+        }
+      },
+      {
+        "start": 557,
+        "end": 581,
+        "of": "Northern Zhou",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q551067 (Q551067 P571/P576)"
+        }
+      },
+      {
+        "start": 581,
+        "end": 618,
+        "of": "Sui dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q7405 (Q7405 P571/P576)"
+        }
+      },
+      {
+        "start": 618,
+        "end": 907,
+        "of": "Tang dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q6501000 ↔ Q9683 (Q9683 P571/P576)"
+        }
+      },
+      {
+        "start": 1644,
+        "end": 1644,
+        "of": "Shun dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q5826 ↔ Q2370784 (Q2370784 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -986,6 +2809,118 @@
       "Q783489",
       "Q1145470",
       "Q1188046"
+    ],
+    "capital_from": -771,
+    "capital_to": 923,
+    "capital_periods": [
+      {
+        "start": -771,
+        "end": -256,
+        "of": "Eastern Zhou",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q307066 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": -206,
+        "end": 220,
+        "of": "Han dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q7209 (Q7209 P571/P576)"
+        }
+      },
+      {
+        "start": 25,
+        "end": 190,
+        "of": "Han dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q7209 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 196,
+        "end": 196,
+        "of": "Han dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q7209 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 220,
+        "end": 265,
+        "of": "Cao Wei",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q320930 (Q320930 P571/P576)"
+        }
+      },
+      {
+        "start": 265,
+        "end": 316,
+        "of": "Western Jin dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q1145470 (Q1145470 P571/P576)"
+        }
+      },
+      {
+        "start": 266,
+        "end": 420,
+        "of": "Jin dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q7352 (Q7352 P571/P576)"
+        }
+      },
+      {
+        "start": 534,
+        "end": 550,
+        "of": "Eastern Wei",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q307069 (Q307069 P571/P576)"
+        }
+      },
+      {
+        "start": 756,
+        "end": 757,
+        "of": "Yan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q1188046 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 756,
+        "end": 763,
+        "of": "Yan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q1188046 (Q1188046 P571/P576)"
+        }
+      },
+      {
+        "start": 759,
+        "end": 762,
+        "of": "Yan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q1188046 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 907,
+        "end": 923,
+        "of": "Later Liang dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q187136 ↔ Q783489 (Q783489 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -1026,6 +2961,271 @@
       "Q9573865",
       "Q13426199"
     ],
+    "capital_from": 229,
+    "capital_to": 1949,
+    "capital_periods": [
+      {
+        "start": 229,
+        "end": 265,
+        "of": "Eastern Wu",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q274488 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 229,
+        "end": 280,
+        "of": "Eastern Wu",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q274488 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 317,
+        "end": 420,
+        "of": "Eastern Jin dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q306928 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 403,
+        "end": 404,
+        "of": "Huan Chu",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1330294 ↔ Q8008721 (Q8008721 P571/P576)"
+        }
+      },
+      {
+        "start": 420,
+        "end": 479,
+        "of": "Liu Song dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q49697 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 479,
+        "end": 502,
+        "of": "Southern Qi",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q62456 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 502,
+        "end": 552,
+        "of": "Liang dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1069868 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 502,
+        "end": 555,
+        "of": "Liang dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1330294 ↔ Q1069868 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 502,
+        "end": 587,
+        "of": "Liang dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1330294 ↔ Q1069868 (Q1069868 P571/P576)"
+        }
+      },
+      {
+        "start": 555,
+        "end": 557,
+        "of": "Liang dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1069868 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 557,
+        "end": 589,
+        "of": "Chen dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q62454 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 933,
+        "end": 937,
+        "of": "Yang Wu",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1323195 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 936,
+        "end": 936,
+        "of": "Yang Wu",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1323195 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 937,
+        "end": 961,
+        "of": "Southern Tang",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1326742 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 937,
+        "end": 976,
+        "of": "Southern Tang",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1326742 (Q1326742 P571/P576)"
+        }
+      },
+      {
+        "start": 961,
+        "end": 975,
+        "of": "Southern Tang",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1326742 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1129,
+        "end": 1138,
+        "of": "Southern Song dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1147043 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1368,
+        "end": 1421,
+        "of": "Ming dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q9903 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1368,
+        "end": 1644,
+        "of": "Ming dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q9903 (Q9903 P571/P576)"
+        }
+      },
+      {
+        "start": 1425,
+        "end": 1441,
+        "of": "Ming dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q9903 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1644,
+        "end": 1645,
+        "of": "Southern Ming dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1198163 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1644,
+        "end": 1661,
+        "of": "Southern Ming dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q1198163 (Q1198163 P571/P576)"
+        }
+      },
+      {
+        "start": 1851,
+        "end": 1864,
+        "of": "Taiping Heavenly Kingdom",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q3486676 (Q3486676 P571/P576)"
+        }
+      },
+      {
+        "start": 1853,
+        "end": 1864,
+        "of": "Taiping Heavenly Kingdom",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q3486676 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1912,
+        "end": 1912,
+        "of": "Republic of China",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q13426199 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1925,
+        "end": 1948,
+        "of": "National Government of the Republic of China",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q2308761 (Q2308761 P571/P576)"
+        }
+      },
+      {
+        "start": 1927,
+        "end": 1949,
+        "of": "Republic of China",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q13426199 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1938,
+        "end": 1940,
+        "of": "Reformed Government of the Republic of China",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q708865 (Q708865 P571/P576)"
+        }
+      },
+      {
+        "start": 1940,
+        "end": 1945,
+        "of": "Wang Jingwei regime",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q16666 ↔ Q696242 (Q696242 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1049,6 +3249,37 @@
     "lat": 34.795,
     "capital_of": [
       "Q1154556"
+    ],
+    "capital_from": 951,
+    "capital_to": 1279,
+    "capital_periods": [
+      {
+        "start": 951,
+        "end": 960,
+        "of": "Later Zhou dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q208471 ↔ Q1154556 (Q1154556 P571/P576)"
+        }
+      },
+      {
+        "start": 960,
+        "end": 1127,
+        "of": "Northern Song dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q7223839 ↔ Q319460 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 960,
+        "end": 1279,
+        "of": "Song dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q7223839 ↔ Q7462 (Q7462 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -1074,14 +3305,37 @@
     "capital_of": [
       "Q16967"
     ],
+    "capital_from": 907,
+    "capital_to": 1276,
+    "capital_periods": [
+      {
+        "start": 907,
+        "end": 978,
+        "of": "Wuyue",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q4970 ↔ Q1193822 (Q1193822 P571/P576)"
+        }
+      },
+      {
+        "start": 1138,
+        "end": 1276,
+        "of": "Southern Song",
+        "source": {
+          "source_id": "wikipedia",
+          "detail": "en.wikipedia \"Hangzhou\", oldid 1393055524: \"the Southern Song dynasty (1138–1276)\""
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-26",
-    "certainty": "high",
+    "certainty": "low",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "wikipedia"
     ]
   },
   {
@@ -1097,6 +3351,19 @@
     "lat": 36.0956,
     "capital_of": [
       "Q10181286"
+    ],
+    "capital_from": -1600,
+    "capital_to": -1046,
+    "capital_periods": [
+      {
+        "start": -1600,
+        "end": -1046,
+        "of": "Shang dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q464904 ↔ Q128938 (Q128938 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -1121,6 +3388,163 @@
     "lat": 39.904,
     "capital_of": [
       "Q148"
+    ],
+    "capital_from": 911,
+    "capital_to": 2026,
+    "capital_periods": [
+      {
+        "start": 911,
+        "end": 914,
+        "of": "Yan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q956 ↔ Q1291919 (Q1291919 P571/P576)"
+        }
+      },
+      {
+        "start": 1115,
+        "end": 1234,
+        "of": "Jin dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q4515514 ↔ Q5066 (Q5066 P571/P576)"
+        }
+      },
+      {
+        "start": 1153,
+        "end": 1214,
+        "of": "Jin dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q4515514 ↔ Q5066 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1271,
+        "end": 1368,
+        "of": "Yuan dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q101186473 ↔ Q7313 (Q7313 P571/P576)"
+        }
+      },
+      {
+        "start": 1368,
+        "end": 1644,
+        "of": "Ming dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q956 ↔ Q9903 (Q9903 P571/P576)"
+        }
+      },
+      {
+        "start": 1421,
+        "end": 1424,
+        "of": "Ming dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q7334692 ↔ Q9903 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1421,
+        "end": 1644,
+        "of": "Ming dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q7334692 ↔ Q9903 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1441,
+        "end": 1644,
+        "of": "Ming dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q7334692 ↔ Q9903 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1644,
+        "end": 1912,
+        "of": "Qing dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q7334692 ↔ Q8733 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1912,
+        "end": 1914,
+        "of": "Republic of China",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q7334692 ↔ Q13426199 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1912,
+        "end": 1914,
+        "of": "Taiwan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q7334692 ↔ Q865 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1912,
+        "end": 1924,
+        "of": "Remnant Court of Qing Imperial Family",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q956 ↔ Q15524976 (Q15524976 P571/P576)"
+        }
+      },
+      {
+        "start": 1912,
+        "end": 1928,
+        "of": "Republic of China",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q956 ↔ Q13426199 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1913,
+        "end": 1928,
+        "of": "Beiyang Government",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q956 ↔ Q814959 (Q814959 P571/P576)"
+        }
+      },
+      {
+        "start": 1915,
+        "end": 1916,
+        "of": "Empire of China",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q956 ↔ Q175379 (Q175379 P571/P576)"
+        }
+      },
+      {
+        "start": 1937,
+        "end": 1940,
+        "of": "Provisional Government of the Republic of China",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q956 ↔ Q704714 (Q704714 P571/P576)"
+        }
+      },
+      {
+        "start": 1949,
+        "end": 2026,
+        "of": "People's Republic of China",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q956 ↔ Q148 (Q148 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -1153,6 +3577,100 @@
       "Q1124402",
       "Q1331421"
     ],
+    "capital_from": 1206,
+    "capital_to": 1857,
+    "capital_periods": [
+      {
+        "start": 1206,
+        "end": 1290,
+        "of": "Mamluk Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1353 ↔ Q847420 (Q847420 P571/P576)"
+        }
+      },
+      {
+        "start": 1206,
+        "end": 1526,
+        "of": "Delhi Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1353 ↔ Q229411 (Q229411 P571/P576)"
+        }
+      },
+      {
+        "start": 1214,
+        "end": 1327,
+        "of": "Delhi Sultanate",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1353 ↔ Q229411 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1290,
+        "end": 1320,
+        "of": "Khalji dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1353 ↔ Q919071 (Q919071 P571/P576)"
+        }
+      },
+      {
+        "start": 1320,
+        "end": 1413,
+        "of": "Tughlaq dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1353 ↔ Q1124402 (Q1124402 P571/P576)"
+        }
+      },
+      {
+        "start": 1414,
+        "end": 1451,
+        "of": "Sayyid dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1353 ↔ Q1331421 (Q1331421 P571/P576)"
+        }
+      },
+      {
+        "start": 1451,
+        "end": 1526,
+        "of": "Lodi dynasty",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1353 ↔ Q11709 (Q11709 P571/P576)"
+        }
+      },
+      {
+        "start": 1526,
+        "end": 1857,
+        "of": "Mughal Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1353 ↔ Q33296 (Q33296 P571/P576)"
+        }
+      },
+      {
+        "start": 1540,
+        "end": 1556,
+        "of": "Sur Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1353 ↔ Q373650 (Q373650 P571/P576)"
+        }
+      },
+      {
+        "start": 1648,
+        "end": 1857,
+        "of": "Mughal Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q3242297 ↔ Q33296 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1181,6 +3699,55 @@
       "Q668412",
       "Q949268"
     ],
+    "capital_from": -345,
+    "capital_to": 1174,
+    "capital_periods": [
+      {
+        "start": -345,
+        "end": -321,
+        "of": "Nanda Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q389755 ↔ Q949268 (Q949268 P571/P576)"
+        }
+      },
+      {
+        "start": -322,
+        "end": -185,
+        "of": "Maurya empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q389755 ↔ Q62943 (Q62943 P571/P576)"
+        }
+      },
+      {
+        "start": -185,
+        "end": -75,
+        "of": "Shunga Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q389755 ↔ Q651377 (Q651377 P571/P576)"
+        }
+      },
+      {
+        "start": 320,
+        "end": 550,
+        "of": "Gupta Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q389755 ↔ Q11774 (Q11774 P571/P576)"
+        }
+      },
+      {
+        "start": 750,
+        "end": 1174,
+        "of": "Pala Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q389755 ↔ Q668412 (Q668412 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1206,6 +3773,37 @@
       "Q33296",
       "Q41277",
       "Q606343"
+    ],
+    "capital_from": 1526,
+    "capital_to": 1857,
+    "capital_periods": [
+      {
+        "start": 1526,
+        "end": 1540,
+        "of": "Mughal Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q42941 ↔ Q33296 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1526,
+        "end": 1857,
+        "of": "Mughal Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q179046 ↔ Q33296 (Q33296 P571/P576)"
+        }
+      },
+      {
+        "start": 1571,
+        "end": 1585,
+        "of": "Mughal Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q179046 ↔ Q33296 (P580/P582 on the claim)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -1234,6 +3832,28 @@
       "Q627979",
       "Q12448145"
     ],
+    "capital_from": 510,
+    "capital_to": 1036,
+    "capital_periods": [
+      {
+        "start": 510,
+        "end": 606,
+        "of": "Maukhari",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q614890 ↔ Q12448145 (Q12448145 P571/P576)"
+        }
+      },
+      {
+        "start": 800,
+        "end": 1036,
+        "of": "Gurjara-Pratihara",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q614890 ↔ Q5324 (Q5324 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1256,6 +3876,19 @@
     "lon": 76.465,
     "lat": 15.325,
     "capital_of": [],
+    "capital_from": 1336,
+    "capital_to": 1646,
+    "capital_periods": [
+      {
+        "start": 1336,
+        "end": 1646,
+        "of": "Vijayanagara Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1611788 ↔ Q167639 (Q167639 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1279,6 +3912,28 @@
     "lat": 22.5675,
     "capital_of": [
       "Q1356"
+    ],
+    "capital_from": 1757,
+    "capital_to": 1911,
+    "capital_periods": [
+      {
+        "start": 1757,
+        "end": 1858,
+        "of": "Company rule in India",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1348 ↔ Q2001966 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1858,
+        "end": 1911,
+        "of": "British Raj",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1348 ↔ Q129286 (P580/P582 on the claim)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -1305,6 +3960,118 @@
       "Q38",
       "Q1282",
       "Q18288160"
+    ],
+    "capital_from": -753,
+    "capital_to": 2026,
+    "capital_periods": [
+      {
+        "start": -753,
+        "end": -509,
+        "of": "Roman Kingdom",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q201038 (Q201038 P571/P576)"
+        }
+      },
+      {
+        "start": -753,
+        "end": 476,
+        "of": "Ancient Rome",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q1747689 (Q1747689 P571/P576)"
+        }
+      },
+      {
+        "start": -509,
+        "end": -27,
+        "of": "Roman Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q17167 (Q17167 P571/P576)"
+        }
+      },
+      {
+        "start": -27,
+        "end": 395,
+        "of": "Roman Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q2277 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 754,
+        "end": 1870,
+        "of": "Papal States",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q170174 (Q170174 P571/P576)"
+        }
+      },
+      {
+        "start": 1798,
+        "end": 1799,
+        "of": "Roman Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q175881 (Q175881 P571/P576)"
+        }
+      },
+      {
+        "start": 1849,
+        "end": 1849,
+        "of": "Roman Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q1072140 (Q1072140 P571/P576)"
+        }
+      },
+      {
+        "start": 1871,
+        "end": 1946,
+        "of": "Kingdom of Italy",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q172579 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1882,
+        "end": 1960,
+        "of": "Italian Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q926295 (Q926295 P571/P576)"
+        }
+      },
+      {
+        "start": 1922,
+        "end": 1943,
+        "of": "Fascist Italy",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q48742118 (Q48742118 P571/P576)"
+        }
+      },
+      {
+        "start": 1943,
+        "end": 1945,
+        "of": "Italian Social Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q153660 (Q153660 P571/P576)"
+        }
+      },
+      {
+        "start": 1946,
+        "end": 2026,
+        "of": "Italy",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q220 ↔ Q38 (P580/P582 on the claim)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -1335,6 +4102,37 @@
       "Q3270112",
       "Q3755547"
     ],
+    "capital_from": 395,
+    "capital_to": 553,
+    "capital_periods": [
+      {
+        "start": 395,
+        "end": 476,
+        "of": "Western Roman Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q13364 ↔ Q42834 (Q42834 P571/P576)"
+        }
+      },
+      {
+        "start": 476,
+        "end": 493,
+        "of": "Kingdom of Italy (476–493)",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q13364 ↔ Q3755547 (Q3755547 P571/P576)"
+        }
+      },
+      {
+        "start": 493,
+        "end": 553,
+        "of": "Ostrogothic Kingdom",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q13364 ↔ Q583038 (Q583038 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1360,6 +4158,118 @@
       "Q1210",
       "Q18288155"
     ],
+    "capital_from": 395,
+    "capital_to": 1866,
+    "capital_periods": [
+      {
+        "start": 395,
+        "end": 395,
+        "of": "Roman Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q2277 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 395,
+        "end": 476,
+        "of": "Western Roman Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q42834 (Q42834 P571/P576)"
+        }
+      },
+      {
+        "start": 1259,
+        "end": 1395,
+        "of": "Signoria of Milan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q15890801 (Q15890801 P571/P576)"
+        }
+      },
+      {
+        "start": 1395,
+        "end": 1535,
+        "of": "Duchy of Milan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q153529 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1395,
+        "end": 1797,
+        "of": "Duchy of Milan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q153529 (Q153529 P571/P576)"
+        }
+      },
+      {
+        "start": 1447,
+        "end": 1450,
+        "of": "Golden Ambrosian Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q746443 (Q746443 P571/P576)"
+        }
+      },
+      {
+        "start": 1796,
+        "end": 1797,
+        "of": "Transpadane Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q729481 (Q729481 P571/P576)"
+        }
+      },
+      {
+        "start": 1797,
+        "end": 1802,
+        "of": "Cisalpine Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q213353 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1802,
+        "end": 1805,
+        "of": "Italian Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q723118 (Q723118 P571/P576)"
+        }
+      },
+      {
+        "start": 1805,
+        "end": 1814,
+        "of": "Kingdom of Italy",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q223936 (Q223936 P571/P576)"
+        }
+      },
+      {
+        "start": 1815,
+        "end": 1859,
+        "of": "Kingdom of Lombardy–Venetia",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q209857 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1815,
+        "end": 1866,
+        "of": "Kingdom of Lombardy–Venetia",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q490 ↔ Q209857 (Q209857 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1383,6 +4293,82 @@
     "lat": 45.0792,
     "capital_of": [
       "Q1216"
+    ],
+    "capital_from": 569,
+    "capital_to": 1865,
+    "capital_periods": [
+      {
+        "start": 569,
+        "end": 701,
+        "of": "Duchy of Turin",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q495 ↔ Q3040846 (Q3040846 P571/P576)"
+        }
+      },
+      {
+        "start": 964,
+        "end": 1091,
+        "of": "March of Turin",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q495 ↔ Q426488 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1563,
+        "end": 1860,
+        "of": "Duchy of Savoy",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q495 ↔ Q426025 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1720,
+        "end": 1798,
+        "of": "Kingdom of Sardinia",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q495 ↔ Q165154 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1798,
+        "end": 1799,
+        "of": "Piedmontese Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q495 ↔ Q1054910 (Q1054910 P571/P576)"
+        }
+      },
+      {
+        "start": 1800,
+        "end": 1802,
+        "of": "Subalpine Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q495 ↔ Q302454 (Q302454 P571/P576)"
+        }
+      },
+      {
+        "start": 1814,
+        "end": 1861,
+        "of": "Kingdom of Sardinia",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q495 ↔ Q165154 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1861,
+        "end": 1865,
+        "of": "Kingdom of Italy",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q495 ↔ Q172579 (P580/P582 on the claim)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -1417,6 +4403,82 @@
       "Q3393334",
       "Q18288148"
     ],
+    "capital_from": 1057,
+    "capital_to": 1871,
+    "capital_periods": [
+      {
+        "start": 1057,
+        "end": 1116,
+        "of": "March of Tuscany",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2044 ↔ Q1867844 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1115,
+        "end": 1532,
+        "of": "Republic of Florence",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2044 ↔ Q148540 (Q148540 P571/P576)"
+        }
+      },
+      {
+        "start": 1115,
+        "end": 1569,
+        "of": "Republic of Florence",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2044 ↔ Q148540 (Q148540 P571/P576)"
+        }
+      },
+      {
+        "start": 1300,
+        "end": 1494,
+        "of": "Signoria of Florence",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2044 ↔ Q3393334 (Q3393334 P571/P576)"
+        }
+      },
+      {
+        "start": 1532,
+        "end": 1569,
+        "of": "Duchy of Florence",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2044 ↔ Q2252973 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1569,
+        "end": 1860,
+        "of": "Grand Duchy of Tuscany",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2044 ↔ Q154849 (Q154849 P571/P576)"
+        }
+      },
+      {
+        "start": 1801,
+        "end": 1807,
+        "of": "Kingdom of Etruria",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2044 ↔ Q223793 (Q223793 P571/P576)"
+        }
+      },
+      {
+        "start": 1865,
+        "end": 1871,
+        "of": "Kingdom of Italy",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2044 ↔ Q172579 (P580/P582 on the claim)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1446,6 +4508,73 @@
       "Q18241891",
       "Q48779892"
     ],
+    "capital_from": 1130,
+    "capital_to": 1861,
+    "capital_periods": [
+      {
+        "start": 1130,
+        "end": 1816,
+        "of": "Kingdom of Sicily",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2634 ↔ Q188586 (Q188586 P571/P576)"
+        }
+      },
+      {
+        "start": 1266,
+        "end": 1282,
+        "of": "Kingdom of Sicily",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2634 ↔ Q188586 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1282,
+        "end": 1816,
+        "of": "Kingdom of Naples",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2634 ↔ Q173065 (Q173065 P571/P576)"
+        }
+      },
+      {
+        "start": 1647,
+        "end": 1648,
+        "of": "Neapolitan Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2634 ↔ Q573072 (Q573072 P571/P576)"
+        }
+      },
+      {
+        "start": 1738,
+        "end": 1861,
+        "of": "Kingdom of the Two Sicilies",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2634 ↔ Q180393 (Q180393 P571/P576)"
+        }
+      },
+      {
+        "start": 1799,
+        "end": 1799,
+        "of": "Parthenopean Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2634 ↔ Q514423 (Q514423 P571/P576)"
+        }
+      },
+      {
+        "start": 1806,
+        "end": 1815,
+        "of": "Kingdom of Naples",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2634 ↔ Q48779892 (Q48779892 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1474,6 +4603,91 @@
       "Q1250763",
       "Q20795016"
     ],
+    "capital_from": 827,
+    "capital_to": 1861,
+    "capital_periods": [
+      {
+        "start": 827,
+        "end": 1091,
+        "of": "Emirate of Sicily",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2656 ↔ Q118780154 (Q118780154 P571/P576)"
+        }
+      },
+      {
+        "start": 831,
+        "end": 1072,
+        "of": "Muslim Sicily",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2656 ↔ Q1250763 (Q1250763 P571/P576)"
+        }
+      },
+      {
+        "start": 1071,
+        "end": 1130,
+        "of": "County of Sicily",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2656 ↔ Q1917014 (Q1917014 P571/P576)"
+        }
+      },
+      {
+        "start": 1130,
+        "end": 1266,
+        "of": "Kingdom of Sicily",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2656 ↔ Q188586 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1130,
+        "end": 1816,
+        "of": "Kingdom of Sicily",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2656 ↔ Q188586 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1282,
+        "end": 1442,
+        "of": "Kingdom of Trinacria",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2656 ↔ Q3932086 (Q3932086 P571/P576)"
+        }
+      },
+      {
+        "start": 1401,
+        "end": 1816,
+        "of": "Kingdom of Sicily",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2656 ↔ Q188586 (P580/P582 on the claim)"
+        }
+      },
+      {
+        "start": 1738,
+        "end": 1861,
+        "of": "Kingdom of the Two Sicilies",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2656 ↔ Q180393 (Q180393 P571/P576)"
+        }
+      },
+      {
+        "start": 1848,
+        "end": 1849,
+        "of": "Kingdom of Sicily",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q2656 ↔ Q30890672 (Q30890672 P571/P576)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1496,6 +4710,19 @@
     "lon": -98.8439,
     "lat": 19.6925,
     "capital_of": [],
+    "capital_from": -179,
+    "capital_to": 750,
+    "capital_periods": [
+      {
+        "start": -179,
+        "end": 750,
+        "of": "Teotihuacan",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q172613 P571/P576 (seat of its own state)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
@@ -1518,14 +4745,28 @@
     "lon": -99.3411,
     "lat": 20.0635,
     "capital_of": [],
+    "capital_from": 900,
+    "capital_to": 1150,
+    "capital_periods": [
+      {
+        "start": 900,
+        "end": 1150,
+        "of": "Toltec state",
+        "source": {
+          "source_id": "wikipedia",
+          "detail": "en.wikipedia \"Tula (Mesoamerican site)\", oldid 1391581977: \"reached its height between 900 and 1150\", \"as the capital of the Toltec Empire\""
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-26",
-    "certainty": "high",
+    "certainty": "low",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "wikipedia"
     ]
   },
   {
@@ -1540,14 +4781,28 @@
     "lon": -96.7678,
     "lat": 17.0439,
     "capital_of": [],
+    "capital_from": -100,
+    "capital_to": 500,
+    "capital_periods": [
+      {
+        "start": -100,
+        "end": 500,
+        "of": "Zapotec polity",
+        "source": {
+          "source_id": "wikipedia",
+          "detail": "en.wikipedia \"Monte Albán\", oldid 1391549496: capital \"by the Terminal Formative (c. 100 BC – AD 200)\" and \"of a major regional polity\" in Monte Albán IIIA (c. CE 200–500)"
+        }
+      }
+    ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-26",
-    "certainty": "high",
+    "certainty": "low",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "wikipedia"
     ]
   },
   {
@@ -1563,6 +4818,19 @@
     "lat": 19.435,
     "capital_of": [
       "Q2608489"
+    ],
+    "capital_from": 1325,
+    "capital_to": 1521,
+    "capital_periods": [
+      {
+        "start": 1325,
+        "end": 1521,
+        "of": "Aztec Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q13695 ↔ Q2608489 (Q2608489 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
@@ -1587,6 +4855,91 @@
     "lat": 19.3538,
     "capital_of": [
       "Q96"
+    ],
+    "capital_from": 995,
+    "capital_to": 2026,
+    "capital_periods": [
+      {
+        "start": 995,
+        "end": 1428,
+        "of": "Azcapotzalco",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1489 ↔ Q796651 (Q796651 P571/P576)"
+        }
+      },
+      {
+        "start": 1548,
+        "end": 1821,
+        "of": "Kingdom of Mexico",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1489 ↔ Q30751596 (Q30751596 P571/P576)"
+        }
+      },
+      {
+        "start": 1810,
+        "end": 2026,
+        "of": "Mexico",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1489 ↔ Q96 (Q96 P571/P576)"
+        }
+      },
+      {
+        "start": 1822,
+        "end": 1823,
+        "of": "First Mexican Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1489 ↔ Q285658 (Q285658 P571/P576)"
+        }
+      },
+      {
+        "start": 1823,
+        "end": 1824,
+        "of": "Provisional Government of Mexico",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1489 ↔ Q288200 (Q288200 P571/P576)"
+        }
+      },
+      {
+        "start": 1823,
+        "end": 1835,
+        "of": "First Mexican Republic",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1489 ↔ Q1109279 (Q1109279 P571/P576)"
+        }
+      },
+      {
+        "start": 1835,
+        "end": 1846,
+        "of": "Centralist Republic of Mexico",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1489 ↔ Q5062192 (Q5062192 P571/P576)"
+        }
+      },
+      {
+        "start": 1846,
+        "end": 1863,
+        "of": "Second Federal Republic of Mexico",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1489 ↔ Q7443295 (Q7443295 P571/P576)"
+        }
+      },
+      {
+        "start": 1864,
+        "end": 1867,
+        "of": "Second Mexican Empire",
+        "source": {
+          "source_id": "wikidata",
+          "detail": "Wikidata Q1489 ↔ Q371334 (Q371334 P571/P576)"
+        }
+      }
     ],
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",

@@ -396,6 +396,11 @@
       "ar": "أماكن مُعلَّمة في التركيز الإسلامي",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "placeShownFrom": {
+      "en": "Shown from {year} (earliest sourced date)",
+      "ar": "تظهر منذ {year} (أقدم تاريخ موثّق)",
+      "reviewed": false
     }
   },
   "stats": {

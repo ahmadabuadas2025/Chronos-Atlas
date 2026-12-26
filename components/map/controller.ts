@@ -34,7 +34,7 @@ import {
 } from '@/lib/map/geoIndex';
 import type { WorkerRequest, WorkerResponse } from '@/lib/map/geo.worker';
 import { placeLabels, type LabelCandidate } from '@/lib/map/labels';
-import { capitalsAt, type CapitalTuple, type MapMeta } from '@/lib/map/meta';
+import { capitalsAt, type CapitalTuple, type FocusPlaceNow, type MapMeta } from '@/lib/map/meta';
 import type { MapStatus, MapView } from '@/lib/map/view';
 import { OverlayLayers, type PlaceProps, type RouteProps } from './overlayLayers';
 
@@ -55,7 +55,8 @@ export type MapHover =
   | { kind: 'polity'; x: number; y: number; props: PolityProps }
   | { kind: 'capital'; x: number; y: number; polity: string; capital: CapitalTuple }
   | { kind: 'place'; x: number; y: number; props: PlaceProps }
-  | { kind: 'route'; x: number; y: number; props: RouteProps };
+  | { kind: 'route'; x: number; y: number; props: RouteProps }
+  | { kind: 'focus-place'; x: number; y: number; place: FocusPlaceNow };
 
 export interface ControllerOptions {
   container: HTMLElement;
@@ -78,7 +79,7 @@ export interface ControllerOptions {
 /** Islamic focus state for the map (setIslamFocus). */
 export interface IslamFocus {
   muslim: string[];
-  places: { id: string; en: string; ar: string; lon: number; lat: number }[];
+  places: FocusPlaceNow[];
 }
 
 const EMPTY: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
@@ -1121,6 +1122,17 @@ export class MapController {
 
   private hit(e: MapMouseEvent, overlays = true): MapHover | null {
     const { x, y } = e.point;
+    if (this.islam?.places.length && this.map.getLayer('focus-places')) {
+      const f = this.map.queryRenderedFeatures(
+        [
+          [x - 6, y - 6],
+          [x + 6, y + 6],
+        ],
+        { layers: ['focus-places'] },
+      )[0];
+      const place = f && this.islam.places.find((p) => p.id === f.properties.id);
+      if (place) return { kind: 'focus-place', x, y, place };
+    }
     const capLayer = this.map.getLayoutProperty('capitals-dot', 'visibility') !== 'none';
     if (capLayer && this.year !== null) {
       const c = this.map.queryRenderedFeatures(

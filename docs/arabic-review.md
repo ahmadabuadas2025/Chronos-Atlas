@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 444 reviewed
-- Data strings: 1 of 3812 reviewed
+- UI strings: 0 of 445 reviewed
+- Data strings: 1 of 3726 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -90,6 +90,7 @@ sets the entry back to unreviewed.
 | `map.arFromWikidata` | Arabic name from Wikidata, not yet reviewed | الاسم العربي من ويكي بيانات، لم يُراجَع بعد |  |
 | `map.today` | Today: {name} | اليوم: {name} |  |
 | `map.focusPlaces` | Places marked in the Islamic focus | أماكن مُعلَّمة في التركيز الإسلامي | Needs translation. |
+| `map.placeShownFrom` | Shown from {year} (earliest sourced date) | تظهر منذ {year} (أقدم تاريخ موثّق) |  |
 | `stats.label` | Key statistics | إحصاءات رئيسية |  |
 | `stats.population` | World population | سكان العالم |  |
 | `stats.millions` | ≈ {n} million | ≈ {n} مليون |  |
@@ -3578,17 +3579,13 @@ sets the entry back to unreviewed.
 | `polities/zurayid-dynasty name` | Zurayid Dynasty | الدولة الزريعية |  |
 | `country_periods/egy-early-dynastic-period-of-egypt-3000bce name` | Early Dynastic Period of Egypt | عصر الأسر المصرية المبكرة |  |
 | `country_periods/egy-old-kingdom-of-egypt-2500bce name` | Old Kingdom of Egypt | المملكة المصرية القديمة |  |
-| `country_periods/egy-lower-egypt-2200bce name` | Lower Egypt | مصر السفلى |  |
-| `country_periods/egy-upper-egypt-2200bce name` | Upper Egypt | صعيد مصر |  |
+| `country_periods/egy-upper-egypt-2100bce name` | Upper Egypt | صعيد مصر |  |
 | `country_periods/egy-middle-kingdom-of-egypt-2000bce name` | Middle Kingdom of Egypt | المملكة المصرية الوسطى |  |
-| `country_periods/egy-fifteenth-dynasty-of-egypt-1600bce name` | Fifteenth Dynasty of Egypt | الأسرة المصرية الخامسة عشر |  |
-| `country_periods/egy-hyksos-1600bce name` | Hyksos | هكسوس |  |
 | `country_periods/egy-seventeenth-dynasty-of-egypt-1600bce name` | Seventeenth Dynasty of Egypt | الأسرة المصرية السابعة عشر |  |
 | `country_periods/egy-sixteenth-dynasty-of-egypt-1600bce name` | Sixteenth Dynasty of Egypt | الأسرة المصرية السادسة عشر |  |
 | `country_periods/egy-new-kingdom-of-egypt-1500bce name` | New Kingdom of Egypt | الإمبراطورية المصرية |  |
 | `country_periods/egy-twenty-first-dynasty-of-egypt-1000bce name` | Twenty-first Dynasty of Egypt | الأسرة المصرية الحادية والعشرون |  |
 | `country_periods/egy-twenty-second-dynasty-of-egypt-900bce name` | Twenty-second Dynasty of Egypt | الأسرة المصرية الثانية والعشرون |  |
-| `country_periods/egy-twenty-third-dynasty-of-egypt-800bce name` | Twenty-third Dynasty of Egypt | الأسرة المصرية الثالثة والعشرون |  |
 | `country_periods/egy-kingdom-of-kush-700bce name` | Kingdom of Kush | مملكة كوش |  |
 | `country_periods/egy-neo-assyrian-empire-675bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
 | `country_periods/egy-assyrian-egypt-650bce name` | Assyrian Egypt | مصر تحت الحكم الآشوري |  |
@@ -3620,18 +3617,15 @@ sets the entry back to unreviewed.
 | `country_periods/egy-ayyubid-sultanate-1177 name` | Ayyubid Sultanate | الدولة الأيوبية |  |
 | `country_periods/egy-mamluk-sultanate-1250 name` | Mamluk Sultanate | الدولة المملوكية |  |
 | `country_periods/egy-ottoman-empire-1519 name` | Ottoman Empire | الدولة العثمانية |  |
-| `country_periods/egy-french-directory-1799 name` | French Directory | حكومة المديرين الفرنسية 1795 ـ 1799 |  |
-| `country_periods/egy-french-consulate-1800 name` | French Consulate | حكومة القناصل الفرنسية 1799–1804 |  |
-| `country_periods/egy-muhammad-ali-dynasty-1805 name` | Muhammad Ali Dynasty | الأسرة العلوية |  |
+| `country_periods/egy-muhammad-ali-dynasty-1811 name` | Muhammad Ali Dynasty | الأسرة العلوية |  |
 | `country_periods/egy-khedivate-of-egypt-1866 name` | Khedivate of Egypt | الخديوية المصرية |  |
 | `country_periods/egy-british-africa-1885 name` | British Africa | أفريقيا البريطانية |  |
 | `country_periods/egy-kingdom-of-egypt-1922 name` | Kingdom of Egypt | المملكة المصرية |  |
 | `country_periods/egy-republic-of-egypt-1953 name` | Republic of Egypt | جمهورية مصر |  |
 | `country_periods/egy-united-arab-republic-1958 name` | United Arab Republic | الجمهورية العربية المتحدة |  |
 | `country_periods/egy-arab-republic-of-egypt-1973 name` | Arab Republic of Egypt | جمهورية مصر العربية |  |
-| `country_periods/irq-sumerian-city-states-3200bce name` | Sumerian City-States | سومر |  |
+| `country_periods/irq-sumerian-city-states-2500bce name` | Sumerian City-States | سومر |  |
 | `country_periods/irq-akkadian-empire-2300bce name` | Akkadian Empire | الإمبراطورية الأكدية |  |
-| `country_periods/irq-gutian-dynasty-2100bce name` | Gutian Dynasty | سلالة الجوتيين في سومر |  |
 | `country_periods/irq-sumerian-city-states-2000bce name` | Sumerian City-States | سومر |  |
 | `country_periods/irq-assyria-1800bce name` | Assyria | آشور |  |
 | `country_periods/irq-babylonia-1800bce name` | Babylonia | بلاد بابل |  |
@@ -3646,7 +3640,6 @@ sets the entry back to unreviewed.
 | `country_periods/irq-babylonia-650bce name` | Babylonia | بلاد بابل |  |
 | `country_periods/irq-babylonia-615bce name` | Babylonia | بلاد بابل |  |
 | `country_periods/irq-neo-assyrian-empire-615bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
-| `country_periods/irq-median-kingdom-600bce name` | Median Kingdom | المملكة الميدية |  |
 | `country_periods/irq-neo-babylonian-empire-600bce name` | Neo-Babylonian Empire | الإمبراطورية البابلية الحديثة |  |
 | `country_periods/irq-achaemenid-empire-530bce name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
 | `country_periods/irq-ptolemaic-kingdom-326bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
@@ -3680,7 +3673,6 @@ sets the entry back to unreviewed.
 | `country_periods/irq-mongol-empire-1260 name` | Mongol Empire | إمبراطورية المغول |  |
 | `country_periods/irq-ilkhanate-1294 name` | Ilkhanate | الدولة الإلخانية |  |
 | `country_periods/irq-jalayirid-sultanate-1344 name` | Jalayirid Sultanate | الدولة الجلائرية |  |
-| `country_periods/irq-qara-qoyunlu-1375 name` | Qara Qoyunlu | قره قويونلو |  |
 | `country_periods/irq-timurid-empire-1402 name` | Timurid Empire | الدولة التيمورية |  |
 | `country_periods/irq-jalayirid-sultanate-1415 name` | Jalayirid Sultanate | الدولة الجلائرية |  |
 | `country_periods/irq-qara-qoyunlu-1415 name` | Qara Qoyunlu | قره قويونلو |  |
@@ -3701,7 +3693,6 @@ sets the entry back to unreviewed.
 | `country_periods/irq-iraqi-republic-1960 name` | Iraqi Republic | **MISSING** |  |
 | `country_periods/irq-united-states-of-america-2006 name` | United States of America | الولايات المتحدة |  |
 | `country_periods/irq-republic-of-iraq-2014 name` | Republic of Iraq | **MISSING** |  |
-| `country_periods/irn-elam-3200bce name` | Elam | عيلام |  |
 | `country_periods/irn-sumerian-city-states-2700bce name` | Sumerian City-States | سومر |  |
 | `country_periods/irn-akkadian-empire-2300bce name` | Akkadian Empire | الإمبراطورية الأكدية |  |
 | `country_periods/irn-elam-2200bce name` | Elam | عيلام |  |
@@ -3713,24 +3704,19 @@ sets the entry back to unreviewed.
 | `country_periods/irn-achaemenid-empire-550bce name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
 | `country_periods/irn-ptolemaic-kingdom-326bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
 | `country_periods/irn-macedonian-empire-323bce name` | Macedonian Empire | مملكة مقدونيا |  |
-| `country_periods/irn-atropatene-307bce name` | Atropatene | أتروباتين |  |
 | `country_periods/irn-seleucid-empire-307bce name` | Seleucid Empire | الإمبراطورية السلوقية |  |
 | `country_periods/irn-parthian-empire-164bce name` | Parthian Empire | الإمبراطورية الفرثية |  |
-| `country_periods/irn-kingdom-of-armenia-77bce name` | Kingdom of Armenia | مملكة أرمينيا |  |
 | `country_periods/irn-roman-empire-117 name` | Roman Empire | الإمبراطورية الرومانية |  |
-| `country_periods/irn-sasanian-empire-215 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `country_periods/irn-sasanian-empire-224 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
 | `country_periods/irn-rashidun-caliphate-644 name` | Rashidun Caliphate | الخلافة الراشدة |  |
 | `country_periods/irn-umayyad-caliphate-666 name` | Umayyad Caliphate | الدولة الأموية |  |
 | `country_periods/irn-abbasid-caliphate-750 name` | Abbasid Caliphate | الدولة العباسية |  |
-| `country_periods/irn-zaydi-alid-dynasties-866 name` | Zaydi Alid dynasties | علويو مزندران |  |
 | `country_periods/irn-saffarid-dynasty-875 name` | Saffarid Dynasty | الدولة الصفارية |  |
 | `country_periods/irn-samanid-empire-900 name` | Samanid Empire | الدولة السامانية |  |
 | `country_periods/irn-buyid-dynasty-936 name` | Buyid Dynasty | الدولة البويهية |  |
 | `country_periods/irn-abbasid-caliphate-buyid-dynasty-947 name` | Abbasid Caliphate/Buyid Dynasty | **MISSING** |  |
-| `country_periods/irn-hamdanid-emirates-947 name` | Hamdanid Emirates | الدولة الحمدانية |  |
 | `country_periods/irn-buyid-dynasty-970 name` | Buyid Dynasty | الدولة البويهية |  |
 | `country_periods/irn-ghaznavid-empire-1000 name` | Ghaznavid Empire | الدولة الغزنوية |  |
-| `country_periods/irn-uqaylid-dynasty-1010 name` | Uqaylid Dynasty | الدولة العقيلية |  |
 | `country_periods/irn-great-seljuk-empire-1040 name` | Great Seljuk Empire | الدولة السلجوقية |  |
 | `country_periods/irn-ghurid-dynasty-1188 name` | Ghurid Dynasty | غوريون |  |
 | `country_periods/irn-khwarezmid-empire-1202 name` | Khwarezmid Empire | الدولة الخوارزمية |  |
@@ -3739,14 +3725,12 @@ sets the entry back to unreviewed.
 | `country_periods/irn-ilkhanate-1294 name` | Ilkhanate | الدولة الإلخانية |  |
 | `country_periods/irn-sarbadars-1344 name` | Sarbadars | سربداريون |  |
 | `country_periods/irn-chobanids-1344 name` | Chobanids | الدولة الجوبانية |  |
-| `country_periods/irn-jalayirid-sultanate-1344 name` | Jalayirid Sultanate | الدولة الجلائرية |  |
 | `country_periods/irn-muzaffarids-1344 name` | Muzaffarids | آل مظفر |  |
+| `country_periods/irn-jalayirid-sultanate-1363 name` | Jalayirid Sultanate | الدولة الجلائرية |  |
 | `country_periods/irn-qara-qoyunlu-1375 name` | Qara Qoyunlu | قره قويونلو |  |
 | `country_periods/irn-golden-horde-1385 name` | Golden Horde | خانية القبيلة الذهبية |  |
 | `country_periods/irn-timurid-empire-1385 name` | Timurid Empire | الدولة التيمورية |  |
-| `country_periods/irn-jalayirid-sultanate-1415 name` | Jalayirid Sultanate | الدولة الجلائرية |  |
 | `country_periods/irn-qara-qoyunlu-1415 name` | Qara Qoyunlu | قره قويونلو |  |
-| `country_periods/irn-aq-qoyunlu-1440 name` | Aq Qoyunlu | آق قويونلو |  |
 | `country_periods/irn-aq-qoyunlu-1468 name` | Aq Qoyunlu | آق قويونلو |  |
 | `country_periods/irn-safavid-dynasty-1502 name` | Safavid Dynasty | السلالة الصفوية |  |
 | `country_periods/irn-shaybanids-1507 name` | Shaybanids | شيبانيون |  |
@@ -3759,18 +3743,11 @@ sets the entry back to unreviewed.
 | `country_periods/irn-qajar-dynasty-1788 name` | Qajar Dynasty | القاجاريون |  |
 | `country_periods/irn-dutch-east-indies-1895 name` | Dutch East Indies | الهند الشرقية الهولندية |  |
 | `country_periods/irn-qajar-dynasty-1898 name` | Qajar Dynasty | القاجاريون |  |
-| `country_periods/irn-british-colonial-empire-1917 name` | British Colonial Empire | **MISSING** |  |
-| `country_periods/irn-british-africa-1919 name` | British Africa | أفريقيا البريطانية |  |
-| `country_periods/irn-british-colonial-empire-1920 name` | British Colonial Empire | **MISSING** |  |
 | `country_periods/irn-pahlavi-dynasty-1924 name` | Pahlavi Dynasty | السلالة البهلوية |  |
 | `country_periods/irn-british-colonial-empire-1942 name` | British Colonial Empire | **MISSING** |  |
-| `country_periods/irn-union-of-soviet-socialist-republics-1942 name` | Union of Soviet Socialist Republics | الاتحاد السوفيتي |  |
 | `country_periods/irn-british-empire-1943 name` | British Empire | الإمبراطورية البريطانية |  |
+| `country_periods/irn-union-of-soviet-socialist-republics-1945 name` | Union of Soviet Socialist Republics | الاتحاد السوفيتي |  |
 | `country_periods/irn-islamic-republic-of-iran-1979 name` | Islamic Republic of Iran | إيران |  |
-| `country_periods/sau-minaeans-170bce name` | Minaeans | مملكة معين |  |
-| `country_periods/sau-himyarite-kingdom-66bce name` | Himyarite Kingdom | مملكة حمير |  |
-| `country_periods/sau-roman-empire-25bce name` | Roman Empire | الإمبراطورية الرومانية |  |
-| `country_periods/sau-himyarite-kingdom-19bce name` | Himyarite Kingdom | مملكة حمير |  |
 | `country_periods/sau-rashidun-caliphate-633 name` | Rashidun Caliphate | الخلافة الراشدة |  |
 | `country_periods/sau-umayyad-caliphate-666 name` | Umayyad Caliphate | الدولة الأموية |  |
 | `country_periods/sau-abbasid-caliphate-751 name` | Abbasid Caliphate | الدولة العباسية |  |
@@ -3793,13 +3770,10 @@ sets the entry back to unreviewed.
 | `country_periods/sau-kingdom-of-saudi-arabia-1936 name` | Kingdom of Saudi Arabia | السعودية |  |
 | `country_periods/syr-sumerian-city-states-2500bce name` | Sumerian City-States | سومر |  |
 | `country_periods/syr-akkadian-empire-2300bce name` | Akkadian Empire | الإمبراطورية الأكدية |  |
-| `country_periods/syr-babylonia-1750bce name` | Babylonia | بلاد بابل |  |
-| `country_periods/syr-hyksos-1700bce name` | Hyksos | هكسوس |  |
 | `country_periods/syr-mitanni-1500bce name` | Mitanni | ميتاني |  |
-| `country_periods/syr-new-kingdom-of-egypt-1500bce name` | New Kingdom of Egypt | الإمبراطورية المصرية |  |
-| `country_periods/syr-babylonia-1400bce name` | Babylonia | بلاد بابل |  |
 | `country_periods/syr-assyria-1300bce name` | Assyria | آشور |  |
 | `country_periods/syr-hittites-1300bce name` | Hittites | حيثيون |  |
+| `country_periods/syr-new-kingdom-of-egypt-1240bce name` | New Kingdom of Egypt | الإمبراطورية المصرية |  |
 | `country_periods/syr-neo-assyrian-empire-900bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
 | `country_periods/syr-assyrian-egypt-650bce name` | Assyrian Egypt | مصر تحت الحكم الآشوري |  |
 | `country_periods/syr-neo-assyrian-empire-615bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
@@ -3808,29 +3782,27 @@ sets the entry back to unreviewed.
 | `country_periods/syr-ptolemaic-kingdom-331bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
 | `country_periods/syr-laomedon-323bce name` | Laomedon | **MISSING** |  |
 | `country_periods/syr-macedonian-empire-323bce name` | Macedonian Empire | مملكة مقدونيا |  |
-| `country_periods/syr-ptolemaic-kingdom-301bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
 | `country_periods/syr-seleucid-empire-301bce name` | Seleucid Empire | الإمبراطورية السلوقية |  |
-| `country_periods/syr-ptolemaic-kingdom-216bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
-| `country_periods/syr-parthian-empire-126bce name` | Parthian Empire | الإمبراطورية الفرثية |  |
+| `country_periods/syr-parthian-empire-110bce name` | Parthian Empire | الإمبراطورية الفرثية |  |
 | `country_periods/syr-kingdom-of-armenia-77bce name` | Kingdom of Armenia | مملكة أرمينيا |  |
-| `country_periods/syr-nabataeans-66bce name` | Nabataeans | الأنباط |  |
 | `country_periods/syr-seleucid-empire-66bce name` | Seleucid Empire | الإمبراطورية السلوقية |  |
 | `country_periods/syr-roman-republic-63bce name` | Roman Republic | الجمهورية الرومانية |  |
 | `country_periods/syr-kingdom-of-osroene-63bce name` | Kingdom of Osroene | مملكة الرها |  |
+| `country_periods/syr-parthian-empire-40bce name` | Parthian Empire | الإمبراطورية الفرثية |  |
 | `country_periods/syr-roman-republic-36bce name` | Roman Republic | الجمهورية الرومانية |  |
 | `country_periods/syr-ptolemaic-kingdom-31bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
 | `country_periods/syr-roman-empire-30bce name` | Roman Empire | الإمبراطورية الرومانية |  |
-| `country_periods/syr-parthian-empire-127 name` | Parthian Empire | الإمبراطورية الفرثية |  |
 | `country_periods/syr-kingdom-of-osroene-127 name` | Kingdom of Osroene | مملكة الرها |  |
+| `country_periods/syr-parthian-empire-161 name` | Parthian Empire | الإمبراطورية الفرثية |  |
 | `country_periods/syr-kingdom-of-osroene-165 name` | Kingdom of Osroene | مملكة الرها |  |
-| `country_periods/syr-parthian-empire-184 name` | Parthian Empire | الإمبراطورية الفرثية |  |
-| `country_periods/syr-parthian-empire-207 name` | Parthian Empire | الإمبراطورية الفرثية |  |
-| `country_periods/syr-sasanian-empire-238 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `country_periods/syr-roman-empire-165 name` | Roman Empire | الإمبراطورية الرومانية |  |
+| `country_periods/syr-sasanian-empire-260 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
 | `country_periods/syr-palmyrene-empire-261 name` | Palmyrene Empire | مملكة تدمر |  |
 | `country_periods/syr-roman-empire-270 name` | Roman Empire | الإمبراطورية الرومانية |  |
-| `country_periods/syr-sasanian-empire-287 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
 | `country_periods/syr-eastern-roman-empire-395 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
 | `country_periods/syr-ghassanids-510 name` | Ghassanids | غساسنة |  |
+| `country_periods/syr-sasanian-empire-540 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `country_periods/syr-sasanian-empire-617 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
 | `country_periods/syr-eastern-roman-empire-627 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
 | `country_periods/syr-ghassanids-629 name` | Ghassanids | غساسنة |  |
 | `country_periods/syr-byzantine-empire-633 name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
@@ -3842,11 +3814,9 @@ sets the entry back to unreviewed.
 | `country_periods/syr-fatimid-caliphate-970 name` | Fatimid Caliphate | الدولة الفاطمية |  |
 | `country_periods/syr-buyid-dynasty-980 name` | Buyid Dynasty | الدولة البويهية |  |
 | `country_periods/syr-uqaylid-dynasty-1010 name` | Uqaylid Dynasty | الدولة العقيلية |  |
-| `country_periods/syr-great-seljuk-empire-1056 name` | Great Seljuk Empire | الدولة السلجوقية |  |
-| `country_periods/syr-principality-of-antioch-1111 name` | Principality of Antioch | إمارة أنطاكية |  |
+| `country_periods/syr-great-seljuk-empire-1072 name` | Great Seljuk Empire | الدولة السلجوقية |  |
 | `country_periods/syr-zengid-dynasty-1139 name` | Zengid Dynasty | الدولة الزنكية |  |
 | `country_periods/syr-ayyubid-sultanate-1177 name` | Ayyubid Sultanate | الدولة الأيوبية |  |
-| `country_periods/syr-zengid-dynasty-1202 name` | Zengid Dynasty | الدولة الزنكية |  |
 | `country_periods/syr-mamluk-sultanate-1241 name` | Mamluk Sultanate | الدولة المملوكية |  |
 | `country_periods/syr-mongol-empire-1260 name` | Mongol Empire | إمبراطورية المغول |  |
 | `country_periods/syr-ilkhanate-1294 name` | Ilkhanate | الدولة الإلخانية |  |
@@ -3858,7 +3828,6 @@ sets the entry back to unreviewed.
 | `country_periods/syr-ottoman-empire-1519 name` | Ottoman Empire | الدولة العثمانية |  |
 | `country_periods/syr-muhammad-ali-dynasty-1834 name` | Muhammad Ali Dynasty | الأسرة العلوية |  |
 | `country_periods/syr-british-africa-1918 name` | British Africa | أفريقيا البريطانية |  |
-| `country_periods/syr-kingdom-of-hejaz-1918 name` | Kingdom of Hejaz | مملكة الحجاز |  |
 | `country_periods/syr-french-mandate-for-syria-and-lebanon-1920 name` | French Mandate for Syria and Lebanon | الانتداب الفرنسي على سوريا ولبنان |  |
 | `country_periods/syr-second-syrian-republic-1946 name` | Second Syrian Republic | الجمهورية السورية الثانية |  |
 | `country_periods/syr-united-arab-republic-1958 name` | United Arab Republic | الجمهورية العربية المتحدة |  |
@@ -3867,30 +3836,28 @@ sets the entry back to unreviewed.
 | `country_periods/syr-syrian-mujahideen-2014 name` | Syrian Mujahideen | **MISSING** |  |
 | `country_periods/tur-hittites-1600bce name` | Hittites | حيثيون |  |
 | `country_periods/tur-assyria-1240bce name` | Assyria | آشور |  |
-| `country_periods/tur-phrygia-900bce name` | Phrygia | فريجيا |  |
 | `country_periods/tur-neo-assyrian-empire-800bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
 | `country_periods/tur-kingdom-of-urartu-750bce name` | Kingdom of Urartu | أورارتو |  |
 | `country_periods/tur-lydia-700bce name` | Lydia | لوذية |  |
 | `country_periods/tur-neo-assyrian-empire-700bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
+| `country_periods/tur-phrygia-700bce name` | Phrygia | فريجيا |  |
 | `country_periods/tur-assyrian-egypt-650bce name` | Assyrian Egypt | مصر تحت الحكم الآشوري |  |
 | `country_periods/tur-kingdom-of-urartu-615bce name` | Kingdom of Urartu | أورارتو |  |
 | `country_periods/tur-neo-assyrian-empire-615bce name` | Neo-Assyrian Empire | الإمبراطورية الآشورية الحديثة |  |
 | `country_periods/tur-neo-babylonian-empire-600bce name` | Neo-Babylonian Empire | الإمبراطورية البابلية الحديثة |  |
 | `country_periods/tur-achaemenid-empire-550bce name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
-| `country_periods/tur-odrysian-kingdom-450bce name` | Odrysian Kingdom | المملكة الأودراسية |  |
-| `country_periods/tur-macedonian-empire-337bce name` | Macedonian Empire | مملكة مقدونيا |  |
+| `country_periods/tur-macedonian-empire-333bce name` | Macedonian Empire | مملكة مقدونيا |  |
 | `country_periods/tur-ptolemaic-kingdom-331bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
 | `country_periods/tur-kingdom-of-armenia-326bce name` | Kingdom of Armenia | مملكة أرمينيا |  |
-| `country_periods/tur-kingdom-of-lysimachus-323bce name` | Kingdom of Lysimachus | ليسيماخوس |  |
-| `country_periods/tur-ptolemaic-kingdom-307bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
+| `country_periods/tur-macedonian-empire-323bce name` | Macedonian Empire | مملكة مقدونيا |  |
+| `country_periods/tur-kingdom-of-lysimachus-301bce name` | Kingdom of Lysimachus | ليسيماخوس |  |
 | `country_periods/tur-seleucid-empire-301bce name` | Seleucid Empire | الإمبراطورية السلوقية |  |
-| `country_periods/tur-kingdom-of-pontus-281bce name` | Kingdom of Pontus | مملكة البنطس |  |
-| `country_periods/tur-galatia-279bce name` | Galatia | غلاطية |  |
-| `country_periods/tur-kingdom-of-pergamon-225bce name` | Kingdom of Pergamon | **MISSING** |  |
 | `country_periods/tur-kingdom-of-armenia-188bce name` | Kingdom of Armenia | مملكة أرمينيا |  |
-| `country_periods/tur-roman-republic-164bce name` | Roman Republic | الجمهورية الرومانية |  |
+| `country_periods/tur-kingdom-of-pergamon-188bce name` | Kingdom of Pergamon | **MISSING** |  |
+| `country_periods/tur-kingdom-of-pontus-126bce name` | Kingdom of Pontus | مملكة البنطس |  |
+| `country_periods/tur-roman-republic-126bce name` | Roman Republic | الجمهورية الرومانية |  |
 | `country_periods/tur-kingdom-of-armenia-87bce name` | Kingdom of Armenia | مملكة أرمينيا |  |
-| `country_periods/tur-galatia-77bce name` | Galatia | غلاطية |  |
+| `country_periods/tur-roman-republic-77bce name` | Roman Republic | الجمهورية الرومانية |  |
 | `country_periods/tur-kingdom-of-armenia-63bce name` | Kingdom of Armenia | مملكة أرمينيا |  |
 | `country_periods/tur-ptolemaic-kingdom-31bce name` | Ptolemaic Kingdom | المملكة البطلمية |  |
 | `country_periods/tur-roman-empire-30bce name` | Roman Empire | الإمبراطورية الرومانية |  |
@@ -3903,7 +3870,6 @@ sets the entry back to unreviewed.
 | `country_periods/tur-palmyrene-empire-261 name` | Palmyrene Empire | مملكة تدمر |  |
 | `country_periods/tur-kingdom-of-armenia-287 name` | Kingdom of Armenia | مملكة أرمينيا |  |
 | `country_periods/tur-sasanian-empire-371 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
-| `country_periods/tur-gothia-378 name` | Gothia | داقية |  |
 | `country_periods/tur-eastern-roman-empire-395 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
 | `country_periods/tur-hunnic-empire-396 name` | Hunnic Empire | **MISSING** |  |
 | `country_periods/tur-sasanian-empire-540 name` | Sasanian Empire | الإمبراطورية الساسانية |  |
@@ -3913,100 +3879,69 @@ sets the entry back to unreviewed.
 | `country_periods/tur-rashidun-caliphate-638 name` | Rashidun Caliphate | الخلافة الراشدة |  |
 | `country_periods/tur-umayyad-caliphate-666 name` | Umayyad Caliphate | الدولة الأموية |  |
 | `country_periods/tur-abbasid-caliphate-751 name` | Abbasid Caliphate | الدولة العباسية |  |
-| `country_periods/tur-first-bulgarian-empire-896 name` | First Bulgarian Empire | الإمبراطورية البلغارية الأولى |  |
 | `country_periods/tur-great-seljuk-empire-1085 name` | Great Seljuk Empire | الدولة السلجوقية |  |
 | `country_periods/tur-sultanate-of-rum-1094 name` | Sultanate of Rum | دولة سلاجقة الروم |  |
 | `country_periods/tur-zengid-dynasty-1152 name` | Zengid Dynasty | الدولة الزنكية |  |
 | `country_periods/tur-ayyubid-sultanate-1192 name` | Ayyubid Sultanate | الدولة الأيوبية |  |
 | `country_periods/tur-zengid-dynasty-1202 name` | Zengid Dynasty | الدولة الزنكية |  |
-| `country_periods/tur-latin-empire-1206 name` | Latin Empire | الإمبراطورية اللاتينية |  |
-| `country_periods/tur-nicaean-empire-1206 name` | Nicaean Empire | إمبراطورية نيقية |  |
-| `country_periods/tur-despotate-of-epirus-1227 name` | Despotate of Epirus | ديسبوتية إبيروس |  |
 | `country_periods/tur-zengid-dynasty-1227 name` | Zengid Dynasty | الدولة الزنكية |  |
-| `country_periods/tur-second-bulgarian-empire-1236 name` | Second Bulgarian Empire | الإمبراطورية البلغارية الثانية |  |
 | `country_periods/tur-mongol-empire-1250 name` | Mongol Empire | إمبراطورية المغول |  |
+| `country_periods/tur-nicaean-empire-1250 name` | Nicaean Empire | إمبراطورية نيقية |  |
 | `country_periods/tur-byzantine-empire-1279 name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
 | `country_periods/tur-ilkhanate-1294 name` | Ilkhanate | الدولة الإلخانية |  |
 | `country_periods/tur-eshrefids-1305 name` | Eshrefids | بنو أشرف |  |
-| `country_periods/tur-beylik-of-saruhan-1314 name` | Beylik of Saruhan | بنو صاروخان |  |
 | `country_periods/tur-beylik-of-karaman-1326 name` | Beylik of Karaman | إمارة قرمان |  |
 | `country_periods/tur-ottoman-empire-1326 name` | Ottoman Empire | الدولة العثمانية |  |
 | `country_periods/tur-germiyanids-1344 name` | Germiyanids | كرمايان |  |
+| `country_periods/tur-byzantine-empire-1363 name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
 | `country_periods/tur-timurid-empire-1402 name` | Timurid Empire | الدولة التيمورية |  |
-| `country_periods/tur-germiyanids-1407 name` | Germiyanids | كرمايان |  |
-| `country_periods/tur-aq-qoyunlu-1440 name` | Aq Qoyunlu | آق قويونلو |  |
 | `country_periods/tur-aq-qoyunlu-1468 name` | Aq Qoyunlu | آق قويونلو |  |
 | `country_periods/tur-safavid-dynasty-1512 name` | Safavid Dynasty | السلالة الصفوية |  |
-| `country_periods/tur-kingdom-of-greece-1920 name` | Kingdom of Greece | مملكة اليونان |  |
 | `country_periods/tur-republic-of-turkey-1924 name` | Republic of Turkey | تركيا |  |
-| `country_periods/tur-nazi-germany-1936 name` | Nazi Germany | ألمانيا النازية |  |
-| `country_periods/chn-xia-dynasty-2100bce name` | Xia Dynasty | سلالة شيا الحاكمة |  |
 | `country_periods/chn-shang-dynasty-1600bce name` | Shang Dynasty | سلالة شانغ |  |
 | `country_periods/chn-zhou-dynasty-1000bce name` | Zhou Dynasty | سلالة تشو |  |
-| `country_periods/chn-jin-750bce name` | Jin | جين |  |
-| `country_periods/chn-wu-750bce name` | Wu | وو |  |
-| `country_periods/chn-chen-750bce name` | Chen | تشن |  |
 | `country_periods/chn-eastern-zhou-750bce name` | Eastern Zhou | **MISSING** |  |
-| `country_periods/chn-yan-750bce name` | Yan | يان |  |
-| `country_periods/chn-yue-500bce name` | Yue | يوي |  |
-| `country_periods/chn-chu-480bce name` | Chu | ولاية تشو |  |
+| `country_periods/chn-jin-450bce name` | Jin | جين |  |
 | `country_periods/chn-han-404bce name` | Han | **MISSING** |  |
-| `country_periods/chn-zhao-404bce name` | Zhao | تشاو |  |
-| `country_periods/chn-zhongshan-366bce name` | Zhongshan | **MISSING** |  |
-| `country_periods/chn-qin-315bce name` | Qin | تشين |  |
-| `country_periods/chn-wei-291bce name` | Wei | **MISSING** |  |
+| `country_periods/chn-qin-222bce name` | Qin | تشين |  |
 | `country_periods/chn-qin-dynasty-218bce name` | Qin Dynasty | سلالة تشين الحاكمة |  |
-| `country_periods/chn-wei-208bce name` | Wei | **MISSING** |  |
-| `country_periods/chn-western-chu-208bce name` | Western Chu | **MISSING** |  |
 | `country_periods/chn-xiongnu-208bce name` | Xiongnu | شيونغنو |  |
 | `country_periods/chn-han-q17030053-206bce name` | Hán | **MISSING** |  |
 | `country_periods/chn-han-dynasty-206bce name` | Han Dynasty | سلالة هان الحاكمة |  |
-| `country_periods/chn-kingdom-of-henan-206bce name` | Kingdom of Henan | **MISSING** |  |
-| `country_periods/chn-yan-206bce name` | Yan | يان |  |
-| `country_periods/chn-minyue-203bce name` | Minyue | **MISSING** |  |
 | `country_periods/chn-xin-dynasty-6 name` | Xin Dynasty | سلالة شين الحاكمة |  |
 | `country_periods/chn-han-dynasty-30 name` | Han Dynasty | سلالة هان الحاكمة |  |
 | `country_periods/chn-xiongnu-68 name` | Xiongnu | شيونغنو |  |
 | `country_periods/chn-xianbei-106 name` | Xianbei | شعب شيانبي |  |
-| `country_periods/chn-eastern-wu-207 name` | Eastern Wu | مملكة وو الشرقية |  |
+| `country_periods/chn-eastern-wu-215 name` | Eastern Wu | مملكة وو الشرقية |  |
 | `country_periods/chn-cao-wei-224 name` | Cao Wei | مملكة تساو واي |  |
 | `country_periods/chn-western-jin-265 name` | Western Jin | أسرة جين |  |
 | `country_periods/chn-former-zhao-311 name` | Former Zhao | هان تشاو |  |
 | `country_periods/chn-later-zhao-337 name` | Later Zhao | سلالة تشاو المتأخرة |  |
-| `country_periods/chn-former-yan-337 name` | Former Yan | سلالة يان السابقة |  |
 | `country_periods/chn-former-qin-353 name` | Former Qin | سلالة تشين السابقة |  |
-| `country_periods/chn-later-yan-387 name` | Later Yan | سلالة يان المتأخرة |  |
+| `country_periods/chn-former-yan-353 name` | Former Yan | سلالة يان السابقة |  |
 | `country_periods/chn-later-qin-394 name` | Later Qin | **MISSING** |  |
 | `country_periods/chn-rouran-khaganate-402 name` | Rouran Khaganate | خاقانية روران |  |
-| `country_periods/chn-northern-wei-402 name` | Northern Wei | وي الشمالية |  |
 | `country_periods/chn-liu-song-dynasty-426 name` | Liu Song Dynasty | سلالة ليو سونغ الحاكمة |  |
-| `country_periods/chn-xia-426 name` | Xia | **MISSING** |  |
 | `country_periods/chn-southern-qi-480 name` | Southern Qi | سلالة تشي الجنوبية |  |
 | `country_periods/chn-liang-dynasty-510 name` | Liang Dynasty | سلالة ليانغ |  |
 | `country_periods/chn-western-wei-534 name` | Western Wei | **MISSING** |  |
 | `country_periods/chn-eastern-wei-534 name` | Eastern Wei | سلالة وي الشرقية |  |
-| `country_periods/chn-northern-qi-555 name` | Northern Qi | تشي الشمالية |  |
 | `country_periods/chn-northern-zhou-561 name` | Northern Zhou | زو الشمالية |  |
 | `country_periods/chn-chen-dynasty-561 name` | Chen Dynasty | سلالة تشن الجنوبية |  |
 | `country_periods/chn-sui-dynasty-587 name` | Sui Dynasty | مملكة سوي |  |
-| `country_periods/chn-gao-kaidao-623 name` | Gao Kaidao | **MISSING** |  |
 | `country_periods/chn-tang-dynasty-623 name` | Tang Dynasty | سلالة تانغ الحاكمة |  |
 | `country_periods/chn-tibetan-empire-634 name` | Tibetan Empire | الإمبراطورية التبتية |  |
 | `country_periods/chn-tibetans-850 name` | Tibetans | شعب التبت |  |
 | `country_periods/chn-later-liang-dynasty-911 name` | Later Liang Dynasty | سلالة ليانغ المتأخرة الحاكمة |  |
 | `country_periods/chn-yan-kingdom-911 name` | Yan Kingdom | **MISSING** |  |
-| `country_periods/chn-former-shu-911 name` | Former Shu | **MISSING** |  |
 | `country_periods/chn-southern-wu-911 name` | Southern Wu | مملكة يانغ وو |  |
 | `country_periods/chn-wuyue-911 name` | Wuyue | **MISSING** |  |
-| `country_periods/chn-former-jin-922 name` | Former Jin | **MISSING** |  |
 | `country_periods/chn-later-tang-926 name` | Later Tang | سلالة تانغ المتأخرة الحاكمة |  |
-| `country_periods/chn-later-jin-936 name` | Later Jin | سلالة جين المتأخرة الحاكمة |  |
-| `country_periods/chn-later-shu-936 name` | Later Shu | **MISSING** |  |
-| `country_periods/chn-liao-dynasty-936 name` | Liao Dynasty | مملكة لياو |  |
 | `country_periods/chn-later-han-947 name` | Later Han | سلالة هان المتأخرة الحاكمة |  |
 | `country_periods/chn-later-zhou-960 name` | Later Zhou | **MISSING** |  |
 | `country_periods/chn-southern-tang-960 name` | Southern Tang | أسرة تانغ الجنوبية |  |
 | `country_periods/chn-northern-song-961 name` | Northern Song | **MISSING** |  |
+| `country_periods/chn-liao-dynasty-1046 name` | Liao Dynasty | مملكة لياو |  |
 | `country_periods/chn-great-jin-1126 name` | Great Jin | سلالة جين الحاكمة |  |
 | `country_periods/chn-southern-song-1139 name` | Southern Song | **MISSING** |  |
 | `country_periods/chn-mongol-empire-1216 name` | Mongol Empire | إمبراطورية المغول |  |
@@ -4017,7 +3952,7 @@ sets the entry back to unreviewed.
 | `country_periods/chn-tumed-1552 name` | Tümed | **MISSING** |  |
 | `country_periods/chn-northern-yuan-1582 name` | Northern Yuan | سلالة يوان الشمالية |  |
 | `country_periods/chn-later-jin-dynasty-1636 name` | Later Jin Dynasty | جين المتأخرة (1616-1636) |  |
-| `country_periods/chn-shun-dynasty-1636 name` | Shun Dynasty | سلالة شون الحاكمة |  |
+| `country_periods/chn-shun-dynasty-1642 name` | Shun Dynasty | سلالة شون الحاكمة |  |
 | `country_periods/chn-qing-dynasty-1645 name` | Qing Dynasty | سلالة تشينغ الحاكمة |  |
 | `country_periods/chn-southern-ming-1645 name` | Southern Ming | مينغ الجنوبية |  |
 | `country_periods/chn-southern-ming-1677 name` | Southern Ming | مينغ الجنوبية |  |
@@ -4027,97 +3962,76 @@ sets the entry back to unreviewed.
 | `country_periods/chn-republic-of-china-1912 name` | Republic of China | جمهورية الصين |  |
 | `country_periods/chn-empire-of-china-1916 name` | Empire of China | إمبراطورية الصين |  |
 | `country_periods/chn-kuomintang-1917 name` | Kuomintang | الكومينتانغ |  |
-| `country_periods/chn-anti-kuomintang-coalition-1930 name` | Anti-Kuomintang Coalition | حرب السهول الوسطى |  |
 | `country_periods/chn-republic-of-china-1930 name` | Republic of China | جمهورية الصين |  |
 | `country_periods/chn-empire-of-japan-1938 name` | Empire of Japan | إمبراطورية اليابان |  |
 | `country_periods/chn-communist-party-of-china-1938 name` | Communist Party of China | **MISSING** |  |
 | `country_periods/chn-union-of-soviet-socialist-republics-1940 name` | Union of Soviet Socialist Republics | الاتحاد السوفيتي |  |
 | `country_periods/chn-communist-party-of-china-1948 name` | Communist Party of China | **MISSING** |  |
 | `country_periods/chn-peoples-republic-of-china-1950 name` | People's Republic of China | الصين |  |
-| `country_periods/ind-janapada-of-magadha-600bce name` | Janapada of Magadha | مملكة ماجادها |  |
-| `country_periods/ind-janapada-of-kuru-600bce name` | Janapada of Kuru | **MISSING** |  |
-| `country_periods/ind-janapada-of-surasena-600bce name` | Janapada of Surasena | **MISSING** |  |
-| `country_periods/ind-magadha-haryanka-dynasty-500bce name` | Magadha - Haryanka Dynasty | **MISSING** |  |
 | `country_periods/ind-magadha-shaishunaga-dynasty-404bce name` | Magadha - Shaishunaga Dynasty | **MISSING** |  |
 | `country_periods/ind-nanda-empire-333bce name` | Nanda Empire | إمبراطورية ناندا |  |
 | `country_periods/ind-maurya-empire-318bce name` | Maurya Empire | الإمبراطورية الماورية |  |
 | `country_periods/ind-satavahana-dynasty-225bce name` | Satavahana Dynasty | ساتافاهانا |  |
 | `country_periods/ind-mahameghavahana-dynasty-170bce name` | Mahameghavahana Dynasty | **MISSING** |  |
 | `country_periods/ind-shunga-empire-170bce name` | Shunga Empire | إمبراطورية شونغا |  |
-| `country_periods/ind-greco-bactrian-kingdom-164bce name` | Greco-Bactrian Kingdom | مملكة إغريقية بخترية |  |
 | `country_periods/ind-satavahana-dynasty-164bce name` | Satavahana Dynasty | ساتافاهانا |  |
-| `country_periods/ind-indo-greeks-126bce name` | Indo-Greeks | المملكة الهندية الإغريقية |  |
 | `country_periods/ind-indo-scythians-77bce name` | Indo-Scythians | الهنود الإصقوثيون |  |
 | `country_periods/ind-kanva-dynasty-66bce name` | Kanva Dynasty | **MISSING** |  |
-| `country_periods/ind-kushan-empire-91 name` | Kushan Empire | الإمبراطورية الكوشانية |  |
+| `country_periods/ind-kushan-empire-127 name` | Kushan Empire | الإمبراطورية الكوشانية |  |
 | `country_periods/ind-western-satraps-127 name` | Western Satraps | **MISSING** |  |
 | `country_periods/ind-western-satraps-224 name` | Western Satraps | **MISSING** |  |
 | `country_periods/ind-eastern-kushans-238 name` | Eastern Kushans | **MISSING** |  |
 | `country_periods/ind-vakataka-kingdom-260 name` | Vakataka Kingdom | **MISSING** |  |
-| `country_periods/ind-yaudheya-republic-306 name` | Yaudheya Republic | **MISSING** |  |
 | `country_periods/ind-gupta-empire-324 name` | Gupta Empire | إمبراطورية جوبتا |  |
-| `country_periods/ind-kadamba-empire-353 name` | Kadamba Empire | سلالة كادامبا الحاكمة |  |
 | `country_periods/ind-vakataka-kingdom-451 name` | Vakataka Kingdom | **MISSING** |  |
-| `country_periods/ind-chalukya-dynasty-555 name` | Chalukya Dynasty | سلالة تشالوكيا الحاكمة |  |
 | `country_periods/ind-maukhari-dynasty-555 name` | Maukhari Dynasty | **MISSING** |  |
 | `country_periods/ind-harshas-empire-612 name` | Harsha's Empire | إمبراطورية هارشا |  |
+| `country_periods/ind-chalukya-dynasty-623 name` | Chalukya Dynasty | سلالة تشالوكيا الحاكمة |  |
 | `country_periods/ind-kannauj-varman-dynasty-732 name` | Kannauj-Varman Dynasty | **MISSING** |  |
 | `country_periods/ind-gurjara-pratihara-dynasty-750 name` | Gurjara-Pratihara Dynasty | سلالة غورجارا براتيهارا |  |
 | `country_periods/ind-rashtrakuta-dynasty-755 name` | Rashtrakuta Dynasty | سلالة راشتراكوتا |  |
 | `country_periods/ind-pala-empire-778 name` | Pala Empire | إمبراطورية بالا |  |
 | `country_periods/ind-pala-empire-788 name` | Pala Empire | إمبراطورية بالا |  |
+| `country_periods/ind-gurjara-pratihara-dynasty-793 name` | Gurjara-Pratihara Dynasty | سلالة غورجارا براتيهارا |  |
 | `country_periods/ind-gurjara-pratihara-dynasty-840 name` | Gurjara-Pratihara Dynasty | سلالة غورجارا براتيهارا |  |
+| `country_periods/ind-gurjara-pratihara-dynasty-926 name` | Gurjara-Pratihara Dynasty | سلالة غورجارا براتيهارا |  |
 | `country_periods/ind-western-chalukya-empire-980 name` | Western Chalukya Empire | إمبراطورية تشالوكيا الغربية |  |
-| `country_periods/ind-ghaznavid-empire-1028 name` | Ghaznavid Empire | الدولة الغزنوية |  |
-| `country_periods/ind-sena-dynasty-1072 name` | Sena Dynasty | سلالة سينا |  |
-| `country_periods/ind-gahadavala-dynasty-1085 name` | Gahadavala Dynasty | **MISSING** |  |
-| `country_periods/ind-hoysala-kingdom-1111 name` | Hoysala Kingdom | هويسالا |  |
-| `country_periods/ind-ghurid-dynasty-1192 name` | Ghurid Dynasty | غوريون |  |
+| `country_periods/ind-ghurid-dynasty-1202 name` | Ghurid Dynasty | غوريون |  |
 | `country_periods/ind-mamluk-dynasty-1210 name` | Mamluk Dynasty | مماليك الهند |  |
 | `country_periods/ind-yadava-dynasty-1260 name` | Yadava Dynasty | سلالة سيونا |  |
-| `country_periods/ind-kakatiya-dynasty-1260 name` | Kakatiya Dynasty | سلالة كاكاتيا |  |
 | `country_periods/ind-khalji-dynasty-1294 name` | Khalji Dynasty | الدولة الخلجية |  |
-| `country_periods/ind-hoysala-kingdom-1326 name` | Hoysala Kingdom | هويسالا |  |
 | `country_periods/ind-tughlaq-dynasty-1326 name` | Tughlaq Dynasty | الدولة التغلقية |  |
+| `country_periods/ind-hoysala-kingdom-1333 name` | Hoysala Kingdom | هويسالا |  |
 | `country_periods/ind-vijayanagara-empire-1352 name` | Vijayanagara Empire | إمبراطورية فيجاياناغارا |  |
-| `country_periods/ind-sultanate-of-bengal-1352 name` | Sultanate of Bengal | سلطنة البنغال |  |
-| `country_periods/ind-jaunpur-sultanate-1395 name` | Jaunpur Sultanate | سلطنة جونبور |  |
 | `country_periods/ind-timurid-empire-1402 name` | Timurid Empire | الدولة التيمورية |  |
+| `country_periods/ind-tughlaq-dynasty-1407 name` | Tughlaq Dynasty | الدولة التغلقية |  |
 | `country_periods/ind-sayyid-dynasty-1415 name` | Sayyid Dynasty | بنو سيد |  |
 | `country_periods/ind-lodi-dynasty-1453 name` | Lodi Dynasty | لودهيون |  |
 | `country_periods/ind-mughal-empire-1529 name` | Mughal Empire | سلطنة مغول الهند |  |
-| `country_periods/ind-hussain-shahi-dynasty-1534 name` | Hussain Shahi Dynasty | سلالة الحسيني |  |
 | `country_periods/ind-sur-empire-1540 name` | Sur Empire | صوريون |  |
 | `country_periods/ind-mughal-empire-1556 name` | Mughal Empire | سلطنة مغول الهند |  |
 | `country_periods/ind-bijapur-sultanate-1572 name` | Bijapur Sultanate | عادلشاهيون |  |
-| `country_periods/ind-nawabs-of-bengal-1718 name` | Nawabs of Bengal | صوبة البنغال |  |
-| `country_periods/ind-hyderabad-state-1727 name` | Hyderabad State | دولة حيدر آباد |  |
-| `country_periods/ind-nawab-of-awadh-1727 name` | Nawab of Awadh | نواب أوده |  |
 | `country_periods/ind-afsharid-iran-1741 name` | Afsharid Iran | الدولة الأفشارية |  |
 | `country_periods/ind-maratha-empire-1752 name` | Maratha Empire | إمبراطورية ماراثا |  |
 | `country_periods/ind-danish-india-1757 name` | Danish India | الهند الدنماركية |  |
-| `country_periods/ind-british-east-india-company-1762 name` | British East India Company | شركة الهند الشرقية |  |
+| `country_periods/ind-nawabs-of-bengal-1757 name` | Nawabs of Bengal | صوبة البنغال |  |
+| `country_periods/ind-british-east-india-company-1763 name` | British East India Company | شركة الهند الشرقية |  |
+| `country_periods/ind-british-east-india-company-1799 name` | British East India Company | شركة الهند الشرقية |  |
 | `country_periods/ind-british-raj-1859 name` | British Raj | الراج البريطاني |  |
-| `country_periods/ind-hyderabad-state-1947 name` | Hyderabad State | دولة حيدر آباد |  |
 | `country_periods/ind-republic-of-india-1947 name` | Republic of India | الهند |  |
 | `country_periods/ita-etruscans-750bce name` | Etruscans | إترورية |  |
-| `country_periods/ita-phoenician-colonies-700bce name` | Phoenician Colonies | المستعمرات في العصور القديمة |  |
-| `country_periods/ita-phoenicia-615bce name` | Phoenicia | فينيقيا |  |
-| `country_periods/ita-carthage-500bce name` | Carthage | حضارة قرطاجية |  |
 | `country_periods/ita-roman-republic-337bce name` | Roman Republic | الجمهورية الرومانية |  |
-| `country_periods/ita-carthage-275bce name` | Carthage | حضارة قرطاجية |  |
 | `country_periods/ita-carthage-216bce name` | Carthage | حضارة قرطاجية |  |
 | `country_periods/ita-roman-empire-31bce name` | Roman Empire | الإمبراطورية الرومانية |  |
 | `country_periods/ita-western-roman-empire-395 name` | Western Roman Empire | الإمبراطورية الرومانية الغربية |  |
 | `country_periods/ita-visigoths-402 name` | Visigoths | قوط غربيون |  |
-| `country_periods/ita-vandal-kingdom-441 name` | Vandal Kingdom | المملكة الوندالية |  |
 | `country_periods/ita-hunnic-empire-452 name` | Hunnic Empire | **MISSING** |  |
+| `country_periods/ita-vandal-kingdom-455 name` | Vandal Kingdom | المملكة الوندالية |  |
 | `country_periods/ita-ostrogoths-490 name` | Ostrogoths | قوط شرقيون |  |
 | `country_periods/ita-ostrogothic-kingdom-500 name` | Ostrogothic Kingdom | مملكة القوط الشرقيين |  |
 | `country_periods/ita-eastern-roman-empire-536 name` | Eastern Roman Empire | الإمبراطورية الرومانية الشرقية |  |
 | `country_periods/ita-ostrogothic-kingdom-546 name` | Ostrogothic Kingdom | مملكة القوط الشرقيين |  |
 | `country_periods/ita-lombards-569 name` | Lombards | لومبارديون |  |
-| `country_periods/ita-duchy-of-tuscia-577 name` | Duchy of Tuscia | **MISSING** |  |
 | `country_periods/ita-kingdom-of-the-lombards-587 name` | Kingdom of the Lombards | مملكة لومبارديا |  |
 | `country_periods/ita-byzantine-empire-633 name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
 | `country_periods/ita-duchy-of-benevento-741 name` | Duchy of Benevento | دوقية بينيفينتو |  |
@@ -4156,7 +4070,7 @@ sets the entry back to unreviewed.
 | `country_periods/ita-kingdom-of-france-1502 name` | Kingdom of France | مملكة فرنسا |  |
 | `country_periods/ita-kingdom-of-spain-1516 name` | Kingdom of Spain | إسبانيا |  |
 | `country_periods/ita-duchy-of-milan-1526 name` | Duchy of Milan | دوقية ميلانو |  |
-| `country_periods/ita-kingdom-of-france-1540 name` | Kingdom of France | مملكة فرنسا |  |
+| `country_periods/ita-kingdom-of-france-1556 name` | Kingdom of France | مملكة فرنسا |  |
 | `country_periods/ita-house-of-savoy-1564 name` | House of Savoy | آل سافوي |  |
 | `country_periods/ita-grand-duchy-of-tuscany-1572 name` | Grand Duchy of Tuscany | دوقية تسكانة الكبرى |  |
 | `country_periods/ita-iberian-union-1582 name` | Iberian Union | الاتحاد الإيبيري |  |
@@ -4189,11 +4103,11 @@ sets the entry back to unreviewed.
 | `country_periods/ita-nazi-germany-1944 name` | Nazi Germany | ألمانيا النازية |  |
 | `country_periods/ita-kingdom-of-italy-1945 name` | Kingdom of Italy | مملكة إيطاليا |  |
 | `country_periods/ita-republic-of-italy-1946 name` | Republic of Italy | إيطاليا |  |
-| `country_periods/mex-zapotec-civilization-500bce name` | Zapotec Civilization | حضارة الزابوتيك |  |
-| `country_periods/mex-toltec-875 name` | Toltec | تولتك |  |
+| `country_periods/mex-zapotec-civilization-291bce name` | Zapotec Civilization | حضارة الزابوتيك |  |
 | `country_periods/mex-aztec-triple-alliance-1429 name` | Aztec Triple Alliance | إمبراطورية الآزتيك |  |
+| `country_periods/mex-aztec-triple-alliance-1450 name` | Aztec Triple Alliance | إمبراطورية الآزتيك |  |
 | `country_periods/mex-spanish-empire-1521 name` | Spanish Empire | الإمبراطورية الإسبانية |  |
-| `country_periods/mex-mexicans-1812 name` | Mexicans | مكسيكيون |  |
+| `country_periods/mex-mexicans-1814 name` | Mexicans | مكسيكيون |  |
 | `country_periods/mex-first-mexican-empire-1822 name` | First Mexican Empire | الإمبراطورية المكسيكية الأولى |  |
 | `country_periods/mex-federated-republic-of-mexico-1824 name` | Federated Republic of Mexico | الجمهورية المكسيكية الأولى |  |
 | `country_periods/mex-centralist-republic-of-mexico-1836 name` | Centralist Republic of Mexico | جمهورية المكسيك المركزية |  |
@@ -4222,6 +4136,7 @@ sets the entry back to unreviewed.
 | `historical_capitals/irn-tabriz name` | Tabriz | تبريز |  |
 | `historical_capitals/irn-qazvin name` | Qazvin | قزوين |  |
 | `historical_capitals/irn-shiraz name` | Shiraz | شيراز |  |
+| `historical_capitals/irn-tehran name` | Tehran | طهران |  |
 | `historical_capitals/sau-mecca name` | Mecca | مكة المكرمة |  |
 | `historical_capitals/sau-medina name` | Medina | المدينة المنورة |  |
 | `historical_capitals/sau-diriyah name` | Diriyah | الدرعية |  |

@@ -125,3 +125,20 @@ test('Islamic focus keeps the top events window full where Islamic history is th
   await ready(page);
   await expect(page.getByTestId('top-event').first()).toBeVisible({ timeout: 30_000 });
 });
+
+test('the Ayyubid band ends in 1260 and its tooltip names the Hama branch to 1341', async ({
+  page,
+}) => {
+  await page.goto('/en?t=1250&focus=islam');
+  await expect(page.locator('[data-hydrated="true"]').first()).toBeAttached();
+  // Zoom in around 1250 so the band is wide enough to read.
+  const zoomIn = page.getByRole('button', { name: 'Zoom in', exact: true });
+  for (let i = 0; i < 3; i++) await zoomIn.click();
+  const band = page.getByTestId('lane-islamic-eras').locator('[data-period="ayyubid"]');
+  await expect(band).toHaveAttribute('data-note', '');
+  const label = (await band.getAttribute('aria-label')) ?? '';
+  expect(label).toContain('1260');
+  expect(label).toContain('Hama');
+  expect(label).toContain('1341');
+  expect(await band.getAttribute('title')).toBe(label);
+});

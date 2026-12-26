@@ -566,5 +566,68 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-26"
+  },
+  {
+    "id": "bosworth-1996",
+    "kind": "book",
+    "title": "The New Islamic Dynasties: A Chronological and Genealogical Manual",
+    "authors": [
+      "Bosworth, Clifford Edmund"
+    ],
+    "year": 1996,
+    "publisher": "Edinburgh University Press, Edinburgh (US: Columbia University Press)",
+    "url": "https://archive.org/details/newislamicdynast0000bosw",
+    "doi": null,
+    "license": null,
+    "version": "1996 edition; cited by entry number and printed page (table of contents and each entry's first page checked)",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26"
+  },
+  {
+    "id": "morris-2018-macoraba",
+    "kind": "article",
+    "title": "Mecca and Macoraba",
+    "authors": [
+      "Morris, Ian D."
+    ],
+    "year": 2018,
+    "publisher": "Al-ʿUṣūr al-Wusṭā 26: 1–60",
+    "url": "https://hcommons.org/deposits/item/hc:22167/",
+    "doi": "10.17613/zcdp-c225",
+    "license": null,
+    "version": "Open-access PDF; cited by page",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26"
+  },
+  {
+    "id": "wikipedia",
+    "kind": "web",
+    "title": "Wikipedia (English)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": 2026,
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/",
+    "doi": null,
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "version": "Articles cited with their revision (oldid) in each record",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26"
   }
 ]

@@ -521,14 +521,44 @@ export const muslimRule = z
   .object({
     id: slug,
     polity_id: slug,
-    wikidata_qid: wikidataQid,
+    wikidata_qid: wikidataQid.nullable(),
+    /**
+     * Why the polity counts as Muslim-ruled: a Wikidata claim (every official religion, or
+     * every religion, Islamic) and/or a dynasty in a cited reference work (Bosworth 1996:
+     * entry number, line and page; `note` when it covers only part of the polity).
+     */
     basis: z
-      .object({ property: z.enum(['P3075', 'P140']), values: z.array(wikidataQid).min(1) })
-      .strict(),
+      .array(
+        z.discriminatedUnion('kind', [
+          z
+            .object({
+              kind: z.literal('wikidata'),
+              property: z.enum(['P3075', 'P140']),
+              values: z.array(wikidataQid).min(1),
+            })
+            .strict(),
+          z
+            .object({
+              kind: z.literal('source'),
+              source_id: slug,
+              locator: z.string().min(1),
+              note: z.string().min(1).nullable(),
+            })
+            .strict(),
+        ]),
+      )
+      .min(1),
     ...sourcedFields,
   })
   .strict()
-  .superRefine(checkProvenance);
+  .superRefine(checkProvenance)
+  .superRefine((r, ctx) => {
+    for (const b of r.basis)
+      if (b.kind === 'source' && !r.source_ids.includes(b.source_id))
+        ctx.addIssue({ code: 'custom', message: `basis cites ${b.source_id}, not in source_ids` });
+      else if (b.kind === 'wikidata' && !r.source_ids.includes('wikidata'))
+        ctx.addIssue({ code: 'custom', message: 'Wikidata basis without the wikidata source' });
+  });
 
 /**
  * A place marked on the map in a focus mode (Islamic focus: Mecca, Medina, Jerusalem, …),
@@ -546,6 +576,11 @@ export const focusPlace = z
     wikidata_qid: wikidataQid,
     start: calendarYear,
     start_source: z.object({ source_id: slug, detail: z.string().min(1) }).strict(),
+    /**
+     * Shown in the place's tooltip (Mecca: existed before its first mention). `religious`
+     * notes are hidden in production until the record is approved.
+     */
+    note: z.object({ text: localized, religious: z.boolean() }).strict().nullable().default(null),
     ...sourcedFields,
   })
   .strict()
@@ -562,6 +597,23 @@ export const historicalCapital = z
     lat: z.number().min(-90).max(90),
     /** Wikidata P1376 ("capital of") targets: the evidence that it was a capital; may be empty. */
     capital_of: z.array(wikidataQid),
+    /**
+     * When it was a capital: each period is a state that had it as capital (Wikidata claim
+     * span, or a cited source for sites Wikidata lacks). The capital rule of the country
+     * periods applies only inside these; none = never counts. from/to = the envelope.
+     */
+    capital_from: calendarYear.nullable(),
+    capital_to: calendarYear.nullable(),
+    capital_periods: z.array(
+      z
+        .object({
+          start: calendarYear,
+          end: calendarYear,
+          of: z.string().min(1),
+          source: z.object({ source_id: slug, detail: z.string().min(1) }).strict(),
+        })
+        .strict(),
+    ),
     ...sourcedFields,
   })
   .strict()

@@ -116,6 +116,7 @@ export async function countryCoverage(rows, isos, capitals) {
 /** @param {Record<string, Record<string, number>>} shares @param {Record<string, Record<string, string[]>>} holds */
 function unpack(shares, holds) {
   /** @param {Record<string, Record<string, any>>} o */
-  const maps = (o) => new Map(Object.entries(o).map(([iso, m]) => [iso, new Map(Object.entries(m))]));
+  const maps = (o) =>
+    new Map(Object.entries(o).map(([iso, m]) => [iso, new Map(Object.entries(m))]));
   return { shares: maps(shares), holds: maps(holds ?? {}) };
 }

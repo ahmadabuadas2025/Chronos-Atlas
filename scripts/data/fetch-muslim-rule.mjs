@@ -3,12 +3,14 @@
  * Muslim-ruled polities (Islamic focus on the map) → data/muslim_rule.json.
  *
  * A polity counts when its Wikidata item says so:
- *   - official religion (P3075) is Islam (Q432) or a branch of it (P279*), or
- *   - every value of religion or worldview (P140) is Islam or a branch of it. A P140 that also
+ *   - every official religion (P3075) is Islam (Q432) or a branch of it (P279*), or
+ *   - (no P3075) every value of religion or worldview (P140) is Islam or a branch of it. A P140 that also
  *     lists other religions describes the population (Qing China, the Crown of Aragon), not
  *     the rulers, so it does not count.
- * The whole polity is marked (Wikidata gives no dates here); a dynasty that converted part-way
- * (the Ilkhanate) is marked for all of its span. Polities without such a claim are not marked:
+ * or when it matches a dynasty in Bosworth, The New Islamic Dynasties (1996), cited by entry
+ * number and page (scripts/data/bosworth.mjs; owner's decision). Each record lists every basis.
+ * The whole polity is marked (no dates); a dynasty that converted part-way (the Ilkhanate) is
+ * marked for all of its span, with certainty medium. Polities with neither are not marked:
  * they are listed in docs/data-gaps.md for a sourced human decision, never guessed.
  *
  * Run: node scripts/data/fetch-muslim-rule.mjs
@@ -16,6 +18,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './cliopatria.mjs';
+import { MATCHES, locator, matchErrors } from './bosworth.mjs';
 
 const UA = {
   'User-Agent': 'chronos-atlas-data-script/0.1',
@@ -25,8 +28,10 @@ const UA = {
 
 async function main() {
   const polities = JSON.parse(readFileSync(join(ROOT, 'data', 'polities.json'), 'utf8'));
+  const bad = matchErrors(polities);
+  if (bad.length) throw new Error(['Bosworth matches:', ...bad].join(String.fromCharCode(10)));
   const qids = [...new Set(polities.map((/** @type {any} */ p) => p.wikidata_qid).filter(Boolean))];
-  /** @type {Map<string, { official: string[]; religion: { qid: string; islam: boolean }[] }>} */
+  /** @type {Map<string, { official: { qid: string; islam: boolean }[]; religion: { qid: string; islam: boolean }[] }>} */
   const claims = new Map();
   for (let i = 0; i < qids.length; i += 250) {
     const values = qids
@@ -49,9 +54,8 @@ async function main() {
       const c = claims.get(q) ?? { official: [], religion: [] };
       const rel = b.rel.value.split('/').pop();
       const islam = b.islam.value === 'true';
-      if (b.prop.value.endsWith('P3075')) {
-        if (islam) c.official.push(rel);
-      } else c.religion.push({ qid: rel, islam });
+      if (b.prop.value.endsWith('P3075')) c.official.push({ qid: rel, islam });
+      else c.religion.push({ qid: rel, islam });
       claims.set(q, c);
     }
   }
@@ -67,24 +71,49 @@ async function main() {
   const out = [];
   for (const p of polities) {
     const c = p.wikidata_qid ? claims.get(p.wikidata_qid) : undefined;
-    if (!c) continue;
-    let basis = null;
-    if (c.official.length) basis = { property: 'P3075', values: [...new Set(c.official)].sort() };
-    else if (c.religion.length && c.religion.every((r) => r.islam))
-      basis = { property: 'P140', values: [...new Set(c.religion.map((r) => r.qid))].sort() };
-    if (!basis) continue;
+    /** @type {any[]} */
+    const basis = [];
+    // Every value must be Islamic, for P3075 as for P140: an official religion listed beside
+    // others is a state's recognition of Islam (Austria-Hungary 1912, Israel), not Muslim rule.
+    if (c?.official.length && c.official.every((r) => r.islam))
+      basis.push({
+        kind: 'wikidata',
+        property: 'P3075',
+        values: [...new Set(c.official.map((r) => r.qid))].sort(),
+      });
+    else if (c && !c.official.length && c.religion.length && c.religion.every((r) => r.islam))
+      basis.push({
+        kind: 'wikidata',
+        property: 'P140',
+        values: [...new Set(c.religion.map((r) => r.qid))].sort(),
+      });
+    const m = MATCHES[p.id];
+    if (m)
+      basis.push({
+        kind: 'source',
+        source_id: 'bosworth-1996',
+        locator: locator(m),
+        note: m.partial ?? null,
+      });
+    if (!basis.length) continue;
+    const high = basis.some(
+      (b) => (b.kind === 'wikidata' && b.property === 'P3075') || (b.kind === 'source' && !b.note),
+    );
     const rec = {
       id: p.id,
       polity_id: p.id,
-      wikidata_qid: p.wikidata_qid,
+      wikidata_qid: p.wikidata_qid ?? null,
       basis,
       created_by: 'agent',
       agent_model: 'claude-opus-5-5',
       verified_by: null,
       review_status: 'draft',
       updated_at: today,
-      certainty: basis.property === 'P3075' ? 'high' : 'medium',
-      source_ids: ['wikidata'],
+      certainty: high ? 'high' : 'medium',
+      source_ids: [
+        ...(basis.some((b) => b.kind === 'wikidata') ? ['wikidata'] : []),
+        ...(m ? ['bosworth-1996'] : []),
+      ],
     };
     const o = old.get(p.id);
     const same =

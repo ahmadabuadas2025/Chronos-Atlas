@@ -15,7 +15,7 @@
     "color": "islamicGreen",
     "religious": true,
     "note": {
-      "en": "From the first revelation (610, Q4115424) to the death of the Prophet (632); the year of the first revelation is the traditional one.",
+      "en": "From the first revelation (610) to the death of the Prophet (632); the year of the first revelation is the traditional one.",
       "ar": "من بدء الوحي (٦١٠) إلى وفاة النبي (٦٣٢)؛ وسنة بدء الوحي هي المعتمدة في الرواية.",
       "ar_reviewed": false
     },
@@ -201,8 +201,8 @@
     "color": "gold",
     "religious": false,
     "note": {
-      "en": "Ends in 1260, when Ayyubid rule in Syria fell to the Mongols and the Mamluks; Wikidata ends the dynasty in 1341, with its last branch at Hama.",
-      "ar": "تنتهي سنة ١٢٦٠ بسقوط الحكم الأيوبي في الشام أمام المغول والمماليك؛ وتنهيها ويكي بيانات سنة ١٣٤١ بآخر فروعها في حماة.",
+      "en": "Main line to 1260, when Syria fell to the Mongols and then the Mamluks. A branch at Hama ruled on as Mamluk vassals until 1341 (Wikidata; Bosworth: its last prince, enthroned in 1332, was removed soon after).",
+      "ar": "الخط الرئيس حتى سنة ١٢٦٠ حين سقطت الشام بيد المغول ثم المماليك. وبقي فرع في حماة يحكم تابعًا للمماليك حتى سنة ١٣٤١ (ويكي بيانات؛ وعند بوزورث أن آخر أمرائه تولى سنة ١٣٣٢ وعُزل بعد قليل).",
       "ar_reviewed": false
     },
     "created_by": "agent",
@@ -212,7 +212,8 @@
     "updated_at": "2026-12-26",
     "certainty": "medium",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "bosworth-1996"
     ]
   },
   {
@@ -335,7 +336,7 @@
     "color": "bronze",
     "religious": false,
     "note": {
-      "en": "From the abolition of the caliphate (1924, Q2821698) to the present.",
+      "en": "From the abolition of the caliphate (1924) to the present.",
       "ar": "من إلغاء الخلافة (١٩٢٤) إلى اليوم.",
       "ar_reviewed": false
     },

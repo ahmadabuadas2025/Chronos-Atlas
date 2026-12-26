@@ -185,3 +185,14 @@ describe('dynasty band rows', () => {
     }
   });
 });
+
+describe('packPeriods handover', () => {
+  const bands = [
+    { id: 'fatimid', start: 909, end: 1171 },
+    { id: 'ayyubid', start: 1171, end: 1260 },
+  ];
+  it('keeps inclusive end years apart by default, and lets a same-year handover share a row', () => {
+    expect(packPeriods(bands, 4).map((x) => x.row)).toEqual([0, 1]);
+    expect(packPeriods(bands, 4, true).map((x) => x.row)).toEqual([0, 0]);
+  });
+});

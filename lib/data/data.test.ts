@@ -303,6 +303,56 @@ describe('StaticJsonSource', () => {
   });
 });
 
+describe('Islamic focus data (owner decisions 2026-12-26)', () => {
+  const rule = new Map(data.muslim_rule.map((m) => [m.polity_id, m]));
+
+  it('marks Muslim rule from Wikidata (every official religion Islamic) or Bosworth 1996, cited by page', () => {
+    // A state that recognised Islam beside other religions is not Muslim-ruled.
+    for (const id of ['austria-hungary', 'state-of-israel', 'sasanian-empire', 'yuan-dynasty'])
+      expect(rule.has(id)).toBe(false);
+    // Bosworth says the Dabuyids "as Zoroastrians, had never accepted Islam" (p. 162).
+    expect(rule.has('dabuyid-dynasty')).toBe(false);
+    const ottoman = rule.get('ottoman-empire')!;
+    expect(ottoman.basis).toContainEqual({
+      kind: 'source',
+      source_id: 'bosworth-1996',
+      locator: 'no. 130, p. 239',
+      note: null,
+    });
+    expect(rule.get('taifa-of-seville')!.basis[0]).toMatchObject({
+      locator: 'no. 5, 32. Seville (the ʿAbbādids), p. 15',
+    });
+    // A dynasty that converted part-way is marked with certainty medium and says why.
+    expect(rule.get('golden-horde')!.certainty).toBe('medium');
+  });
+
+  it('counts a capital only while it was one', () => {
+    const cap = new Map(data.historical_capitals.map((c) => [c.id, c]));
+    expect(cap.get('egy-alexandria')!.capital_from).toBe(-305);
+    expect(cap.get('tur-istanbul')!.capital_from).toBe(330);
+    expect(cap.get('irn-tehran')!.capital_from).toBe(1789);
+    const periods = data.country_periods.filter((p) => p.iso === 'egy');
+    // The French in Egypt (1799–1800) held Cairo, but it was not their capital.
+    expect(periods.some((p) => p.id.startsWith('egy-french'))).toBe(false);
+    expect(periods.find((p) => p.id === 'egy-old-kingdom-of-egypt-2500bce')!.holds).toEqual([
+      'egy-memphis',
+    ]);
+  });
+
+  it('shows Mecca from its first sourced mention, with a religious note hidden until approved', async () => {
+    const mecca = data.focus_places.find((p) => p.id === 'mecca')!;
+    expect(mecca.start).toBe(501);
+    expect(mecca.start_source.source_id).toBe('morris-2018-macoraba');
+    expect(mecca.note?.religious).toBe(true);
+    const pub = new StaticJsonSource(data, { publishedOnly: true });
+    const drafts = new StaticJsonSource(data, { publishedOnly: false });
+    expect((await pub.getFocusPlaces('islam')).find((p) => p.id === 'mecca')!.note).toBeNull();
+    expect(
+      (await drafts.getFocusPlaces('islam')).find((p) => p.id === 'mecca')!.note,
+    ).not.toBeNull();
+  });
+});
+
 describe('deepTimeLane', () => {
   it('turns geologic-era events into contiguous bands from the Big Bang era to the 5000 BCE seam', async () => {
     const src = new StaticJsonSource(data, { publishedOnly: true });

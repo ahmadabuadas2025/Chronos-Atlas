@@ -208,7 +208,13 @@ export class StaticJsonSource implements DataSource {
   }
 
   async getFocusPlaces(focus: 'islam') {
-    return this.d.focus_places.filter((p) => p.focus === focus && p.review_status !== 'rejected');
+    return this.d.focus_places
+      .filter((p) => p.focus === focus && p.review_status !== 'rejected')
+      .map((p) =>
+        p.note?.religious && this.opts.publishedOnly && p.review_status !== 'approved'
+          ? { ...p, note: null }
+          : p,
+      );
   }
 
   async getEraBands(focus: 'islam') {

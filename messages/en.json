@@ -89,7 +89,8 @@
     },
     "arFromWikidata": "Arabic name from Wikidata, not yet reviewed",
     "today": "Today: {name}",
-    "focusPlaces": "Places marked in the Islamic focus"
+    "focusPlaces": "Places marked in the Islamic focus",
+    "placeShownFrom": "Shown from {year} (earliest sourced date)"
   },
   "stats": {
     "label": "Key statistics",

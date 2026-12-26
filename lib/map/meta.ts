@@ -19,7 +19,18 @@ export type PopulationTuple = [number, number, Certainty];
 /** [en, ar, start, end]: a name in force over a span. */
 export type PlaceNameTuple = [string, string, number, number];
 /** [id, en, ar, lon, lat, start, earlier names]: a place marked in the Islamic focus. */
-export type FocusPlaceTuple = [string, string, string, number, number, number, PlaceNameTuple[]];
+/** [id, en, ar, lon, lat, start, earlier names, certainty, note [en, ar] or null]. */
+export type FocusPlaceTuple = [
+  string,
+  string,
+  string,
+  number,
+  number,
+  number,
+  PlaceNameTuple[],
+  'high' | 'medium' | 'low' | 'traditional',
+  [string, string] | null,
+];
 
 export interface MapMeta {
   polities: Record<string, PolityTuple>;
@@ -64,6 +75,8 @@ export async function buildMapMeta(ds: DataSource): Promise<MapMeta> {
     p.lat,
     p.start,
     p.names.map((n): PlaceNameTuple => [n.name.en, n.name.ar, n.start, n.end]),
+    p.certainty,
+    p.note ? [p.note.text.en, p.note.text.ar] : null,
   ]);
   return { polities, reigns, population, muslim, places };
 }
@@ -72,15 +85,24 @@ export async function buildMapMeta(ds: DataSource): Promise<MapMeta> {
  * The marked places that exist at `year`, under the name in force then (Constantinople in
  * 1000, Istanbul from 1453; Yathrib before 622). Nothing in deep time.
  */
-export function placesAt(
-  places: readonly FocusPlaceTuple[],
-  year: number,
-): { id: string; en: string; ar: string; lon: number; lat: number }[] {
+export interface FocusPlaceNow {
+  id: string;
+  en: string;
+  ar: string;
+  lon: number;
+  lat: number;
+  /** First year shown (its first sourced mention or existence). */
+  start: number;
+  certainty: FocusPlaceTuple[7];
+  note: [string, string] | null;
+}
+
+export function placesAt(places: readonly FocusPlaceTuple[], year: number): FocusPlaceNow[] {
   return places
     .filter((p) => p[5] <= year)
-    .map(([id, en, ar, lon, lat, , names]) => {
+    .map(([id, en, ar, lon, lat, start, names, certainty, note]) => {
       const old = names.find((n) => n[2] <= year && year <= n[3]);
-      return { id, en: old ? old[0] : en, ar: old ? old[1] : ar, lon, lat };
+      return { id, en: old ? old[0] : en, ar: old ? old[1] : ar, lon, lat, start, certainty, note };
     });
 }
 

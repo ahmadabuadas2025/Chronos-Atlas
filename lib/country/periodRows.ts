@@ -4,6 +4,10 @@
  * start year in time, not pixels, so a period keeps its row at every zoom. At most `maxRows`
  * rows: where more periods overlap than that, the last row of that stretch becomes one
  * "+N" group spanning them all.
+ *
+ * `handover`: a band that starts in the year another ends may share its row (era bands
+ * written as handovers: Fatimid 909–1171, Ayyubid 1171–1260). Off for country periods,
+ * whose end years are inclusive (one ends in 2501 BCE, the next starts in 2500 BCE).
  */
 
 export interface Span {
@@ -21,6 +25,7 @@ const overlaps = (a: Span, b: Span) => a.start <= b.end && b.start <= a.end;
 export function packPeriods<P extends Span>(
   periods: readonly P[],
   maxRows = 3,
+  handover = false,
 ): PeriodRowItem<P>[] {
   const sorted = [...periods].sort(
     (a, b) => a.start - b.start || b.end - a.end || a.id.localeCompare(b.id),
@@ -28,7 +33,7 @@ export function packPeriods<P extends Span>(
   const ends: number[] = [];
   const rowOf = new Map<string, number>();
   for (const p of sorted) {
-    let r = ends.findIndex((e) => e < p.start);
+    let r = ends.findIndex((e) => (handover ? e <= p.start : e < p.start));
     if (r < 0) r = ends.push(p.end) - 1;
     else ends[r] = p.end;
     rowOf.set(p.id, r);

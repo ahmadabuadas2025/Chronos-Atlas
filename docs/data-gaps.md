@@ -27,40 +27,65 @@ Last updated 2026-12-18.
 
 ## Islamic focus and the capital rule (phase 11)
 
-- **Muslim-ruled polities** come only from Wikidata: official religion (P3075) Islam or a branch,
-  or every religion (P140) value Islamic. A P140 listing several religions describes the
-  population, so Qing China, the Crown of Aragon, the Republic of India and the Sultanate of
-  Bengal are not marked by it. The whole polity is marked (no dates), so a dynasty that
-  converted part-way is green for all of its span. **55 likely Muslim-ruled polities have no
-  such claim and are not marked** (to be added with a source, never guessed): adal-sultanate,
-  afsharid-iran, aghlabid-dynasty, ahmadnagar-sultanate, berar-sultanate, caliphate-of-cordoba,
-  carnatic-sultanate, chagatai-khanate, dabuyid-dynasty, demak-sultanate, durrani-dynasty,
-  emirate-of-asir, emirate-of-crete, funj-sultanate, golconda-sultanate, hamdanid-emirates,
-  idrisids, ifat-sultanate, imamate-of-oman, imamate-of-yemen, jalayirid-sultanate,
-  kashmiri-sultanate, kingdom-of-hejaz-and-nejd, mali-empire, nawab-of-awadh, nawabs-of-bengal,
-  ottoman-tripolitania, peoples-republic-of-zanzibar, pontianak-kadriyah-sultanate,
-  qajar-dynasty, riau-lingga-sultanate, samanid-empire, seljuk-dynasty, sultanate-of-aceh,
-  sultanate-of-bengal, sultanate-of-bima, sultanate-of-bone, sultanate-of-cirebon,
-  sultanate-of-darfur, sultanate-of-gowa, sultanate-of-kedah, sultanate-of-kutai-kartanegara,
-  sultanate-of-mempawah, sultanate-of-muscat-and-oman, sultanate-of-palembang,
-  sultanate-of-perak, sultanate-of-sambaliung, sultanate-of-selangor, sultanate-of-sukadana,
-  sultanate-of-terengganu, sultanate-of-zanzibar, tahirid-sultanate, taifa-of-cordoba,
-  third-saudi-state, zaydi-alid-dynasties.
+- **Muslim-ruled polities** (223): a polity counts when Wikidata says every official religion
+  (P3075), or with no P3075 every religion (P140), is Islam or a branch; **or** when it matches
+  a dynasty in C. E. Bosworth, _The New Islamic Dynasties_ (Edinburgh 1996), cited as entry
+  number, line and printed page (`scripts/data/bosworth.mjs`; pages read from the book's table
+  of contents and each entry's first page, scan + OCR checked by hand). The earlier rule took
+  Islam from P3075 even beside other religions and wrongly marked 14 polities (Austria-Hungary,
+  Israel, the Sasanian Empire, Ayutthaya, Champa, Castile, Aksum, Georgia, Yugoslavia, the Yuan,
+  the British Raj, the Cretan State, the Second Syrian Republic, Volga Bulgaria): fixed.
+  The whole polity is marked (no dates); a dynasty that converted part-way (Golden Horde,
+  Ilkhanate, Chaghatayids, Qarakhanids) or an entry covering part of the polity (Adal, Khiva,
+  the Emirate of Sicily, Ottoman Tripolitania) is certainty medium with the reason in its basis.
+  Bosworth lists some non-Muslim lines for completeness: the Dabuyids ("as Zoroastrians, had
+  never accepted Islam", p. 162) and the Mongol Great Khans/Yuan are never marked. Of the 55
+  phase-11 gaps, 31 are resolved; **24 stay unmarked** (no Bosworth entry): carnatic-sultanate,
+  dabuyid-dynasty, demak-sultanate, emirate-of-asir, emirate-of-crete, funj-sultanate,
+  ifat-sultanate (mentioned only, in the Harar entry), imamate-of-oman (the 1913 Ibadi imamate,
+  not the Āl Bū Saʿīd), peoples-republic-of-zanzibar, pontianak-kadriyah-sultanate,
+  sultanate-of-bima, sultanate-of-bone, sultanate-of-cirebon, sultanate-of-darfur,
+  sultanate-of-gowa, sultanate-of-kedah, sultanate-of-kutai-kartanegara, sultanate-of-mempawah,
+  sultanate-of-palembang, sultanate-of-sambaliung, sultanate-of-selangor, sultanate-of-sukadana,
+  sultanate-of-terengganu, zaydi-alid-dynasties. Also unmarked now: volga-bulgaria (Muslim from
+  922; Wikidata also lists Tengrism, no Bosworth entry) and kingdom-of-mysore (Muslim rulers only
+  1760–99 of a mostly Wodeyar polity).
 - **Era bands**: the owner's dates, checked against Wikidata P571/P576; all agree except the
-  Ayyubids (Wikidata ends them in 1341 with the Hama branch; the band ends in 1260, noted in the
-  record, certainty medium). The Prophetic era (610–632) uses the traditional year of the first
-  revelation and is a religious record (hidden until approved).
+  Ayyubids: the main band ends in 1260; its tooltip names the Hama branch, Mamluk vassals to
+  1341 (Wikidata; Bosworth no. 30, pp. 71–72: the last Hama prince, enthroned 1332, was removed
+  soon after). The Prophetic era (610–632) uses the traditional year of the first revelation and
+  is a religious record (hidden until approved). The era lane lets a band that starts the year
+  another ends share its row (Fatimid → Ayyubid 1171), so the Ayyubid band is drawn, not folded.
 - **Marked places' start years**: Wikidata inception where it exists (Medina −900, Jerusalem
   −4000, Damascus −2000 are Wikidata's round figures, certainty low; Baghdad 762, Cairo 969;
-  Byzantium −666, Constantinople 330, Istanbul 1453). Mecca has no inception on Wikidata: it is
-  shown from 570, where it is attested as the Prophet's birthplace (Q9458 P19). Córdoba has none
+  Byzantium −666, Constantinople 330, Istanbul 1453). Mecca is shown from 501 (the sixth century),
+  its earliest sourced mention: I. D. Morris, "Mecca and Macoraba", _Al-ʿUṣūr al-Wusṭā_ 26
+  (2018), pp. 42–43 (Arabic poetry of the sixth and seventh centuries; Ptolemy's Macoraba as
+  Mecca is conjecture; no Late Antique source names it). The owner asked for the Encyclopaedia
+  of Islam ("Makka"); it is paywalled and could not be read, so it is not cited. Its tooltip note
+  ("Existed earlier; founding date unknown. Tradition links it to Ibrahim and Ismāʿīl …") is
+  the owner's wording, a religious draft, hidden in production until approved. The note stores
+  "peace be upon them" in its text, as the owner wrote it (honorifics are otherwise derived). Córdoba has none
   either: shown from 330 BCE, Pleiades' earliest dated location of Corduba.
-- **Historical capitals** (country periods): 62 places, from Wikidata. Seven have no
-  "capital of" (P1376) claim and need a reviewer's check: Avaris, Mari, Ebla, Vijayanagara,
-  Teotihuacan, Tula, Monte Albán. The rule tests the place, not the city's lifetime: a polity
-  holding the site of Alexandria in 1600 BCE counts, although the city was founded in 331 BCE.
-  This keeps local dynasties in (Egypt's Fifteenth Dynasty) and raised the period counts (Egypt
-  42 → 53, China 46 → 94).
+- **Historical capitals** (country periods): 63 places (Tehran added as Iran's modern capital;
+  the separate always-on "modern capital" point is gone, every capital now has periods). A
+  capital counts only **while it was a capital** (`capital_periods`, envelope `capital_from` /
+  `capital_to`): Wikidata "capital of"/"capital" claims to a state (not a province), also via the
+  items of older names (Chang'an, Constantinople, Bianjing, Yinxu, Zhongdu, Khanbaliq, Shuntian
+  Fu, al-Qaṭāʾiʿ, Shahjahanabad, Fatehpur Sikri, Jiankang), span = the claim's qualifiers clamped
+  to the state's lifetime, else the state's inception/dissolution. Claims dropped as wrong for
+  the city are listed in the script (`EXCLUDE`, `EXCLUDE_FOR`: "Chinese Empire" for Beijing,
+  "Persian Empire" for Tehran, "Medieval Egypt" without end, Islamic State's 1999 founding,
+  West Bengal, the Mongol Empire, the Abbasid Caliphate for Cairo). Sites Wikidata lacks take
+  cited periods: Avaris −1785…−1580, Tula 900–1150, Monte Albán −100…500, Hangzhou 907–978 and
+  1138–1276 (English Wikipedia, revision ids in the records, certainty low); Mari, Ebla and
+  Teotihuacan as city-states for the city's own Wikidata span. Known approximations: the
+  Fatimids count from 909 for Cairo (their capital was Mahdia until 973); Raqqa's Abbasid years
+  (796–809) and Fustat before 868 are missing. Period counts with the rule: egy 47, irq 69, irn
+  55, sau 20, syr 66, tur 64, chn 70, ind 51, ita 84, mex 13 (were 53, 72, 66, 24, 74, 75, 94,
+  66, 89, 13). Egypt loses the French occupation (Cairo was not their capital), and also the
+  Fifteenth Dynasty/Hyksos (their Cliopatria shapes do not contain Avaris) and the Muhammad Ali
+  dynasty 1805–65 (Wikidata gives Cairo then only as a province's seat): data gaps, not hand-fixed.
 
 ## Sacred lane order (phase 10 follow-up)
 

@@ -61,6 +61,7 @@ export async function AppShell({
     end: b.valid.end,
     name: { en: b.name.en, ar: b.name.ar },
     color: colors[b.color],
+    note: b.note ? { en: b.note.en, ar: b.note.ar } : undefined,
   }));
 
   return (
