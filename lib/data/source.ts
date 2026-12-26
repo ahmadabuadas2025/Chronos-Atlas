@@ -4,6 +4,7 @@
  * it later with the same queries. Every method is async for that reason.
  */
 import type { ChronicleBundle } from '@/lib/chronicle/select';
+import type { StoryView } from '@/lib/story/types';
 import type { FocusMode as Focus } from '@/lib/url/state';
 import type { TimePoint } from '@/lib/time/types';
 import type {
@@ -98,6 +99,8 @@ export interface DataSource {
   getRulers(): Promise<Figure[]>;
   /** Every published event, figure, document and image, plus the sources they cite. */
   getChronicle(): Promise<ChronicleBundle>;
+  /** Stories, each step resolved to its record; steps whose record is hidden are left out. */
+  getStories(): Promise<StoryView[]>;
 }
 
 /** Simplified border files, coarse to fine; feature ids match `BorderSnapshot.feature_id`. */

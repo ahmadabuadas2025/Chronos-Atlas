@@ -14,7 +14,7 @@ import { capitalsAt, placesAt, populationAt, rulersAt, type MapMeta } from '@/li
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { isDatasetKey, isPlaceType } from '@/lib/map/overlays';
 import { certaintyOf, type MapView } from '@/lib/map/view';
-import { prefersReducedMotion, useReducedMotion } from '@/lib/motion';
+import { motionEnabled, useMotion } from '@/lib/motion/settings';
 import { useChronicleData } from '@/lib/chronicle/useChronicleData';
 import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
@@ -373,7 +373,9 @@ export function WorldMap() {
   const tRoot = useTranslations();
   const store = useAtlasStoreApi();
   const meta = useMapMeta();
-  const reduced = useReducedMotion();
+  // Phase 12: one flag for every map animation (the Animations toggle and the system setting).
+  const reduced = !useMotion();
+  const playing = useAtlas((s) => s.playing);
   const box = useRef<HTMLDivElement>(null);
   const labels = useRef<HTMLDivElement>(null);
   const ctl = useRef<MapController | null>(null);
@@ -395,7 +397,7 @@ export function WorldMap() {
       labels: labels.current,
       meta,
       locale,
-      reducedMotion: prefersReducedMotion(),
+      reducedMotion: !motionEnabled(),
       onView: (v) => {
         setView(v);
         store.getState().setMapView(v);
@@ -458,6 +460,7 @@ export function WorldMap() {
   }, [focus, meta, placesKey]);
 
   useEffect(() => ctl.current?.setReducedMotion(reduced), [reduced]);
+  useEffect(() => ctl.current?.setPlaying(playing), [playing]);
 
   // The event open in the Chronicle: outline its region while it stays open.
   const selectedEvent = useAtlas((s) => s.selectedEvent);

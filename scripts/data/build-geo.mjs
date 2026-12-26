@@ -11,6 +11,7 @@
  *                                 (one file per moment, each under the 300 KB budget)
  *   lod1/<snapshot>.json          regional zoom, one file per snapshot
  *   lod2/<snapshot>.json          close zoom (full source detail), one file per snapshot
+ *   morph/lod<n>/<c>.json         morph plans by century of the morph's year: "from|to" -> part pairs (scripts/data/morph-match.mjs)
  *   lod{1,2}/index/<c>.json       per century c: [id, polity, start, end, minX, minY, maxX, maxY, bytes]
  *
  * Every feature: i id, p polity, s/e first/last year, c certainty (0 low, 1 medium, 2 high),
@@ -30,6 +31,7 @@ import {
   prevYear,
   ROOT,
 } from './cliopatria.mjs';
+import { consecutivePairs, matchParts } from './morph-match.mjs';
 
 const OUT = join(ROOT, 'public', 'data', 'geo');
 const LODS = [
@@ -146,6 +148,7 @@ async function main() {
     const feats = JSON.parse(out['out.json']).features.map((/** @type {any} */ f) => {
       const r = /** @type {any} */ (byId.get(f.properties.id));
       const c = certaintyFor(r.end);
+      const g = encodeGeometry(f.geometry, L.scale);
       const body = JSON.stringify({
         i: r.id,
         p: r.polityId,
@@ -154,10 +157,44 @@ async function main() {
         c: c === 'low' ? 0 : c === 'medium' ? 1 : 2,
         a: r.area,
         l: labelAt.get(r.id) ?? null,
-        g: encodeGeometry(f.geometry, L.scale),
+        g,
       });
-      return { id: r.id, polity: r.polityId, s: r.start, e: r.end, bbox: bboxOf(f.geometry), body };
+      return {
+        id: r.id,
+        polity: r.polityId,
+        s: r.start,
+        e: r.end,
+        bbox: bboxOf(f.geometry),
+        body,
+        g,
+      };
     });
+
+    // Morph plans for consecutive snapshots of one polity, where the change is simple; one
+    // file per century of the second snapshot's start (the year the morph plays).
+    /** @type {Map<number, Record<string, number[]>>} */
+    const plans = new Map();
+    const featById = new Map(feats.map((/** @type {any} */ f) => [f.id, f]));
+    const pairs = consecutivePairs(feats, nextYear);
+    let planned = 0;
+    for (const [a, b] of pairs) {
+      const to = /** @type {any} */ (featById.get(b));
+      const plan = matchParts(/** @type {any} */ (featById.get(a)).g, to.g);
+      if (!plan) continue;
+      const c = century(to.s);
+      (plans.get(c) ?? plans.set(c, {}).get(c))[`${a}|${b}`] = plan;
+      planned++;
+    }
+    mkdirSync(join(OUT, 'morph', `lod${L.lod}`), { recursive: true });
+    let biggest = 0;
+    for (const [c, body] of plans) {
+      const text = JSON.stringify(body);
+      biggest = Math.max(biggest, text.length);
+      writeFileSync(join(OUT, 'morph', `lod${L.lod}`, `${c}.json`), text);
+    }
+    console.log(
+      `  morph plans: ${planned} of ${pairs.length} pairs, largest century ${(biggest / 1024).toFixed(0)} KB`,
+    );
 
     if (L.lod === 0) {
       // Time buckets: split at snapshot changes, each file under the budget.

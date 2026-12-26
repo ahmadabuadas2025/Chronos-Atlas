@@ -17,6 +17,8 @@ import polities from '@/data/polities.json';
 import sacredSequence from '@/data/sacred_sequence.json';
 import sources from '@/data/sources.json';
 import stats from '@/data/stats.json';
+import stories from '@/data/stories.json';
+import { toTimePoint, type StoryStepView, type StoryText, type StoryView } from '@/lib/story/types';
 import { PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
 import type { ChronicleBundle } from '@/lib/chronicle/select';
 import type { FocusMode } from '@/lib/url/state';
@@ -28,6 +30,7 @@ import {
   type Figure,
   type Stat,
   type TableName,
+  type TimeValue,
 } from './schema';
 import type {
   CountryAt,
@@ -254,6 +257,69 @@ export class StaticJsonSource implements DataSource {
     return this.d.figures.filter((f) => f.reigns.length > 0);
   }
 
+  async getStories(): Promise<StoryView[]> {
+    const out: StoryView[] = [];
+    for (const st of this.d.stories ?? []) {
+      if (st.review_status === 'rejected') continue;
+      const steps: StoryStepView[] = [];
+      for (const s of st.steps) {
+        let title: StoryText | null = null;
+        let summary: StoryText | null = null;
+        let start: TimeValue | null = null;
+        let place: StoryStepView['place'] = null;
+        let certainty: StoryStepView['certainty'] = st.certainty;
+        let sourceIds: string[] = st.source_ids;
+        if (s.ref.table === 'events') {
+          const e = this.d.events.find((x) => x.id === s.ref.id);
+          if (!e) continue;
+          title = e.title;
+          summary = e.summary;
+          start = e.when.kind === 'point' ? e.when.at : e.when.start;
+          place = e.place ? { lon: e.place.lon, lat: e.place.lat } : null;
+          certainty = e.certainty;
+          sourceIds = e.source_ids;
+        } else if (s.ref.table === 'era_bands') {
+          const b = this.d.era_bands.find((x) => x.id === s.ref.id);
+          if (!b) continue;
+          title = b.name;
+          summary = b.note;
+          start = { year: b.valid.start };
+          certainty = b.certainty;
+          sourceIds = b.source_ids;
+        } else {
+          const p = this.d.polities.find((x) => x.id === s.ref.id);
+          if (!p) continue;
+          title = p.name;
+          certainty = p.certainty;
+          sourceIds = p.source_ids;
+        }
+        const at = s.at ?? start;
+        if (!at || !title) continue;
+        steps.push({
+          id: s.id,
+          time: toTimePoint(at),
+          title,
+          summary,
+          ref: s.ref,
+          camera: s.camera,
+          place,
+          focus: s.focus,
+          polityId: s.polity_id,
+          certainty,
+          sourceIds,
+        });
+      }
+      if (steps.length < 2) continue;
+      out.push({
+        id: st.id,
+        title: st.title,
+        zone: steps[0]!.time.kind === 'ago' ? 'deep' : 'world',
+        steps,
+      });
+    }
+    return out;
+  }
+
   async getChronicle(): Promise<ChronicleBundle> {
     const { events, figures, documents, images } = this.d;
     const cited = new Set(
@@ -297,6 +363,7 @@ export function getDataSource(): DataSource {
       muslim_rule: muslimRule,
       focus_places: focusPlaces,
       sacred_sequence: sacredSequence,
+      stories,
     }),
     { publishedOnly: process.env.ATLAS_SHOW_DRAFTS !== '1' },
   );

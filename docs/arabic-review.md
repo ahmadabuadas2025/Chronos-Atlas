@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 445 reviewed
-- Data strings: 1 of 3726 reviewed
+- UI strings: 0 of 463 reviewed
+- Data strings: 1 of 3743 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -184,6 +184,8 @@ sets the entry back to unreviewed.
 | `timeline.pause` | Pause | إيقاف مؤقت |  |
 | `timeline.laneIslamicEras` | Islamic eras | العصور الإسلامية | Needs translation. |
 | `timeline.noIslamicEras` | No era bands published yet. | لم تُنشر أشرطة العصور بعد. | Needs translation. |
+| `timeline.animations` | Animations | الحركة |  |
+| `timeline.animationsHint` | Decorative animation on or off (always off when your system asks for reduced motion) | تشغيل الحركة الزخرفية أو إيقافها (تبقى متوقفة إذا طلب نظامك تقليل الحركة) |  |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
 | `country.backToWorld` | Back to world | العودة إلى العالم | Needs translation. |
@@ -305,6 +307,12 @@ sets the entry back to unreviewed.
 | `count.sources.few` | {n} sources | {n} مصادر | CLDR plural category "few". {n} is the count. |
 | `count.sources.many` | {n} sources | {n} مصدرًا | CLDR plural category "many". {n} is the count. |
 | `count.sources.other` | {n} sources | {n} مصدر | CLDR plural category "other". {n} is the count. |
+| `count.storySteps.zero` | {n} steps | لا خطوات |  |
+| `count.storySteps.one` | {n} step | خطوة واحدة |  |
+| `count.storySteps.two` | {n} steps | خطوتان |  |
+| `count.storySteps.few` | {n} steps | {n} خطوات |  |
+| `count.storySteps.many` | {n} steps | {n} خطوة |  |
+| `count.storySteps.other` | {n} steps | {n} خطوة |  |
 | `time.ce` | {n} CE | {n} م | {n} is the year in Arabic-Indic digits, no grouping: ٦٣٢ م |
 | `time.bce` | {n} BCE | {n} ق.م | {n} is the year: ٥٠٠ ق.م |
 | `time.ah` | {n} AH | {n} هـ | Must be U+0647 U+0640 (heh, then tatweel). {n} is the Hijri year in Arabic-Indic digits. |
@@ -459,6 +467,16 @@ sets the entry back to unreviewed.
 | `quran.error` | [NO DATA] The verses could not be loaded. The link opens them on quran.com. | [لا توجد بيانات] تعذّر تحميل الآيات. يفتحها الرابط على quran.com. | Needs translation. |
 | `quran.more` | Continue on quran.com | تابع القراءة على quran.com | Needs translation. |
 | `quran.credit` | Qur'an text: <tanzil>Tanzil Project</tanzil> (Uthmani script). English translation: Saheeh International. Fetched from <api>api.alquran.cloud</api> when you ask; not stored by the atlas. | نص القرآن: <tanzil>مشروع تنزيل</tanzil> (الرسم العثماني). يُجلب من <api>api.alquran.cloud</api> عند الطلب، ولا يخزّنه الأطلس. | Needs translation. |
+| `story.stories` | Stories | قصص |  |
+| `story.loading` | Loading… | جارٍ التحميل… |  |
+| `story.none` | [NO DATA] | [لا توجد بيانات] |  |
+| `story.step` | Step {n} of {total} | الخطوة {n} من {total} |  |
+| `story.prev` | Previous | السابق |  |
+| `story.next` | Next | التالي |  |
+| `story.play` | Play story | تشغيل القصة |  |
+| `story.pause` | Pause story | إيقاف القصة |  |
+| `story.close` | Close story | إغلاق القصة |  |
+| `story.note` | Each caption is the title and summary of the sourced record the step shows. | كل تعليق هو عنوان السجل الموثّق الذي تعرضه الخطوة وملخّصه. |  |
 
 ## Data strings (data/*.json; key = table/id field)
 
@@ -578,6 +596,20 @@ sets the entry back to unreviewed.
 | `events/battle-of-nineveh-627 summary` | Heraclius defeats a Sasanian army near Nineveh, turning the war in Byzantium’s favour. | هزم هرقل جيشًا ساسانيًا قرب نينوى، فمالت الحرب لصالح بيزنطة. |  |
 | `events/tang-dynasty-founded title` | Tang dynasty founded | قيام سلالة تانغ |  |
 | `events/tang-dynasty-founded summary` | The Tang dynasty replaces the Sui and reunifies China. | حلّت سلالة تانغ محل سلالة سوي وأعادت توحيد الصين. |  |
+| `events/dinosaurs-dawn title` | Early dinosaurs in Pangaea | الديناصورات الأولى في بانجيا |  |
+| `events/dinosaurs-dawn summary` | About 230 million years ago, in what is now Argentina (the Ischigualasto beds), early dinosaurs were already the dominant carnivores or small herbivores. | قبل نحو ٢٣٠ مليون سنة، في ما يُعرف اليوم بالأرجنتين (طبقات إيشيغوالاستو)، كانت الديناصورات الأولى من أبرز آكلات اللحوم أو من العواشب الصغيرة. |  |
+| `events/jurassic-begins title` | Jurassic period begins | بداية العصر الجوراسي |  |
+| `events/jurassic-begins summary` | The Jurassic begins 201.4 ± 0.2 million years ago, after the end-Triassic extinction. | يبدأ العصر الجوراسي قبل ٢٠١٫٤ ± ٠٫٢ مليون سنة، بعد انقراض نهاية العصر الترياسي. |  |
+| `events/cretaceous-begins title` | Cretaceous period begins | بداية العصر الطباشيري |  |
+| `events/cretaceous-begins summary` | The Cretaceous begins about 145 million years ago (the chart marks this boundary as approximate). | يبدأ العصر الطباشيري قبل نحو ١٤٥ مليون سنة (ويعدّ الجدول هذا الحد تقريبيًا). |  |
+| `events/misliya-maxilla title` | Homo sapiens at Misliya Cave | الإنسان العاقل في كهف مسلية |  |
+| `events/misliya-maxilla summary` | A modern human upper jaw from Misliya Cave on Mount Carmel, dated to 177,000–194,000 years ago: the earliest Homo sapiens fossil found outside Africa. | فك علوي لإنسان حديث من كهف مسلية في جبل الكرمل، مؤرخ بين ١٧٧ ألفًا و١٩٤ ألف سنة: أقدم أحفورة للإنسان العاقل وُجدت خارج أفريقيا. |  |
+| `events/madjedbebe title` | People in northern Australia | البشر في شمال أستراليا |  |
+| `events/madjedbebe summary` | At the Madjedbebe rock shelter, human occupation began around 65,000 years ago: a minimum age for the arrival of people in Australia. | في ملجأ مادجيدبيبي الصخري بدأ الاستيطان البشري قبل نحو ٦٥ ألف سنة: وهو أدنى عمر لوصول البشر إلى أستراليا. |  |
+| `events/bacho-kiro title` | Homo sapiens in Europe (Bacho Kiro) | الإنسان العاقل في أوروبا (باتشو كيرو) |  |
+| `events/bacho-kiro summary` | Directly dated Homo sapiens remains from Bacho Kiro Cave, Bulgaria, show modern humans in the mid-latitudes of Eurasia before 45,000 years ago. | بقايا مؤرخة مباشرة للإنسان العاقل من كهف باتشو كيرو في بلغاريا تُظهر وجود الإنسان الحديث في العروض الوسطى من أوراسيا قبل ٤٥ ألف سنة. |  |
+| `events/white-sands-footprints title` | Human footprints at White Sands | آثار أقدام بشرية في الرمال البيضاء |  |
+| `events/white-sands-footprints summary` | Human footprints by an ancient lake in White Sands, New Mexico, date to about 23,000–21,000 years ago, during the Last Glacial Maximum. | آثار أقدام بشرية عند بحيرة قديمة في الرمال البيضاء بنيو مكسيكو، تعود إلى نحو ٢٣ ألفًا إلى ٢١ ألف سنة، في ذروة العصر الجليدي الأخير. |  |
 | `figures/muhammad name` | Muhammad | محمد |  |
 | `figures/muhammad summary` | The Prophet of Islam ﷺ; born in Mecca, he died in Medina in 632. | نبي الإسلام ﷺ؛ وُلد في مكة وتوفي في المدينة سنة ٦٣٢. |  |
 | `figures/khadijah name` | Khadija bint Khuwaylid | خديجة بنت خويلد |  |
@@ -4190,3 +4222,6 @@ sets the entry back to unreviewed.
 | `images/img-k-pg alt` | Artist's impression of an asteroid striking the Earth | تصور فني لاصطدام كويكب بالأرض |  |
 | `images/img-stone-tools alt` | Satellite photo of Lake Turkana, Kenya; the Lomekwi site lies on its western shore | صورة فضائية لبحيرة توركانا في كينيا؛ يقع موقع لوميكوي على شاطئها الغربي |  |
 | `images/img-homo-sapiens alt` | Map showing the location of Jebel Irhoud in Morocco | خريطة تبين موقع جبل إيغود في المغرب |  |
+| `stories/rise-of-islam title` | Rise of Islam, 610–750 | صعود الإسلام، ٦١٠–٧٥٠ |  |
+| `stories/age-of-dinosaurs title` | Age of Dinosaurs | عصر الديناصورات |  |
+| `stories/out-of-africa title` | Out of Africa | الخروج من أفريقيا |  |

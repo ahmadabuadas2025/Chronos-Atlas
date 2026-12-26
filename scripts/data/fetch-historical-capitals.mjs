@@ -284,7 +284,7 @@ async function main() {
       const qid = b.item.value.split('/').pop();
       const skip = /** @type {Record<string, Record<string, string>>} */ (EXCLUDE_FOR)[id] ?? {};
       const periods = tidy([
-        ...[qid, .../** @type {Record<string, string[]>} */ ((ALIASES)[id] ?? [])]
+        ...[qid, .../** @type {Record<string, string[]>} */ (ALIASES[id] ?? [])]
           .flatMap((q) => claims.get(q) ?? [])
           .filter((c) => !Object.keys(skip).some((k) => c.detail.includes(`↔ ${k} `))),
         ...(EXTRA[id] ?? []).map((e) => ({ ...e, detail: e.detail })),

@@ -4,7 +4,15 @@ A bilingual (English + Arabic) interactive world-history simulator, from the Big
 One global timeline drives a map of civilizations, empires, borders, trade routes and stats, plus a Chronicle
 of events, primary sources and key figures. Every fact shows its certainty and sources.
 
-**Status:** phase 11 (Islamic focus) done: in Islamic focus every year shows the Hijri years it
+**Status:** phase 12 (animation pass and story mode) done: borders morph part by part (plans
+precomputed at build), Play drifts the camera towards the biggest change and sends an ink wave
+from the capital of a polity that gains land, travellers glow along the sourced roads (deck.gl),
+the year rolls like an odometer (Arabic-Indic digits in Arabic), the timeline handle springs,
+bands grow on hover, ticks pop in and pictures appear like ink. Everything sits behind the
+Animations toggle (and is off under reduced motion). Story mode walks through "Rise of Islam
+610–750", "Age of Dinosaurs" and "Out of Africa"; every caption is the title and summary of a
+sourced record, and religious steps wait for review. Short videos: `docs/videos/`.
+Phase 11 (Islamic focus): in Islamic focus every year shows the Hijri years it
 overlaps (`632 CE · 10–11 AH`, tabular calendar), the timeline gains a lane of Islamic eras,
 the map highlights Muslim-ruled polities (sourced from Wikidata) and marks Mecca, Medina,
 Jerusalem, Damascus, Baghdad, Cairo, Córdoba and Istanbul when they exist, the Chronicle and Top
@@ -32,27 +40,28 @@ cp .env.example .env.local
 npm run dev        # http://localhost:3000 -> /en
 ```
 
-| Script                                            | What it does                                                                                                                                                          |
-| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm run dev`                                     | Dev server                                                                                                                                                            |
-| `npm run build`                                   | Production build                                                                                                                                                      |
-| `npm run check`                                   | Lint + type-check + Arabic catalog check + data validation + unit tests                                                                                               |
-| `npm run validate:data`                           | Validate every table in `data/` and the border files                                                                                                                  |
-| `npm run data:import:cliopatria`                  | Rebuild polities (names, capitals), snapshots, areas and Egypt periods from Cliopatria v0.2.2 (downloaded and checksum-verified)                                      |
-| `npm run geo:build`                               | Build the map's border files in `public/data/geo/` (runs automatically before `dev` and `build` when missing or stale)                                                |
-| `npm run data:import:population`                  | World population estimates from Our World in Data                                                                                                                     |
-| `npm run data:import:overlays`                    | Roads and places for the map (Itiner-e, al-Ṯurayyā, Pažout, Pleiades; NASA SEDAC city populations once the file is in `data/raw/sedac/`) into `public/data/overlays/` |
-| `node scripts/data/fetch-pleiades-ar.mjs`         | Arabic labels from Wikidata for Pleiades places (run before `data:import:overlays`)                                                                                   |
-| `node scripts/data/build-countries.mjs`           | Country view data: Natural Earth borders, capitals and rivers; ruling periods; OWID population; Wikidata languages                                                    |
-| `node scripts/data/build-event-regions.mjs`       | Natural Earth outlines for region-scale event places (after `fetch-event-places.mjs`)                                                                                 |
-| `node scripts/data/fetch-deep-time-images.mjs`    | Licensed (PD/CC) Wikidata P18 pictures for deep-time markers, with credit                                                                                             |
-| `node scripts/data/fetch-historical-capitals.mjs` | Historical capitals of the 10 countries (Wikidata coordinates, P1376 evidence) for the country-period capital rule                                                    |
-| `node scripts/data/fetch-muslim-rule.mjs`         | Muslim-ruled polities for the Islamic focus (Wikidata P3075 / P140)                                                                                                   |
-| `npm run data:version`                            | Content versions of the CDN data files (`lib/data/cdn.generated.json`; CI publishes to R2)                                                                            |
-| `node scripts/data/fetch-event-places.mjs`        | Event locations from Wikidata (P625, else P276 → P625; conflicts left empty)                                                                                          |
-| `node scripts/data/fetch-figure-sitelinks.mjs`    | Wikidata sitelink counts for figures (orders the Key figures panel)                                                                                                   |
-| `npm run i18n`                                    | Sync `messages/ar.json` and regenerate the review sheet                                                                                                               |
-| `npm run test:e2e`                                | Playwright end-to-end tests (run `npm run build` first)                                                                                                               |
+| Script                                                                   | What it does                                                                                                                                                          |
+| ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`                                                            | Dev server                                                                                                                                                            |
+| `npm run build`                                                          | Production build                                                                                                                                                      |
+| `npm run check`                                                          | Lint + type-check + Arabic catalog check + data validation + unit tests                                                                                               |
+| `npm run validate:data`                                                  | Validate every table in `data/` and the border files                                                                                                                  |
+| `npm run data:import:cliopatria`                                         | Rebuild polities (names, capitals), snapshots, areas and Egypt periods from Cliopatria v0.2.2 (downloaded and checksum-verified)                                      |
+| `npm run geo:build`                                                      | Build the map's border files in `public/data/geo/` (runs automatically before `dev` and `build` when missing or stale)                                                |
+| `npm run data:import:population`                                         | World population estimates from Our World in Data                                                                                                                     |
+| `npm run data:import:overlays`                                           | Roads and places for the map (Itiner-e, al-Ṯurayyā, Pažout, Pleiades; NASA SEDAC city populations once the file is in `data/raw/sedac/`) into `public/data/overlays/` |
+| `node scripts/data/fetch-pleiades-ar.mjs`                                | Arabic labels from Wikidata for Pleiades places (run before `data:import:overlays`)                                                                                   |
+| `node scripts/data/build-countries.mjs`                                  | Country view data: Natural Earth borders, capitals and rivers; ruling periods; OWID population; Wikidata languages                                                    |
+| `node scripts/data/build-event-regions.mjs`                              | Natural Earth outlines for region-scale event places (after `fetch-event-places.mjs`)                                                                                 |
+| `node scripts/data/fetch-deep-time-images.mjs`                           | Licensed (PD/CC) Wikidata P18 pictures for deep-time markers, with credit                                                                                             |
+| `node scripts/data/fetch-historical-capitals.mjs`                        | Historical capitals of the 10 countries (Wikidata coordinates, P1376 evidence) for the country-period capital rule                                                    |
+| `node scripts/data/fetch-muslim-rule.mjs`                                | Muslim-ruled polities for the Islamic focus (Wikidata P3075 / P140, and Bosworth 1996 by entry and page)                                                              |
+| `npm run data:version`                                                   | Content versions of the CDN data files (`lib/data/cdn.generated.json`; CI publishes to R2)                                                                            |
+| `node scripts/data/fetch-event-places.mjs`                               | Event locations from Wikidata (P625, else P276 → P625; conflicts left empty)                                                                                          |
+| `node scripts/data/fetch-figure-sitelinks.mjs`                           | Wikidata sitelink counts for figures (orders the Key figures panel)                                                                                                   |
+| `npm run i18n`                                                           | Sync `messages/ar.json` and regenerate the review sheet                                                                                                               |
+| `npm run test:e2e`                                                       | Playwright end-to-end tests (run `npm run build` first)                                                                                                               |
+| `E2E_VIDEOS=1 npx playwright test e2e/videos.spec.ts --project=chromium` | Record the short animation videos in `docs/videos/` (one per effect, EN + AR where text animates)                                                                     |
 
 ## Routes and shareable URLs
 
@@ -103,4 +112,4 @@ Data flag: `ENABLE_ALTHURAYYA` (see `.env.example`) turns the al-Ṯurayyā road
 off in production builds until the launch checklist item is done (`docs/launch-checklist.md`). Frame-time tests (`e2e/*-perf.spec.ts`) run alone after the others and need a
 hardware GPU (skipped on software GL).
 
-`docs/screenshots/timeline-{en,ar}-{all,deep,history,goe-band,goe-tooltip}.png` are written by the Playwright timeline tests.
+`docs/screenshots/timeline-{en,ar}-{all,deep,history,goe-band,goe-tooltip}.png` are written by the Playwright timeline tests; `story-{en,ar}.png` by the story-mode tests (`e2e/motion.spec.ts`). Videos (`docs/videos/*.webm`, 960×600) come from `e2e/videos.spec.ts` and are not uploaded to Vercel.

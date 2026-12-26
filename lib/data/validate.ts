@@ -139,6 +139,21 @@ export function validateDataset(
     ref(subjectTable[im.subject.kind], `images/${im.id}`, 'subject', im.subject.id);
   for (const c of data.country_periods)
     ref('polities', `country_periods/${c.id}`, 'polity_id', c.polity_id);
+  // Stories: every step refers to a record; a story stays in one zone (world map or deep time).
+  for (const st of data.stories) {
+    const zones = new Set<string>();
+    for (const step of st.steps) {
+      const from = `stories/${st.id}`;
+      ref(step.ref.table, from, `steps.${step.id}.ref`, step.ref.id);
+      ref('polities', from, `steps.${step.id}.polity_id`, step.polity_id);
+      const ev = step.ref.table === 'events' ? data.events.find((e) => e.id === step.ref.id) : null;
+      const at = step.at ?? (ev ? (ev.when.kind === 'point' ? ev.when.at : ev.when.start) : null);
+      zones.add(at && 'ago' in at ? 'deep' : 'world');
+      if (step.camera && at && 'ago' in at)
+        errors.push(`${from}: steps.${step.id}: a camera needs the world map (not deep time)`);
+    }
+    if (zones.size > 1) errors.push(`stories/${st.id}: steps mix deep time and recorded history`);
+  }
   for (const m of data.muslim_rule)
     ref('polities', `muslim_rule/${m.id}`, 'polity_id', m.polity_id);
   for (const s of data.stats)

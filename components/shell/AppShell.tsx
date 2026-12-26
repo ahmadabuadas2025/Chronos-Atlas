@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { Suspense, type ReactNode } from 'react';
 import { Chronicle } from '@/components/chronicle/Chronicle';
 import { TopEvents } from '@/components/events/TopEvents';
+import { StoryPlayer } from '@/components/story/StoryPlayer';
 import { KeyFigures } from '@/components/figures/KeyFigures';
 import { Timeline } from '@/components/timeline/Timeline';
 import { getDataSource } from '@/lib/data/static';
@@ -106,6 +107,7 @@ export async function AppShell({
                       </div>
                     </>
                   )}
+                  <StoryPlayer />
                 </section>
                 {/* Key figures beside the map (below it on narrower screens). A fixed box: the
                   list scrolls inside it, so who is listed never resizes the map canvas. */}

@@ -5,17 +5,25 @@
  * receives each feature's small property record. Also prepares morph rings.
  */
 import { decodeFile, type EncodedFile, type PolityFeature, type PolityProps } from './geoCodec';
-import { align, canMorph, mainRing, resample } from './morph';
+import { align, canMorph, mainRing, planMorph, resample, type MorphPart } from './morph';
 
 export type WorkerRequest =
   | { id: number; type: 'colors'; colors: Record<string, string> }
   | { id: number; type: 'load'; urls: string[] }
   | { id: number; type: 'prefetch'; urls: string[] }
-  | { id: number; type: 'morph'; pairs: [string, string][]; points: number };
+  | {
+      id: number;
+      type: 'morph';
+      /** [from, to, century of the morph's year]. */
+      pairs: [string, string, number][];
+      points: number;
+      /** Where the build-time plans live: `${planBase}/<century>.json`. */
+      planBase: string;
+    };
 
 export type WorkerResponse =
   | { id: number; type: 'loaded'; props: PolityProps[]; blob: Blob }
-  | { id: number; type: 'morph'; rings: [string, string, Float64Array, Float64Array][] }
+  | { id: number; type: 'morph'; rings: [string, string, MorphPart[]][] }
   | { id: number; type: 'done' }
   | { id: number; type: 'error'; message: string };
 
@@ -46,6 +54,19 @@ function file(url: string): Promise<PolityFeature[]> {
 }
 
 const flat = (ring: number[][]) => Float64Array.from(ring.flat());
+
+/** Build-time morph plans (scripts/data/morph-match.mjs), by URL; a missing file = none. */
+const plans = new Map<string, Promise<Record<string, number[]>>>();
+function plansAt(url: string): Promise<Record<string, number[]>> {
+  let p = plans.get(url);
+  if (!p) {
+    p = fetch(url)
+      .then((r) => (r.ok ? (r.json() as Promise<Record<string, number[]>>) : {}))
+      .catch(() => ({}));
+    plans.set(url, p);
+  }
+  return p;
+}
 
 async function handle(req: WorkerRequest): Promise<void> {
   if (req.type === 'colors') {
@@ -80,17 +101,22 @@ async function handle(req: WorkerRequest): Promise<void> {
       blob,
     } satisfies WorkerResponse);
   } else if (req.type === 'morph') {
-    const rings: [string, string, Float64Array, Float64Array][] = [];
-    for (const [from, to] of req.pairs) {
+    const rings: [string, string, MorphPart[]][] = [];
+    for (const [from, to, c] of req.pairs) {
       const a = recent.get(from)?.geometry.coordinates;
       const b = recent.get(to)?.geometry.coordinates;
-      if (!a || !b || !canMorph(a, b)) continue;
-      const ra = resample(mainRing(a)!, req.points);
-      rings.push([from, to, flat(ra), flat(align(ra, resample(mainRing(b)!, req.points)))]);
+      if (!a || !b) continue;
+      const plan = (await plansAt(`${req.planBase}/${c}.json`))[`${from}|${to}`];
+      const parts = plan ? planMorph(a, b, plan, req.points) : null;
+      if (parts) rings.push([from, to, parts]);
+      else if (canMorph(a, b)) {
+        const ra = resample(mainRing(a)!, req.points);
+        rings.push([from, to, [[flat(ra), flat(align(ra, resample(mainRing(b)!, req.points)))]]]);
+      }
     }
     scope.postMessage(
       { id: req.id, type: 'morph', rings } satisfies WorkerResponse,
-      rings.flatMap((r) => [r[2].buffer, r[3].buffer]),
+      rings.flatMap((r) => r[2].flatMap(([x, y]) => [x.buffer, y.buffer])),
     );
   }
 }

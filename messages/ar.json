@@ -895,6 +895,16 @@
       "ar": "لم تُنشر أشرطة العصور بعد.",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "animations": {
+      "en": "Animations",
+      "ar": "الحركة",
+      "reviewed": false
+    },
+    "animationsHint": {
+      "en": "Decorative animation on or off (always off when your system asks for reduced motion)",
+      "ar": "تشغيل الحركة الزخرفية أو إيقافها (تبقى متوقفة إذا طلب نظامك تقليل الحركة)",
+      "reviewed": false
     }
   },
   "country": {
@@ -1566,6 +1576,38 @@
         "ar": "{n} مصدر",
         "reviewed": false,
         "notes": "CLDR plural category \"other\". {n} is the count."
+      }
+    },
+    "storySteps": {
+      "zero": {
+        "en": "{n} steps",
+        "ar": "لا خطوات",
+        "reviewed": false
+      },
+      "one": {
+        "en": "{n} step",
+        "ar": "خطوة واحدة",
+        "reviewed": false
+      },
+      "two": {
+        "en": "{n} steps",
+        "ar": "خطوتان",
+        "reviewed": false
+      },
+      "few": {
+        "en": "{n} steps",
+        "ar": "{n} خطوات",
+        "reviewed": false
+      },
+      "many": {
+        "en": "{n} steps",
+        "ar": "{n} خطوة",
+        "reviewed": false
+      },
+      "other": {
+        "en": "{n} steps",
+        "ar": "{n} خطوة",
+        "reviewed": false
       }
     }
   },
@@ -2421,6 +2463,58 @@
       "ar": "نص القرآن: <tanzil>مشروع تنزيل</tanzil> (الرسم العثماني). يُجلب من <api>api.alquran.cloud</api> عند الطلب، ولا يخزّنه الأطلس.",
       "reviewed": false,
       "notes": "Needs translation."
+    }
+  },
+  "story": {
+    "stories": {
+      "en": "Stories",
+      "ar": "قصص",
+      "reviewed": false
+    },
+    "loading": {
+      "en": "Loading…",
+      "ar": "جارٍ التحميل…",
+      "reviewed": false
+    },
+    "none": {
+      "en": "[NO DATA]",
+      "ar": "[لا توجد بيانات]",
+      "reviewed": false
+    },
+    "step": {
+      "en": "Step {n} of {total}",
+      "ar": "الخطوة {n} من {total}",
+      "reviewed": false
+    },
+    "prev": {
+      "en": "Previous",
+      "ar": "السابق",
+      "reviewed": false
+    },
+    "next": {
+      "en": "Next",
+      "ar": "التالي",
+      "reviewed": false
+    },
+    "play": {
+      "en": "Play story",
+      "ar": "تشغيل القصة",
+      "reviewed": false
+    },
+    "pause": {
+      "en": "Pause story",
+      "ar": "إيقاف القصة",
+      "reviewed": false
+    },
+    "close": {
+      "en": "Close story",
+      "ar": "إغلاق القصة",
+      "reviewed": false
+    },
+    "note": {
+      "en": "Each caption is the title and summary of the sourced record the step shows.",
+      "ar": "كل تعليق هو عنوان السجل الموثّق الذي تعرضه الخطوة وملخّصه.",
+      "reviewed": false
     }
   }
 }

@@ -108,6 +108,7 @@ export const DATA_TABLES = [
   'country_periods',
   'historical_capitals',
   'images',
+  'stories',
 ];
 
 /** @typedef {{ en: string; ar: string | null; ar_reviewed: boolean }} DataText */

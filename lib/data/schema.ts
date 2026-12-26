@@ -700,6 +700,48 @@ export const sourceChunk = z
   })
   .strict();
 
+/**
+ * A story (phase 12): a sequence of map/time states. A step's caption is never written here:
+ * it comes from the record the step refers to (an event's title and summary, an era band's
+ * or a polity's name), so every caption is as sourced as that record. A step whose record is
+ * hidden (a religious draft) is left out until the record is approved.
+ */
+export const storyStep = z
+  .object({
+    id: slug,
+    ref: z.discriminatedUnion('table', [
+      z.object({ table: z.literal('events'), id: slug }).strict(),
+      z.object({ table: z.literal('era_bands'), id: slug }).strict(),
+      z.object({ table: z.literal('polities'), id: slug }).strict(),
+    ]),
+    /** When to show; default: the record's start. */
+    at: timeValue.nullable().default(null),
+    /** Camera (world map only); default: the event's place, else no move. */
+    camera: z
+      .object({
+        lon: z.number().min(-180).max(180),
+        lat: z.number().min(-85).max(85),
+        zoom: z.number().min(0).max(12),
+      })
+      .strict()
+      .nullable()
+      .default(null),
+    focus: z.enum(['all', 'islam', 'prophets']).nullable().default(null),
+    /** Outline this polity on the map (and say whose it is). */
+    polity_id: slug.nullable().default(null),
+  })
+  .strict();
+
+export const story = z
+  .object({
+    id: slug,
+    title: localized,
+    steps: z.array(storyStep).min(2),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
 export const tables = {
   sources: z.array(source),
   polities: z.array(polity),
@@ -715,6 +757,7 @@ export const tables = {
   muslim_rule: z.array(muslimRule),
   focus_places: z.array(focusPlace),
   sacred_sequence: z.array(sacredEntry),
+  stories: z.array(story),
 } as const;
 
 export type TableName = keyof typeof tables;
@@ -732,6 +775,8 @@ export type HistoricalCapital = z.infer<typeof historicalCapital>;
 export type EraBand = z.infer<typeof eraBand>;
 export type MuslimRule = z.infer<typeof muslimRule>;
 export type FocusPlace = z.infer<typeof focusPlace>;
+export type Story = z.infer<typeof story>;
+export type StoryStep = z.infer<typeof storyStep>;
 export type SourceChunk = z.infer<typeof sourceChunk>;
 export type Localized = z.infer<typeof localized>;
 export type ImportedName = z.infer<typeof importedName>;
@@ -752,4 +797,5 @@ export interface Dataset {
   muslim_rule: MuslimRule[];
   focus_places: FocusPlace[];
   sacred_sequence: SacredEntry[];
+  stories: Story[];
 }

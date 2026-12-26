@@ -16,14 +16,18 @@ export interface AtlasState extends Omit<UrlState, 'polity'> {
   figureRequest: { id: string; seq: number } | null;
   openFigure: (id: string) => void;
   /** An event to open in the Chronicle (seq changes on every request). */
-  eventRequest: { id: string; seq: number } | null;
+  /** `focus: false` (story mode): show the event without moving keyboard focus there. */
+  eventRequest: { id: string; seq: number; focus?: boolean } | null;
   /** The event open in the Chronicle (the map outlines its region), until closed. */
   selectedEvent: string | null;
-  openEvent: (id: string) => void;
+  openEvent: (id: string, opts?: { focus?: boolean }) => void;
   closeEvent: () => void;
   /** The timeline is playing (Play button): time advances one step at a time. */
   playing: boolean;
   setPlaying: (playing: boolean) => void;
+  /** Story mode (phase 12): which story and step is open, or null. Not in the URL. */
+  story: { id: string; step: number } | null;
+  setStory: (story: { id: string; step: number } | null) => void;
   /** Where the map camera should fly (seq changes on every request). */
   camera: CameraRequest | null;
   flyTo: (lon: number, lat: number) => void;
@@ -55,14 +59,22 @@ export function createAtlasStore(initial: UrlState) {
     openFigure: (id) => set({ figureRequest: { id, seq: (get().figureRequest?.seq ?? 0) + 1 } }),
     eventRequest: null,
     selectedEvent: null,
-    openEvent: (id) =>
-      set({ eventRequest: { id, seq: (get().eventRequest?.seq ?? 0) + 1 }, selectedEvent: id }),
+    openEvent: (id, opts) =>
+      set({
+        eventRequest: { id, seq: (get().eventRequest?.seq ?? 0) + 1, focus: opts?.focus ?? true },
+        selectedEvent: id,
+      }),
     closeEvent: () => {
       if (get().selectedEvent !== null) set({ selectedEvent: null });
     },
     playing: false,
     setPlaying: (playing) => {
       if (get().playing !== playing) set({ playing });
+    },
+    story: null,
+    setStory: (story) => {
+      const s = get().story;
+      if (s?.id !== story?.id || s?.step !== story?.step) set({ story });
     },
     camera: null,
     flyTo: (lon, lat) =>

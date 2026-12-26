@@ -6,6 +6,7 @@
  * (300 ms) or, for one polity changing shape, morph; both are skipped while scrubbing and
  * under reduced motion.
  */
+import { MapFx } from './mapFx';
 import maplibregl, {
   type ExpressionSpecification,
   type FilterSpecification,
@@ -291,7 +292,7 @@ export class MapController {
   private loadingKey: string | null = null;
   private status: MapStatus = 'loading';
   private tweens: { slot: SlotName; id: string; from: number; to: number }[] = [];
-  private morphs: { to: string; a: Float64Array; b: Float64Array; k: string }[] = [];
+  private morphs: { to: string; parts: [Float64Array, Float64Array][]; k: string }[] = [];
   private animStart = 0;
   private raf = 0;
   private labelRaf = 0;
@@ -302,6 +303,29 @@ export class MapController {
   private region: GeoJSON.FeatureCollection | null = null;
   private capitalsKey = '';
   private destroyed = false;
+  private fx: MapFx | null = null;
+  private playing = false;
+
+  private effects(): MapFx {
+    this.fx ??= new MapFx(this.map, {
+      capitalOf: (polity, year) => {
+        const meta = this.o.meta.polities[polity];
+        const c = meta ? capitalsAt(meta, year)[0] : undefined;
+        return c ? [c[2], c[3]] : null;
+      },
+      colorOf: (polity) => colors[this.o.meta.polities[polity]?.[2] ?? 'bronze'],
+      fixedCamera: !!this.o.country,
+    });
+    this.fx.setEnabled(!this.o.reducedMotion);
+    this.fx.setPlaying(this.playing);
+    return this.fx;
+  }
+
+  /** Play state (camera drift follows the change only while playing). */
+  setPlaying(on: boolean) {
+    this.playing = on;
+    this.fx?.setPlaying(on);
+  }
 
   constructor(private o: ControllerOptions) {
     this.worker = new Worker(new URL('../../lib/map/geo.worker.ts', import.meta.url), {
@@ -364,6 +388,7 @@ export class MapController {
       this.setSelected(this.selected);
       this.applyLayers();
       void this.apply();
+      this.updateTrips();
     });
     this.map.on('move', () => this.scheduleLabels());
     this.map.on('moveend', () => {
@@ -404,6 +429,28 @@ export class MapController {
     this.lastChange = now;
     this.year = year;
     void this.apply();
+    this.updateTrips();
+  }
+
+  private trips: import('./tripsFx').TripsFx | null = null;
+  private tripsLoading = false;
+
+  /** Travellers on the roads: Roads layer on, motion enabled, a pack in force (lazy chunk). */
+  private updateTrips() {
+    const show = this.ready && this.layers.routes && !this.o.reducedMotion && this.year !== null;
+    if (this.trips) {
+      void this.trips.update(this.year, show);
+      return;
+    }
+    if (!show || this.tripsLoading) return;
+    this.tripsLoading = true;
+    void import('./tripsFx').then(({ TripsFx }) => {
+      if (this.destroyed) return;
+      this.trips = new TripsFx(this.map, (n) => {
+        this.o.container.dataset.trips = String(n);
+      });
+      this.updateTrips();
+    });
   }
 
   setSelected(polity: string | null) {
@@ -423,6 +470,7 @@ export class MapController {
   setLayer(layer: 'empires' | 'cities' | 'routes', on: boolean) {
     this.layers[layer] = on;
     if (this.ready) this.applyLayers();
+    this.updateTrips();
   }
 
   private overlays: OverlayLayers | null = null;
@@ -458,6 +506,8 @@ export class MapController {
 
   setReducedMotion(on: boolean) {
     this.o.reducedMotion = on;
+    this.fx?.setEnabled(!on);
+    this.updateTrips();
   }
 
   /** Fly to a point (a figure's capital), keeping at least regional zoom. Jumps under reduced motion. */
@@ -626,6 +676,8 @@ export class MapController {
     this.destroyed = true;
     cancelAnimationFrame(this.raf);
     cancelAnimationFrame(this.labelRaf);
+    this.fx?.destroy();
+    this.trips?.destroy();
     this.worker.terminate();
     for (const s of Object.values(this.slots)) if (s.url) URL.revokeObjectURL(s.url);
     this.map.remove();
@@ -762,7 +814,12 @@ export class MapController {
     const prev = this.slots[this.active];
     this.finishAnimation();
     this.map.removeFeatureState({ source: next.name });
-    if (next.url) URL.revokeObjectURL(next.url);
+    // Revoke the slot's previous file later: during Play a newer file can replace it before
+    // MapLibre has fetched it, and an immediate revoke made that fetch fail (console errors).
+    if (next.url) {
+      const old = next.url;
+      setTimeout(() => URL.revokeObjectURL(old), 10_000);
+    }
     next.url = URL.createObjectURL(blob);
     next.key = key;
     next.lod = lod;
@@ -860,21 +917,27 @@ export class MapController {
     };
     const ins = byPolity(into, entering);
     const outs = byPolity(from, exiting);
-    const pairs: [string, string][] = [];
+    const pairs: [string, string, number][] = [];
     for (const [p, a] of outs) {
       const b = ins.get(p);
-      if (a.length === 1 && b?.length === 1) pairs.push([a[0]!, b[0]!]);
+      if (a.length === 1 && b?.length === 1)
+        pairs.push([a[0]!, b[0]!, Math.floor(into.props.get(b[0]!)!.s / 100)]);
     }
     const morphs: typeof this.morphs = [];
     if (pairs.length) {
       const res = await Promise.race([
-        this.ask({ type: 'morph', pairs, points: MORPH_POINTS }),
+        this.ask({
+          type: 'morph',
+          pairs,
+          points: MORPH_POINTS,
+          planBase: `${GEO_BASE}/morph/lod${into.lod}`,
+        }),
         new Promise<null>((r) => setTimeout(() => r(null), 80)),
       ]);
       if (res?.type === 'morph')
-        for (const [a, b, ra, rb] of res.rings) {
+        for (const [a, b, parts] of res.rings) {
           const p = into.props.get(b)!.p;
-          morphs.push({ to: b, a: ra, b: rb, k: colors[this.o.meta.polities[p]?.[2] ?? 'bronze'] });
+          morphs.push({ to: b, parts, k: colors[this.o.meta.polities[p]?.[2] ?? 'bronze'] });
           this.state(from.name, a, 0);
           exiting.splice(exiting.indexOf(a), 1);
           entering.splice(entering.indexOf(b), 1);
@@ -913,20 +976,23 @@ export class MapController {
       } else
         src.setData({
           type: 'FeatureCollection',
-          features: this.morphs.map((m) => {
-            const ring: number[][] = [];
-            for (let k = 0; k < m.a.length; k += 2)
-              ring.push([
-                m.a[k]! + (m.b[k]! - m.a[k]!) * t,
-                m.a[k + 1]! + (m.b[k + 1]! - m.a[k + 1]!) * t,
-              ]);
-            ring.push(ring[0]!);
-            return {
-              type: 'Feature',
-              properties: { k: m.k },
-              geometry: { type: 'Polygon', coordinates: [ring] },
-            };
-          }),
+          features: this.morphs.map((m) => ({
+            type: 'Feature',
+            properties: { k: m.k },
+            geometry: {
+              type: 'MultiPolygon',
+              coordinates: m.parts.map(([pa, pb]) => {
+                const ring: number[][] = [];
+                for (let k = 0; k < pa.length; k += 2)
+                  ring.push([
+                    pa[k]! + (pb[k]! - pa[k]!) * t,
+                    pa[k + 1]! + (pb[k + 1]! - pa[k + 1]!) * t,
+                  ]);
+                ring.push(ring[0]!);
+                return [ring];
+              }),
+            },
+          })),
         });
     }
     if (last) {
@@ -976,6 +1042,13 @@ export class MapController {
       if (this.destroyed) return;
       const shown = this.shown();
       this.updateCapitals(shown);
+      if (this.ready) {
+        const fx = this.effects();
+        fx.onShown(shown, this.year, this.scrubbing);
+        const box = this.o.container.dataset;
+        if (box.fxWaves !== String(fx.wavesStarted)) box.fxWaves = String(fx.wavesStarted);
+        if (box.fxDrifts !== String(fx.drifts)) box.fxDrifts = String(fx.drifts);
+      }
       this.scheduleLabels();
       const status = this.year === null ? 'empty' : this.status;
       const key = `${this.year}|${status}|${shown.map((p) => p.id).join(',')}`;

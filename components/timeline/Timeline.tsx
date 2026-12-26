@@ -4,7 +4,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Button } from '@/components/ui/Button';
 import { Chip } from '@/components/ui/Chip';
-import { MinusIcon, PlusIcon } from '@/components/ui/icons';
+import { MinusIcon, MotionIcon, PlusIcon } from '@/components/ui/icons';
 import { dirFor, type Locale } from '@/i18n/routing';
 import { colors } from '@/lib/design/tokens';
 import { ui } from '@/lib/i18n/catalog';
@@ -30,6 +30,9 @@ import { TimeLabel } from '@/components/shell/TimeLabel';
 import { useElementWidth, useTextMeasure } from './hooks';
 import type { TimelineEra, TimelineMarker } from '@/lib/data/timelineLane';
 import { MarkerLane } from './MarkerLane';
+import { useHandleSpring } from './useHandleSpring';
+import { StoryMenu } from '@/components/story/StoryMenu';
+import { setMotionSetting, useMotion, useMotionSetting } from '@/lib/motion/settings';
 import { FigureLane, useRulerLaneTitle } from './FigureLane';
 import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
 import { useCountry } from '@/lib/country/context';
@@ -233,6 +236,15 @@ export function Timeline({
   ];
 
   const handleF = toViewFraction(view, p);
+  const motion = useMotion();
+  const motionSetting = useMotionSetting();
+  const handleLine = useRef<HTMLDivElement>(null);
+  const handleMark = useRef<HTMLSpanElement>(null);
+  useHandleSpring([handleLine, handleMark], handleF * width, {
+    enabled: motion,
+    rtl: dir === 'rtl',
+    dragging,
+  });
   const seamF = toViewFraction(view, SEAM);
 
   return (
@@ -258,7 +270,8 @@ export function Timeline({
           ))}
         </div>
         <TimeLabel className="t-display-md order-first w-full text-center text-(--accent-strong) sm:order-none sm:w-auto" />
-        <div className="flex gap-1.5">
+        {/* Wraps (right-aligned) rather than overflowing when a long deep-time label takes the row. */}
+        <div className="flex flex-wrap justify-end gap-1.5">
           <Button
             variant="secondary"
             className="gap-2 px-3"
@@ -270,6 +283,18 @@ export function Timeline({
             {playing ? <PauseIcon /> : <PlayIcon />}
             <span className="t-label">{playing ? t('pause') : t('play')}</span>
           </Button>
+          <Button
+            variant="secondary"
+            className="px-0 aria-pressed:border-(--accent) aria-pressed:text-(--accent-strong)"
+            aria-label={t('animations')}
+            aria-pressed={motionSetting}
+            onClick={() => setMotionSetting(!motionSetting)}
+            data-testid="motion-toggle"
+            title={t('animationsHint')}
+          >
+            <MotionIcon />
+          </Button>
+          <StoryMenu />
           <Button
             variant="secondary"
             className="px-0"
@@ -411,7 +436,7 @@ export function Timeline({
               return (
                 <li
                   key={b.id}
-                  className="t-caption absolute inset-y-0.5 overflow-hidden border-t-2 bg-(--bg) px-1 leading-6 whitespace-nowrap text-(--fg)"
+                  className="fx-era t-caption absolute inset-y-0.5 overflow-hidden border-t-2 bg-(--bg) px-1 leading-6 whitespace-nowrap text-(--fg)"
                   style={{
                     insetInlineStart: pct(f0),
                     width: `calc(${pct(f1 - f0)} - 1px)`,
@@ -461,7 +486,7 @@ export function Timeline({
               className="pointer-events-none absolute inset-y-0 z-10 w-0"
               style={{ insetInlineStart: pct(handleF) }}
             >
-              <div className="absolute inset-y-0 -ms-px w-0.5 bg-gold-bright" />
+              <div ref={handleLine} className="absolute inset-y-0 -ms-px w-0.5 bg-gold-bright" />
               <div
                 ref={handleRef}
                 role="slider"
@@ -477,7 +502,10 @@ export function Timeline({
                 data-testid="timeline-handle"
                 className="pointer-events-auto absolute top-0 -ms-[1.375rem] grid size-11 cursor-grab place-items-center rounded-full outline-offset-0 active:cursor-grabbing"
               >
-                <span className="size-4 rotate-45 border-2 border-obsidian bg-gold-bright shadow-[0_0_0_1px_var(--color-gold)]" />
+                <span
+                  ref={handleMark}
+                  className="size-4 rotate-45 border-2 border-obsidian bg-gold-bright shadow-[0_0_0_1px_var(--color-gold)]"
+                />
               </div>
             </div>
           ) : null}

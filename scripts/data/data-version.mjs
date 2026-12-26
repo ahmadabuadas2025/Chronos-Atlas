@@ -21,7 +21,7 @@ import { CLIOPATRIA, ROOT } from './cliopatria.mjs';
 export const ENCODING_VERSION = 1;
 
 export function geoVersion() {
-  const src = ['build-geo.mjs', 'cliopatria.mjs']
+  const src = ['build-geo.mjs', 'cliopatria.mjs', 'morph-match.mjs']
     .map((f) => readFileSync(join(ROOT, 'scripts', 'data', f), 'utf8'))
     .join('');
   return createHash('sha256')

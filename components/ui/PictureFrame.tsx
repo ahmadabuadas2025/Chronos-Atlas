@@ -1,5 +1,6 @@
 import type { Locale } from '@/i18n/routing';
 import { uiLabels } from '@/lib/design/labels';
+import { InkImage } from './InkImage';
 
 export interface PictureFrameProps {
   src: string;
@@ -30,15 +31,12 @@ export function PictureFrame({
   return (
     <figure className="max-w-sm">
       <div className="border-4 border-double border-(--line) p-1.5">
-        {/* Plain img: sources are mixed (local, Wikimedia), and we never crop credited art. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <InkImage
           src={src}
           alt={alt}
           width={width}
           height={height}
           className="block h-auto w-full"
-          loading="lazy"
         />
       </div>
       <figcaption className="mt-2">

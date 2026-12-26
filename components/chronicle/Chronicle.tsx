@@ -164,7 +164,7 @@ const ChronicleView = memo(function ChronicleView({
     if (!eventRequest) return;
     setTab('overview');
     setOpenEvent(eventRequest.id);
-    focusEvent.current = true;
+    focusEvent.current = eventRequest.focus !== false;
   }, [eventRequest]);
   // Focus moves to the opened event's title once it is on screen (once per request).
   useEffect(() => {

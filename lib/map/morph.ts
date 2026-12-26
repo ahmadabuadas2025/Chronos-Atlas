@@ -117,3 +117,59 @@ export function morph(a: number[][][][], b: number[][][][], n = 160): Morph {
     },
   };
 }
+
+/** Centre of mass of a ring (falls back to the mean of its points). */
+export function centroid(ring: Ring): [number, number] {
+  let a = 0;
+  let cx = 0;
+  let cy = 0;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [x0, y0] = ring[j]!;
+    const [x1, y1] = ring[i]!;
+    const c = x0! * y1! - x1! * y0!;
+    a += c;
+    cx += (x0! + x1!) * c;
+    cy += (y0! + y1!) * c;
+  }
+  if (Math.abs(a) < 1e-12) {
+    const n = ring.length || 1;
+    return [ring.reduce((s, p) => s + p[0]!, 0) / n, ring.reduce((s, p) => s + p[1]!, 0) / n];
+  }
+  return [cx / (3 * a), cy / (3 * a)];
+}
+
+/** One part of a planned morph: start and end rings, flat [x0, y0, x1, y1, …], same length. */
+export type MorphPart = [Float64Array, Float64Array];
+
+/**
+ * A morph from a build-time plan (scripts/data/morph-match.mjs): pairs of part indexes,
+ * -1 = no partner (the part grows from, or shrinks to, its own centre). Each part gets
+ * points in proportion to its size, `points` for a part as large as the whole shape.
+ * Returns null if the plan does not fit the geometries (stale file).
+ */
+export function planMorph(
+  a: number[][][][],
+  b: number[][][][],
+  plan: readonly number[],
+  points: number,
+): MorphPart[] | null {
+  const outer = (c: number[][][][], i: number) => c[i]?.[0];
+  const total = (c: number[][][][]) => c.reduce((s, p) => s + Math.abs(area(p[0] ?? [])), 0) || 1;
+  const [ta, tb] = [total(a), total(b)];
+  const parts: MorphPart[] = [];
+  for (let k = 0; k < plan.length; k += 2) {
+    const ia = plan[k]!;
+    const ib = plan[k + 1]!;
+    const ra = ia >= 0 ? outer(a, ia) : null;
+    const rb = ib >= 0 ? outer(b, ib) : null;
+    if ((ia >= 0 && !ra) || (ib >= 0 && !rb) || (!ra && !rb)) return null;
+    const share = Math.max(ra ? Math.abs(area(ra)) / ta : 0, rb ? Math.abs(area(rb)) / tb : 0);
+    const n = Math.max(12, Math.min(points, Math.round(points * Math.sqrt(share))));
+    const sa = ra ? resample(ra, n) : null;
+    const sb = rb ? resample(rb, n) : null;
+    const from = sa ?? Array.from({ length: n }, () => centroid(rb!));
+    const to = sb ? (sa ? align(sa, sb) : sb) : Array.from({ length: n }, () => centroid(ra!));
+    parts.push([Float64Array.from(from.flat()), Float64Array.from(to.flat())]);
+  }
+  return parts;
+}

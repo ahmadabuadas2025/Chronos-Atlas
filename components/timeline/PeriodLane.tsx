@@ -101,10 +101,7 @@ export const BandLane = memo(function BandLane({
   const tRoot = useTranslations();
   const store = useAtlasStoreApi();
 
-  const rows = useMemo(
-    () => packPeriods(bands, maxRows, handover),
-    [bands, maxRows, handover],
-  );
+  const rows = useMemo(() => packPeriods(bands, maxRows, handover), [bands, maxRows, handover]);
   const placed = useMemo(() => {
     if (width <= 0) return [];
     const xs = rows.flatMap((it) => {
@@ -199,7 +196,7 @@ export const BandLane = memo(function BandLane({
                 ) : null}
                 <span
                   aria-hidden="true"
-                  className={`absolute h-1.5 border-x border-obsidian opacity-90 group-hover:opacity-100 ${more ? 'bg-[repeating-linear-gradient(90deg,currentColor_0_3px,transparent_3px_5px)]' : ''}`}
+                  className={`fx-band absolute h-1.5 border-x border-obsidian opacity-90 group-hover:opacity-100 ${more ? 'bg-[repeating-linear-gradient(90deg,currentColor_0_3px,transparent_3px_5px)]' : ''}`}
                   style={{
                     insetInlineStart: 0,
                     width: x.m1 - x.m0,

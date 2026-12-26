@@ -186,6 +186,124 @@ body {
   }
 }
 
+/* Phase 12 motion effects. Only with <html data-motion="on"> (lib/motion/settings.ts: the
+   Animations toggle on and no reduced-motion request). They use the individual transform
+   properties (scale), so they never fight the Tailwind rotate/translate already on an element. */
+@keyframes fx-pop {
+  0% {
+    scale: 0;
+    opacity: 0;
+  }
+  60% {
+    scale: 1.35;
+    opacity: 1;
+  }
+  100% {
+    scale: 1;
+  }
+}
+[data-motion='on'] .fx-tick {
+  animation: fx-pop 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+[data-motion='on'] .fx-band {
+  transition: scale 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+[data-motion='on'] .group:hover .fx-band,
+[data-motion='on'] .group:focus-visible .fx-band {
+  scale: 1 2.2;
+}
+[data-motion='on'] .fx-era {
+  transition:
+    border-top-width 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 220ms;
+}
+[data-motion='on'] .fx-era:hover {
+  border-top-width: 7px;
+  background-color: color-mix(in oklab, var(--bg) 85%, var(--color-gold) 15%);
+}
+
+/* Odometer digits in the time label (components/shell/TimeLabel.tsx). */
+.odo-cell {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  line-height: inherit;
+}
+.odo {
+  display: inline-block;
+  position: relative;
+}
+.odo[data-prev]::before {
+  content: attr(data-prev);
+  position: absolute;
+  inset-inline-start: 0;
+}
+@keyframes odo-up {
+  from {
+    translate: 0 100%;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+@keyframes odo-down {
+  from {
+    translate: 0 -100%;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+[data-motion='on'] .odo[data-roll='up'] {
+  animation: odo-up 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+[data-motion='on'] .odo[data-roll='up']::before {
+  top: -100%;
+}
+[data-motion='on'] .odo[data-roll='down'] {
+  animation: odo-down 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+[data-motion='on'] .odo[data-roll='down']::before {
+  top: 100%;
+}
+.odo:not([data-roll])::before,
+[data-motion='off'] .odo::before {
+  display: none;
+}
+
+/* Ink on parchment: credited pictures appear as if the ink soaks in (components/ui/PictureFrame). */
+@keyframes fx-ink {
+  0% {
+    mask-size: 0% 0%;
+    filter: sepia(1) contrast(0.6) brightness(1.15);
+    opacity: 0.2;
+  }
+  55% {
+    filter: sepia(0.7) contrast(0.85);
+    opacity: 1;
+  }
+  100% {
+    mask-size: 320% 320%;
+    filter: none;
+  }
+}
+[data-motion='on'] .fx-ink[data-loaded='true'] {
+  mask-image: radial-gradient(
+    closest-side,
+    #000 0%,
+    #000 55%,
+    rgb(0 0 0 / 0.6) 66%,
+    transparent 74%
+  );
+  mask-repeat: no-repeat;
+  mask-position: 50% 50%;
+  mask-size: 320% 320%;
+  animation: fx-ink 1100ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+[data-motion='on'] .fx-ink[data-loaded='false'] {
+  opacity: 0;
+}
+
 /* World map polity labels (components/map/controller.ts): DOM, with a dark halo. */
 .map-label {
   position: absolute;

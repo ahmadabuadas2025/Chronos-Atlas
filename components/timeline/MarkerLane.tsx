@@ -151,7 +151,7 @@ export function MarkerLane({
                 data-testid={`marker-${m.id}`}
               >
                 <span
-                  className="size-2.5 rotate-45 border border-gold bg-obsidian"
+                  className="fx-tick size-2.5 rotate-45 border border-gold bg-obsidian"
                   aria-hidden="true"
                 />
               </button>

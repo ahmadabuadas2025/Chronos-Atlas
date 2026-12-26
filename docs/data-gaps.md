@@ -87,6 +87,27 @@ Last updated 2026-12-18.
   Fifteenth Dynasty/Hyksos (their Cliopatria shapes do not contain Avaris) and the Muhammad Ali
   dynasty 1805–65 (Wikidata gives Cairo then only as a province's seat): data gaps, not hand-fixed.
 
+## Animation and stories (phase 12)
+
+- **Travellers on the roads** are a picture of movement along sourced road lines (Itiner-e,
+  Pažout's Bilād al-Šām roads, al-Ṯurayyā when enabled), not a record of any journey, trade
+  volume or speed. Silk Road and Indian Ocean routes still have no sourced dataset, so they carry
+  no travellers.
+- **Camera drift and conquest waves** use the difference between two Cliopatria snapshots
+  (areas in km²), never an interpolation; a wave starts only at a capital that is in the data.
+- **Stories** contain no prose of their own: each caption is the referenced record's title and
+  summary. Seven deep-time events were added for them, each from a paper's abstract (DOIs checked
+  on Crossref): early dinosaurs about 230 Ma (Martínez et al., Science 2011), Jurassic base
+  201.4 ± 0.2 Ma and Cretaceous base about 145 Ma (ICS chart; the latter marked approximate),
+  Misliya 177–194 ka (Hershkovitz et al., Science 2018), Madjedbebe about 65 ka (Clarkson et al.,
+  Nature 2017), Bacho Kiro before 45 ka (Hublin et al., Nature 2020), White Sands 23–21 ka
+  (Bennett et al., Science 2021). The end-Triassic date (Blackburn et al. 2013) was left out: the
+  abstract gives no number. Places are null (no sourced coordinates were added). Their Arabic
+  is unreviewed (`ar_reviewed: false`).
+- "Rise of Islam" has 12 steps; the four about the Prophet ﷺ (first revelation, Hijra, conquest of
+  Mecca, his death) are religious records and stay hidden until approved, so production shows 8.
+  There is no event record for 711 or 750 yet: those steps use the al-Andalus and Abbasid era bands.
+
 ## Sacred lane order (phase 10 follow-up)
 
 - Order = the chapter order of Ibn Kathīr's Qaṣaṣ al-Anbiyāʾ, ed. Muṣṭafā ʿAbd al-Wāḥid,

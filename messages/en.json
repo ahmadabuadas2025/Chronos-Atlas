@@ -201,7 +201,9 @@
     "play": "Play",
     "pause": "Pause",
     "laneIslamicEras": "Islamic eras",
-    "noIslamicEras": "No era bands published yet."
+    "noIslamicEras": "No era bands published yet.",
+    "animations": "Animations",
+    "animationsHint": "Decorative animation on or off (always off when your system asks for reduced motion)"
   },
   "country": {
     "title": "Country view",
@@ -348,6 +350,14 @@
       "few": "{n} sources",
       "many": "{n} sources",
       "other": "{n} sources"
+    },
+    "storySteps": {
+      "zero": "{n} steps",
+      "one": "{n} step",
+      "two": "{n} steps",
+      "few": "{n} steps",
+      "many": "{n} steps",
+      "other": "{n} steps"
     }
   },
   "time": {
@@ -541,5 +551,17 @@
     "error": "[NO DATA] The verses could not be loaded. The link opens them on quran.com.",
     "more": "Continue on quran.com",
     "credit": "Qur'an text: <tanzil>Tanzil Project</tanzil> (Uthmani script). English translation: Saheeh International. Fetched from <api>api.alquran.cloud</api> when you ask; not stored by the atlas."
+  },
+  "story": {
+    "stories": "Stories",
+    "loading": "Loading…",
+    "none": "[NO DATA]",
+    "step": "Step {n} of {total}",
+    "prev": "Previous",
+    "next": "Next",
+    "play": "Play story",
+    "pause": "Pause story",
+    "close": "Close story",
+    "note": "Each caption is the title and summary of the sourced record the step shows."
   }
 }

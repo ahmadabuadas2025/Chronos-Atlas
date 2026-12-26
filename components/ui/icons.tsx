@@ -49,3 +49,23 @@ export function MinusIcon({ className = 'size-5' }: { className?: string }) {
     </svg>
   );
 }
+
+/** Motion setting: three arcs of a ripple. */
+export function MotionIcon({ className = 'size-5' }: { className?: string }) {
+  return (
+    <svg {...svgProps} className={className}>
+      <circle cx="6" cy="12" r="1.6" />
+      <path d="M10 8.5a5 5 0 0 1 0 7M13.5 6a8.5 8.5 0 0 1 0 12M17 3.5a12 12 0 0 1 0 17" />
+    </svg>
+  );
+}
+
+/** Stories: an open book. */
+export function BookIcon({ className = 'size-5' }: { className?: string }) {
+  return (
+    <svg {...svgProps} className={className}>
+      <path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z" />
+      <path d="M12 6.5v13" />
+    </svg>
+  );
+}

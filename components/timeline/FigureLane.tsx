@@ -183,7 +183,7 @@ export const FigureLane = memo(function FigureLane({
                 {kind === 'rulers' ? (
                   <span
                     aria-hidden="true"
-                    className="absolute h-1 opacity-90"
+                    className="fx-band absolute h-1 opacity-90"
                     style={{
                       insetInlineStart: p.m0 - x0,
                       width: p.m1 - p.m0,
@@ -209,7 +209,7 @@ export const FigureLane = memo(function FigureLane({
                           key={i}
                           aria-hidden="true"
                           data-attested={p.it.attested ? 'true' : 'false'}
-                          className="absolute size-2 -translate-x-1/2 rounded-full border rtl:translate-x-1/2"
+                          className="fx-tick absolute size-2 -translate-x-1/2 rounded-full border rtl:translate-x-1/2"
                           style={{
                             insetInlineStart: x - x0,
                             top: MARK_TOP - 0.5,
