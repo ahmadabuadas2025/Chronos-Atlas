@@ -15,6 +15,7 @@ on:
       - 'scripts/data/build-geo.mjs'
       - 'scripts/data/cliopatria.mjs'
       - 'scripts/data/data-version.mjs'
+      - 'scripts/data/morph-match.mjs'
       - 'public/data/overlays/**'
       - 'lib/data/cdn.generated.json'
       - '.github/workflows/data-cdn.yml'
@@ -28,7 +29,12 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    # Secrets mapped to env once; steps test env (secrets cannot be read in `if:`).
     env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
       AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       AWS_DEFAULT_REGION: auto
@@ -36,33 +42,38 @@ jobs:
       BUCKET: ${{ secrets.R2_BUCKET }}
       CACHE: public, max-age=31536000, immutable
     steps:
+      # Names only, never values.
       - name: R2 configured?
         id: cfg
         run: |
-          if [ -n "$BUCKET" ] && [ -n "$AWS_ACCESS_KEY_ID" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
-          else echo "::notice::R2 secrets are not set; nothing published."; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+          missing=""
+          for n in R2_ACCOUNT_ID R2_ACCESS_KEY_ID R2_SECRET_ACCESS_KEY R2_BUCKET; do
+            if [ -z "${!n}" ]; then missing="$missing $n"; fi
+          done
+          if [ -z "$missing" ]; then echo "All four R2 secrets are set."; echo "ok=true" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Empty R2 secrets:$missing. Nothing published."; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
 
       - uses: actions/checkout@v4
-        if: steps.cfg.outputs.ok == 'true'
+        if: env.R2_BUCKET != '' && steps.cfg.outputs.ok == 'true'
 
       - uses: actions/setup-node@v4
-        if: steps.cfg.outputs.ok == 'true'
+        if: env.R2_BUCKET != '' && steps.cfg.outputs.ok == 'true'
         with:
           node-version: 22
           cache: npm
 
-      - if: steps.cfg.outputs.ok == 'true'
+      - if: env.R2_BUCKET != '' && steps.cfg.outputs.ok == 'true'
         run: npm ci
 
       - name: Versions (and check the committed ones are current)
-        if: steps.cfg.outputs.ok == 'true'
+        if: env.R2_BUCKET != '' && steps.cfg.outputs.ok == 'true'
         id: v
         run: |
           node scripts/data/data-version.mjs --check
           node scripts/data/data-version.mjs --print | tr ' ' '\n' >> "$GITHUB_OUTPUT"
 
       - name: Already published?
-        if: steps.cfg.outputs.ok == 'true'
+        if: env.R2_BUCKET != '' && steps.cfg.outputs.ok == 'true'
         id: have
         run: |
           has() { aws s3api head-object --endpoint-url "$ENDPOINT" --bucket "$BUCKET" --key "$1" >/dev/null 2>&1 && echo true || echo false; }
@@ -70,19 +81,19 @@ jobs:
           echo "overlays=$(has overlays/${{ steps.v.outputs.overlays }}/manifest.json)" >> "$GITHUB_OUTPUT"
 
       - name: Cache Cliopatria download
-        if: steps.cfg.outputs.ok == 'true' && steps.have.outputs.geo == 'false'
+        if: env.R2_BUCKET != '' && steps.cfg.outputs.ok == 'true' && steps.have.outputs.geo == 'false'
         uses: actions/cache@v4
         with:
           path: data/raw/cliopatria
           key: cliopatria-${{ hashFiles('scripts/data/cliopatria.mjs') }}
 
       - name: Build border files
-        if: steps.cfg.outputs.ok == 'true' && steps.have.outputs.geo == 'false'
+        if: env.R2_BUCKET != '' && steps.cfg.outputs.ok == 'true' && steps.have.outputs.geo == 'false'
         run: node --max-old-space-size=12288 scripts/data/build-geo.mjs
 
       # manifest.json last: its presence marks a complete upload.
       - name: Upload border files
-        if: steps.cfg.outputs.ok == 'true' && steps.have.outputs.geo == 'false'
+        if: env.R2_BUCKET != '' && steps.cfg.outputs.ok == 'true' && steps.have.outputs.geo == 'false'
         run: |
           dest="s3://$BUCKET/geo/${{ steps.v.outputs.geo }}"
           aws s3 sync public/data/geo "$dest" --endpoint-url "$ENDPOINT" --exclude manifest.json \
@@ -91,7 +102,7 @@ jobs:
             --content-type application/json --cache-control "$CACHE"
 
       - name: Upload overlay packs
-        if: steps.cfg.outputs.ok == 'true' && steps.have.outputs.overlays == 'false'
+        if: env.R2_BUCKET != '' && steps.cfg.outputs.ok == 'true' && steps.have.outputs.overlays == 'false'
         run: |
           dest="s3://$BUCKET/overlays/${{ steps.v.outputs.overlays }}"
           aws s3 sync public/data/overlays "$dest" --endpoint-url "$ENDPOINT" --exclude manifest.json \
