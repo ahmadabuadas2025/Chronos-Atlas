@@ -1,0 +1,1601 @@
+[
+  {
+    "id": "egy-memphis",
+    "iso": "egy",
+    "name": {
+      "en": "Memphis",
+      "ar": "منف",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q5715",
+    "lon": 31.2509,
+    "lat": 29.8447,
+    "capital_of": [
+      "Q79",
+      "Q177819"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "egy-thebes",
+    "iso": "egy",
+    "name": {
+      "en": "Thebes",
+      "ar": "طيبة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q101583",
+    "lon": 32.6103,
+    "lat": 25.7206,
+    "capital_of": [
+      "Q180568",
+      "Q191324"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "egy-alexandria",
+    "iso": "egy",
+    "name": {
+      "en": "Alexandria",
+      "ar": "الإسكندرية",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q87",
+    "lon": 29.8925,
+    "lat": 31.1975,
+    "capital_of": [
+      "Q29943"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "egy-avaris",
+    "iso": "egy",
+    "name": {
+      "en": "Avaris",
+      "ar": "أواريس",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q309282",
+    "lon": 31.8225,
+    "lat": 30.7862,
+    "capital_of": [],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "egy-fustat",
+    "iso": "egy",
+    "name": {
+      "en": "Fustat",
+      "ar": "الفسطاط",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q839456",
+    "lon": 31.2375,
+    "lat": 30.005,
+    "capital_of": [
+      "Q4147013",
+      "Q11696332"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "egy-cairo",
+    "iso": "egy",
+    "name": {
+      "en": "Cairo",
+      "ar": "القاهرة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q85",
+    "lon": 31.2358,
+    "lat": 30.0444,
+    "capital_of": [
+      "Q79"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irq-babylon",
+    "iso": "irq",
+    "name": {
+      "en": "Babylon",
+      "ar": "بابل",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q5684",
+    "lon": 44.4211,
+    "lat": 32.5425,
+    "capital_of": [
+      "Q93180",
+      "Q389688",
+      "Q624887",
+      "Q733897"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irq-nineveh",
+    "iso": "irq",
+    "name": {
+      "en": "Nineveh",
+      "ar": "نينوى",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q5680",
+    "lon": 43.1528,
+    "lat": 36.3594,
+    "capital_of": [
+      "Q41137"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irq-assur",
+    "iso": "irq",
+    "name": {
+      "en": "Assur",
+      "ar": "آشور",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q200200",
+    "lon": 43.2625,
+    "lat": 35.4567,
+    "capital_of": [
+      "Q10914393",
+      "Q12642600",
+      "Q22948607"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irq-ctesiphon",
+    "iso": "irq",
+    "name": {
+      "en": "Ctesiphon",
+      "ar": "قطيسفون",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q192541",
+    "lon": 44.5808,
+    "lat": 33.0936,
+    "capital_of": [
+      "Q83891",
+      "Q1986139",
+      "Q3627700"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irq-baghdad",
+    "iso": "irq",
+    "name": {
+      "en": "Baghdad",
+      "ar": "بغداد",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q1530",
+    "lon": 44.3661,
+    "lat": 33.3153,
+    "capital_of": [
+      "Q796"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irq-samarra",
+    "iso": "irq",
+    "name": {
+      "en": "Samarra",
+      "ar": "سامراء",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q170047",
+    "lon": 43.8857,
+    "lat": 34.1959,
+    "capital_of": [
+      "Q12536"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irn-susa",
+    "iso": "irn",
+    "name": {
+      "en": "Susa",
+      "ar": "شوشان",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q180773",
+    "lon": 48.2561,
+    "lat": 32.1894,
+    "capital_of": [
+      "Q128904",
+      "Q389688",
+      "Q1275158",
+      "Q2369687"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irn-persepolis",
+    "iso": "irn",
+    "name": {
+      "en": "Persepolis",
+      "ar": "تخت جمشيد",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q129072",
+    "lon": 52.89,
+    "lat": 29.935,
+    "capital_of": [
+      "Q389688",
+      "Q3746183"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irn-pasargadae",
+    "iso": "irn",
+    "name": {
+      "en": "Pasargadae",
+      "ar": "باسارغاد",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q230025",
+    "lon": 53.1794,
+    "lat": 30.2,
+    "capital_of": [
+      "Q389688"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irn-ecbatana",
+    "iso": "irn",
+    "name": {
+      "en": "Ecbatana",
+      "ar": "إكباتان",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q696193",
+    "lon": 48.5162,
+    "lat": 34.8065,
+    "capital_of": [
+      "Q8735",
+      "Q20437507"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irn-isfahan",
+    "iso": "irn",
+    "name": {
+      "en": "Isfahan",
+      "ar": "أصفهان",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q42053",
+    "lon": 51.6747,
+    "lat": 32.6525,
+    "capital_of": [
+      "Q207044",
+      "Q928936",
+      "Q1282082",
+      "Q1367759",
+      "Q18234383"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irn-tabriz",
+    "iso": "irn",
+    "name": {
+      "en": "Tabriz",
+      "ar": "تبريز",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q80053",
+    "lon": 46.2961,
+    "lat": 38.0739,
+    "capital_of": [
+      "Q176081",
+      "Q324470",
+      "Q555994",
+      "Q1286247",
+      "Q2305337",
+      "Q2506068",
+      "Q7418448",
+      "Q18234383"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irn-qazvin",
+    "iso": "irn",
+    "name": {
+      "en": "Qazvin",
+      "ar": "قزوين",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q181578",
+    "lon": 50.0041,
+    "lat": 36.2854,
+    "capital_of": [
+      "Q1105893",
+      "Q1291731",
+      "Q5060923",
+      "Q18234383"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "irn-shiraz",
+    "iso": "irn",
+    "name": {
+      "en": "Shiraz",
+      "ar": "شيراز",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q6397066",
+    "lon": 52.5311,
+    "lat": 29.6103,
+    "capital_of": [
+      "Q146597",
+      "Q273874",
+      "Q1004666",
+      "Q1067513",
+      "Q2422280"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sau-mecca",
+    "iso": "sau",
+    "name": {
+      "en": "Mecca",
+      "ar": "مكة المكرمة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q5806",
+    "lon": 39.8261,
+    "lat": 21.4225,
+    "capital_of": [
+      "Q234167",
+      "Q956357",
+      "Q1756546",
+      "Q96176836"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sau-medina",
+    "iso": "sau",
+    "name": {
+      "en": "Medina",
+      "ar": "المدينة المنورة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q35484",
+    "lon": 39.61,
+    "lat": 24.47,
+    "capital_of": [
+      "Q236027",
+      "Q12490507",
+      "Q76821846",
+      "Q97307705"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sau-diriyah",
+    "iso": "sau",
+    "name": {
+      "en": "Diriyah",
+      "ar": "الدرعية",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q277505",
+    "lon": 46.5756,
+    "lat": 24.7333,
+    "capital_of": [
+      "Q146871",
+      "Q10729198",
+      "Q56885910"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sau-riyadh",
+    "iso": "sau",
+    "name": {
+      "en": "Riyadh",
+      "ar": "الرياض",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q3692",
+    "lon": 46.715,
+    "lat": 24.6383,
+    "capital_of": [
+      "Q851",
+      "Q1249255",
+      "Q97302281"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "syr-damascus",
+    "iso": "syr",
+    "name": {
+      "en": "Damascus",
+      "ar": "دمشق",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q3766",
+    "lon": 36.2919,
+    "lat": 33.5131,
+    "capital_of": [
+      "Q858"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "syr-aleppo",
+    "iso": "syr",
+    "name": {
+      "en": "Aleppo",
+      "ar": "حلب",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q41183",
+    "lon": 37.16,
+    "lat": 36.2,
+    "capital_of": [
+      "Q146872",
+      "Q189545",
+      "Q214064",
+      "Q617218",
+      "Q837187",
+      "Q1493892",
+      "Q3043596",
+      "Q6311922",
+      "Q12183911",
+      "Q63135869"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "syr-raqqa",
+    "iso": "syr",
+    "name": {
+      "en": "Raqqa",
+      "ar": "الرقة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q283368",
+    "lon": 39.01,
+    "lat": 35.95,
+    "capital_of": [
+      "Q235563",
+      "Q2429253",
+      "Q4703126",
+      "Q12247298"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "syr-mari",
+    "iso": "syr",
+    "name": {
+      "en": "Mari",
+      "ar": "مملكة ماري",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q244762",
+    "lon": 40.89,
+    "lat": 34.5494,
+    "capital_of": [],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "syr-ebla",
+    "iso": "syr",
+    "name": {
+      "en": "Ebla",
+      "ar": "إبلا",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q5743",
+    "lon": 36.7986,
+    "lat": 35.7981,
+    "capital_of": [],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "syr-palmyra",
+    "iso": "syr",
+    "name": {
+      "en": "Palmyra",
+      "ar": "تدمر",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q5747",
+    "lon": 38.2698,
+    "lat": 34.5504,
+    "capital_of": [
+      "Q877875"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tur-istanbul",
+    "iso": "tur",
+    "name": {
+      "en": "Istanbul",
+      "ar": "إسطنبول",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q406",
+    "lon": 28.9603,
+    "lat": 41.01,
+    "capital_of": [
+      "Q12560",
+      "Q534799"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tur-hattusa",
+    "iso": "tur",
+    "name": {
+      "en": "Hattusa",
+      "ar": "حتوساس",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q181007",
+    "lon": 34.6153,
+    "lat": 40.0197,
+    "capital_of": [
+      "Q4496560",
+      "Q12406731"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tur-bursa",
+    "iso": "tur",
+    "name": {
+      "en": "Bursa",
+      "ar": "بورصة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q40738",
+    "lon": 29.0805,
+    "lat": 40.1913,
+    "capital_of": [
+      "Q12560",
+      "Q43690"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tur-edirne",
+    "iso": "tur",
+    "name": {
+      "en": "Edirne",
+      "ar": "أدرنة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q43387",
+    "lon": 26.5736,
+    "lat": 41.673,
+    "capital_of": [
+      "Q12560",
+      "Q1311980"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tur-konya",
+    "iso": "tur",
+    "name": {
+      "en": "Konya",
+      "ar": "قونية",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q79857",
+    "lon": 32.4921,
+    "lat": 37.8728,
+    "capital_of": [
+      "Q81551",
+      "Q975405"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tur-sardis",
+    "iso": "tur",
+    "name": {
+      "en": "Sardis",
+      "ar": "سارد",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q232615",
+    "lon": 28.0403,
+    "lat": 38.4883,
+    "capital_of": [
+      "Q620765"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tur-ankara",
+    "iso": "tur",
+    "name": {
+      "en": "Ankara",
+      "ar": "أنقرة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q3640",
+    "lon": 32.8387,
+    "lat": 39.9358,
+    "capital_of": [
+      "Q43",
+      "Q2297724"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "chn-xi-an",
+    "iso": "chn",
+    "name": {
+      "en": "Xi'an",
+      "ar": "شيان",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q5826",
+    "lon": 108.9422,
+    "lat": 34.2611,
+    "capital_of": [
+      "Q47974"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "chn-luoyang",
+    "iso": "chn",
+    "name": {
+      "en": "Luoyang",
+      "ar": "لويانغ",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q187136",
+    "lon": 112.4245,
+    "lat": 34.6587,
+    "capital_of": [
+      "Q7209",
+      "Q7352",
+      "Q307066",
+      "Q307069",
+      "Q320930",
+      "Q783489",
+      "Q1145470",
+      "Q1188046"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "chn-nanjing",
+    "iso": "chn",
+    "name": {
+      "en": "Nanjing",
+      "ar": "نانجينغ",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q16666",
+    "lon": 118.7789,
+    "lat": 32.0608,
+    "capital_of": [
+      "Q9903",
+      "Q16963",
+      "Q49697",
+      "Q62454",
+      "Q62456",
+      "Q274488",
+      "Q306928",
+      "Q696242",
+      "Q1069868",
+      "Q1147043",
+      "Q1198163",
+      "Q1323195",
+      "Q1326742",
+      "Q3486676",
+      "Q9573865",
+      "Q13426199"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "chn-kaifeng",
+    "iso": "chn",
+    "name": {
+      "en": "Kaifeng",
+      "ar": "كايفنغ",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q208471",
+    "lon": 114.345,
+    "lat": 34.795,
+    "capital_of": [
+      "Q1154556"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "chn-hangzhou",
+    "iso": "chn",
+    "name": {
+      "en": "Hangzhou",
+      "ar": "هانغتشو",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q4970",
+    "lon": 120.1675,
+    "lat": 30.25,
+    "capital_of": [
+      "Q16967"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "chn-anyang",
+    "iso": "chn",
+    "name": {
+      "en": "Anyang",
+      "ar": "انيانغ",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q324293",
+    "lon": 114.3461,
+    "lat": 36.0956,
+    "capital_of": [
+      "Q10181286"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "chn-beijing",
+    "iso": "chn",
+    "name": {
+      "en": "Beijing",
+      "ar": "بكين",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q956",
+    "lon": 116.4075,
+    "lat": 39.904,
+    "capital_of": [
+      "Q148"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ind-delhi",
+    "iso": "ind",
+    "name": {
+      "en": "Delhi",
+      "ar": "دلهي",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q1353",
+    "lon": 77.2167,
+    "lat": 28.6667,
+    "capital_of": [
+      "Q11709",
+      "Q33296",
+      "Q229411",
+      "Q373650",
+      "Q847420",
+      "Q919071",
+      "Q1124402",
+      "Q1331421"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ind-pataliputra",
+    "iso": "ind",
+    "name": {
+      "en": "Pataliputra",
+      "ar": "باتاليبوترا",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q389755",
+    "lon": 85.144,
+    "lat": 25.611,
+    "capital_of": [
+      "Q11774",
+      "Q62943",
+      "Q651377",
+      "Q668412",
+      "Q949268"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ind-agra",
+    "iso": "ind",
+    "name": {
+      "en": "Agra",
+      "ar": "أغرة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q42941",
+    "lon": 78.02,
+    "lat": 27.18,
+    "capital_of": [
+      "Q33296",
+      "Q41277",
+      "Q606343"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ind-kannauj",
+    "iso": "ind",
+    "name": {
+      "en": "Kannauj",
+      "ar": "قنوج",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q614890",
+    "lon": 79.922,
+    "lat": 27.0313,
+    "capital_of": [
+      "Q5324",
+      "Q216895",
+      "Q627979",
+      "Q12448145"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ind-vijayanagara",
+    "iso": "ind",
+    "name": {
+      "en": "Vijayanagara",
+      "ar": null,
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q1611788",
+    "lon": 76.465,
+    "lat": 15.325,
+    "capital_of": [],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ind-kolkata",
+    "iso": "ind",
+    "name": {
+      "en": "Kolkata",
+      "ar": "كلكتا",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q1348",
+    "lon": 88.37,
+    "lat": 22.5675,
+    "capital_of": [
+      "Q1356"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ita-rome",
+    "iso": "ita",
+    "name": {
+      "en": "Rome",
+      "ar": "روما",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q220",
+    "lon": 12.4828,
+    "lat": 41.8931,
+    "capital_of": [
+      "Q38",
+      "Q1282",
+      "Q18288160"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ita-ravenna",
+    "iso": "ita",
+    "name": {
+      "en": "Ravenna",
+      "ar": "ربنة",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q13364",
+    "lon": 12.2017,
+    "lat": 44.4161,
+    "capital_of": [
+      "Q16252",
+      "Q42834",
+      "Q2851756",
+      "Q3270110",
+      "Q3270112",
+      "Q3755547"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ita-milan",
+    "iso": "ita",
+    "name": {
+      "en": "Milan",
+      "ar": "ميلانو",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q490",
+    "lon": 9.19,
+    "lat": 45.4669,
+    "capital_of": [
+      "Q1210",
+      "Q18288155"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ita-turin",
+    "iso": "ita",
+    "name": {
+      "en": "Turin",
+      "ar": "تورينو",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q495",
+    "lon": 7.6761,
+    "lat": 45.0792,
+    "capital_of": [
+      "Q1216"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ita-florence",
+    "iso": "ita",
+    "name": {
+      "en": "Florence",
+      "ar": "فلورنسا",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q2044",
+    "lon": 11.2542,
+    "lat": 43.7714,
+    "capital_of": [
+      "Q1273",
+      "Q16172",
+      "Q148540",
+      "Q154849",
+      "Q172579",
+      "Q223793",
+      "Q2252973",
+      "Q2567507",
+      "Q3393334",
+      "Q18288148"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ita-naples",
+    "iso": "ita",
+    "name": {
+      "en": "Naples",
+      "ar": "نابولي",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q2634",
+    "lon": 14.2486,
+    "lat": 40.8358,
+    "capital_of": [
+      "Q1438",
+      "Q15123",
+      "Q180393",
+      "Q188586",
+      "Q18241891",
+      "Q48779892"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ita-palermo",
+    "iso": "ita",
+    "name": {
+      "en": "Palermo",
+      "ar": "باليرمو",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q2656",
+    "lon": 13.3613,
+    "lat": 38.1157,
+    "capital_of": [
+      "Q1460",
+      "Q16227",
+      "Q188586",
+      "Q1250763",
+      "Q20795016"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mex-teotihuacan",
+    "iso": "mex",
+    "name": {
+      "en": "Teotihuacan",
+      "ar": "تيوتيهواكان",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q172613",
+    "lon": -98.8439,
+    "lat": 19.6925,
+    "capital_of": [],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mex-tula",
+    "iso": "mex",
+    "name": {
+      "en": "Tula",
+      "ar": "تولا",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q568672",
+    "lon": -99.3411,
+    "lat": 20.0635,
+    "capital_of": [],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mex-monte-alban",
+    "iso": "mex",
+    "name": {
+      "en": "Monte Albán",
+      "ar": "مونه ايه",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q464899",
+    "lon": -96.7678,
+    "lat": 17.0439,
+    "capital_of": [],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mex-tenochtitlan",
+    "iso": "mex",
+    "name": {
+      "en": "Tenochtitlan",
+      "ar": "تينوتشتيتلان",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q13695",
+    "lon": -99.1314,
+    "lat": 19.435,
+    "capital_of": [
+      "Q2608489"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mex-mexico-city",
+    "iso": "mex",
+    "name": {
+      "en": "Mexico City",
+      "ar": "مدينة مكسيكو",
+      "ar_reviewed": false
+    },
+    "wikidata_qid": "Q1489",
+    "lon": -99.1359,
+    "lat": 19.3538,
+    "capital_of": [
+      "Q96"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  }
+]

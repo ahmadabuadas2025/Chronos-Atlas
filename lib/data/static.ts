@@ -5,6 +5,10 @@
 import { shareAt } from '@/lib/country/logic';
 import borderSnapshots from '@/data/border_snapshots.json';
 import countryPeriods from '@/data/country_periods.json';
+import eraBands from '@/data/era_bands.json';
+import focusPlaces from '@/data/focus_places.json';
+import muslimRule from '@/data/muslim_rule.json';
+import historicalCapitals from '@/data/historical_capitals.json';
 import documents from '@/data/documents.json';
 import events from '@/data/events.json';
 import figures from '@/data/figures.json';
@@ -93,6 +97,7 @@ export class StaticJsonSource implements DataSource {
       images: data.images.filter(visible),
       stats: data.stats.filter(visible),
       country_periods: data.country_periods.filter(visible),
+      era_bands: data.era_bands.filter(visible),
       sacred_sequence: data.sacred_sequence.filter(
         (s) => visible(s) && (!opts.publishedOnly || s.reviewed_by !== null),
       ),
@@ -195,6 +200,23 @@ export class StaticJsonSource implements DataSource {
       .map((s) => ({ ...s, figure: this.d.figures.find((f) => f.id === s.figure_id) ?? null }));
   }
 
+  async getMuslimRule() {
+    const known = new Set(this.d.polities.map((p) => p.id));
+    return this.d.muslim_rule.filter(
+      (m) => m.review_status !== 'rejected' && known.has(m.polity_id),
+    );
+  }
+
+  async getFocusPlaces(focus: 'islam') {
+    return this.d.focus_places.filter((p) => p.focus === focus && p.review_status !== 'rejected');
+  }
+
+  async getEraBands(focus: 'islam') {
+    return this.d.era_bands
+      .filter((b) => b.focus === focus)
+      .sort((a, b) => a.valid.start - b.valid.start || b.valid.end - a.valid.end);
+  }
+
   async getDeepTimeEvents() {
     return this.d.events
       .filter((e) => e.tags.includes('deep-time'))
@@ -264,6 +286,10 @@ export function getDataSource(): DataSource {
       images,
       stats,
       country_periods: countryPeriods,
+      historical_capitals: historicalCapitals,
+      era_bands: eraBands,
+      muslim_rule: muslimRule,
+      focus_places: focusPlaces,
       sacred_sequence: sacredSequence,
     }),
     { publishedOnly: process.env.ATLAS_SHOW_DRAFTS !== '1' },

@@ -6,6 +6,7 @@ import { KeyFigures } from '@/components/figures/KeyFigures';
 import { Timeline } from '@/components/timeline/Timeline';
 import { getDataSource } from '@/lib/data/static';
 import { deepTimeLane } from '@/lib/data/timelineLane';
+import { colors } from '@/lib/design/tokens';
 import { CountryHeader } from '@/components/country/CountryHeader';
 import { CountryProvider } from '@/lib/country/context';
 import type { CountryInfo } from '@/lib/country/logic';
@@ -54,6 +55,13 @@ export async function AppShell({
     deepEvents,
     await data.getSources([...new Set(deepEvents.flatMap((e) => e.source_ids))]),
   );
+  const islamicEras = (await data.getEraBands('islam')).map((b) => ({
+    id: b.id,
+    start: b.valid.start,
+    end: b.valid.end,
+    name: { en: b.name.en, ar: b.name.ar },
+    color: colors[b.color],
+  }));
 
   return (
     <AtlasStoreProvider initialState={initialState}>
@@ -105,7 +113,12 @@ export async function AppShell({
 
               <TopEvents />
 
-              <Timeline deepEras={lane.eras} markers={lane.markers} initialZone={timelineZone} />
+              <Timeline
+                deepEras={lane.eras}
+                markers={lane.markers}
+                initialZone={timelineZone}
+                islamicEras={islamicEras}
+              />
             </main>
 
             <aside

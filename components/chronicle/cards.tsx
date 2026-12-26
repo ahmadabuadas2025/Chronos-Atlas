@@ -1,5 +1,6 @@
 'use client';
 
+import { QuranRefs } from '@/components/ui/QuranRefs';
 import { visibleRegion } from '@/lib/map/regions';
 import { motion } from 'motion/react';
 import { useTranslations } from 'next-intl';
@@ -143,6 +144,7 @@ export function EventCard({
       </h4>
       <p className="t-body-sm mt-1">{text(event.summary, locale)}</p>
       <RangeText when={event.when} locale={locale} label={t('range')} />
+      <QuranRefs refs={event.quran_refs} locale={locale} />
       {picture ? (
         <div className="mt-2">
           <ImageCard image={picture} locale={locale} />

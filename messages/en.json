@@ -88,7 +88,8 @@
       "u": "City"
     },
     "arFromWikidata": "Arabic name from Wikidata, not yet reviewed",
-    "today": "Today: {name}"
+    "today": "Today: {name}",
+    "focusPlaces": "Places marked in the Islamic focus"
   },
   "stats": {
     "label": "Key statistics",
@@ -197,7 +198,9 @@
     "overview": "Whole timeline; the frame shows the zoomed view",
     "keys": "Arrow keys step, Page Up and Page Down jump ten steps, Home and End go to the ends.",
     "play": "Play",
-    "pause": "Pause"
+    "pause": "Pause",
+    "laneIslamicEras": "Islamic eras",
+    "noIslamicEras": "No era bands published yet."
   },
   "country": {
     "title": "Country view",
@@ -239,7 +242,10 @@
     "sacredDraft": "Draft, awaiting scholarly review",
     "quranRefs": "Qur'an",
     "tradition": "From tradition, not named in the Qur'an",
-    "step": "Step {n}"
+    "step": "Step {n}",
+    "orderSource": "Order",
+    "orderUncertain": "Order uncertain",
+    "orderBasis": "The order after Adam follows Ibn Kathīr's Qaṣaṣ al-Anbiyāʾ (ed. Muṣṭafā ʿAbd al-Wāḥid, Cairo, 1968), the chapter in which each prophet is told."
   },
   "noData": "[NO DATA]",
   "styleguide": {
@@ -390,7 +396,10 @@
       "few": "{n} Ga",
       "many": "{n} Ga",
       "other": "{n} Ga"
-    }
+    },
+    "ahRange": "{from}–{to} AH",
+    "beforeHijra": "before Hijra",
+    "ahFromBeforeHijra": "before Hijra – {to} AH"
   },
   "eras": {
     "neolithic": "Neolithic & Copper Age",
@@ -522,5 +531,14 @@
   "intro": {
     "label": "Opening: from the Big Bang to the Earth",
     "skip": "Skip intro"
+  },
+  "quran": {
+    "refs": "Qur'an",
+    "show": "Show verses",
+    "hide": "Hide verses",
+    "loading": "Loading the verses…",
+    "error": "[NO DATA] The verses could not be loaded. The link opens them on quran.com.",
+    "more": "Continue on quran.com",
+    "credit": "Qur'an text: <tanzil>Tanzil Project</tanzil> (Uthmani script). English translation: Saheeh International. Fetched from <api>api.alquran.cloud</api> when you ask; not stored by the atlas."
   }
 }

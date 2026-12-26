@@ -95,6 +95,36 @@ for (const locale of ['en', 'ar'] as const) {
         'sacred-idris',
         'sacred-nuh',
       ]);
+      expect(ids).toHaveLength(27);
+      expect(ids.at(-1)).toBe('sacred-muhammad');
+      // Ayyub, Dhul-Kifl, Yunus: order uncertain; Dhul-Kifl's note on his debated prophethood.
+      await expect(lane.getByTestId('sacred-uncertain')).toHaveCount(3);
+      await expect(
+        lane.locator('[data-step="sacred-dhulkifl"]').getByTestId('sacred-step-note'),
+      ).toBeVisible();
+      await expect(
+        lane.locator('[data-step="sacred-hud"]').getByTestId('sacred-order'),
+      ).toContainText('1:119');
+      // Verses are fetched on request (API mocked here) and credited; never stored.
+      await page.route('https://api.alquran.cloud/**', (route) =>
+        route.fulfill({
+          json: {
+            code: 200,
+            data: [
+              { ayahs: [{ numberInSurah: 30, text: 'TEST-AR' }] },
+              { ayahs: [{ numberInSurah: 30, text: 'TEST-EN' }] },
+            ],
+          },
+        }),
+      );
+      const adam = lane.locator('[data-step="sacred-adam"]');
+      await adam.getByTestId('quran-toggle').first().click();
+      const verses = adam.getByTestId('quran-verses').first();
+      await expect(verses).toHaveAttribute('data-state', 'ok');
+      await expect(verses.locator('[lang="ar"]').first()).toHaveText('TEST-AR');
+      await expect(verses.getByTestId('quran-credit')).toContainText(
+        locale === 'en' ? 'Tanzil' : 'تنزيل',
+      );
     } else {
       await expect(lane.getByTestId('sacred-empty')).toBeVisible();
       await expect(lane.locator('[data-step]')).toHaveCount(0);

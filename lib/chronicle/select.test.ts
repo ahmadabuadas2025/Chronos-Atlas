@@ -45,11 +45,22 @@ describe('Chronicle selection', () => {
       expect(s.events[i - 1]!.importance).toBeGreaterThanOrEqual(s.events[i]!.importance);
   });
 
-  it('focus filters by tag', () => {
+  it('Islamic focus ranks Islamic history first and keeps the rest', () => {
     const all = selectChronicle(bundle, year(632));
     const islam = selectChronicle(bundle, year(632), { focus: 'islam' });
-    expect(islam.events.every((e) => e.tags.includes('islam'))).toBe(true);
-    expect(islam.events.length).toBeLessThanOrEqual(all.events.length);
+    expect(islam.events.length).toBe(all.events.length);
+    const flags = islam.events.map((e) => e.tags.includes('islam'));
+    expect(flags.some(Boolean)).toBe(true);
+    // every Islamic event comes before every other one
+    expect(flags.indexOf(false) === -1 || flags.lastIndexOf(true) < flags.indexOf(false)).toBe(
+      true,
+    );
+    expect(islam.figures.length).toBe(all.figures.length);
+  });
+
+  it('Prophets focus filters by tag', () => {
+    const p = selectChronicle(bundle, year(632), { focus: 'prophets' });
+    expect(p.events.every((e) => e.tags.includes('prophets'))).toBe(true);
   });
 
   it('never pictures prophets or companions, whatever the data says', () => {

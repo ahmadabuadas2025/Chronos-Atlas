@@ -25,6 +25,59 @@ Last updated 2026-12-18.
 | Rulers                                                        | Reigns (Wikidata P39 with dates) only for the 12 rulers already in `figures.json`; other polities show [NO DATA].                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | Import rulers per polity from Wikidata with review.                                                                                                                                         |
 | Dates of the chronicles (al-Tabari, Ibn Hisham, al-Baladhuri) | `when` is null; composition dates were not sourced.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Add from OpenITI metadata with citation.                                                                                                                                                    |
 
+## Islamic focus and the capital rule (phase 11)
+
+- **Muslim-ruled polities** come only from Wikidata: official religion (P3075) Islam or a branch,
+  or every religion (P140) value Islamic. A P140 listing several religions describes the
+  population, so Qing China, the Crown of Aragon, the Republic of India and the Sultanate of
+  Bengal are not marked by it. The whole polity is marked (no dates), so a dynasty that
+  converted part-way is green for all of its span. **55 likely Muslim-ruled polities have no
+  such claim and are not marked** (to be added with a source, never guessed): adal-sultanate,
+  afsharid-iran, aghlabid-dynasty, ahmadnagar-sultanate, berar-sultanate, caliphate-of-cordoba,
+  carnatic-sultanate, chagatai-khanate, dabuyid-dynasty, demak-sultanate, durrani-dynasty,
+  emirate-of-asir, emirate-of-crete, funj-sultanate, golconda-sultanate, hamdanid-emirates,
+  idrisids, ifat-sultanate, imamate-of-oman, imamate-of-yemen, jalayirid-sultanate,
+  kashmiri-sultanate, kingdom-of-hejaz-and-nejd, mali-empire, nawab-of-awadh, nawabs-of-bengal,
+  ottoman-tripolitania, peoples-republic-of-zanzibar, pontianak-kadriyah-sultanate,
+  qajar-dynasty, riau-lingga-sultanate, samanid-empire, seljuk-dynasty, sultanate-of-aceh,
+  sultanate-of-bengal, sultanate-of-bima, sultanate-of-bone, sultanate-of-cirebon,
+  sultanate-of-darfur, sultanate-of-gowa, sultanate-of-kedah, sultanate-of-kutai-kartanegara,
+  sultanate-of-mempawah, sultanate-of-muscat-and-oman, sultanate-of-palembang,
+  sultanate-of-perak, sultanate-of-sambaliung, sultanate-of-selangor, sultanate-of-sukadana,
+  sultanate-of-terengganu, sultanate-of-zanzibar, tahirid-sultanate, taifa-of-cordoba,
+  third-saudi-state, zaydi-alid-dynasties.
+- **Era bands**: the owner's dates, checked against Wikidata P571/P576; all agree except the
+  Ayyubids (Wikidata ends them in 1341 with the Hama branch; the band ends in 1260, noted in the
+  record, certainty medium). The Prophetic era (610–632) uses the traditional year of the first
+  revelation and is a religious record (hidden until approved).
+- **Marked places' start years**: Wikidata inception where it exists (Medina −900, Jerusalem
+  −4000, Damascus −2000 are Wikidata's round figures, certainty low; Baghdad 762, Cairo 969;
+  Byzantium −666, Constantinople 330, Istanbul 1453). Mecca has no inception on Wikidata: it is
+  shown from 570, where it is attested as the Prophet's birthplace (Q9458 P19). Córdoba has none
+  either: shown from 330 BCE, Pleiades' earliest dated location of Corduba.
+- **Historical capitals** (country periods): 62 places, from Wikidata. Seven have no
+  "capital of" (P1376) claim and need a reviewer's check: Avaris, Mari, Ebla, Vijayanagara,
+  Teotihuacan, Tula, Monte Albán. The rule tests the place, not the city's lifetime: a polity
+  holding the site of Alexandria in 1600 BCE counts, although the city was founded in 331 BCE.
+  This keeps local dynasties in (Egypt's Fifteenth Dynasty) and raised the period counts (Egypt
+  42 → 53, China 46 → 94).
+
+## Sacred lane order (phase 10 follow-up)
+
+- Order = the chapter order of Ibn Kathīr's Qaṣaṣ al-Anbiyāʾ, ed. Muṣṭafā ʿAbd al-Wāḥid,
+  Maṭbaʿat Dār al-Taʾlīf, Cairo, 1st ed. 1388 AH / 1968 CE (OpenITI
+  0774IbnKathir.QisasAnbiya.Shamela0000932-ara1; volume:page from its page markers). Notes on
+  the locators: Yaqub has no chapter of his own (1:305, "events in the life of Israel", before
+  Yusuf); Harun is told within Musa's story (1:398); Ilyas is told with al-Khidr after Musa
+  (2:213); Zakariyya and Yahya share one chapter (2:346). Muhammad ﷺ is not in the Qaṣaṣ: he
+  comes last as the seal of the prophets (33:40).
+- Ayyub, Dhul-Kifl and Yunus are marked "order uncertain" (owner's decision). Dhul-Kifl's
+  note follows Ibn Kathīr 1:369 (the well-known view is that he was a prophet; others said a
+  righteous man; Ibn Jarīr left it open).
+- 18 new prophet figures (Wikidata items "X in Islam" where they exist) and their Qur'an
+  references were checked against the alquran.cloud API for the prophet's name in the cited
+  verses (Yunus also as "Dhul-Nun", 21:87). All drafts for review.
+
 ## Needs human review (included as drafts)
 
 - **All religious records** (9 events, 15 figures, 3 documents, 9 sacred-lane entries) are

@@ -944,6 +944,9 @@
     ],
     "importance": 5,
     "religious": true,
+    "quran_refs": [
+      "96:1-5"
+    ],
     "polity_ids": [],
     "figure_ids": [
       "muhammad"
@@ -973,10 +976,11 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "quran"
     ]
   },
   {
@@ -999,6 +1003,9 @@
     ],
     "importance": 5,
     "religious": true,
+    "quran_refs": [
+      "9:40"
+    ],
     "polity_ids": [],
     "figure_ids": [
       "muhammad",
@@ -1017,10 +1024,11 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "quran"
     ]
   },
   {
@@ -1042,6 +1050,9 @@
     ],
     "importance": 4,
     "religious": true,
+    "quran_refs": [
+      "3:123-127"
+    ],
     "polity_ids": [],
     "figure_ids": [
       "muhammad"
@@ -1071,10 +1082,11 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "quran"
     ]
   },
   {
@@ -1096,6 +1108,9 @@
     ],
     "importance": 3,
     "religious": true,
+    "quran_refs": [
+      "3:121-122"
+    ],
     "polity_ids": [],
     "figure_ids": [
       "muhammad"
@@ -1125,10 +1140,11 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "quran"
     ]
   },
   {
@@ -1150,6 +1166,9 @@
     ],
     "importance": 3,
     "religious": true,
+    "quran_refs": [
+      "33:9-27"
+    ],
     "polity_ids": [],
     "figure_ids": [
       "muhammad"
@@ -1179,10 +1198,11 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "quran"
     ]
   },
   {
@@ -1204,6 +1224,9 @@
     ],
     "importance": 4,
     "religious": true,
+    "quran_refs": [
+      "48:18"
+    ],
     "polity_ids": [],
     "figure_ids": [
       "muhammad"
@@ -1233,10 +1256,11 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "quran"
     ]
   },
   {
@@ -1316,6 +1340,9 @@
     ],
     "importance": 5,
     "religious": true,
+    "quran_refs": [
+      "110:1-3"
+    ],
     "polity_ids": [],
     "figure_ids": [
       "muhammad"
@@ -1345,10 +1372,11 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "quran"
     ]
   },
   {
@@ -1371,6 +1399,9 @@
     ],
     "importance": 5,
     "religious": true,
+    "quran_refs": [
+      "3:144"
+    ],
     "polity_ids": [],
     "figure_ids": [
       "muhammad",
@@ -1389,10 +1420,11 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "quran"
     ]
   },
   {

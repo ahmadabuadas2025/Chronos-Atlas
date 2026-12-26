@@ -88,9 +88,9 @@ test('no layout shift: the map keeps its size while the window changes and plays
   expect((await page.getByTestId('top-events').boundingBox())!.height).toBe(height);
 });
 
-test('Islamic focus: the range shows the Hijri year first', async ({ page }) => {
+test('Islamic focus: the range adds the Hijri years it overlaps', async ({ page }) => {
   await page.goto('/en?t=640&focus=islam');
-  await expect(page.getByTestId('top-events-range')).toHaveText('9 AH · 630 CE – 29 AH · 650 CE');
+  await expect(page.getByTestId('top-events-range')).toHaveText('630 CE – 650 CE · 8–30 AH');
 });
 
 test('reduced motion: no pulse while playing', async ({ page }) => {

@@ -151,24 +151,30 @@ export const COVERAGE_MIN = 0.15;
  *
  * @param {Row[]} rows
  * @param {string} iso
+ * A row also counts, whatever its share, when its territory holds one of the country's
+ * capitals (`holds(row)`: the modern capital or one of data/historical_capitals.json), so
+ * Old Kingdom Egypt (the Nile valley, 9% of today's area) keeps its place through Memphis.
+ *
  * @param {(r: Row) => number} share
  * @param {(polityId: string) => any} nameOf
  * @param {Record<string, unknown>} agent
+ * @param {(r: Row) => string[]} [holds]
  */
-export function countryPeriods(rows, iso, share, nameOf, agent) {
+export function countryPeriods(rows, iso, share, nameOf, agent, holds = () => []) {
   /** @type {any[]} */
   const periods = [];
   const covering = rows
-    .map((r) => ({ r, f: share(r) }))
-    .filter((x) => x.f >= COVERAGE_MIN)
+    .map((r) => ({ r, f: share(r), h: holds(r) }))
+    .filter((x) => x.f >= COVERAGE_MIN || x.h.length > 0)
     .sort((a, b) => a.r.start - b.r.start || a.r.end - b.r.end);
-  for (const { r, f } of covering) {
+  for (const { r, f, h } of covering) {
     const pct = Math.round(f * 100) / 100;
     const last = periods.findLast((x) => x.polity_id === r.polityId);
     if (last && r.start <= nextYear(last.valid.end)) {
       last.valid.end = Math.max(last.valid.end, r.end);
       last.certainty = certaintyFor(last.valid.end);
       last.coverage.push([r.start, r.end, pct]);
+      for (const c of h) if (!last.holds.includes(c)) last.holds.push(c);
       continue;
     }
     periods.push({
@@ -178,6 +184,7 @@ export function countryPeriods(rows, iso, share, nameOf, agent) {
       name: { ...nameOf(r.polityId) },
       valid: { start: r.start, end: r.end },
       coverage: [[r.start, r.end, pct]],
+      holds: [...h],
       summary: null,
       ...agent,
       certainty: certaintyFor(r.end),

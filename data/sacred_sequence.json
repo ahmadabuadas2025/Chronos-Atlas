@@ -19,12 +19,15 @@
       "ar": "خلق الله السماوات والأرض في ستة أيام.",
       "ar_reviewed": false
     },
+    "order_source": null,
+    "order_uncertain": false,
+    "note": null,
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
       "quran"
@@ -49,15 +52,22 @@
       "ar": "خلق آدم وهبوطه إلى الأرض.",
       "ar_reviewed": false
     },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:17"
+    },
+    "order_uncertain": false,
+    "note": null,
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
     ]
   },
   {
@@ -77,12 +87,18 @@
       "ar": "ابن آدم وخليفته؛ يُعرف من الحديث وكتب قصص الأنبياء، لا من القرآن.",
       "ar_reviewed": false
     },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:66"
+    },
+    "order_uncertain": false,
+    "note": null,
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
       "ibn-kathir-qisas"
@@ -108,15 +124,22 @@
       "ar": "نبي صدّيق رُفع مكانًا عليًّا.",
       "ar_reviewed": false
     },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:70"
+    },
+    "order_uncertain": false,
+    "note": null,
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
     ]
   },
   {
@@ -139,20 +162,103 @@
       "ar": "دعوة نوح قومه، والطوفان والسفينة.",
       "ar_reviewed": false
     },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:73"
+    },
+    "order_uncertain": false,
+    "note": null,
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-hud",
+    "order": 6,
+    "figure_id": "hud",
+    "basis": "quran",
+    "title": {
+      "en": "Hud",
+      "ar": "هود",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "11:50-60",
+      "26:123-140"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Sent to the people of ʿĀd.",
+      "ar": "أُرسل إلى قوم عاد.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:119"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-salih",
+    "order": 7,
+    "figure_id": "salih",
+    "basis": "quran",
+    "title": {
+      "en": "Salih",
+      "ar": "صالح",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "11:61-68",
+      "26:141-159"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Sent to the people of Thamūd.",
+      "ar": "أُرسل إلى ثمود.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:144"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
     ]
   },
   {
     "id": "sacred-ibrahim",
-    "order": 6,
+    "order": 8,
     "figure_id": "ibrahim",
     "basis": "quran",
     "title": {
@@ -170,20 +276,373 @@
       "ar": "إعراض إبراهيم عن الأصنام إلى الإله الواحد، ودعاؤه لمكة.",
       "ar_reviewed": false
     },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:166"
+    },
+    "order_uncertain": false,
+    "note": null,
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-lut",
+    "order": 9,
+    "figure_id": "lut",
+    "basis": "quran",
+    "title": {
+      "en": "Lut",
+      "ar": "لوط",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "11:77-83",
+      "15:59-77"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Sent to his people; he and his family were saved when they were destroyed.",
+      "ar": "أُرسل إلى قومه، ونجا هو وأهله حين هَلَكوا.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:253"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-shuayb",
+    "order": 10,
+    "figure_id": "shuayb",
+    "basis": "quran",
+    "title": {
+      "en": "Shuayb",
+      "ar": "شعيب",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "11:84-95",
+      "7:85-93"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Sent to the people of Madyan.",
+      "ar": "أُرسل إلى مدين.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:275"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-ismail",
+    "order": 11,
+    "figure_id": "ismail",
+    "basis": "quran",
+    "title": {
+      "en": "Ismail",
+      "ar": "إسماعيل",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "19:54-55",
+      "2:125-129"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Son of Ibrahim; with him he raised the foundations of the House.",
+      "ar": "ابن إبراهيم، رفع معه القواعد من البيت.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:291"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-ishaq",
+    "order": 12,
+    "figure_id": "ishaq",
+    "basis": "quran",
+    "title": {
+      "en": "Ishaq",
+      "ar": "إسحاق",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "37:112-113",
+      "11:71"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Son of Ibrahim, announced to him as glad tidings.",
+      "ar": "ابن إبراهيم، بُشِّر به.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:296"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-yaqub",
+    "order": 13,
+    "figure_id": "yaqub",
+    "basis": "quran",
+    "title": {
+      "en": "Yaqub",
+      "ar": "يعقوب",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "19:49",
+      "2:132-133"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Son of Ishaq and father of Yusuf.",
+      "ar": "ابن إسحاق وأبو يوسف.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:305"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-yusuf",
+    "order": 14,
+    "figure_id": "yusuf",
+    "basis": "quran",
+    "title": {
+      "en": "Yusuf",
+      "ar": "يوسف",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "12:4-101"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Son of Yaqub; his story is told in the surah that bears his name.",
+      "ar": "ابن يعقوب، تُروى قصته في السورة التي تحمل اسمه.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:305"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-ayyub",
+    "order": 15,
+    "figure_id": "ayyub",
+    "basis": "quran",
+    "title": {
+      "en": "Ayyub",
+      "ar": "أيوب",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "21:83-84",
+      "38:41-44"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Known for his patience in affliction.",
+      "ar": "عُرف بصبره على البلاء.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:359"
+    },
+    "order_uncertain": true,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-dhulkifl",
+    "order": 16,
+    "figure_id": "dhulkifl",
+    "basis": "quran",
+    "title": {
+      "en": "Dhul-Kifl",
+      "ar": "ذو الكفل",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "21:85-86",
+      "38:48"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Named among the patient and among the best.",
+      "ar": "ذُكر مع الصابرين والأخيار.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:368"
+    },
+    "order_uncertain": true,
+    "note": {
+      "en": "Whether Dhul-Kifl was a prophet is debated. Ibn Kathīr calls it the well-known view, since the Qur'an names him with the prophets; others held he was a righteous man and a just judge, and Ibn Jarīr left the question open (Qaṣaṣ al-Anbiyāʾ 1:369).",
+      "ar": "نبوّة ذي الكفل محلّ خلاف. يراها ابن كثير القول المشهور لأن القرآن ذكره مع الأنبياء، وقال آخرون إنه كان رجلًا صالحًا وحكمًا عادلًا، وتوقّف فيه ابن جرير (قصص الأنبياء ١: ٣٦٩).",
+      "ar_reviewed": false
+    },
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-yunus",
+    "order": 17,
+    "figure_id": "yunus",
+    "basis": "quran",
+    "title": {
+      "en": "Yunus",
+      "ar": "يونس",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "37:139-148",
+      "21:87-88",
+      "10:98"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Sent to his people; swallowed by the fish, then saved.",
+      "ar": "أُرسل إلى قومه، والتقمه الحوت ثم نجّاه الله.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:385"
+    },
+    "order_uncertain": true,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
     ]
   },
   {
     "id": "sacred-musa",
-    "order": 7,
+    "order": 18,
     "figure_id": "musa",
     "basis": "quran",
     "title": {
@@ -201,20 +660,293 @@
       "ar": "نداء موسى عند النار، وإرساله إلى فرعون، وخروجه ببني إسرائيل من مصر.",
       "ar_reviewed": false
     },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:398"
+    },
+    "order_uncertain": false,
+    "note": null,
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-harun",
+    "order": 19,
+    "figure_id": "harun",
+    "basis": "quran",
+    "title": {
+      "en": "Harun",
+      "ar": "هارون",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "20:29-36",
+      "19:53"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Brother of Musa and his helper in the mission to Pharaoh.",
+      "ar": "أخو موسى ووزيره في الرسالة إلى فرعون.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "1:398"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-ilyas",
+    "order": 20,
+    "figure_id": "ilyas",
+    "basis": "quran",
+    "title": {
+      "en": "Ilyas",
+      "ar": "إلياس",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "37:123-132",
+      "6:85"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Sent to a people who worshipped Baʿl.",
+      "ar": "أُرسل إلى قوم يعبدون بعلًا.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "2:213"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-alyasa",
+    "order": 21,
+    "figure_id": "alyasa",
+    "basis": "quran",
+    "title": {
+      "en": "al-Yasa",
+      "ar": "اليسع",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "6:86",
+      "38:48"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Named among the best.",
+      "ar": "ذُكر مع الأخيار.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "2:251"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-dawud",
+    "order": 22,
+    "figure_id": "dawud",
+    "basis": "quran",
+    "title": {
+      "en": "Dawud",
+      "ar": "داود",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "38:17-26",
+      "34:10-11"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "King and prophet, given the Zabūr.",
+      "ar": "ملك ونبي، آتاه الله الزبور.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "2:264"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-sulayman",
+    "order": 23,
+    "figure_id": "sulayman",
+    "basis": "quran",
+    "title": {
+      "en": "Sulayman",
+      "ar": "سليمان",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "27:15-44",
+      "21:78-82"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Son of Dawud; king and prophet.",
+      "ar": "ابن داود، ملك ونبي.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "2:283"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-zakariyya",
+    "order": 24,
+    "figure_id": "zakariyya",
+    "basis": "quran",
+    "title": {
+      "en": "Zakariyya",
+      "ar": "زكريا",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "19:2-11",
+      "3:37-41"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Guardian of Maryam; given Yahya in his old age.",
+      "ar": "كفل مريم، ووُهب يحيى على الكِبَر.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "2:346"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
+    ]
+  },
+  {
+    "id": "sacred-yahya",
+    "order": 25,
+    "figure_id": "yahya",
+    "basis": "quran",
+    "title": {
+      "en": "Yahya",
+      "ar": "يحيى",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "19:12-15",
+      "3:39"
+    ],
+    "religious": true,
+    "summary": {
+      "en": "Son of Zakariyya, given wisdom as a child.",
+      "ar": "ابن زكريا، آتاه الله الحكم صبيًّا.",
+      "ar_reviewed": false
+    },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "2:346"
+    },
+    "order_uncertain": false,
+    "note": null,
+    "reviewed_by": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "traditional",
+    "source_ids": [
+      "quran",
+      "ibn-kathir-qisas"
     ]
   },
   {
     "id": "sacred-isa",
-    "order": 8,
+    "order": 26,
     "figure_id": "isa",
     "basis": "quran",
     "title": {
@@ -232,20 +964,27 @@
       "ar": "البشارة لمريم وميلاد عيسى.",
       "ar_reviewed": false
     },
+    "order_source": {
+      "source_id": "ibn-kathir-qisas",
+      "locator": "2:366"
+    },
+    "order_uncertain": false,
+    "note": null,
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
     ]
   },
   {
     "id": "sacred-muhammad",
-    "order": 9,
+    "order": 27,
     "figure_id": "muhammad",
     "basis": "quran",
     "title": {
@@ -263,12 +1002,15 @@
       "ar": "محمد ﷺ خاتم النبيين.",
       "ar_reviewed": false
     },
+    "order_source": null,
+    "order_uncertain": false,
+    "note": null,
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-26",
     "certainty": "traditional",
     "source_ids": [
       "quran"

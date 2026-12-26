@@ -77,14 +77,23 @@ describe('country ruling periods', () => {
     expect(rulingPeriod(periods, 50)).toBeNull();
   });
 
-  it('every deep-dive country has periods, each covering at least 15% of it', () => {
+  it('every deep-dive country has periods, each covering 15% of it or holding one of its capitals', () => {
     const iso = new Set((periodsJson as { iso: string }[]).map((p) => p.iso));
     expect([...iso].sort()).toEqual(
       ['chn', 'egy', 'ind', 'irn', 'irq', 'ita', 'mex', 'sau', 'syr', 'tur'].sort(),
     );
-    const all = periodsJson as unknown as { iso: string; coverage: [number, number, number][] }[];
+    const all = periodsJson as unknown as {
+      iso: string;
+      coverage: [number, number, number][];
+      holds: string[];
+    }[];
     for (const p of all)
-      expect(Math.max(...p.coverage.map((c) => c[2]))).toBeGreaterThanOrEqual(0.15);
+      expect(Math.max(...p.coverage.map((c) => c[2])) >= 0.15 || p.holds.length > 0).toBe(true);
+    // Old Kingdom Egypt (9% of today's area) is kept through Memphis.
+    const ok = all.find(
+      (p) => p.iso === 'egy' && (p as { polity_id?: string }).polity_id === 'old-kingdom-of-egypt',
+    );
+    expect(ok?.holds).toContain('egy-memphis');
     expect(all.filter((p) => p.iso === 'egy').length).toBeGreaterThan(30);
   });
 });

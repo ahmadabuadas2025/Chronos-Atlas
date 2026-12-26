@@ -97,7 +97,7 @@ test.describe('timeline keyboard and direction', () => {
     const handle = page.getByRole('slider');
     await handle.focus();
     await page.keyboard.press('ArrowLeft');
-    await expect(handle).toHaveAttribute('aria-valuetext', '١٤ هـ / ٦٣٥ م');
+    await expect(handle).toHaveAttribute('aria-valuetext', '٦٣٥ م / ١٣–١٤ هـ');
 
     await page.keyboard.press('End');
     const present = (await handle.boundingBox())!.x;

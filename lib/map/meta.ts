@@ -16,10 +16,19 @@ export type ReignTuple = [string, string, string, number, number];
 /** [year, people, certainty] */
 export type PopulationTuple = [number, number, Certainty];
 
+/** [en, ar, start, end]: a name in force over a span. */
+export type PlaceNameTuple = [string, string, number, number];
+/** [id, en, ar, lon, lat, start, earlier names]: a place marked in the Islamic focus. */
+export type FocusPlaceTuple = [string, string, string, number, number, number, PlaceNameTuple[]];
+
 export interface MapMeta {
   polities: Record<string, PolityTuple>;
   reigns: ReignTuple[];
   population: PopulationTuple[];
+  /** Muslim-ruled polities (data/muslim_rule.json), highlighted in the Islamic focus. */
+  muslim: string[];
+  /** Places marked in the Islamic focus (data/focus_places.json). */
+  places: FocusPlaceTuple[];
 }
 
 export async function buildMapMeta(ds: DataSource): Promise<MapMeta> {
@@ -46,7 +55,33 @@ export async function buildMapMeta(ds: DataSource): Promise<MapMeta> {
       s.at.kind === 'point' && 'year' in s.at.at ? [[s.at.at.year, s.value, s.certainty]] : [],
     )
     .sort((a, b) => a[0] - b[0]);
-  return { polities, reigns, population };
+  const muslim = (await ds.getMuslimRule()).map((m) => m.polity_id);
+  const places = (await ds.getFocusPlaces('islam')).map((p): FocusPlaceTuple => [
+    p.id,
+    p.name.en,
+    p.name.ar,
+    p.lon,
+    p.lat,
+    p.start,
+    p.names.map((n): PlaceNameTuple => [n.name.en, n.name.ar, n.start, n.end]),
+  ]);
+  return { polities, reigns, population, muslim, places };
+}
+
+/**
+ * The marked places that exist at `year`, under the name in force then (Constantinople in
+ * 1000, Istanbul from 1453; Yathrib before 622). Nothing in deep time.
+ */
+export function placesAt(
+  places: readonly FocusPlaceTuple[],
+  year: number,
+): { id: string; en: string; ar: string; lon: number; lat: number }[] {
+  return places
+    .filter((p) => p[5] <= year)
+    .map(([id, en, ar, lon, lat, , names]) => {
+      const old = names.find((n) => n[2] <= year && year <= n[3]);
+      return { id, en: old ? old[0] : en, ar: old ? old[1] : ar, lon, lat };
+    });
 }
 
 /** The estimate for the latest source year at or before `year` (never interpolated). */

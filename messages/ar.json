@@ -390,6 +390,12 @@
       "en": "Today: {name}",
       "ar": "اليوم: {name}",
       "reviewed": false
+    },
+    "focusPlaces": {
+      "en": "Places marked in the Islamic focus",
+      "ar": "أماكن مُعلَّمة في التركيز الإسلامي",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "stats": {
@@ -872,6 +878,18 @@
       "en": "Pause",
       "ar": "إيقاف مؤقت",
       "reviewed": false
+    },
+    "laneIslamicEras": {
+      "en": "Islamic eras",
+      "ar": "العصور الإسلامية",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "noIslamicEras": {
+      "en": "No era bands published yet.",
+      "ar": "لم تُنشر أشرطة العصور بعد.",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "country": {
@@ -1088,6 +1106,24 @@
     "step": {
       "en": "Step {n}",
       "ar": "الخطوة {n}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "orderSource": {
+      "en": "Order",
+      "ar": "الترتيب",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "orderUncertain": {
+      "en": "Order uncertain",
+      "ar": "الترتيب غير مؤكَّد",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "orderBasis": {
+      "en": "The order after Adam follows Ibn Kathīr's Qaṣaṣ al-Anbiyāʾ (ed. Muṣṭafā ʿAbd al-Wāḥid, Cairo, 1968), the chapter in which each prophet is told.",
+      "ar": "يتبع الترتيب بعد آدم كتاب «قصص الأنبياء» لابن كثير (تحقيق مصطفى عبد الواحد، القاهرة، ١٩٦٨)، أي الفصل الذي تُروى فيه قصة كل نبي.",
       "reviewed": false,
       "notes": "Needs translation."
     }
@@ -1757,6 +1793,24 @@
         "reviewed": false,
         "notes": "Short axis label, billions of years ago: ٤ مليار CLDR plural category \"other\" (few = 3–10)."
       }
+    },
+    "ahRange": {
+      "en": "{from}–{to} AH",
+      "ar": "{from}–{to} هـ",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "beforeHijra": {
+      "en": "before Hijra",
+      "ar": "قبل الهجرة",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "ahFromBeforeHijra": {
+      "en": "before Hijra – {to} AH",
+      "ar": "قبل الهجرة – {to} هـ",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "eras": {
@@ -2316,6 +2370,50 @@
     "skip": {
       "en": "Skip intro",
       "ar": "تخطَّ المقدمة",
+      "reviewed": false,
+      "notes": "Needs translation."
+    }
+  },
+  "quran": {
+    "refs": {
+      "en": "Qur'an",
+      "ar": "القرآن",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "show": {
+      "en": "Show verses",
+      "ar": "اعرض الآيات",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "hide": {
+      "en": "Hide verses",
+      "ar": "أخفِ الآيات",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "loading": {
+      "en": "Loading the verses…",
+      "ar": "جارٍ تحميل الآيات…",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "error": {
+      "en": "[NO DATA] The verses could not be loaded. The link opens them on quran.com.",
+      "ar": "[لا توجد بيانات] تعذّر تحميل الآيات. يفتحها الرابط على quran.com.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "more": {
+      "en": "Continue on quran.com",
+      "ar": "تابع القراءة على quran.com",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "credit": {
+      "en": "Qur'an text: <tanzil>Tanzil Project</tanzil> (Uthmani script). English translation: Saheeh International. Fetched from <api>api.alquran.cloud</api> when you ask; not stored by the atlas.",
+      "ar": "نص القرآن: <tanzil>مشروع تنزيل</tanzil> (الرسم العثماني). يُجلب من <api>api.alquran.cloud</api> عند الطلب، ولا يخزّنه الأطلس.",
       "reviewed": false,
       "notes": "Needs translation."
     }

@@ -7,8 +7,8 @@
  * - Modern capital (Natural Earth populated places, FEATURECLA "Admin-0 capital") and bbox:
  *   lib/country/countries.generated.json.
  * - Rivers: Natural Earth 1:50m river centrelines into public/data/base/rivers-50m.json.
- * - Ruling periods: Cliopatria rows whose territory contains the modern capital
- *   (scripts/data/cliopatria.mjs → countryPeriods) into data/country_periods.json.
+ * - Ruling periods: Cliopatria rows covering ≥ 15% of the modern area or holding one of the
+ *   country's capitals (scripts/data/cliopatria.mjs → countryPeriods) into data/country_periods.json.
  * - Population: Our World in Data historical population per modern country (HYDE 3.3 to 1799,
  *   Gapminder to 1949, UN WPP from 1950; CC BY 4.0) into data/stats.json.
  * - Languages: Wikidata P37 (official language) of the ruling polities into
@@ -163,15 +163,21 @@ async function main() {
   const polities = readJson(join(ROOT, 'data', 'polities.json'));
   const polityById = new Map(polities.map((/** @type {any} */ p) => [p.id, p]));
   const periodsPath = join(ROOT, 'data', 'country_periods.json');
-  // Polities covering ≥ 15% of the modern country's area (turf, cached).
-  const coverage = await countryCoverage(rows, ISO);
+  // Polities covering ≥ 15% of the modern country's area or holding one of its capitals
+  // (modern + data/historical_capitals.json; turf, cached).
+  const capitals = [
+    ...ISO.map((iso) => ({ id: `${iso}-modern-capital`, iso, ...meta[iso].capital })),
+    ...readJson(join(ROOT, 'data', 'historical_capitals.json')),
+  ].map(({ id, iso, lon, lat }) => ({ id, iso, lon, lat }));
+  const { shares, holds } = await countryCoverage(rows, ISO, capitals);
   const periods = ISO.flatMap((iso) =>
     countryPeriods(
       rows,
       iso,
-      (r) => coverage.get(iso)?.get(r.id) ?? 0,
+      (r) => shares.get(iso)?.get(r.id) ?? 0,
       (id) => polityById.get(id)?.name,
       AGENT,
+      (r) => holds.get(iso)?.get(r.id) ?? [],
     ),
   );
   writeJson(periodsPath, keepDates(periods, readJson(periodsPath)));

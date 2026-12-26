@@ -1,0 +1,3275 @@
+[
+  {
+    "id": "abbasid-caliphate",
+    "polity_id": "abbasid-caliphate",
+    "wikidata_qid": "Q12536",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "abbasid-caliphate-buyid-dynasty",
+    "polity_id": "abbasid-caliphate-buyid-dynasty",
+    "wikidata_qid": "Q12536",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "afghanistan",
+    "polity_id": "afghanistan",
+    "wikidata_qid": "Q889",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "almohad-caliphate",
+    "polity_id": "almohad-caliphate",
+    "wikidata_qid": "Q199688",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432",
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "almoravid-dynasty",
+    "polity_id": "almoravid-dynasty",
+    "wikidata_qid": "Q75613",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "aq-qoyunlu",
+    "polity_id": "aq-qoyunlu",
+    "wikidata_qid": "Q555994",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "arab-federation",
+    "polity_id": "arab-federation",
+    "wikidata_qid": "Q146713",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "astrakhan-khanate",
+    "polity_id": "astrakhan-khanate",
+    "wikidata_qid": "Q210163",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "austria-hungary",
+    "polity_id": "austria-hungary",
+    "wikidata_qid": "Q28513",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ayutthaya-kingdom",
+    "polity_id": "ayutthaya-kingdom",
+    "wikidata_qid": "Q841364",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ayyubid-sultanate",
+    "polity_id": "ayyubid-sultanate",
+    "wikidata_qid": "Q180114",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "bahmani-sultanate",
+    "polity_id": "bahmani-sultanate",
+    "wikidata_qid": "Q374521",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "bahrain",
+    "polity_id": "bahrain",
+    "wikidata_qid": "Q17061755",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "bani-khalid-emirate",
+    "polity_id": "bani-khalid-emirate",
+    "wikidata_qid": "Q56376885",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "beylik-of-aydin",
+    "polity_id": "beylik-of-aydin",
+    "wikidata_qid": "Q717112",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "beylik-of-dulkadir",
+    "polity_id": "beylik-of-dulkadir",
+    "wikidata_qid": "Q1264808",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432",
+        "Q483654",
+        "Q9585"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "beylik-of-isfendiyar",
+    "polity_id": "beylik-of-isfendiyar",
+    "wikidata_qid": "Q2096678",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "beylik-of-karasi",
+    "polity_id": "beylik-of-karasi",
+    "wikidata_qid": "Q941887",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "beylik-of-sinop",
+    "polity_id": "beylik-of-sinop",
+    "wikidata_qid": "Q2096678",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "bidar-sultanate",
+    "polity_id": "bidar-sultanate",
+    "wikidata_qid": "Q669317",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q9585"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "bijapur-sultanate",
+    "polity_id": "bijapur-sultanate",
+    "wikidata_qid": "Q83821",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q9585"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "british-raj",
+    "polity_id": "british-raj",
+    "wikidata_qid": "Q129286",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "buyid-dynasty",
+    "polity_id": "buyid-dynasty",
+    "wikidata_qid": "Q273874",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "caucasian-imamate",
+    "polity_id": "caucasian-imamate",
+    "wikidata_qid": "Q2088141",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "champa",
+    "polity_id": "champa",
+    "wikidata_qid": "Q216786",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "chobanids",
+    "polity_id": "chobanids",
+    "wikidata_qid": "Q1089675",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q269785"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "cretan-state",
+    "polity_id": "cretan-state",
+    "wikidata_qid": "Q72785",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "crimean-khanate",
+    "polity_id": "crimean-khanate",
+    "wikidata_qid": "Q160440",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "crown-of-castile",
+    "polity_id": "crown-of-castile",
+    "wikidata_qid": "Q217196",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "durrani-empire",
+    "polity_id": "durrani-empire",
+    "wikidata_qid": "Q467627",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "east-turkestan-republic",
+    "polity_id": "east-turkestan-republic",
+    "wikidata_qid": "Q10988528",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "eastern-kara-khanids",
+    "polity_id": "eastern-kara-khanids",
+    "wikidata_qid": "Q494354",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-afghanistan",
+    "polity_id": "emirate-of-afghanistan",
+    "wikidata_qid": "Q1335260",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-bukhara",
+    "polity_id": "emirate-of-bukhara",
+    "wikidata_qid": "Q746558",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-cordoba",
+    "polity_id": "emirate-of-cordoba",
+    "wikidata_qid": "Q1337854",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-diriyah",
+    "polity_id": "emirate-of-diriyah",
+    "wikidata_qid": "Q146871",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-granada",
+    "polity_id": "emirate-of-granada",
+    "wikidata_qid": "Q238445",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-jabal-shammar",
+    "polity_id": "emirate-of-jabal-shammar",
+    "wikidata_qid": "Q5362837",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-kuwait",
+    "polity_id": "emirate-of-kuwait",
+    "wikidata_qid": "Q3480281",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-nejd",
+    "polity_id": "emirate-of-nejd",
+    "wikidata_qid": "Q146862",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-nekor",
+    "polity_id": "emirate-of-nekor",
+    "wikidata_qid": "Q1709337",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "emirate-of-sicily",
+    "polity_id": "emirate-of-sicily",
+    "wikidata_qid": "Q118780154",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate",
+    "polity_id": "fatimid-caliphate",
+    "wikidata_qid": "Q160307",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "gaza-hamas",
+    "polity_id": "gaza-hamas",
+    "wikidata_qid": "Q5588642",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ghaznavid-empire",
+    "polity_id": "ghaznavid-empire",
+    "wikidata_qid": "Q249578",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432",
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ghurid-dynasty",
+    "polity_id": "ghurid-dynasty",
+    "wikidata_qid": "Q199443",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "golden-horde",
+    "polity_id": "golden-horde",
+    "wikidata_qid": "Q79965",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "great-seljuk-empire",
+    "polity_id": "great-seljuk-empire",
+    "wikidata_qid": "Q3708094",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432",
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "great-socialist-peoples-libyan-arab-jamahiriya",
+    "polity_id": "great-socialist-peoples-libyan-arab-jamahiriya",
+    "wikidata_qid": "Q4843701",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "hafsid-dynasty",
+    "polity_id": "hafsid-dynasty",
+    "wikidata_qid": "Q752662",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "hammadid-dynasty",
+    "polity_id": "hammadid-dynasty",
+    "wikidata_qid": "Q588672",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "hotaki-dynasty",
+    "polity_id": "hotaki-dynasty",
+    "wikidata_qid": "Q627449",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "hyderabad-state",
+    "polity_id": "hyderabad-state",
+    "wikidata_qid": "Q1240096",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ilkhanate",
+    "polity_id": "ilkhanate",
+    "wikidata_qid": "Q178084",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432",
+        "Q483654",
+        "Q9585"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "iraqi-republic",
+    "polity_id": "iraqi-republic",
+    "wikidata_qid": "Q796",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "islamic-republic-of-iran",
+    "polity_id": "islamic-republic-of-iran",
+    "wikidata_qid": "Q794",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "islamic-republic-of-pakistan",
+    "polity_id": "islamic-republic-of-pakistan",
+    "wikidata_qid": "Q843",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "jabrids",
+    "polity_id": "jabrids",
+    "wikidata_qid": "Q4116181",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "jaunpur-sultanate",
+    "polity_id": "jaunpur-sultanate",
+    "wikidata_qid": "Q167134",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kara-khanids",
+    "polity_id": "kara-khanids",
+    "wikidata_qid": "Q494354",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kartids",
+    "polity_id": "kartids",
+    "wikidata_qid": "Q1734616",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kastamonu",
+    "polity_id": "kastamonu",
+    "wikidata_qid": "Q2096678",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kazakh-khanate",
+    "polity_id": "kazakh-khanate",
+    "wikidata_qid": "Q1433867",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khalji-dynasty",
+    "polity_id": "khalji-dynasty",
+    "wikidata_qid": "Q919071",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khanate-of-bukhara",
+    "polity_id": "khanate-of-bukhara",
+    "wikidata_qid": "Q577668",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432",
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khanate-of-kazan",
+    "polity_id": "khanate-of-kazan",
+    "wikidata_qid": "Q186537",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khanate-of-khiva",
+    "polity_id": "khanate-of-khiva",
+    "wikidata_qid": "Q491106",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khanate-of-kokand",
+    "polity_id": "khanate-of-kokand",
+    "wikidata_qid": "Q696241",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khanate-of-sibir",
+    "polity_id": "khanate-of-sibir",
+    "wikidata_qid": "Q190513",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khwarezmid-dynasty",
+    "polity_id": "khwarezmid-dynasty",
+    "wikidata_qid": "Q486918",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432",
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "khwarezmid-empire",
+    "polity_id": "khwarezmid-empire",
+    "wikidata_qid": "Q63134381",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-afghanistan",
+    "polity_id": "kingdom-of-afghanistan",
+    "wikidata_qid": "Q1138904",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-axum",
+    "polity_id": "kingdom-of-axum",
+    "wikidata_qid": "Q139377",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-bahrain",
+    "polity_id": "kingdom-of-bahrain",
+    "wikidata_qid": "Q398",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-egypt",
+    "polity_id": "kingdom-of-egypt",
+    "wikidata_qid": "Q124943",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-georgia",
+    "polity_id": "kingdom-of-georgia",
+    "wikidata_qid": "Q154667",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-hejaz",
+    "polity_id": "kingdom-of-hejaz",
+    "wikidata_qid": "Q956357",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-iraq",
+    "polity_id": "kingdom-of-iraq",
+    "wikidata_qid": "Q149805",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-libya",
+    "polity_id": "kingdom-of-libya",
+    "wikidata_qid": "Q31454",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-pajang",
+    "polity_id": "kingdom-of-pajang",
+    "wikidata_qid": "Q2390716",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "kingdom-of-saudi-arabia",
+    "polity_id": "kingdom-of-saudi-arabia",
+    "wikidata_qid": "Q851",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "lodi-dynasty",
+    "polity_id": "lodi-dynasty",
+    "wikidata_qid": "Q11709",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "majeerteen-sultanate",
+    "polity_id": "majeerteen-sultanate",
+    "wikidata_qid": "Q2257830",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "malaysia",
+    "polity_id": "malaysia",
+    "wikidata_qid": "Q833",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mamluk-dynasty",
+    "polity_id": "mamluk-dynasty",
+    "wikidata_qid": "Q847420",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate",
+    "polity_id": "mamluk-sultanate",
+    "wikidata_qid": "Q282428",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "marinid-sultanate",
+    "polity_id": "marinid-sultanate",
+    "wikidata_qid": "Q582861",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mataram-sultanate",
+    "polity_id": "mataram-sultanate",
+    "wikidata_qid": "Q402145",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "moghulistan",
+    "polity_id": "moghulistan",
+    "wikidata_qid": "Q1191125",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "morocco",
+    "polity_id": "morocco",
+    "wikidata_qid": "Q1028",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mughal-empire",
+    "polity_id": "mughal-empire",
+    "wikidata_qid": "Q33296",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "muzaffarids",
+    "polity_id": "muzaffarids",
+    "wikidata_qid": "Q877670",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "nogai-horde",
+    "polity_id": "nogai-horde",
+    "wikidata_qid": "Q631210",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ottoman-empire",
+    "polity_id": "ottoman-empire",
+    "wikidata_qid": "Q12560",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "patani-kingdom",
+    "polity_id": "patani-kingdom",
+    "wikidata_qid": "Q584435",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "peoples-democratic-republic-of-algeria",
+    "polity_id": "peoples-democratic-republic-of-algeria",
+    "wikidata_qid": "Q262",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "peoples-democratic-republic-of-yemen",
+    "polity_id": "peoples-democratic-republic-of-yemen",
+    "wikidata_qid": "Q199841",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "peoples-republic-of-bangladesh",
+    "polity_id": "peoples-republic-of-bangladesh",
+    "wikidata_qid": "Q902",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "qara-qoyunlu",
+    "polity_id": "qara-qoyunlu",
+    "wikidata_qid": "Q324470",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432",
+        "Q483654",
+        "Q9585"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "qarmatians",
+    "polity_id": "qarmatians",
+    "wikidata_qid": "Q138803",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q9585"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "qasim-khanate",
+    "polity_id": "qasim-khanate",
+    "wikidata_qid": "Q836169",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "qatar",
+    "polity_id": "qatar",
+    "wikidata_qid": "Q846",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "qatar-dynasty",
+    "polity_id": "qatar-dynasty",
+    "wikidata_qid": "Q846",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ramadanid-emirate",
+    "polity_id": "ramadanid-emirate",
+    "wikidata_qid": "Q2261321",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "rashidun-caliphate",
+    "polity_id": "rashidun-caliphate",
+    "wikidata_qid": "Q12490507",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "rasulid-dynasty",
+    "polity_id": "rasulid-dynasty",
+    "wikidata_qid": "Q2132267",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "regency-of-algiers",
+    "polity_id": "regency-of-algiers",
+    "wikidata_qid": "Q3045696",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "republic-of-egypt",
+    "polity_id": "republic-of-egypt",
+    "wikidata_qid": "Q3087763",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "republic-of-iraq",
+    "polity_id": "republic-of-iraq",
+    "wikidata_qid": "Q796",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "republic-of-the-rif",
+    "polity_id": "republic-of-the-rif",
+    "wikidata_qid": "Q37102",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "republic-of-yemen",
+    "polity_id": "republic-of-yemen",
+    "wikidata_qid": "Q805",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "saadi-sultanate",
+    "polity_id": "saadi-sultanate",
+    "wikidata_qid": "Q1136188",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "safavid-dynasty",
+    "polity_id": "safavid-dynasty",
+    "wikidata_qid": "Q161205",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q269785"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "saffarid-dynasty",
+    "polity_id": "saffarid-dynasty",
+    "wikidata_qid": "Q45310",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sajid-dynasty",
+    "polity_id": "sajid-dynasty",
+    "wikidata_qid": "Q3432153",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "samudera-pasai-sultanate",
+    "polity_id": "samudera-pasai-sultanate",
+    "wikidata_qid": "Q3284315",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sasanian-empire",
+    "polity_id": "sasanian-empire",
+    "wikidata_qid": "Q83891",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sayyid-dynasty",
+    "polity_id": "sayyid-dynasty",
+    "wikidata_qid": "Q1331421",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "second-syrian-republic",
+    "polity_id": "second-syrian-republic",
+    "wikidata_qid": "Q146885",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "socialist-federal-republic-of-yugoslavia",
+    "polity_id": "socialist-federal-republic-of-yugoslavia",
+    "wikidata_qid": "Q83286",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sokoto-caliphate",
+    "polity_id": "sokoto-caliphate",
+    "wikidata_qid": "Q600524",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "songhai-empire",
+    "polity_id": "songhai-empire",
+    "wikidata_qid": "Q202687",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "state-of-israel",
+    "polity_id": "state-of-israel",
+    "wikidata_qid": "Q801",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "state-of-qatar",
+    "polity_id": "state-of-qatar",
+    "wikidata_qid": "Q846",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultan-of-yogyakarta",
+    "polity_id": "sultan-of-yogyakarta",
+    "wikidata_qid": "Q2114397",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-banjar",
+    "polity_id": "sultanate-of-banjar",
+    "wikidata_qid": "Q1660566",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-banten",
+    "polity_id": "sultanate-of-banten",
+    "wikidata_qid": "Q734867",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-brunei",
+    "polity_id": "sultanate-of-brunei",
+    "wikidata_qid": "Q887803",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-hobyo",
+    "polity_id": "sultanate-of-hobyo",
+    "wikidata_qid": "Q862404",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-jambi",
+    "polity_id": "sultanate-of-jambi",
+    "wikidata_qid": "Q1679856",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-johor",
+    "polity_id": "sultanate-of-johor",
+    "wikidata_qid": "Q1150344",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-maguindanao",
+    "polity_id": "sultanate-of-maguindanao",
+    "wikidata_qid": "Q248572",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-malacca",
+    "polity_id": "sultanate-of-malacca",
+    "wikidata_qid": "Q46652",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-oman",
+    "polity_id": "sultanate-of-oman",
+    "wikidata_qid": "Q842",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-rum",
+    "polity_id": "sultanate-of-rum",
+    "wikidata_qid": "Q975405",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-sambas",
+    "polity_id": "sultanate-of-sambas",
+    "wikidata_qid": "Q3109927",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sultanate-of-sulu",
+    "polity_id": "sultanate-of-sulu",
+    "wikidata_qid": "Q422065",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "sur-empire",
+    "polity_id": "sur-empire",
+    "wikidata_qid": "Q373650",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "taifa-of-algeciras",
+    "polity_id": "taifa-of-algeciras",
+    "wikidata_qid": "Q1183407",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "taifa-of-carmona",
+    "polity_id": "taifa-of-carmona",
+    "wikidata_qid": "Q2668584",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "taifa-of-ronda",
+    "polity_id": "taifa-of-ronda",
+    "wikidata_qid": "Q2524715",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "taifa-of-toledo",
+    "polity_id": "taifa-of-toledo",
+    "wikidata_qid": "Q13534654",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "taifa-of-valencia",
+    "polity_id": "taifa-of-valencia",
+    "wikidata_qid": "Q676811",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "taifa-of-zaragoza",
+    "polity_id": "taifa-of-zaragoza",
+    "wikidata_qid": "Q33061",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "takrur",
+    "polity_id": "takrur",
+    "wikidata_qid": "Q2272880",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "taliban",
+    "polity_id": "taliban",
+    "wikidata_qid": "Q42418",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "timurid-empire",
+    "polity_id": "timurid-empire",
+    "wikidata_qid": "Q484195",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "trucial-states",
+    "polity_id": "trucial-states",
+    "wikidata_qid": "Q1852345",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tughlaq-dynasty",
+    "polity_id": "tughlaq-dynasty",
+    "wikidata_qid": "Q1124402",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "tulunids",
+    "polity_id": "tulunids",
+    "wikidata_qid": "Q726798",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "umayyad-caliphate",
+    "polity_id": "umayyad-caliphate",
+    "wikidata_qid": "Q8575586",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "united-arab-emirates",
+    "polity_id": "united-arab-emirates",
+    "wikidata_qid": "Q878",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "uyunid-emirate",
+    "polity_id": "uyunid-emirate",
+    "wikidata_qid": "Q12229205",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "volga-bulgaria",
+    "polity_id": "volga-bulgaria",
+    "wikidata_qid": "Q185488",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "wadai-empire",
+    "polity_id": "wadai-empire",
+    "wikidata_qid": "Q1132786",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "wattasid-dynasty",
+    "polity_id": "wattasid-dynasty",
+    "wikidata_qid": "Q970799",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "western-karakhanid-khanate",
+    "polity_id": "western-karakhanid-khanate",
+    "wikidata_qid": "Q494354",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "western-moghulistan",
+    "polity_id": "western-moghulistan",
+    "wikidata_qid": "Q1188459",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q483654"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "yuan-dynasty",
+    "polity_id": "yuan-dynasty",
+    "wikidata_qid": "Q7313",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "zand-dynasty",
+    "polity_id": "zand-dynasty",
+    "wikidata_qid": "Q146597",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "zengid-dynasty",
+    "polity_id": "zengid-dynasty",
+    "wikidata_qid": "Q189545",
+    "basis": {
+      "property": "P3075",
+      "values": [
+        "Q432"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "zirid-dynasty",
+    "polity_id": "zirid-dynasty",
+    "wikidata_qid": "Q205718",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654",
+        "Q9585"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ziyarid-dynasty",
+    "polity_id": "ziyarid-dynasty",
+    "wikidata_qid": "Q207044",
+    "basis": {
+      "property": "P140",
+      "values": [
+        "Q483654",
+        "Q9585"
+      ]
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  }
+]

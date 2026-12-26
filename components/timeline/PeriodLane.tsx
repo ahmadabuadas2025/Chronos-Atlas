@@ -14,35 +14,89 @@ import { toViewFraction, type View } from '@/lib/time/view';
 import { LANE_ROW } from './FigureLane';
 
 export const PERIOD_ROWS = 3;
+/** Islamic focus era lane: at most four bands overlap (about 1180: Abbasid, al-Andalus, Seljuk, Ayyubid). */
+export const ERA_ROWS = 4;
+
+/** One band of a band lane. `color` is a CSS colour. */
+export interface LaneBand {
+  id: string;
+  start: number;
+  end: number;
+  name: { en: string; ar: string | null };
+  color: string;
+}
 const MARK_TOP = 17;
 const LABEL_PAD = 4;
 const yearPos = (y: number) => toPosition({ kind: 'year', year: y });
 
-/**
- * Country view: the country's ruling periods on the timeline's own scale, one band per period
- * in the polity's colour. Overlapping periods sit on parallel rows (at most three; beyond that
- * a "+N" group, lib/country/periodRows.ts). A label shows only where it fits before the next
- * band on its row, so labels never overlap; a period without one keeps its band, focusable
- * and named. Choosing one moves time to its start.
- */
-export const PeriodLane = memo(function PeriodLane({
-  view,
-  width,
-  locale,
-  measure,
-}: {
+interface LaneProps {
   view: View;
   width: number;
   locale: Locale;
   measure: (text: string) => number;
+}
+
+/**
+ * Country view: the country's ruling periods on the timeline's own scale, one band per period
+ * in the polity's colour (see BandLane).
+ */
+export const PeriodLane = memo(function PeriodLane(props: LaneProps) {
+  const t = useTranslations('country');
+  const country = useCountry();
+  const meta = useMapMeta();
+  const bands = useMemo(
+    () =>
+      (country?.periods ?? []).map((p) => ({
+        id: p.id,
+        start: p.start,
+        end: p.end,
+        name: p.name,
+        color: p.polity ? colors[meta?.polities[p.polity]?.[2] ?? 'bronze'] : colors.bronze,
+      })),
+    [country, meta],
+  );
+  if (!country) return null;
+  return (
+    <BandLane
+      {...props}
+      bands={bands}
+      maxRows={PERIOD_ROWS}
+      testId="lane-periods"
+      label={t('periods')}
+      empty={t('noPeriods')}
+    />
+  );
+});
+
+/**
+ * Bands on the timeline's own scale (a country's ruling periods, the Islamic focus eras).
+ * Overlapping bands sit on parallel rows (at most `maxRows`; beyond that a "+N" group,
+ * lib/country/periodRows.ts). A label shows only where it fits before the next band on its
+ * row, so labels never overlap; a band without one stays focusable and named. Choosing one
+ * moves time to its start.
+ */
+export const BandLane = memo(function BandLane({
+  view,
+  width,
+  locale,
+  measure,
+  bands,
+  maxRows,
+  testId,
+  label,
+  empty,
+}: LaneProps & {
+  bands: readonly LaneBand[];
+  maxRows: number;
+  testId: string;
+  label: string;
+  empty: string;
 }) {
   const t = useTranslations('country');
   const tRoot = useTranslations();
-  const country = useCountry();
-  const meta = useMapMeta();
   const store = useAtlasStoreApi();
 
-  const rows = useMemo(() => (country ? packPeriods(country.periods, PERIOD_ROWS) : []), [country]);
+  const rows = useMemo(() => packPeriods(bands, maxRows), [bands, maxRows]);
   const placed = useMemo(() => {
     if (width <= 0) return [];
     const xs = rows.flatMap((it) => {
@@ -65,15 +119,14 @@ export const PeriodLane = memo(function PeriodLane({
     });
   }, [rows, view, width, measure, locale, t]);
 
-  if (!country) return null;
   return (
-    <div className="relative" data-testid="lane-periods">
+    <div className="relative" data-testid={testId}>
       {!placed.length ? (
         <p className="t-caption absolute start-1 top-1 text-(--fg-muted)">
-          {tRoot('noData')} {t('noPeriods')}
+          {tRoot('noData')} {empty}
         </p>
       ) : null}
-      <ul className="relative h-full overflow-hidden" aria-label={t('periods')}>
+      <ul className="relative h-full overflow-hidden" aria-label={label}>
         {placed.map((x) => {
           const { it } = x;
           const range = (a: number, b: number) =>
@@ -91,11 +144,7 @@ export const PeriodLane = memo(function PeriodLane({
                   .join('; '),
               })
             : `${x.text}, ${span}`;
-          const color = more
-            ? colors.bronze
-            : it.period.polity
-              ? colors[meta?.polities[it.period.polity]?.[2] ?? 'bronze']
-              : colors.bronze;
+          const color = more ? colors.bronze : it.period.color;
           const x1 = Math.max(x.m1, x.m0 + 12, x.label ? x.m0 + x.lw : 0);
           const key = more ? `more-${it.start}` : it.period.id;
           return (

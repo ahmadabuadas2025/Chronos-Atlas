@@ -69,8 +69,8 @@ describe('timeline lanes', () => {
       dating: 'traditional' as const,
     };
     expect(prophetLane([traditional]).items[0]!.attested).toBe(false);
-    // Adam, Shith, Idris, Nuh, Ibrahim, Musa, Isa: undated (traditional), never placed.
-    expect(undated).toBe(7);
+    // Every prophet but Muhammad (25: Adam, Shith, Idris, Nuh, … Isa) is undated, never placed.
+    expect(undated).toBe(25);
   });
 
   it('rulers: per selected polity, Muslim rulers in Islamic focus, all otherwise', () => {

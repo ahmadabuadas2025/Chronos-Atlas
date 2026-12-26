@@ -5,11 +5,15 @@
  * simplified as at the coarse zoom level (lod0: mapshaper 5%, keep-shapes) against the
  * Natural Earth 1:50m border (public/data/countries/<iso>.json). Slow (turf intersections),
  * so cached in data/raw/cache/country-coverage.json under a hash of every input.
+ *
+ * Also which of the country's capitals (modern + data/historical_capitals.json) each row's
+ * territory holds: point in polygon on the full (unsimplified) geometry, so a coastal capital
+ * such as Alexandria is not lost to simplification.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { area, bbox, featureCollection, intersect } from '@turf/turf';
+import { area, bbox, booleanPointInPolygon, featureCollection, intersect, point } from '@turf/turf';
 import mapshaper from 'mapshaper';
 import { CLIOPATRIA, ROOT } from './cliopatria.mjs';
 
@@ -22,9 +26,11 @@ const overlaps = (a, b) => a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] 
 /**
  * @param {{ id: string; geometry: any }[]} rows
  * @param {string[]} isos
- * @returns {Promise<Map<string, Map<string, number>>>} iso → row id → share
+ * @param {{ id: string; iso: string; lon: number; lat: number }[]} capitals
+ * @returns {Promise<{ shares: Map<string, Map<string, number>>; holds: Map<string, Map<string, string[]>> }>}
+ *   iso → row id → share, and iso → row id → ids of the capitals inside the row
  */
-export async function countryCoverage(rows, isos) {
+export async function countryCoverage(rows, isos, capitals) {
   const borders = isos.map((iso) => {
     const text = readFileSync(join(ROOT, 'public', 'data', 'countries', `${iso}.json`), 'utf8');
     const fc = JSON.parse(text);
@@ -34,7 +40,7 @@ export async function countryCoverage(rows, isos) {
   const self = readFileSync(new URL(import.meta.url), 'utf8');
   const key = createHash('sha256')
     .update(
-      `${CLIOPATRIA.sha256}|${SIMPLIFY}|${self}|${borders.map((b) => b.iso + b.text).join('|')}`,
+      `${CLIOPATRIA.sha256}|${SIMPLIFY}|${self}|${borders.map((b) => b.iso + b.text).join('|')}|${JSON.stringify(capitals)}`,
     )
     .digest('hex')
     .slice(0, 16);
@@ -42,12 +48,7 @@ export async function countryCoverage(rows, isos) {
     const c = JSON.parse(readFileSync(CACHE, 'utf8'));
     if (c.key === key) {
       console.log('country coverage: cached');
-      return new Map(
-        Object.entries(c.shares).map(([iso, m]) => [
-          iso,
-          new Map(Object.entries(/** @type {any} */ (m))),
-        ]),
-      );
+      return unpack(c.shares, c.holds);
     }
   }
 
@@ -94,7 +95,27 @@ export async function countryCoverage(rows, isos) {
     console.warn(
       `country coverage: ${failed} intersections failed (invalid geometry); counted as no coverage`,
     );
+
+  // Capitals held: full geometry, bbox prefilter.
+  /** @type {Record<string, Record<string, string[]>>} */
+  const holds = Object.fromEntries(isos.map((iso) => [iso, {}]));
+  const pts = capitals.map((c) => ({ ...c, p: point([c.lon, c.lat]) }));
+  for (const r of near) {
+    const b = bbox(r.geometry);
+    for (const c of pts) {
+      if (c.lon < b[0] || c.lon > b[2] || c.lat < b[1] || c.lat > b[3]) continue;
+      if (!booleanPointInPolygon(c.p, r.geometry)) continue;
+      ((holds[c.iso] ??= {})[r.id] ??= []).push(c.id);
+    }
+  }
   mkdirSync(dirname(CACHE), { recursive: true });
-  writeFileSync(CACHE, JSON.stringify({ key, shares }));
-  return new Map(Object.entries(shares).map(([iso, m]) => [iso, new Map(Object.entries(m))]));
+  writeFileSync(CACHE, JSON.stringify({ key, shares, holds }));
+  return unpack(shares, holds);
+}
+
+/** @param {Record<string, Record<string, number>>} shares @param {Record<string, Record<string, string[]>>} holds */
+function unpack(shares, holds) {
+  /** @param {Record<string, Record<string, any>>} o */
+  const maps = (o) => new Map(Object.entries(o).map(([iso, m]) => [iso, new Map(Object.entries(m))]));
+  return { shares: maps(shares), holds: maps(holds ?? {}) };
 }

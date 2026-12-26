@@ -201,8 +201,9 @@ describe('StaticJsonSource', () => {
   it('getCountryAt(egy, …) follows Egypt through its rulers, and says nothing before the data', async () => {
     const at = async (year: number) =>
       (await drafts.getCountryAt('egy', { kind: 'year', year })).period?.polity_id ?? null;
-    // Area rule (≥ 15% of today's Egypt): Cliopatria's Old Kingdom is the Nile valley, 9%.
-    expect(await at(-2400)).toBeNull();
+    // Cliopatria's Old Kingdom is the Nile valley, 9% of today's Egypt: kept because it
+    // holds Memphis (a listed capital), not by area.
+    expect(await at(-2400)).toBe('old-kingdom-of-egypt');
     expect(await at(-1700)).toBe('middle-kingdom-of-egypt');
     expect(await at(-100)).toBe('ptolemaic-kingdom');
     expect(await at(500)).toBe('eastern-roman-empire');
@@ -247,18 +248,45 @@ describe('StaticJsonSource', () => {
 
   it('getSacredSequence is ordered, and empty when publishing until a scholar reviews it', async () => {
     const seq = await drafts.getSacredSequence();
-    // Creation (no person), then Adam, Shith, Idris, Nuh … Muhammad.
+    // Creation (no person), then the order of Ibn Kathīr's Qaṣaṣ al-Anbiyāʾ, Muhammad last.
     expect(seq.map((s) => s.figure_id)).toEqual([
       null,
       'adam',
       'shith',
       'idris',
       'nuh',
+      'hud',
+      'salih',
       'ibrahim',
+      'lut',
+      'shuayb',
+      'ismail',
+      'ishaq',
+      'yaqub',
+      'yusuf',
+      'ayyub',
+      'dhulkifl',
+      'yunus',
       'musa',
+      'harun',
+      'ilyas',
+      'alyasa',
+      'dawud',
+      'sulayman',
+      'zakariyya',
+      'yahya',
       'isa',
       'muhammad',
     ]);
+    // Ayyub, Dhul-Kifl and Yunus: order uncertain; Dhul-Kifl's prophethood debated (note).
+    expect(seq.filter((s) => s.order_uncertain).map((s) => s.figure_id)).toEqual([
+      'ayyub',
+      'dhulkifl',
+      'yunus',
+    ]);
+    expect(seq.find((s) => s.figure_id === 'dhulkifl')!.note).not.toBeNull();
+    // Every step after the Creation, except Muhammad's, cites its chapter in the edition.
+    for (const s of seq.slice(1, -1)) expect(s.order_source?.locator, s.id).toMatch(/^[12]:\d+$/);
     expect(seq[0]!.figure).toBeNull();
     expect(honorificFor(seq[1]!.figure!)).toBe('as');
     expect(honorificFor(seq[2]!.figure!)).toBe('as');

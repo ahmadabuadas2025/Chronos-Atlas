@@ -299,6 +299,8 @@ export const event = z
     /** 1 (minor) … 5 (world-defining); ranks the top-events window. */
     importance: z.number().int().min(1).max(5),
     religious: z.boolean(),
+    /** Qur'an references (never the text; the UI fetches it from api.alquran.cloud). */
+    quran_refs: z.array(quranRef).default([]),
     polity_ids: z.array(slug).default([]),
     figure_ids: z.array(slug).default([]),
     /**
@@ -479,7 +481,87 @@ export const countryPeriod = z
     coverage: z
       .array(z.tuple([z.number().int(), z.number().int(), z.number().min(0).max(1)]))
       .min(1),
+    /**
+     * Ids of the country's capitals (historical_capitals, or `<iso>-modern-capital`) inside the
+     * polity's territory at some time in the period. A polity that holds one is a ruling period
+     * even below the 15% area share.
+     */
+    holds: z.array(slug).default([]),
     summary: localized.nullable(),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+/**
+ * A band on the timeline's focus-mode era lane (Islamic focus: Prophetic era, Rashidun, …).
+ * Overlapping bands are drawn on parallel rows. Dates are the conventional ones; where the
+ * cited item disagrees, the record says so in `note` and docs/data-gaps.md.
+ */
+export const eraBand = z
+  .object({
+    id: slug,
+    focus: z.enum(['islam']),
+    name: localized,
+    valid: yearSpan,
+    wikidata_qid: wikidataQid.nullable(),
+    color: colorToken,
+    religious: z.boolean(),
+    note: localized.nullable(),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+/**
+ * A polity marked as Muslim-ruled in the Islamic focus (scripts/data/fetch-muslim-rule.mjs):
+ * its Wikidata official religion (P3075) is Islam or a branch, or all its P140 values are.
+ */
+export const muslimRule = z
+  .object({
+    id: slug,
+    polity_id: slug,
+    wikidata_qid: wikidataQid,
+    basis: z
+      .object({ property: z.enum(['P3075', 'P140']), values: z.array(wikidataQid).min(1) })
+      .strict(),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+/**
+ * A place marked on the map in a focus mode (Islamic focus: Mecca, Medina, Jerusalem, …),
+ * shown from `start` (the evidence in `start_source`), under the name in force at the time.
+ */
+export const focusPlace = z
+  .object({
+    id: slug,
+    focus: z.enum(['islam']),
+    name: localized,
+    /** Earlier names, each for its span (Byzantium, Constantinople; Yathrib). */
+    names: z.array(z.object({ start: calendarYear, end: calendarYear, name: localized }).strict()),
+    lon: z.number().min(-180).max(180),
+    lat: z.number().min(-90).max(90),
+    wikidata_qid: wikidataQid,
+    start: calendarYear,
+    start_source: z.object({ source_id: slug, detail: z.string().min(1) }).strict(),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine(checkProvenance);
+
+/** A capital of a modern country in some period (scripts/data/fetch-historical-capitals.mjs). */
+export const historicalCapital = z
+  .object({
+    id: slug,
+    iso: z.string().regex(/^[a-z]{3}$/),
+    name: importedName,
+    wikidata_qid: wikidataQid,
+    lon: z.number().min(-180).max(180),
+    lat: z.number().min(-90).max(90),
+    /** Wikidata P1376 ("capital of") targets: the evidence that it was a capital; may be empty. */
+    capital_of: z.array(wikidataQid),
     ...sourcedFields,
   })
   .strict()
@@ -502,6 +584,20 @@ export const sacredEntry = z
     quran_refs: z.array(quranRef),
     religious: z.literal(true),
     summary: localized,
+    /**
+     * Where the order comes from: the chapter of the step in an ordered work (Ibn Kathīr's
+     * Qaṣaṣ al-Anbiyāʾ, `locator` = volume:page of the cited edition). Null when the order is
+     * the Qur'an's own (the Creation first, Muhammad as the seal of the prophets, 33:40).
+     */
+    order_source: z
+      .object({ source_id: slug, locator: z.string().min(1) })
+      .strict()
+      .nullable()
+      .default(null),
+    /** The place in the sequence is uncertain (shown as "order uncertain"). */
+    order_uncertain: z.boolean().default(false),
+    /** A scholarly caveat shown with the step (e.g. a debated prophethood). */
+    note: localized.nullable().default(null),
     /** Scholar who reviewed the entry; required before it is published. */
     reviewed_by: z.string().min(1).nullable(),
     ...sourcedFields,
@@ -509,6 +605,12 @@ export const sacredEntry = z
   .strict()
   .superRefine(checkProvenance)
   .superRefine((s, ctx) => {
+    if (s.order_source && !s.source_ids.includes(s.order_source.source_id))
+      ctx.addIssue({
+        code: 'custom',
+        path: ['order_source'],
+        message: 'the order source must be one of source_ids',
+      });
     if (s.basis === 'quran' && !s.quran_refs.length)
       ctx.addIssue({
         code: 'custom',
@@ -556,6 +658,10 @@ export const tables = {
   images: z.array(image),
   stats: z.array(stat),
   country_periods: z.array(countryPeriod),
+  historical_capitals: z.array(historicalCapital),
+  era_bands: z.array(eraBand),
+  muslim_rule: z.array(muslimRule),
+  focus_places: z.array(focusPlace),
   sacred_sequence: z.array(sacredEntry),
 } as const;
 
@@ -570,6 +676,10 @@ export type AtlasImage = z.infer<typeof image>;
 export type Stat = z.infer<typeof stat>;
 export type CountryPeriod = z.infer<typeof countryPeriod>;
 export type SacredEntry = z.infer<typeof sacredEntry>;
+export type HistoricalCapital = z.infer<typeof historicalCapital>;
+export type EraBand = z.infer<typeof eraBand>;
+export type MuslimRule = z.infer<typeof muslimRule>;
+export type FocusPlace = z.infer<typeof focusPlace>;
 export type SourceChunk = z.infer<typeof sourceChunk>;
 export type Localized = z.infer<typeof localized>;
 export type ImportedName = z.infer<typeof importedName>;
@@ -585,5 +695,9 @@ export interface Dataset {
   images: AtlasImage[];
   stats: Stat[];
   country_periods: CountryPeriod[];
+  historical_capitals: HistoricalCapital[];
+  era_bands: EraBand[];
+  muslim_rule: MuslimRule[];
+  focus_places: FocusPlace[];
   sacred_sequence: SacredEntry[];
 }

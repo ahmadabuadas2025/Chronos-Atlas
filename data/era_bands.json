@@ -1,0 +1,352 @@
+[
+  {
+    "id": "prophetic-era",
+    "focus": "islam",
+    "name": {
+      "en": "Prophetic era",
+      "ar": "العهد النبوي",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 610,
+      "end": 632
+    },
+    "wikidata_qid": null,
+    "color": "islamicGreen",
+    "religious": true,
+    "note": {
+      "en": "From the first revelation (610, Q4115424) to the death of the Prophet (632); the year of the first revelation is the traditional one.",
+      "ar": "من بدء الوحي (٦١٠) إلى وفاة النبي (٦٣٢)؛ وسنة بدء الوحي هي المعتمدة في الرواية.",
+      "ar_reviewed": false
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "rashidun",
+    "focus": "islam",
+    "name": {
+      "en": "Rashidun",
+      "ar": "الخلافة الراشدة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 632,
+      "end": 661
+    },
+    "wikidata_qid": "Q12490507",
+    "color": "jade",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "umayyad",
+    "focus": "islam",
+    "name": {
+      "en": "Umayyad",
+      "ar": "الدولة الأموية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 661,
+      "end": 750
+    },
+    "wikidata_qid": "Q8575586",
+    "color": "lapis",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "abbasid",
+    "focus": "islam",
+    "name": {
+      "en": "Abbasid",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 750,
+      "end": 1258
+    },
+    "wikidata_qid": "Q12536",
+    "color": "porphyry",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "al-andalus",
+    "focus": "islam",
+    "name": {
+      "en": "al-Andalus",
+      "ar": "الأندلس",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 711,
+      "end": 1492
+    },
+    "wikidata_qid": "Q123559",
+    "color": "terracotta",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "fatimid",
+    "focus": "islam",
+    "name": {
+      "en": "Fatimid",
+      "ar": "الدولة الفاطمية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 909,
+      "end": 1171
+    },
+    "wikidata_qid": "Q160307",
+    "color": "islamicGreen",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "seljuk",
+    "focus": "islam",
+    "name": {
+      "en": "Seljuk",
+      "ar": "الدولة السلجوقية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1037,
+      "end": 1194
+    },
+    "wikidata_qid": "Q3708094",
+    "color": "bronze",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ayyubid",
+    "focus": "islam",
+    "name": {
+      "en": "Ayyubid",
+      "ar": "الدولة الأيوبية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1171,
+      "end": 1260
+    },
+    "wikidata_qid": "Q180114",
+    "color": "gold",
+    "religious": false,
+    "note": {
+      "en": "Ends in 1260, when Ayyubid rule in Syria fell to the Mongols and the Mamluks; Wikidata ends the dynasty in 1341, with its last branch at Hama.",
+      "ar": "تنتهي سنة ١٢٦٠ بسقوط الحكم الأيوبي في الشام أمام المغول والمماليك؛ وتنهيها ويكي بيانات سنة ١٣٤١ بآخر فروعها في حماة.",
+      "ar_reviewed": false
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mamluk",
+    "focus": "islam",
+    "name": {
+      "en": "Mamluk",
+      "ar": "سلطنة المماليك",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1250,
+      "end": 1517
+    },
+    "wikidata_qid": "Q282428",
+    "color": "terracotta",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ottoman",
+    "focus": "islam",
+    "name": {
+      "en": "Ottoman",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1299,
+      "end": 1922
+    },
+    "wikidata_qid": "Q12560",
+    "color": "lapis",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "safavid",
+    "focus": "islam",
+    "name": {
+      "en": "Safavid",
+      "ar": "الدولة الصفوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1501,
+      "end": 1736
+    },
+    "wikidata_qid": "Q18234383",
+    "color": "jade",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "mughal",
+    "focus": "islam",
+    "name": {
+      "en": "Mughal",
+      "ar": "سلطنة مغول الهند",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1526,
+      "end": 1857
+    },
+    "wikidata_qid": "Q33296",
+    "color": "porphyry",
+    "religious": false,
+    "note": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "modern",
+    "focus": "islam",
+    "name": {
+      "en": "Modern",
+      "ar": "العصر الحديث",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": 1924,
+      "end": 2026
+    },
+    "wikidata_qid": null,
+    "color": "bronze",
+    "religious": false,
+    "note": {
+      "en": "From the abolition of the caliphate (1924, Q2821698) to the present.",
+      "ar": "من إلغاء الخلافة (١٩٢٤) إلى اليوم.",
+      "ar_reviewed": false
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  }
+]

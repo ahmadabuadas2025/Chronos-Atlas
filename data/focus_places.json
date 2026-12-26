@@ -1,0 +1,259 @@
+[
+  {
+    "id": "mecca",
+    "focus": "islam",
+    "name": {
+      "en": "Mecca",
+      "ar": "مكة",
+      "ar_reviewed": false
+    },
+    "names": [],
+    "lon": 39.8261,
+    "lat": 21.4225,
+    "wikidata_qid": "Q5806",
+    "start": 570,
+    "start_source": {
+      "source_id": "wikidata",
+      "detail": "Q9458 P19 (place of birth of the Prophet, c. 570); Wikidata gives Mecca no inception date"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "low",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "medina",
+    "focus": "islam",
+    "name": {
+      "en": "Medina",
+      "ar": "المدينة المنورة",
+      "ar_reviewed": false
+    },
+    "names": [
+      {
+        "start": -900,
+        "end": 621,
+        "name": {
+          "en": "Yathrib",
+          "ar": "يثرب",
+          "ar_reviewed": false
+        }
+      }
+    ],
+    "lon": 39.61,
+    "lat": 24.47,
+    "wikidata_qid": "Q35484",
+    "start": -900,
+    "start_source": {
+      "source_id": "wikidata",
+      "detail": "Q35484 P571 (inception, 900 BCE)"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "low",
+    "source_ids": [
+      "wikidata",
+      "quran"
+    ]
+  },
+  {
+    "id": "jerusalem",
+    "focus": "islam",
+    "name": {
+      "en": "Jerusalem",
+      "ar": "القدس",
+      "ar_reviewed": false
+    },
+    "names": [],
+    "lon": 35.2342,
+    "lat": 31.7767,
+    "wikidata_qid": "Q1218",
+    "start": -4000,
+    "start_source": {
+      "source_id": "wikidata",
+      "detail": "Q1218 P571 (inception, 4000 BCE)"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "low",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "damascus",
+    "focus": "islam",
+    "name": {
+      "en": "Damascus",
+      "ar": "دمشق",
+      "ar_reviewed": false
+    },
+    "names": [],
+    "lon": 36.2919,
+    "lat": 33.5131,
+    "wikidata_qid": "Q3766",
+    "start": -2000,
+    "start_source": {
+      "source_id": "wikidata",
+      "detail": "Q3766 P571 (inception, 2000 BCE)"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "low",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "baghdad",
+    "focus": "islam",
+    "name": {
+      "en": "Baghdad",
+      "ar": "بغداد",
+      "ar_reviewed": false
+    },
+    "names": [],
+    "lon": 44.3661,
+    "lat": 33.3153,
+    "wikidata_qid": "Q1530",
+    "start": 762,
+    "start_source": {
+      "source_id": "wikidata",
+      "detail": "Q1530 P571 (inception, 762)"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "cairo",
+    "focus": "islam",
+    "name": {
+      "en": "Cairo",
+      "ar": "القاهرة",
+      "ar_reviewed": false
+    },
+    "names": [],
+    "lon": 31.2358,
+    "lat": 30.0444,
+    "wikidata_qid": "Q85",
+    "start": 969,
+    "start_source": {
+      "source_id": "wikidata",
+      "detail": "Q85 P571 (inception, 969)"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  },
+  {
+    "id": "cordoba",
+    "focus": "islam",
+    "name": {
+      "en": "Córdoba",
+      "ar": "قرطبة",
+      "ar_reviewed": false
+    },
+    "names": [
+      {
+        "start": -330,
+        "end": 710,
+        "name": {
+          "en": "Corduba",
+          "ar": "قرطبة",
+          "ar_reviewed": false
+        }
+      }
+    ],
+    "lon": -4.78,
+    "lat": 37.89,
+    "wikidata_qid": "Q5818",
+    "start": -330,
+    "start_source": {
+      "source_id": "pleiades",
+      "detail": "Pleiades Corduba: earliest dated location (330 BCE); Wikidata gives Córdoba no inception date"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "pleiades",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "istanbul",
+    "focus": "islam",
+    "name": {
+      "en": "Istanbul",
+      "ar": "إسطنبول",
+      "ar_reviewed": false
+    },
+    "names": [
+      {
+        "start": -666,
+        "end": 329,
+        "name": {
+          "en": "Byzantium",
+          "ar": "بيزنطة",
+          "ar_reviewed": false
+        }
+      },
+      {
+        "start": 330,
+        "end": 1452,
+        "name": {
+          "en": "Constantinople",
+          "ar": "القسطنطينية",
+          "ar_reviewed": false
+        }
+      }
+    ],
+    "lon": 28.9603,
+    "lat": 41.01,
+    "wikidata_qid": "Q406",
+    "start": -666,
+    "start_source": {
+      "source_id": "wikidata",
+      "detail": "Q23725 P571 (Byzantium, 666 BCE); Q16869 P571 (Constantinople, 330); Q406 P571 (Istanbul, 1453)"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-26",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  }
+]

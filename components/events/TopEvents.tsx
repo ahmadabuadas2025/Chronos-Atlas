@@ -18,7 +18,7 @@ import {
 } from '@/lib/events/topEvents';
 import { EASE } from '@/lib/motion';
 import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
-import { formatTime } from '@/lib/time/format';
+import { formatRange, formatTime } from '@/lib/time/format';
 import type { TimePoint } from '@/lib/time/types';
 import type { FocusMode } from '@/lib/url/state';
 
@@ -38,9 +38,9 @@ interface WindowView {
   key: string;
 }
 
-/** Display text of the window: "67 CE – 167 CE" (Hijri first in Islamic focus). */
+/** Display text of the window: "67 CE – 167 CE"; Islamic focus "630 CE – 650 CE · 8–30 AH". */
 function rangeText(win: [number, number], locale: Locale, hijri: boolean) {
-  return `${formatTime(boundToTime(win[0]), locale, { hijri })} – ${formatTime(boundToTime(win[1]), locale, { hijri })}`;
+  return formatRange(boundToTime(win[0]), boundToTime(win[1]), locale, { hijri });
 }
 
 const pct = (f: number) => `${f * 100}%`;

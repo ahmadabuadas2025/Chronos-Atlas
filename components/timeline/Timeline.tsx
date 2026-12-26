@@ -31,7 +31,7 @@ import { useElementWidth, useTextMeasure } from './hooks';
 import type { TimelineEra, TimelineMarker } from '@/lib/data/timelineLane';
 import { MarkerLane } from './MarkerLane';
 import { FigureLane, useRulerLaneTitle } from './FigureLane';
-import { PeriodLane } from './PeriodLane';
+import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
 import { useCountry } from '@/lib/country/context';
 
 export type { TimelineEra };
@@ -42,12 +42,17 @@ export interface TimelineProps {
   markers: TimelineMarker[];
   /** Starting zoom preset. */
   initialZone?: ZoneView;
+  /** Era bands of the Islamic focus (DataSource.getEraBands), shown as a lane in that focus. */
+  islamicEras?: LaneBand[];
 }
 
 // Axis, eras, deep-time markers, Prophets (2 label rows), Rulers (3 label rows): see FigureLane.
 const ROWS = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem]';
 // Country view: plus the ruling periods (3 label rows).
 const ROWS_COUNTRY = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem_4.5rem]';
+// Islamic focus: plus the Islamic era bands (4 label rows).
+const ROWS_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem_6rem]';
+const ROWS_COUNTRY_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem_4.5rem_6rem]';
 const ZOOM_STEP = 2;
 /** Play speed: one timeline step every 120 ms. */
 const PLAY_MS = 120;
@@ -69,7 +74,12 @@ const pct = (f: number) => `${f * 100}%`;
  * strip with the zoom lens, an axis with non-overlapping ticks, and lanes.
  * The handle is a WAI-ARIA slider; dragging updates the store at most once per frame.
  */
-export function Timeline({ deepEras, markers, initialZone = 'all' }: TimelineProps) {
+export function Timeline({
+  deepEras,
+  markers,
+  initialZone = 'all',
+  islamicEras = [],
+}: TimelineProps) {
   const locale = useLocale() as Locale;
   const dir = dirFor(locale);
   const t = useTranslations('timeline');
@@ -77,9 +87,10 @@ export function Timeline({ deepEras, markers, initialZone = 'all' }: TimelinePro
   const rulersTitle = useRulerLaneTitle(locale);
   const tc = useTranslations('country');
   const country = useCountry();
-  const rows = country ? ROWS_COUNTRY : ROWS;
   const time = useAtlas((s) => s.time);
   const focus = useAtlas((s) => s.focus);
+  const islam = focus === 'islam';
+  const rows = country ? (islam ? ROWS_COUNTRY_ISLAM : ROWS_COUNTRY) : islam ? ROWS_ISLAM : ROWS;
   const setTime = useAtlas((s) => s.setTime);
   const playing = useAtlas((s) => s.playing);
   const setPlaying = useAtlas((s) => s.setPlaying);
@@ -428,6 +439,19 @@ export function Timeline({ deepEras, markers, initialZone = 'all' }: TimelinePro
           <FigureLane kind="rulers" view={view} width={width} locale={locale} measure={measure} />
           {country ? (
             <PeriodLane view={view} width={width} locale={locale} measure={measure} />
+          ) : null}
+          {islam ? (
+            <BandLane
+              view={view}
+              width={width}
+              locale={locale}
+              measure={measure}
+              bands={islamicEras}
+              maxRows={ERA_ROWS}
+              testId="lane-islamic-eras"
+              label={t('laneIslamicEras')}
+              empty={t('noIslamicEras')}
+            />
           ) : null}
 
           {/* Handle: the slider */}

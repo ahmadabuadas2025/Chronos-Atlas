@@ -83,6 +83,10 @@ for (const locale of ['en', 'ar'] as const) {
     // The ruling polity, from the country's periods, is filled in gold on the map.
     const ruling = await page.getByTestId('world-map').getAttribute('data-ruling');
     expect(ruling).toBeTruthy();
+    await expect(page.getByTestId('world-map').locator('[data-paint]')).toHaveAttribute(
+      'data-paint',
+      'country',
+    );
     await expect(page.getByTestId('country-stat-population')).toContainText(
       locale === 'en' ? 'million' : 'مليون',
     );

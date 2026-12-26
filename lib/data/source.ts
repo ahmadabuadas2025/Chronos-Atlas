@@ -7,6 +7,9 @@ import type { ChronicleBundle } from '@/lib/chronicle/select';
 import type { FocusMode as Focus } from '@/lib/url/state';
 import type { TimePoint } from '@/lib/time/types';
 import type {
+  EraBand,
+  FocusPlace,
+  MuslimRule,
   AtlasDocument,
   AtlasEvent,
   AtlasImage,
@@ -80,6 +83,12 @@ export interface DataSource {
   getSacredSequence(): Promise<SacredStep[]>;
   /** Deep-time eras and markers for the timeline (events in deep-time categories). */
   getDeepTimeEvents(): Promise<AtlasEvent[]>;
+  /** Polities marked as Muslim-ruled (Islamic focus on the map). */
+  getMuslimRule(): Promise<MuslimRule[]>;
+  /** Places marked on the map in a focus mode. */
+  getFocusPlaces(focus: 'islam'): Promise<FocusPlace[]>;
+  /** Era bands of a focus mode (the timeline's era lane in that focus), oldest first. */
+  getEraBands(focus: 'islam'): Promise<EraBand[]>;
   getSources(ids: readonly string[]): Promise<Source[]>;
   getImage(id: string): Promise<AtlasImage | null>;
   getDocuments(filters?: { focus?: Focus }): Promise<AtlasDocument[]>;

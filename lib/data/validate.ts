@@ -139,6 +139,8 @@ export function validateDataset(
     ref(subjectTable[im.subject.kind], `images/${im.id}`, 'subject', im.subject.id);
   for (const c of data.country_periods)
     ref('polities', `country_periods/${c.id}`, 'polity_id', c.polity_id);
+  for (const m of data.muslim_rule)
+    ref('polities', `muslim_rule/${m.id}`, 'polity_id', m.polity_id);
   for (const s of data.stats)
     if (s.scope.kind === 'polity') ref('polities', `stats/${s.id}`, 'scope.id', s.scope.id);
   for (const s of data.sacred_sequence)

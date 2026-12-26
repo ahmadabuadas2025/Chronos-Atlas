@@ -50,6 +50,12 @@ describe('top events window', () => {
     expect(['muslim-conquest-of-persia', 'arab-conquest-of-egypt']).toContain(near.id);
   });
 
+  it('Islamic focus fills the window with other events where Islamic history has fewer than six', () => {
+    expect(topEvents(events, year(117), { focus: 'islam' }).map((e) => e.id)).toEqual(
+      topEvents(events, year(117)).map((e) => e.id),
+    );
+  });
+
   it('deep-time events only in deep time', () => {
     expect(topEvents(events, year(-4900)).some((e) => e.tags.includes('deep-time'))).toBe(false);
     expect(topEvents(events, { kind: 'ago', yearsAgo: 66e6 }).map((e) => e.id)).toContain('k-pg');

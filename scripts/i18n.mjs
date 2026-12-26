@@ -106,6 +106,7 @@ export const DATA_TABLES = [
   'documents',
   'polities',
   'country_periods',
+  'historical_capitals',
   'images',
 ];
 

@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 const URL = '/ar/country/egy?t=632&focus=islam';
-const EXPECTED = '١١ هـ / ٦٣٢ م'; // Islamic focus: Hijri first
+const EXPECTED = '٦٣٢ م / ١٠–١١ هـ'; // Islamic focus: CE, then the Hijri years it overlaps
 const DEFAULT_YEAR_AR = '١٠٠٠'; // DEFAULT_TIME is 1000 CE
 
 test.describe('first paint uses the URL state', () => {

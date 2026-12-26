@@ -4,7 +4,12 @@ A bilingual (English + Arabic) interactive world-history simulator, from the Big
 One global timeline drives a map of civilizations, empires, borders, trade routes and stats, plus a Chronicle
 of events, primary sources and key figures. Every fact shows its certainty and sources.
 
-**Status:** phase 10 (Deep time) done: `/en/deep-time` shows a log scale from 13.82 billion years
+**Status:** phase 11 (Islamic focus) done: in Islamic focus every year shows the Hijri years it
+overlaps (`632 CE · 10–11 AH`, tabular calendar), the timeline gains a lane of Islamic eras,
+the map highlights Muslim-ruled polities (sourced from Wikidata) and marks Mecca, Medina,
+Jerusalem, Damascus, Baghdad, Cairo, Córdoba and Istanbul when they exist, the Chronicle and Top
+events put Islamic history first, and Qur'an references fetch their verses on request (never
+stored). Phase 10 (Deep time): `/en/deep-time` shows a log scale from 13.82 billion years
 ago to 5000 BCE (eons, spans, sourced markers that cluster and split as you zoom, cards with
 ranges and licensed pictures), the sacred-history lane (ordered, undated, reviewed records only)
 and a zoom into recorded history at 5000 BCE; a skippable first-visit intro (react-three-fiber).
@@ -27,25 +32,27 @@ cp .env.example .env.local
 npm run dev        # http://localhost:3000 -> /en
 ```
 
-| Script                                         | What it does                                                                                                                                                          |
-| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm run dev`                                  | Dev server                                                                                                                                                            |
-| `npm run build`                                | Production build                                                                                                                                                      |
-| `npm run check`                                | Lint + type-check + Arabic catalog check + data validation + unit tests                                                                                               |
-| `npm run validate:data`                        | Validate every table in `data/` and the border files                                                                                                                  |
-| `npm run data:import:cliopatria`               | Rebuild polities (names, capitals), snapshots, areas and Egypt periods from Cliopatria v0.2.2 (downloaded and checksum-verified)                                      |
-| `npm run geo:build`                            | Build the map's border files in `public/data/geo/` (runs automatically before `dev` and `build` when missing or stale)                                                |
-| `npm run data:import:population`               | World population estimates from Our World in Data                                                                                                                     |
-| `npm run data:import:overlays`                 | Roads and places for the map (Itiner-e, al-Ṯurayyā, Pažout, Pleiades; NASA SEDAC city populations once the file is in `data/raw/sedac/`) into `public/data/overlays/` |
-| `node scripts/data/fetch-pleiades-ar.mjs`      | Arabic labels from Wikidata for Pleiades places (run before `data:import:overlays`)                                                                                   |
-| `node scripts/data/build-countries.mjs`        | Country view data: Natural Earth borders, capitals and rivers; ruling periods; OWID population; Wikidata languages                                                    |
-| `node scripts/data/build-event-regions.mjs`    | Natural Earth outlines for region-scale event places (after `fetch-event-places.mjs`)                                                                                 |
-| `node scripts/data/fetch-deep-time-images.mjs` | Licensed (PD/CC) Wikidata P18 pictures for deep-time markers, with credit                                                                                             |
-| `npm run data:version`                         | Content versions of the CDN data files (`lib/data/cdn.generated.json`; CI publishes to R2)                                                                            |
-| `node scripts/data/fetch-event-places.mjs`     | Event locations from Wikidata (P625, else P276 → P625; conflicts left empty)                                                                                          |
-| `node scripts/data/fetch-figure-sitelinks.mjs` | Wikidata sitelink counts for figures (orders the Key figures panel)                                                                                                   |
-| `npm run i18n`                                 | Sync `messages/ar.json` and regenerate the review sheet                                                                                                               |
-| `npm run test:e2e`                             | Playwright end-to-end tests (run `npm run build` first)                                                                                                               |
+| Script                                            | What it does                                                                                                                                                          |
+| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`                                     | Dev server                                                                                                                                                            |
+| `npm run build`                                   | Production build                                                                                                                                                      |
+| `npm run check`                                   | Lint + type-check + Arabic catalog check + data validation + unit tests                                                                                               |
+| `npm run validate:data`                           | Validate every table in `data/` and the border files                                                                                                                  |
+| `npm run data:import:cliopatria`                  | Rebuild polities (names, capitals), snapshots, areas and Egypt periods from Cliopatria v0.2.2 (downloaded and checksum-verified)                                      |
+| `npm run geo:build`                               | Build the map's border files in `public/data/geo/` (runs automatically before `dev` and `build` when missing or stale)                                                |
+| `npm run data:import:population`                  | World population estimates from Our World in Data                                                                                                                     |
+| `npm run data:import:overlays`                    | Roads and places for the map (Itiner-e, al-Ṯurayyā, Pažout, Pleiades; NASA SEDAC city populations once the file is in `data/raw/sedac/`) into `public/data/overlays/` |
+| `node scripts/data/fetch-pleiades-ar.mjs`         | Arabic labels from Wikidata for Pleiades places (run before `data:import:overlays`)                                                                                   |
+| `node scripts/data/build-countries.mjs`           | Country view data: Natural Earth borders, capitals and rivers; ruling periods; OWID population; Wikidata languages                                                    |
+| `node scripts/data/build-event-regions.mjs`       | Natural Earth outlines for region-scale event places (after `fetch-event-places.mjs`)                                                                                 |
+| `node scripts/data/fetch-deep-time-images.mjs`    | Licensed (PD/CC) Wikidata P18 pictures for deep-time markers, with credit                                                                                             |
+| `node scripts/data/fetch-historical-capitals.mjs` | Historical capitals of the 10 countries (Wikidata coordinates, P1376 evidence) for the country-period capital rule                                                    |
+| `node scripts/data/fetch-muslim-rule.mjs`         | Muslim-ruled polities for the Islamic focus (Wikidata P3075 / P140)                                                                                                   |
+| `npm run data:version`                            | Content versions of the CDN data files (`lib/data/cdn.generated.json`; CI publishes to R2)                                                                            |
+| `node scripts/data/fetch-event-places.mjs`        | Event locations from Wikidata (P625, else P276 → P625; conflicts left empty)                                                                                          |
+| `node scripts/data/fetch-figure-sitelinks.mjs`    | Wikidata sitelink counts for figures (orders the Key figures panel)                                                                                                   |
+| `npm run i18n`                                    | Sync `messages/ar.json` and regenerate the review sheet                                                                                                               |
+| `npm run test:e2e`                                | Playwright end-to-end tests (run `npm run build` first)                                                                                                               |
 
 ## Routes and shareable URLs
 

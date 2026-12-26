@@ -73,10 +73,12 @@ export function windowHalf(t: TimePoint): number {
 /** When a birth year is unknown, count a person as living at most this long before death. */
 const UNKNOWN_BIRTH_WINDOW = 100;
 
+/** Prophets focus filters by tag; the Islamic focus keeps everything, Islamic history first. */
 function matchesFocus(tags: readonly string[], focus: FocusMode | undefined) {
-  if (!focus || focus === 'all') return true;
-  return tags.includes(focus === 'islam' ? 'islam' : 'prophets');
+  return focus !== 'prophets' || tags.includes('prophets');
 }
+const rank = (tags: readonly string[], focus: FocusMode | undefined) =>
+  focus === 'islam' && tags.includes('islam') ? 1 : 0;
 
 /** [older, younger] years ago of a figure's life; null when undated. */
 export function lifeRange(f: Figure): [number, number] | null {
@@ -105,7 +107,12 @@ export function selectChronicle(
   const events = b.events
     .filter((e) => !e.tags.includes('deep-time') || t.kind === 'ago')
     .filter((e) => overlaps(whenRange(e.when)) && matchesFocus(e.tags, opts.focus))
-    .sort((a, z) => z.importance - a.importance || whenRange(z.when)[0] - whenRange(a.when)[0]);
+    .sort(
+      (a, z) =>
+        rank(z.tags, opts.focus) - rank(a.tags, opts.focus) ||
+        z.importance - a.importance ||
+        whenRange(z.when)[0] - whenRange(a.when)[0],
+    );
 
   const figures = b.figures
     .filter((f) => {
@@ -114,17 +121,20 @@ export function selectChronicle(
     })
     .sort(
       (a, z) =>
+        rank(z.tags, opts.focus) - rank(a.tags, opts.focus) ||
         Number(reigningAt(z, t)) - Number(reigningAt(a, t)) ||
         (lifeRange(z)?.[0] ?? 0) - (lifeRange(a)?.[0] ?? 0),
     );
 
   const figureIds = new Set(figures.map((f) => f.id));
-  const documents = b.documents.filter(
-    (d) =>
-      matchesFocus(d.tags, opts.focus) &&
-      ((d.when !== null && overlaps(whenRange(d.when))) ||
-        (d.author_figure_id !== null && figureIds.has(d.author_figure_id))),
-  );
+  const documents = b.documents
+    .filter(
+      (d) =>
+        matchesFocus(d.tags, opts.focus) &&
+        ((d.when !== null && overlaps(whenRange(d.when))) ||
+          (d.author_figure_id !== null && figureIds.has(d.author_figure_id))),
+    )
+    .sort((a, z) => rank(z.tags, opts.focus) - rank(a.tags, opts.focus));
 
   const pictured = new Map(b.figures.map((f) => [f.id, f]));
   const subjects = new Set([

@@ -75,6 +75,12 @@ export interface ControllerOptions {
   country?: { iso: string; bbox: readonly [number, number, number, number] } | null;
 }
 
+/** Islamic focus state for the map (setIslamFocus). */
+export interface IslamFocus {
+  muslim: string[];
+  places: { id: string; en: string; ar: string; lon: number; lat: number }[];
+}
+
 const EMPTY: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
 const SCRUB_MS = 180;
 const MORPH_POINTS = 160;
@@ -352,7 +358,8 @@ export class MapController {
       if (this.region) this.setRegion(this.region);
       if (o.country) this.addCountryLayers(o.country.iso);
       this.ready = true;
-      if (this.ruling !== null) this.setRuling(this.ruling);
+      this.paintPolities();
+      if (this.islam !== null) this.setIslamFocus(this.islam);
       this.setSelected(this.selected);
       this.applyLayers();
       void this.apply();
@@ -515,21 +522,85 @@ export class MapController {
    */
   setRuling(polities: string[]) {
     this.ruling = polities;
+    this.paintPolities();
+  }
+
+  private islam: IslamFocus | null = null;
+
+  /**
+   * Islamic focus: Muslim-ruled polities (data/muslim_rule.json) in Islamic green with gold
+   * borders, every other polity at 40% of its usual opacity, and the marked places (Mecca,
+   * Medina, …) that exist now, as dots with labels. In the country view the ruling-polity
+   * fill (setRuling) keeps priority; only the places are drawn there. `null` restores the map.
+   */
+  setIslamFocus(v: IslamFocus | null) {
+    this.islam = v;
     if (!this.ready) return;
-    const main: ExpressionSpecification = ['==', ['get', 'p'], polities[0] ?? ''];
-    const other: ExpressionSpecification = ['in', ['get', 'p'], ['literal', polities.slice(1)]];
+    this.paintPolities();
+    const data: GeoJSON.FeatureCollection = {
+      type: 'FeatureCollection',
+      features: (v?.places ?? []).map((p) => ({
+        type: 'Feature',
+        properties: { id: p.id },
+        geometry: { type: 'Point', coordinates: [p.lon, p.lat] },
+      })),
+    };
+    const src = this.map.getSource('focus-places') as maplibregl.GeoJSONSource | undefined;
+    if (src) src.setData(data);
+    else {
+      this.map.addSource('focus-places', { type: 'geojson', data });
+      this.map.addLayer({
+        id: 'focus-places',
+        type: 'circle',
+        source: 'focus-places',
+        paint: {
+          'circle-radius': 4.5,
+          'circle-color': colors.islamicGreen,
+          'circle-stroke-color': colors.goldBright,
+          'circle-stroke-width': 1.6,
+        },
+      });
+    }
+    this.scheduleLabels();
+  }
+
+  /**
+   * Polity fills and borders from the view's state, one place for all of it:
+   *   country view (a non-empty ruling list): the polities ruling the country in gold, the main
+   *     one 80%, the others in force 50%, every other polity 30%;
+   *   Islamic focus: Muslim-ruled polities Islamic green 70% with gold borders, the others at
+   *     40% of their usual opacity (fill 28%, borders 24%);
+   *   otherwise: each polity's colour at 70%, parchment borders at 60%.
+   * An empty ruling list means "not a country view" (the world map passes []).
+   */
+  private paintPolities() {
+    if (!this.ready) return;
+    const ruling = this.ruling ?? [];
+    let fillColor: ExpressionSpecification | string = ['get', 'k'];
+    let fillOpacity: ExpressionSpecification = ['*', 0.7, vis];
+    let lineColor: ExpressionSpecification | string = colors.parchment;
+    let lineOpacity: ExpressionSpecification = ['*', 0.6, vis];
+    if (ruling.length) {
+      const main: ExpressionSpecification = ['==', ['get', 'p'], ruling[0]!];
+      const other: ExpressionSpecification = ['in', ['get', 'p'], ['literal', ruling.slice(1)]];
+      fillColor = ['case', ['any', main, other], colors.gold, ['get', 'k']];
+      fillOpacity = ['*', ['case', main, 0.8, other, 0.5, 0.3], vis];
+    } else if (this.islam) {
+      const m: ExpressionSpecification = ['in', ['get', 'p'], ['literal', this.islam.muslim]];
+      fillColor = ['case', m, colors.islamicGreen, ['get', 'k']];
+      fillOpacity = ['*', ['case', m, 0.7, 0.28], vis];
+      lineColor = ['case', m, colors.gold, colors.parchment];
+      lineOpacity = ['*', ['case', m, 0.95, 0.24], vis];
+    }
+    // For tests: which paint is on (an empty ruling list once left the world map at 30%).
+    this.o.container.dataset.paint = ruling.length ? 'country' : this.islam ? 'islam' : 'default';
     for (const s of ['pa', 'pb'] as const) {
-      this.map.setPaintProperty(`${s}-fill`, 'fill-color', [
-        'case',
-        ['any', main, other],
-        colors.gold,
-        ['get', 'k'],
-      ] as ExpressionSpecification);
-      this.map.setPaintProperty(`${s}-fill`, 'fill-opacity', [
-        '*',
-        ['case', main, 0.8, other, 0.5, 0.3],
-        vis,
-      ] as ExpressionSpecification);
+      this.map.setPaintProperty(`${s}-fill`, 'fill-color', fillColor);
+      this.map.setPaintProperty(`${s}-fill`, 'fill-opacity', fillOpacity);
+      for (const c of [2, 1, 0]) {
+        this.map.setPaintProperty(`${s}-line-${c}`, 'line-color', lineColor);
+        this.map.setPaintProperty(`${s}-line-${c}`, 'line-opacity', lineOpacity);
+      }
     }
   }
 
@@ -1003,6 +1074,24 @@ export class MapController {
         size,
       });
     }
+    // Islamic focus: the marked places, above every polity name, just over their dot.
+    for (const p of this.islam?.places ?? []) {
+      const lang = this.o.locale === 'ar' ? 'ar' : 'en';
+      const text = lang === 'ar' ? p.ar : p.en;
+      const pt = this.map.project([p.lon, p.lat]);
+      const h = 14 * (lang === 'ar' ? 1.6 : 1.3);
+      cands.push({
+        id: `place:${p.id}`,
+        x: pt.x,
+        y: pt.y - h / 2 - 6,
+        width: this.textWidth(text, lang, 14) + 4,
+        height: h,
+        priority: Number.MAX_SAFE_INTEGER,
+        text,
+        lang,
+        size: 14,
+      });
+    }
     const placed = placeLabels(cands, { width, height });
     const keep = new Set<string>();
     for (const l of placed) {
@@ -1020,6 +1109,7 @@ export class MapController {
       el.lang = c.lang;
       el.dataset.size = c.size >= 20 ? 'lg' : 'sm';
       el.dataset.selected = l.id === this.selected ? 'true' : 'false';
+      if (l.id.startsWith('place:')) el.dataset.place = l.id.slice(6);
       el.style.transform = `translate(${Math.round(l.left)}px, ${Math.round(l.top)}px)`;
     }
     for (const [id, el] of this.labelEls)

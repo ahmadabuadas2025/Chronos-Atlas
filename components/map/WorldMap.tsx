@@ -10,7 +10,7 @@ import type { Locale } from '@/i18n/routing';
 import { Link } from '@/i18n/navigation';
 import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
 import { formatList, formatNumber } from '@/lib/i18n/text';
-import { capitalsAt, populationAt, rulersAt, type MapMeta } from '@/lib/map/meta';
+import { capitalsAt, placesAt, populationAt, rulersAt, type MapMeta } from '@/lib/map/meta';
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { isDatasetKey, isPlaceType } from '@/lib/map/overlays';
 import { certaintyOf, type MapView } from '@/lib/map/view';
@@ -411,6 +411,23 @@ export function WorldMap() {
     ctl.current?.setRuling(rulingKey ? rulingKey.split(' ') : []);
   }, [rulingKey, meta]);
 
+  // Islamic focus: Muslim-ruled polities highlighted, the marked places that exist now.
+  // The key changes only when a place appears or is renamed, so the controller is not
+  // called on every year of a scrub.
+  const focus = useAtlas((s) => s.focus);
+  const placesNow = useMemo(
+    () => (focus === 'islam' && meta && year !== null ? placesAt(meta.places, year) : []),
+    [focus, meta, year],
+  );
+  const placesKey = placesNow.map((p) => `${p.id}:${p.en}`).join('|');
+  useEffect(() => {
+    if (!meta) return;
+    ctl.current?.setIslamFocus(
+      focus === 'islam' ? { muslim: meta.muslim, places: placesNow } : null,
+    );
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- placesKey stands for placesNow
+  }, [focus, meta, placesKey]);
+
   useEffect(() => ctl.current?.setReducedMotion(reduced), [reduced]);
 
   // The event open in the Chronicle: outline its region while it stays open.
@@ -452,7 +469,17 @@ export function WorldMap() {
       data-status={status}
       data-ruling={country ? rulingKey.split(' ')[0] : undefined}
       data-ruling-all={country ? rulingKey : undefined}
+      data-islam={focus === 'islam' ? 'true' : undefined}
     >
+      {focus === 'islam' && placesNow.length ? (
+        <ul className="sr-only" aria-label={t('focusPlaces')} data-testid="focus-places">
+          {placesNow.map((p) => (
+            <li key={p.id} data-place={p.id} lang={locale === 'ar' ? 'ar' : 'en'}>
+              {locale === 'ar' ? p.ar : p.en}
+            </li>
+          ))}
+        </ul>
+      ) : null}
       <div className="absolute inset-0">
         <div ref={box} className="h-full w-full" />
       </div>

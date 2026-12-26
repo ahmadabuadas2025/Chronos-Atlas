@@ -35,9 +35,14 @@ export function boundToTime(ago: number): TimePoint {
   return { kind: 'year', year: astro <= 0 ? astro - 1 : astro };
 }
 
+/** Prophets focus filters by tag; the Islamic focus keeps everything (see `focusRank`). */
 function inFocus(tags: readonly string[], focus: FocusMode | undefined) {
-  if (!focus || focus === 'all') return true;
-  return tags.includes(focus === 'islam' ? 'islam' : 'prophets');
+  return focus !== 'prophets' || tags.includes('prophets');
+}
+
+/** Islamic focus: Islamic history first (1), then the rest (0). */
+export function focusRank(tags: readonly string[], focus: FocusMode | undefined): number {
+  return focus === 'islam' && tags.includes('islam') ? 1 : 0;
 }
 
 /** Years between the moment and an event (0 when the moment falls inside it). */
@@ -49,8 +54,9 @@ export function distance(e: AtlasEvent, t: TimePoint): number {
 
 /**
  * The six most important events overlapping the window (ties: nearer the moment first),
- * returned in time order (oldest first). Deep-time events only in deep time; focus filters
- * by tag as elsewhere.
+ * returned in time order (oldest first). Deep-time events only in deep time. The Prophets
+ * focus keeps only prophets' events; the Islamic focus ranks Islamic history first and fills
+ * the rest of the six with other events.
  */
 export function topEvents(
   events: readonly AtlasEvent[],
@@ -64,7 +70,12 @@ export function topEvents(
       const [a, z] = whenRange(e.when);
       return a >= younger && z <= older && inFocus(e.tags, opts.focus);
     })
-    .sort((a, z) => z.importance - a.importance || distance(a, t) - distance(z, t))
+    .sort(
+      (a, z) =>
+        focusRank(z.tags, opts.focus) - focusRank(a.tags, opts.focus) ||
+        z.importance - a.importance ||
+        distance(a, t) - distance(z, t),
+    )
     .slice(0, TOP_EVENTS)
     .sort((a, z) => whenRange(z.when)[0] - whenRange(a.when)[0] || a.id.localeCompare(z.id));
 }

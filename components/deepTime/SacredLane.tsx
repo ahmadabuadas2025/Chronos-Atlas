@@ -1,12 +1,10 @@
 import { getTranslations } from 'next-intl/server';
 import { MedallionMark } from '@/components/ui/Medallion';
+import { QuranRefs } from '@/components/ui/QuranRefs';
 import type { Locale } from '@/i18n/routing';
 import type { SacredStep } from '@/lib/data/source';
 import { honorificFor } from '@/lib/figures/honorific';
 import { formatNumber } from '@/lib/i18n/text';
-
-/** "19:56-57" → https://quran.com/19/56-57 (the reference only; no text is stored). */
-const quranUrl = (ref: string) => `https://quran.com/${ref.replace(':', '/')}`;
 
 /**
  * The sacred-history lane of the deep-time view: an ordered chain (Creation → Adam → Shith →
@@ -40,6 +38,9 @@ export async function SacredLane({
         </h2>
         <p className="t-caption mt-1 text-(--fg-muted)" data-testid="sacred-note">
           {t('sacredNote')}
+        </p>
+        <p className="t-caption mt-1 text-(--fg-muted)" data-testid="sacred-order-basis">
+          {t('orderBasis')}
         </p>
       </div>
       {!steps.length ? (
@@ -88,23 +89,7 @@ export async function SacredLane({
                   </h3>
                   <p className="t-body-sm text-(--fg-muted)">{text(s.summary)}</p>
                   {s.basis === 'quran' ? (
-                    <p className="t-caption mt-1 text-(--fg-muted)">
-                      {t('quranRefs')}:{' '}
-                      {s.quran_refs.map((r, k) => (
-                        <span key={r}>
-                          {k ? ', ' : null}
-                          <a
-                            href={quranUrl(r)}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="text-(--accent) underline underline-offset-2"
-                            dir="ltr"
-                          >
-                            <bdi>{r}</bdi>
-                          </a>
-                        </span>
-                      ))}
-                    </p>
+                    <QuranRefs refs={s.quran_refs} locale={locale} />
                   ) : (
                     <p className="t-caption mt-1 text-(--fg-muted)" data-testid="sacred-tradition">
                       {t('tradition')} ·{' '}
@@ -116,6 +101,28 @@ export async function SacredLane({
                       </span>
                     </p>
                   )}
+                  {s.order_source ? (
+                    <p className="t-caption mt-1 text-(--fg-muted)" data-testid="sacred-order">
+                      {t('orderSource')}:{' '}
+                      <span lang="en" dir="ltr">
+                        {sourceTitles[s.order_source.source_id] ?? s.order_source.source_id}
+                      </span>{' '}
+                      <bdi dir="ltr">{s.order_source.locator}</bdi>
+                    </p>
+                  ) : null}
+                  {s.order_uncertain ? (
+                    <p
+                      className="t-caption mt-1 inline-block border border-dashed border-(--control-line) px-1.5 text-(--fg)"
+                      data-testid="sacred-uncertain"
+                    >
+                      {t('orderUncertain')}
+                    </p>
+                  ) : null}
+                  {s.note ? (
+                    <p className="t-body-sm mt-1 text-(--fg)" data-testid="sacred-step-note">
+                      {text(s.note)}
+                    </p>
+                  ) : null}
                   {s.review_status !== 'approved' ? (
                     <p className="t-caption mt-1 text-(--accent)" data-testid="sacred-draft">
                       {t('sacredDraft')}
