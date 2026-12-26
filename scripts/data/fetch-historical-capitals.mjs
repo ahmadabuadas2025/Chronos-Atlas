@@ -83,7 +83,9 @@ const EXCLUDE_FOR = {
 
 /**
  * Cited capital periods for sites with no Wikidata claim (English Wikipedia, revision cited).
- * @type {Record<string, { start: number; end: number; of: string; detail: string }[]>}
+ * `polity_ids`: the polities the source names as ruling from the city then; build-countries
+ * counts them even when their coarse Cliopatria shape misses the point.
+ * @type {Record<string, { start: number; end: number; of: string; detail: string; polity_ids?: string[] }[]>}
  */
 const EXTRA = {
   'egy-avaris': [
@@ -92,7 +94,19 @@ const EXTRA = {
       end: -1580,
       of: 'Hyksos rule in Lower Egypt',
       detail:
-        'en.wikipedia "Avaris", oldid 1391551564: infobox "Capital of Egypt 1785 BC – 1580 BC"',
+        'en.wikipedia "Avaris", oldid 1391551564: infobox "Capital of Egypt 1785 BC – 1580 BC"; en.wikipedia "Hyksos", oldid 1388717328: "Their capital city was Avaris" (Ilin-Tomich 2016, p. 7)',
+      polity_ids: ['hyksos', 'fifteenth-dynasty-of-egypt'],
+    },
+  ],
+  // Wikidata names Cairo under Muhammad Ali (1805–67) only as a province's seat.
+  'egy-cairo': [
+    {
+      start: 1805,
+      end: 1953,
+      of: 'Muhammad Ali dynasty',
+      detail:
+        'en.wikipedia "Ottoman Egypt" (Egypt Eyalet), oldid 1392438933: infobox capital Cairo, 1517–1914; en.wikipedia "Muhammad Ali dynasty", oldid 1392987832: "Ruling dynasty of Egypt and Sudan from 1805 to 1953"',
+      polity_ids: ['muhammad-ali-dynasty'],
     },
   ],
   'mex-tula': [
@@ -292,6 +306,7 @@ async function main() {
         start: p.start,
         end: p.end,
         of: p.of,
+        ...('polity_ids' in p && p.polity_ids ? { polity_ids: p.polity_ids } : {}),
         source: EXTRA[id]?.some((e) => e.detail === p.detail && !p.detail.startsWith('Wikidata'))
           ? { source_id: 'wikipedia', detail: p.detail }
           : { source_id: 'wikidata', detail: p.detail },
@@ -317,7 +332,10 @@ async function main() {
         verified_by: null,
         review_status: 'draft',
         updated_at: today,
-        certainty: periods.some((p) => p.source.source_id === 'wikipedia') ? 'low' : 'high',
+        certainty:
+          periods.length && periods.every((p) => p.source.source_id === 'wikipedia')
+            ? 'low'
+            : 'high',
         source_ids: [
           'wikidata',
           ...(periods.some((p) => p.source.source_id === 'wikipedia') ? ['wikipedia'] : []),

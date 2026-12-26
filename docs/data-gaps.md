@@ -81,11 +81,16 @@ Last updated 2026-12-18.
   1138–1276 (English Wikipedia, revision ids in the records, certainty low); Mari, Ebla and
   Teotihuacan as city-states for the city's own Wikidata span. Known approximations: the
   Fatimids count from 909 for Cairo (their capital was Mahdia until 973); Raqqa's Abbasid years
-  (796–809) and Fustat before 868 are missing. Period counts with the rule: egy 47, irq 69, irn
+  (796–809) and Fustat before 868 are missing. Period counts with the rule: egy 49, irq 69, irn
   55, sau 20, syr 66, tur 64, chn 70, ind 51, ita 84, mex 13 (were 53, 72, 66, 24, 74, 75, 94,
-  66, 89, 13). Egypt loses the French occupation (Cairo was not their capital), and also the
-  Fifteenth Dynasty/Hyksos (their Cliopatria shapes do not contain Avaris) and the Muhammad Ali
-  dynasty 1805–65 (Wikidata gives Cairo then only as a province's seat): data gaps, not hand-fixed.
+  66, 89, 13). Egypt loses the French occupation (Cairo was not their capital). Two links are
+  explicit (`polity_ids` on the capital period, owner's request 2026-12-26): Avaris for the
+  Hyksos and the Fifteenth Dynasty (their coarse Cliopatria shapes miss the point; Avaris as
+  their capital: en.wikipedia "Hyksos", citing Ilin-Tomich 2016, p. 7) and Cairo for the
+  Muhammad Ali dynasty 1805–1953 (Wikidata gives Cairo then only as a province's seat;
+  en.wikipedia "Ottoman Egypt" infobox capital Cairo 1517–1914, the dynasty's span from its
+  article). A capital record is low certainty only when all its periods are Wikipedia-cited
+  (Hangzhou is now high: one period is from Wikidata).
 
 ## Animation and stories (phase 12)
 

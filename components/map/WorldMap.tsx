@@ -193,7 +193,9 @@ function Tooltip({
           {locale === 'ar' ? f.ar : f.en}
         </p>
         <p className="t-caption mt-1 text-(--fg-muted)">
-          {t('placeShownFrom', { year: yearText(f.start, locale) })}
+          {t('placeShownFrom', {
+            year: f.startLabel ? f.startLabel[locale === 'ar' ? 1 : 0] : yearText(f.start, locale),
+          })}
         </p>
         {f.note ? (
           <p className="t-caption mt-1" data-testid="focus-place-note" lang={locale}>

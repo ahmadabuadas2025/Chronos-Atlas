@@ -577,6 +577,11 @@ export const focusPlace = z
     start: calendarYear,
     start_source: z.object({ source_id: slug, detail: z.string().min(1) }).strict(),
     /**
+     * How the start is shown when the year itself is only a placement (Mecca: "6th century";
+     * `start` 501 stays for the map). Null = show the year.
+     */
+    start_label: localized.nullable().default(null),
+    /**
      * Shown in the place's tooltip (Mecca: existed before its first mention). `religious`
      * notes are hidden in production until the record is approved.
      */
@@ -611,6 +616,11 @@ export const historicalCapital = z
           end: calendarYear,
           of: z.string().min(1),
           source: z.object({ source_id: slug, detail: z.string().min(1) }).strict(),
+          /**
+           * Polities (ids) the source names as ruling from here in this period, counted even
+           * when their coarse Cliopatria shape misses the point (Avaris for the Hyksos).
+           */
+          polity_ids: z.array(slug).min(1).optional(),
         })
         .strict(),
     ),

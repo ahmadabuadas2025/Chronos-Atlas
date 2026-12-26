@@ -332,6 +332,17 @@ describe('Islamic focus data (owner decisions 2026-12-26)', () => {
     expect(cap.get('tur-istanbul')!.capital_from).toBe(330);
     expect(cap.get('irn-tehran')!.capital_from).toBe(1789);
     const periods = data.country_periods.filter((p) => p.iso === 'egy');
+    // Sourced links where the coarse shape misses the capital (owner's request 2026-12-26).
+    for (const [id, cap] of [
+      ['egy-hyksos-1800bce', 'egy-avaris'],
+      ['egy-fifteenth-dynasty-of-egypt-1600bce', 'egy-avaris'],
+      ['egy-muhammad-ali-dynasty-1805', 'egy-cairo'],
+    ] as const)
+      expect(periods.find((p) => p.id === id)?.holds).toContain(cap);
+    const cairo = data.historical_capitals.find((c) => c.id === 'egy-cairo')!;
+    expect(
+      cairo.capital_periods.find((p) => p.polity_ids?.includes('muhammad-ali-dynasty')),
+    ).toMatchObject({ start: 1805, end: 1953 });
     // The French in Egypt (1799–1800) held Cairo, but it was not their capital.
     expect(periods.some((p) => p.id.startsWith('egy-french'))).toBe(false);
     expect(periods.find((p) => p.id === 'egy-old-kingdom-of-egypt-2500bce')!.holds).toEqual([
@@ -342,6 +353,9 @@ describe('Islamic focus data (owner decisions 2026-12-26)', () => {
   it('shows Mecca from its first sourced mention, with a religious note hidden until approved', async () => {
     const mecca = data.focus_places.find((p) => p.id === 'mecca')!;
     expect(mecca.start).toBe(501);
+    // 501 only places it; the tooltip says "6th century" (and the Arabic label from the data).
+    expect(mecca.start_label?.en).toBe('6th century');
+    expect(mecca.start_label?.ar.length).toBeGreaterThan(0);
     expect(mecca.start_source.source_id).toBe('morris-2018-macoraba');
     expect(mecca.note?.religious).toBe(true);
     const pub = new StaticJsonSource(data, { publishedOnly: true });

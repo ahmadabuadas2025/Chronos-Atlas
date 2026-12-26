@@ -170,6 +170,26 @@ async function main() {
   const capitals = capitalRecords.map(({ id, iso, lon, lat }) => ({ id, iso, lon, lat }));
   /** @type {Map<string, { start: number; end: number }[]>} */
   const capitalPeriods = new Map(capitalRecords.map((c) => [c.id, c.capital_periods]));
+  // Sourced links (`polity_ids` on a capital period): counted even when the polity's coarse
+  // shape misses the point (Avaris for the Hyksos).
+  /** @type {{ iso: string; id: string; polity: string; start: number; end: number }[]} */
+  const linked = capitalRecords.flatMap((/** @type {any} */ c) =>
+    c.capital_periods.flatMap((/** @type {any} */ p) =>
+      (p.polity_ids ?? []).map((/** @type {string} */ polity) => ({
+        iso: c.iso,
+        id: c.id,
+        polity,
+        start: p.start,
+        end: p.end,
+      })),
+    ),
+  );
+  const linkedHolds = (/** @type {string} */ iso, /** @type {any} */ r) =>
+    linked
+      .filter(
+        (l) => l.iso === iso && l.polity === r.polityId && l.start <= r.end && r.start <= l.end,
+      )
+      .map((l) => l.id);
   const whileCapital = (
     /** @type {{ start: number; end: number }} */ r,
     /** @type {string} */ id,
@@ -182,7 +202,12 @@ async function main() {
       (r) => shares.get(iso)?.get(r.id) ?? 0,
       (id) => polityById.get(id)?.name,
       AGENT,
-      (r) => (holds.get(iso)?.get(r.id) ?? []).filter((id) => whileCapital(r, id)),
+      (r) => [
+        ...new Set([
+          ...(holds.get(iso)?.get(r.id) ?? []).filter((id) => whileCapital(r, id)),
+          ...linkedHolds(iso, r),
+        ]),
+      ],
     ),
   );
   writeJson(periodsPath, keepDates(periods, readJson(periodsPath)));

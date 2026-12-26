@@ -8,7 +8,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 sets the entry back to unreviewed.
 
 - UI strings: 0 of 463 reviewed
-- Data strings: 1 of 3743 reviewed
+- Data strings: 1 of 3745 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -3613,6 +3613,8 @@ sets the entry back to unreviewed.
 | `country_periods/egy-old-kingdom-of-egypt-2500bce name` | Old Kingdom of Egypt | المملكة المصرية القديمة |  |
 | `country_periods/egy-upper-egypt-2100bce name` | Upper Egypt | صعيد مصر |  |
 | `country_periods/egy-middle-kingdom-of-egypt-2000bce name` | Middle Kingdom of Egypt | المملكة المصرية الوسطى |  |
+| `country_periods/egy-hyksos-1800bce name` | Hyksos | هكسوس |  |
+| `country_periods/egy-fifteenth-dynasty-of-egypt-1600bce name` | Fifteenth Dynasty of Egypt | الأسرة المصرية الخامسة عشر |  |
 | `country_periods/egy-seventeenth-dynasty-of-egypt-1600bce name` | Seventeenth Dynasty of Egypt | الأسرة المصرية السابعة عشر |  |
 | `country_periods/egy-sixteenth-dynasty-of-egypt-1600bce name` | Sixteenth Dynasty of Egypt | الأسرة المصرية السادسة عشر |  |
 | `country_periods/egy-new-kingdom-of-egypt-1500bce name` | New Kingdom of Egypt | الإمبراطورية المصرية |  |
@@ -3649,7 +3651,7 @@ sets the entry back to unreviewed.
 | `country_periods/egy-ayyubid-sultanate-1177 name` | Ayyubid Sultanate | الدولة الأيوبية |  |
 | `country_periods/egy-mamluk-sultanate-1250 name` | Mamluk Sultanate | الدولة المملوكية |  |
 | `country_periods/egy-ottoman-empire-1519 name` | Ottoman Empire | الدولة العثمانية |  |
-| `country_periods/egy-muhammad-ali-dynasty-1811 name` | Muhammad Ali Dynasty | الأسرة العلوية |  |
+| `country_periods/egy-muhammad-ali-dynasty-1805 name` | Muhammad Ali Dynasty | الأسرة العلوية |  |
 | `country_periods/egy-khedivate-of-egypt-1866 name` | Khedivate of Egypt | الخديوية المصرية |  |
 | `country_periods/egy-british-africa-1885 name` | British Africa | أفريقيا البريطانية |  |
 | `country_periods/egy-kingdom-of-egypt-1922 name` | Kingdom of Egypt | المملكة المصرية |  |

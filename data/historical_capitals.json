@@ -167,9 +167,13 @@
         "start": -1785,
         "end": -1580,
         "of": "Hyksos rule in Lower Egypt",
+        "polity_ids": [
+          "hyksos",
+          "fifteenth-dynasty-of-egypt"
+        ],
         "source": {
           "source_id": "wikipedia",
-          "detail": "en.wikipedia \"Avaris\", oldid 1391551564: infobox \"Capital of Egypt 1785 BC – 1580 BC\""
+          "detail": "en.wikipedia \"Avaris\", oldid 1391551564: infobox \"Capital of Egypt 1785 BC – 1580 BC\"; en.wikipedia \"Hyksos\", oldid 1388717328: \"Their capital city was Avaris\" (Ilin-Tomich 2016, p. 7)"
         }
       }
     ],
@@ -357,6 +361,18 @@
         }
       },
       {
+        "start": 1805,
+        "end": 1953,
+        "of": "Muhammad Ali dynasty",
+        "polity_ids": [
+          "muhammad-ali-dynasty"
+        ],
+        "source": {
+          "source_id": "wikipedia",
+          "detail": "en.wikipedia \"Ottoman Egypt\" (Egypt Eyalet), oldid 1392438933: infobox capital Cairo, 1517–1914; en.wikipedia \"Muhammad Ali dynasty\", oldid 1392987832: \"Ruling dynasty of Egypt and Sudan from 1805 to 1953\""
+        }
+      },
+      {
         "start": 1867,
         "end": 1914,
         "of": "Khedivate of Egypt",
@@ -445,7 +461,8 @@
     "updated_at": "2026-12-26",
     "certainty": "high",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "wikipedia"
     ]
   },
   {
@@ -640,7 +657,7 @@
         "of": "Neo-Assyrian Empire",
         "source": {
           "source_id": "wikidata",
-          "detail": "Wikidata Q200200 ↔ Q10914393 (P580/P582 on the claim)"
+          "detail": "Wikidata Q200200 ↔ Q10914393 (Q10914393 P571/P576)"
         }
       }
     ],
@@ -3268,7 +3285,7 @@
         "of": "Northern Song dynasty",
         "source": {
           "source_id": "wikidata",
-          "detail": "Wikidata Q7223839 ↔ Q319460 (P580/P582 on the claim)"
+          "detail": "Wikidata Q7223839 ↔ Q319460 (Q319460 P571/P576)"
         }
       },
       {
@@ -3332,7 +3349,7 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-26",
-    "certainty": "low",
+    "certainty": "high",
     "source_ids": [
       "wikidata",
       "wikipedia"
@@ -3922,7 +3939,7 @@
         "of": "Company rule in India",
         "source": {
           "source_id": "wikidata",
-          "detail": "Wikidata Q1348 ↔ Q2001966 (P580/P582 on the claim)"
+          "detail": "Wikidata Q1348 ↔ Q2001966 (Q2001966 P571/P576)"
         }
       },
       {
@@ -4230,7 +4247,7 @@
         "of": "Cisalpine Republic",
         "source": {
           "source_id": "wikidata",
-          "detail": "Wikidata Q490 ↔ Q213353 (P580/P582 on the claim)"
+          "detail": "Wikidata Q490 ↔ Q213353 (Q213353 P571/P576)"
         }
       },
       {
@@ -4421,7 +4438,7 @@
         "of": "Republic of Florence",
         "source": {
           "source_id": "wikidata",
-          "detail": "Wikidata Q2044 ↔ Q148540 (Q148540 P571/P576)"
+          "detail": "Wikidata Q2044 ↔ Q148540 (P580/P582 on the claim)"
         }
       },
       {
@@ -4457,7 +4474,7 @@
         "of": "Grand Duchy of Tuscany",
         "source": {
           "source_id": "wikidata",
-          "detail": "Wikidata Q2044 ↔ Q154849 (Q154849 P571/P576)"
+          "detail": "Wikidata Q2044 ↔ Q154849 (P580/P582 on the claim)"
         }
       },
       {
@@ -4621,7 +4638,7 @@
         "of": "Muslim Sicily",
         "source": {
           "source_id": "wikidata",
-          "detail": "Wikidata Q2656 ↔ Q1250763 (Q1250763 P571/P576)"
+          "detail": "Wikidata Q2656 ↔ Q1250763 (P580/P582 on the claim)"
         }
       },
       {

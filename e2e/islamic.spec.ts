@@ -67,6 +67,20 @@ for (const locale of ['en', 'ar'] as const) {
     expect(p.medina).toBe(locale === 'en' ? 'Medina' : 'المدينة المنورة');
     // Their labels are drawn on the map, above polity names.
     await expect(page.locator('.map-label[data-place="mecca"]')).toBeVisible();
+    // Mecca's tooltip gives its start as a century, not the placement year 501.
+    const lb = (await page.locator('.map-label[data-place="mecca"]').boundingBox())!;
+    const tip = page.locator('[data-testid="map-tooltip"][data-place="mecca"]');
+    // The dot sits just under its label; scan down until the tooltip opens.
+    for (let dy = 0; dy <= 24 && !(await tip.isVisible()); dy += 3) {
+      await page.mouse.move(lb.x + lb.width / 2, lb.y + lb.height + dy);
+      await page.waitForTimeout(80);
+    }
+    await expect(tip).toBeVisible();
+    const tipText = (await tip.textContent()) ?? '';
+    expect(tipText).not.toMatch(/501/);
+    if (locale === 'en') expect(tipText).toContain('6th century');
+    else expect(tipText).not.toMatch(/[٠-٩]{3}/); // no year in digits
+    await page.mouse.move(5, 5);
 
     await page.screenshot({ path: `docs/screenshots/islamic-${locale}.png` });
   });

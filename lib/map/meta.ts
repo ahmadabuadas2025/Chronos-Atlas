@@ -30,6 +30,8 @@ export type FocusPlaceTuple = [
   PlaceNameTuple[],
   'high' | 'medium' | 'low' | 'traditional',
   [string, string] | null,
+  /** Display label for the start [en, ar] (Mecca: 6th century), or null = the year. */
+  [string, string] | null,
 ];
 
 export interface MapMeta {
@@ -77,6 +79,7 @@ export async function buildMapMeta(ds: DataSource): Promise<MapMeta> {
     p.names.map((n): PlaceNameTuple => [n.name.en, n.name.ar, n.start, n.end]),
     p.certainty,
     p.note ? [p.note.text.en, p.note.text.ar] : null,
+    p.start_label ? [p.start_label.en, p.start_label.ar] : null,
   ]);
   return { polities, reigns, population, muslim, places };
 }
@@ -95,14 +98,25 @@ export interface FocusPlaceNow {
   start: number;
   certainty: FocusPlaceTuple[7];
   note: [string, string] | null;
+  startLabel: [string, string] | null;
 }
 
 export function placesAt(places: readonly FocusPlaceTuple[], year: number): FocusPlaceNow[] {
   return places
     .filter((p) => p[5] <= year)
-    .map(([id, en, ar, lon, lat, start, names, certainty, note]) => {
+    .map(([id, en, ar, lon, lat, start, names, certainty, note, startLabel]) => {
       const old = names.find((n) => n[2] <= year && year <= n[3]);
-      return { id, en: old ? old[0] : en, ar: old ? old[1] : ar, lon, lat, start, certainty, note };
+      return {
+        id,
+        en: old ? old[0] : en,
+        ar: old ? old[1] : ar,
+        lon,
+        lat,
+        start,
+        certainty,
+        note,
+        startLabel: startLabel ?? null,
+      };
     });
 }
 
