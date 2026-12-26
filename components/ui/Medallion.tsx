@@ -40,7 +40,7 @@ export function Medallion({ name, honorific, size = 'md' }: MedallionProps) {
           <span
             lang={ARABIC_SCRIPT.test(honorific) ? 'ar' : undefined}
             // ﷺ is a single wide ligature that is unreadable at body size.
-            className={`block text-(--accent) ${honorific === 'ﷺ' ? 'text-3xl leading-none' : 't-body-sm'}`}
+            className={`block text-(--accent) ${honorific === 'ﷺ' ? 'mt-[0.4em] text-3xl leading-none' : 't-body-sm'}`}
           >
             {honorific}
           </span>

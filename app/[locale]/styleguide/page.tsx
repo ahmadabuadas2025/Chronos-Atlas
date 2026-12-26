@@ -98,12 +98,12 @@ function Specimen({
       <h3 className="t-display-md text-(--accent)">
         <code dir="ltr">{name}</code>
       </h3>
-      <div className="mt-3 grid gap-4 md:grid-cols-2">
+      <div className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-2">
         {surfaceKeys.flatMap((surface) =>
           locales.map((loc) => {
             const s = surfaces[surface];
             return (
-              <figure key={`${surface}-${loc}`} className="flex flex-col">
+              <figure key={`${surface}-${loc}`} className="flex min-w-0 flex-col">
                 <figcaption className="t-caption mb-1 text-(--fg-muted)">
                   {loc.toUpperCase()} · {t(surface === 'dark' ? 'surfaceDark' : 'surfaceParchment')}
                 </figcaption>

@@ -2,7 +2,8 @@
   "app": {
     "name": "Chronos Atlas",
     "tagline": "An atlas of world history, from the Big Bang to today",
-    "skipToMap": "Skip to map"
+    "skipToMap": "Skip to map",
+    "notFound": "This page or country is not in the atlas."
   },
   "nav": {
     "label": "Main",
@@ -23,7 +24,17 @@
   },
   "search": {
     "label": "Search",
-    "placeholder": "Search people, places, events"
+    "placeholder": "Search people and places",
+    "results": "Search results",
+    "none": "No matching person or place",
+    "loading": "Loading the search…",
+    "hint": "Arabic or Latin spelling; hamza, ta marbuta and vowel marks do not matter",
+    "kind": {
+      "figure": "Person",
+      "capital": "Capital",
+      "place": "Place"
+    },
+    "today": "Today: {name}"
   },
   "locale": {
     "label": "Language",
@@ -203,7 +214,9 @@
     "laneIslamicEras": "Islamic eras",
     "noIslamicEras": "No era bands published yet.",
     "animations": "Animations",
-    "animationsHint": "Decorative animation on or off (always off when your system asks for reduced motion)"
+    "animationsHint": "Decorative animation on or off (always off when your system asks for reduced motion)",
+    "latinDigits": "Latin digits (123)",
+    "latinDigitsHint": "Show numbers with Latin digits instead of Arabic-Indic digits"
   },
   "country": {
     "title": "Country view",
@@ -358,6 +371,14 @@
       "few": "{n} steps",
       "many": "{n} steps",
       "other": "{n} steps"
+    },
+    "searchResults": {
+      "zero": "No results",
+      "one": "{n} result",
+      "two": "{n} results",
+      "few": "{n} results",
+      "many": "{n} results",
+      "other": "{n} results"
     }
   },
   "time": {

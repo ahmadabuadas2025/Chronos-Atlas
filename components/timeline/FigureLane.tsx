@@ -136,7 +136,11 @@ export const FigureLane = memo(function FigureLane({
   return (
     <div className="relative" data-testid={`lane-${kind}`}>
       {empty ? (
-        <p className="t-caption absolute start-1 top-1 text-(--fg-muted)">
+        // One line inside the lane (it never runs into the next lane on a narrow screen).
+        <p
+          className="t-caption absolute inset-x-1 top-1 truncate text-(--fg-muted)"
+          title={`${tRoot('noData')} ${kind === 'prophets' ? t('noProphets') : t('noRulers')}`}
+        >
           {tRoot('noData')} {kind === 'prophets' ? t('noProphets') : t('noRulers')}
         </p>
       ) : null}

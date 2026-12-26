@@ -14,6 +14,11 @@
       "en": "Skip to map",
       "ar": "انتقل إلى الخريطة",
       "reviewed": false
+    },
+    "notFound": {
+      "en": "This page or country is not in the atlas.",
+      "ar": "هذه الصفحة أو هذا البلد غير موجود في الأطلس.",
+      "reviewed": false
     }
   },
   "nav": {
@@ -92,8 +97,50 @@
       "reviewed": false
     },
     "placeholder": {
-      "en": "Search people, places, events",
-      "ar": "ابحث عن أشخاص وأماكن وأحداث",
+      "en": "Search people and places",
+      "ar": "ابحث عن أشخاص وأماكن",
+      "reviewed": false
+    },
+    "results": {
+      "en": "Search results",
+      "ar": "نتائج البحث",
+      "reviewed": false
+    },
+    "none": {
+      "en": "No matching person or place",
+      "ar": "لا يوجد شخص أو مكان مطابق",
+      "reviewed": false
+    },
+    "loading": {
+      "en": "Loading the search…",
+      "ar": "جارٍ تحميل البحث…",
+      "reviewed": false
+    },
+    "hint": {
+      "en": "Arabic or Latin spelling; hamza, ta marbuta and vowel marks do not matter",
+      "ar": "بالعربية أو بالحروف اللاتينية؛ لا فرق للهمزة والتاء المربوطة والتشكيل",
+      "reviewed": false
+    },
+    "kind": {
+      "figure": {
+        "en": "Person",
+        "ar": "شخص",
+        "reviewed": false
+      },
+      "capital": {
+        "en": "Capital",
+        "ar": "عاصمة",
+        "reviewed": false
+      },
+      "place": {
+        "en": "Place",
+        "ar": "مكان",
+        "reviewed": false
+      }
+    },
+    "today": {
+      "en": "Today: {name}",
+      "ar": "اليوم: {name}",
       "reviewed": false
     }
   },
@@ -905,6 +952,16 @@
       "en": "Decorative animation on or off (always off when your system asks for reduced motion)",
       "ar": "تشغيل الحركة الزخرفية أو إيقافها (تبقى متوقفة إذا طلب نظامك تقليل الحركة)",
       "reviewed": false
+    },
+    "latinDigits": {
+      "en": "Latin digits (123)",
+      "ar": "أرقام لاتينية (123)",
+      "reviewed": false
+    },
+    "latinDigitsHint": {
+      "en": "Show numbers with Latin digits instead of Arabic-Indic digits",
+      "ar": "عرض الأعداد بالأرقام اللاتينية بدل الأرقام العربية الهندية",
+      "reviewed": false
     }
   },
   "country": {
@@ -1609,6 +1666,38 @@
         "ar": "{n} خطوة",
         "reviewed": false
       }
+    },
+    "searchResults": {
+      "zero": {
+        "en": "No results",
+        "ar": "لا نتائج",
+        "reviewed": false
+      },
+      "one": {
+        "en": "{n} result",
+        "ar": "نتيجة واحدة",
+        "reviewed": false
+      },
+      "two": {
+        "en": "{n} results",
+        "ar": "نتيجتان",
+        "reviewed": false
+      },
+      "few": {
+        "en": "{n} results",
+        "ar": "{n} نتائج",
+        "reviewed": false
+      },
+      "many": {
+        "en": "{n} results",
+        "ar": "{n} نتيجة",
+        "reviewed": false
+      },
+      "other": {
+        "en": "{n} results",
+        "ar": "{n} نتيجة",
+        "reviewed": false
+      }
     }
   },
   "time": {
@@ -2168,7 +2257,7 @@
     },
     "cliopatria": {
       "en": "Borders: Cliopatria v0.2.2, Seshat Global History Databank, licensed under CC BY 4.0. Changes: shapes simplified for three zoom levels; rows starting or ending in \"year 0\" moved to 1 CE / 1 BCE, as our calendar has no year 0.",
-      "ar": "الحدود: كليوباتريا الإصدار 0.2.2، قاعدة بيانات سِشات للتاريخ العالمي، بترخيص CC BY 4.0. التعديلات: تبسيط الأشكال لثلاثة مستويات تكبير؛ ونقل الصفوف التي تبدأ أو تنتهي في «السنة صفر» إلى سنة 1 م / 1 ق.م، إذ لا سنة صفر في تقويمنا.",
+      "ar": "الحدود: كليوباتريا الإصدار 0.2.2، قاعدة بيانات سِشات للتاريخ العالمي، بترخيص CC BY 4.0. التعديلات: تبسيط الأشكال لثلاثة مستويات تكبير؛ ونقل الصفوف التي تبدأ أو تنتهي في «السنة صفر» إلى سنة ١ م / ١ ق.م، إذ لا سنة صفر في تقويمنا.",
       "reviewed": false
     },
     "certaintyTitle": {
@@ -2203,12 +2292,12 @@
     },
     "gapYearZero": {
       "en": "Population sources use a \"year 0\"; we show that estimate as 1 CE.",
-      "ar": "تستخدم مصادر السكان «السنة صفر»؛ ونعرض ذلك التقدير على أنه سنة 1 م.",
+      "ar": "تستخدم مصادر السكان «السنة صفر»؛ ونعرض ذلك التقدير على أنه سنة ١ م.",
       "reviewed": false
     },
     "attrItinere": {
       "en": "Roads: de Soto, Pažout, Brughmans et al., Itiner-e static version 2024 (v1.3), Zenodo, doi:10.5281/zenodo.17122148, licensed under CC BY 4.0. Changes: main roads only; reprojected from World Mercator; simplified per zoom.",
-      "ar": "الطرق: دي سوتو وباجوت وبروغمانز وآخرون، إيتينر-إي النسخة الثابتة ٢٠٢٤ (الإصدار ١٫٣)، زينودو، doi:10.5281/zenodo.17122148، بترخيص CC BY 4.0. التعديلات: الطرق الرئيسية فقط؛ أُعيد إسقاطها من مسقط مركاتور العالمي؛ مبسّطة لكل مستوى تكبير.",
+      "ar": "الطرق: دي سوتو وباجوت وبروغمانز وآخرون، إيتينر-إي النسخة الثابتة ٢٠٢٤ (الإصدار 1.3)، زينودو، doi:10.5281/zenodo.17122148، بترخيص CC BY 4.0. التعديلات: الطرق الرئيسية فقط؛ أُعيد إسقاطها من مسقط مركاتور العالمي؛ مبسّطة لكل مستوى تكبير.",
       "reviewed": false
     },
     "attrThurayya": {

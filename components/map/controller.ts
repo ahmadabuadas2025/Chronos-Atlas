@@ -1141,7 +1141,7 @@ export class MapController {
         x: pt.x,
         y: pt.y,
         width: this.textWidth(text, lang, size) + 4,
-        height: size * (lang === 'ar' ? 1.6 : 1.3),
+        height: size * (lang === 'ar' ? 1.8 : 1.3),
         priority: p.p === this.selected ? Infinity : p.a,
         text,
         lang,
@@ -1153,7 +1153,7 @@ export class MapController {
       const lang = this.o.locale === 'ar' ? 'ar' : 'en';
       const text = lang === 'ar' ? p.ar : p.en;
       const pt = this.map.project([p.lon, p.lat]);
-      const h = 14 * (lang === 'ar' ? 1.6 : 1.3);
+      const h = 14 * (lang === 'ar' ? 1.8 : 1.3);
       cands.push({
         id: `place:${p.id}`,
         x: pt.x,

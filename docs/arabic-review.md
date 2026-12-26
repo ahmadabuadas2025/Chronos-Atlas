@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 463 reviewed
+- UI strings: 0 of 480 reviewed
 - Data strings: 1 of 3745 reviewed
 
 ## UI strings (messages/ar.json)
@@ -17,6 +17,7 @@ sets the entry back to unreviewed.
 | `app.name` | Chronos Atlas | أطلس الزمن |  |
 | `app.tagline` | An atlas of world history, from the Big Bang to today | أطلس لتاريخ العالم، من الانفجار العظيم إلى اليوم |  |
 | `app.skipToMap` | Skip to map | انتقل إلى الخريطة |  |
+| `app.notFound` | This page or country is not in the atlas. | هذه الصفحة أو هذا البلد غير موجود في الأطلس. |  |
 | `nav.label` | Main | التنقل الرئيسي |  |
 | `nav.world` | World | العالم |  |
 | `nav.country` | Country | الدولة |  |
@@ -31,7 +32,15 @@ sets the entry back to unreviewed.
 | `focus.islam` | Islamic history | التاريخ الإسلامي |  |
 | `focus.prophets` | Abrahamic prophets | الأنبياء |  |
 | `search.label` | Search | بحث |  |
-| `search.placeholder` | Search people, places, events | ابحث عن أشخاص وأماكن وأحداث |  |
+| `search.placeholder` | Search people and places | ابحث عن أشخاص وأماكن |  |
+| `search.results` | Search results | نتائج البحث |  |
+| `search.none` | No matching person or place | لا يوجد شخص أو مكان مطابق |  |
+| `search.loading` | Loading the search… | جارٍ تحميل البحث… |  |
+| `search.hint` | Arabic or Latin spelling; hamza, ta marbuta and vowel marks do not matter | بالعربية أو بالحروف اللاتينية؛ لا فرق للهمزة والتاء المربوطة والتشكيل |  |
+| `search.kind.figure` | Person | شخص |  |
+| `search.kind.capital` | Capital | عاصمة |  |
+| `search.kind.place` | Place | مكان |  |
+| `search.today` | Today: {name} | اليوم: {name} |  |
 | `locale.label` | Language | اللغة |  |
 | `locale.short` | EN | ع | Shown on the language switch in the English UI. |
 | `locale.endonym` | English | العربية | Accessible name of the language switch in the English UI. |
@@ -186,6 +195,8 @@ sets the entry back to unreviewed.
 | `timeline.noIslamicEras` | No era bands published yet. | لم تُنشر أشرطة العصور بعد. | Needs translation. |
 | `timeline.animations` | Animations | الحركة |  |
 | `timeline.animationsHint` | Decorative animation on or off (always off when your system asks for reduced motion) | تشغيل الحركة الزخرفية أو إيقافها (تبقى متوقفة إذا طلب نظامك تقليل الحركة) |  |
+| `timeline.latinDigits` | Latin digits (123) | أرقام لاتينية (123) |  |
+| `timeline.latinDigitsHint` | Show numbers with Latin digits instead of Arabic-Indic digits | عرض الأعداد بالأرقام اللاتينية بدل الأرقام العربية الهندية |  |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
 | `country.backToWorld` | Back to world | العودة إلى العالم | Needs translation. |
@@ -313,6 +324,12 @@ sets the entry back to unreviewed.
 | `count.storySteps.few` | {n} steps | {n} خطوات |  |
 | `count.storySteps.many` | {n} steps | {n} خطوة |  |
 | `count.storySteps.other` | {n} steps | {n} خطوة |  |
+| `count.searchResults.zero` | No results | لا نتائج |  |
+| `count.searchResults.one` | {n} result | نتيجة واحدة |  |
+| `count.searchResults.two` | {n} results | نتيجتان |  |
+| `count.searchResults.few` | {n} results | {n} نتائج |  |
+| `count.searchResults.many` | {n} results | {n} نتيجة |  |
+| `count.searchResults.other` | {n} results | {n} نتيجة |  |
 | `time.ce` | {n} CE | {n} م | {n} is the year in Arabic-Indic digits, no grouping: ٦٣٢ م |
 | `time.bce` | {n} BCE | {n} ق.م | {n} is the year: ٥٠٠ ق.م |
 | `time.ah` | {n} AH | {n} هـ | Must be U+0647 U+0640 (heh, then tatweel). {n} is the Hijri year in Arabic-Indic digits. |
@@ -412,15 +429,15 @@ sets the entry back to unreviewed.
 | `methodology.use.pazout-levant-roads` | Roads and sites of Bilād al-Šām for four periods between 650 and 1517 CE. | طرق بلاد الشام ومواقعها في أربع فترات بين ٦٥٠ و١٥١٧ م. |  |
 | `methodology.use.pleiades` | Ancient settlements, each shown for the years its locations are attested. | المستوطنات القديمة، يظهر كل منها في السنوات التي تُثبت فيها مواقعه. |  |
 | `methodology.attributionTitle` | Attribution | الإسناد |  |
-| `methodology.cliopatria` | Borders: Cliopatria v0.2.2, Seshat Global History Databank, licensed under CC BY 4.0. Changes: shapes simplified for three zoom levels; rows starting or ending in "year 0" moved to 1 CE / 1 BCE, as our calendar has no year 0. | الحدود: كليوباتريا الإصدار 0.2.2، قاعدة بيانات سِشات للتاريخ العالمي، بترخيص CC BY 4.0. التعديلات: تبسيط الأشكال لثلاثة مستويات تكبير؛ ونقل الصفوف التي تبدأ أو تنتهي في «السنة صفر» إلى سنة 1 م / 1 ق.م، إذ لا سنة صفر في تقويمنا. |  |
+| `methodology.cliopatria` | Borders: Cliopatria v0.2.2, Seshat Global History Databank, licensed under CC BY 4.0. Changes: shapes simplified for three zoom levels; rows starting or ending in "year 0" moved to 1 CE / 1 BCE, as our calendar has no year 0. | الحدود: كليوباتريا الإصدار 0.2.2، قاعدة بيانات سِشات للتاريخ العالمي، بترخيص CC BY 4.0. التعديلات: تبسيط الأشكال لثلاثة مستويات تكبير؛ ونقل الصفوف التي تبدأ أو تنتهي في «السنة صفر» إلى سنة ١ م / ١ ق.م، إذ لا سنة صفر في تقويمنا. |  |
 | `methodology.certaintyTitle` | How certainty is drawn | كيف تُرسم درجة اليقين |  |
 | `methodology.certaintyIntro` | Border lines encode certainty: solid for high, dashed for medium, dotted with hatching for low. Cliopatria shapes are rated by period: older borders are less certain. | تُظهر خطوط الحدود درجة اليقين: متصلة للعالية، متقطعة للمتوسطة، منقّطة مع تظليل للمنخفضة. تُقدَّر أشكال كليوباتريا حسب الحقبة: الحدود الأقدم أقل يقيناً. |  |
 | `methodology.gapsTitle` | Known gaps | ثغرات معروفة |  |
 | `methodology.gapRoutes` | Silk Road and Indian Ocean routes: no sourced dataset yet, so they are not drawn. | طريق الحرير وطرق المحيط الهندي: لا توجد بعد مجموعة بيانات موثّقة، لذلك لا تُرسم. |  |
 | `methodology.gapCities` | City populations: the historical urban population dataset (Reba, Reitsma & Seto, NASA SEDAC) is not imported yet. Until then cities are plain markers drawn by certainty. | أعداد سكان المدن: لم تُستورد بعد مجموعة بيانات السكان الحضريين التاريخية (ريبا وريتسما وسيتو، ناسا SEDAC). وحتى ذلك الحين تظهر المدن علامات بسيطة بحسب درجة اليقين. |  |
 | `methodology.gapNames` | Some imported names have no Arabic yet; they are shown in English until a translator adds them. | بعض الأسماء المستوردة ليس لها اسم عربي بعد؛ وتُعرض بالإنجليزية حتى يضيفها مترجم. |  |
-| `methodology.gapYearZero` | Population sources use a "year 0"; we show that estimate as 1 CE. | تستخدم مصادر السكان «السنة صفر»؛ ونعرض ذلك التقدير على أنه سنة 1 م. |  |
-| `methodology.attrItinere` | Roads: de Soto, Pažout, Brughmans et al., Itiner-e static version 2024 (v1.3), Zenodo, doi:10.5281/zenodo.17122148, licensed under CC BY 4.0. Changes: main roads only; reprojected from World Mercator; simplified per zoom. | الطرق: دي سوتو وباجوت وبروغمانز وآخرون، إيتينر-إي النسخة الثابتة ٢٠٢٤ (الإصدار ١٫٣)، زينودو، doi:10.5281/zenodo.17122148، بترخيص CC BY 4.0. التعديلات: الطرق الرئيسية فقط؛ أُعيد إسقاطها من مسقط مركاتور العالمي؛ مبسّطة لكل مستوى تكبير. |  |
+| `methodology.gapYearZero` | Population sources use a "year 0"; we show that estimate as 1 CE. | تستخدم مصادر السكان «السنة صفر»؛ ونعرض ذلك التقدير على أنه سنة ١ م. |  |
+| `methodology.attrItinere` | Roads: de Soto, Pažout, Brughmans et al., Itiner-e static version 2024 (v1.3), Zenodo, doi:10.5281/zenodo.17122148, licensed under CC BY 4.0. Changes: main roads only; reprojected from World Mercator; simplified per zoom. | الطرق: دي سوتو وباجوت وبروغمانز وآخرون، إيتينر-إي النسخة الثابتة ٢٠٢٤ (الإصدار 1.3)، زينودو، doi:10.5281/zenodo.17122148، بترخيص CC BY 4.0. التعديلات: الطرق الرئيسية فقط؛ أُعيد إسقاطها من مسقط مركاتور العالمي؛ مبسّطة لكل مستوى تكبير. |  |
 | `methodology.attrThurayya` | Routes and places: al-Ṯurayyā Gazetteer Project, https://github.com/althurayya/althurayya.github.io, licensed under CC BY 4.0 (georeferenced from G. Cornu, Atlas du monde arabo-islamique à l’époque classique, 1983). Changes: transliterations shortened; simplified per zoom. | المسالك والأماكن: مشروع معجم الثريا، https://github.com/althurayya/althurayya.github.io، بترخيص CC BY 4.0 (مُسقطة جغرافيًا من أطلس جورجيت كورنو للعالم العربي الإسلامي في العصر الكلاسيكي، ١٩٨٣). التعديلات: اختُصرت الكتابة اللاتينية؛ مبسّطة لكل مستوى تكبير. |  |
 | `methodology.attrPazout` | Roads and sites: A. Pažout, Geospatial data for the Medieval road system in the Levant (Bilād al-Šām), Zenodo, doi:10.5281/zenodo.21904951 (data paper: Journal of Open Archaeology Data 14, 23), licensed under CC BY 4.0. Changes: reprojected from World Mercator; periods joined where a road continues; simplified per zoom. | الطرق والمواقع: أ. باجوت، بيانات جغرافية لشبكة الطرق في بلاد الشام في العصور الوسطى، زينودو، doi:10.5281/zenodo.21904951 (ورقة البيانات: مجلة بيانات الآثار المفتوحة ١٤، ٢٣)، بترخيص CC BY 4.0. التعديلات: أُعيد إسقاطها من مسقط مركاتور العالمي؛ وُصلت الفترات حيث يستمر الطريق؛ مبسّطة لكل مستوى تكبير. |  |
 | `methodology.attrPleiades` | Places: Pleiades, © the Pleiades contributors, licensed under CC BY 3.0 (https://pleiades.stoa.org). Changes: settlements only; years from the attested dates of each place’s locations. | الأماكن: بلياديس، © المساهمون في بلياديس، بترخيص CC BY 3.0 (https://pleiades.stoa.org). التعديلات: المستوطنات فقط؛ السنوات من التواريخ المُثبتة لمواقع كل مكان. |  |

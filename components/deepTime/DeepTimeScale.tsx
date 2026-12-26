@@ -24,6 +24,7 @@ import { formatNumber } from '@/lib/i18n/text';
 import { formatTime } from '@/lib/time/format';
 import { MIN_YEAR } from '@/lib/time/types';
 import { serializeUrlState } from '@/lib/url/state';
+import { ChevronIcon } from '@/components/ui/icons';
 
 const pct = (f: number) => `${f * 100}%`;
 const ago = (yearsAgo: number) => ({ kind: 'ago' as const, yearsAgo });
@@ -289,7 +290,7 @@ export function DeepTimeScale({
                   <button
                     type="button"
                     className="t-caption absolute top-0 -ms-[22px] grid h-11 w-11 place-items-center"
-                    aria-label={t('cluster', { count: p.items.length, names: names.join(', ') })}
+                    aria-label={t('cluster', { count: formatNumber(p.items.length, locale), names: names.join(', ') })}
                     title={names.join(' · ')}
                     onClick={() => {
                       const fs = p.items.map((m) => agoToFraction(m.start.value));
@@ -349,11 +350,12 @@ export function DeepTimeScale({
         ) : null}
         <button
           type="button"
-          className="t-label min-h-11 border border-(--accent) px-4 text-(--accent) hover:text-(--accent-strong)"
+          className="t-label inline-flex min-h-11 items-center gap-1.5 border border-(--accent) px-4 text-(--accent) hover:text-(--accent-strong)"
           onClick={enterHistory}
           data-testid="deep-to-history"
         >
           {time.kind === 'year' ? t('openWorld') : t('toHistory')}
+          <ChevronIcon to="end" />
         </button>
       </div>
     </div>

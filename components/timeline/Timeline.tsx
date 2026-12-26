@@ -32,6 +32,7 @@ import type { TimelineEra, TimelineMarker } from '@/lib/data/timelineLane';
 import { MarkerLane } from './MarkerLane';
 import { useHandleSpring } from './useHandleSpring';
 import { StoryMenu } from '@/components/story/StoryMenu';
+import { setDigitStyle, useDigitStyle } from '@/lib/i18n/digits';
 import { setMotionSetting, useMotion, useMotionSetting } from '@/lib/motion/settings';
 import { FigureLane, useRulerLaneTitle } from './FigureLane';
 import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
@@ -61,7 +62,12 @@ const ZOOM_STEP = 2;
 const PLAY_MS = 120;
 
 const PlayIcon = () => (
-  <svg viewBox="0 0 16 16" className="size-4 rtl:-scale-x-100" aria-hidden="true">
+  <svg
+    viewBox="0 0 16 16"
+    className="size-4 rtl:-scale-x-100"
+    aria-hidden="true"
+    data-directional="end"
+  >
     <path d="M4 2.5v11l9-5.5z" fill="currentColor" />
   </svg>
 );
@@ -238,6 +244,7 @@ export function Timeline({
   const handleF = toViewFraction(view, p);
   const motion = useMotion();
   const motionSetting = useMotionSetting();
+  const digits = useDigitStyle();
   const handleLine = useRef<HTMLDivElement>(null);
   const handleMark = useRef<HTMLSpanElement>(null);
   useHandleSpring([handleLine, handleMark], handleF * width, {
@@ -294,6 +301,21 @@ export function Timeline({
           >
             <MotionIcon />
           </Button>
+          {locale === 'ar' ? (
+            <Button
+              variant="secondary"
+              className="px-2 aria-pressed:border-(--accent) aria-pressed:text-(--accent-strong)"
+              aria-label={t('latinDigits')}
+              aria-pressed={digits === 'latn'}
+              onClick={() => setDigitStyle(digits === 'latn' ? 'arab' : 'latn')}
+              data-testid="digits-toggle"
+              title={t('latinDigitsHint')}
+            >
+              <span lang="en" aria-hidden="true">
+                123
+              </span>
+            </Button>
+          ) : null}
           <StoryMenu />
           <Button
             variant="secondary"
@@ -436,7 +458,7 @@ export function Timeline({
               return (
                 <li
                   key={b.id}
-                  className="fx-era t-caption absolute inset-y-0.5 overflow-hidden border-t-2 bg-(--bg) px-1 leading-6 whitespace-nowrap text-(--fg)"
+                  className={`fx-era t-caption absolute inset-y-0.5 overflow-hidden border-t-2 bg-(--bg) leading-6 whitespace-nowrap text-(--fg) [&:lang(ar)]:text-[0.8125rem] ${(f1 - f0) * width >= 16 ? 'px-1' : ''}`}
                   style={{
                     insetInlineStart: pct(f0),
                     width: `calc(${pct(f1 - f0)} - 1px)`,
@@ -444,7 +466,10 @@ export function Timeline({
                   }}
                   title={b.label}
                 >
-                  <span className="block truncate">{b.label}</span>
+                  {/* Too narrow for a label: the name stays in the title. */}
+                  {(f1 - f0) * width >= 16 ? (
+                    <span className="block truncate">{b.label}</span>
+                  ) : null}
                 </li>
               );
             })}

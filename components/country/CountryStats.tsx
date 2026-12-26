@@ -56,7 +56,9 @@ export function CountryStats() {
   return (
     <ul
       aria-label={ts('label')}
-      className="mx-4 mt-3 grid h-[11.5rem] grid-cols-2 gap-2 overflow-hidden sm:h-[7.5rem] sm:grid-cols-3 lg:h-[4.75rem] lg:grid-cols-5 [&_p]:line-clamp-1"
+      // Arabic: rows of three Amiri lines at line-height 1.8 (label, value, note), so no line is
+      // cut through its vowel marks; still a fixed height per locale.
+      className="mx-4 mt-3 grid h-[11.5rem] grid-cols-2 gap-2 overflow-hidden sm:h-[7.5rem] sm:grid-cols-3 lg:h-[4.75rem] lg:grid-cols-5 [&_p]:line-clamp-1 [&:lang(ar)]:h-[19.375rem] [&:lang(ar)]:auto-rows-[6.125rem] sm:[&:lang(ar)]:h-[12.75rem] lg:[&:lang(ar)]:h-[6.125rem]"
       data-testid="country-stats"
     >
       {card(
@@ -109,7 +111,9 @@ export function CountryStats() {
               </bdi>{' '}
               ·{' '}
               {t('share', { pct: formatNumber(Math.round(shareAt(ruling, year!) * 100), locale) })}
-              {now.length > 1 ? <> · {t('others', { count: now.length - 1 })}</> : null}
+              {now.length > 1 ? (
+                <> · {t('others', { count: formatNumber(now.length - 1, locale) })}</>
+              ) : null}
             </p>
           </>
         ) : (

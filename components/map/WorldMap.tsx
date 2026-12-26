@@ -3,7 +3,7 @@
 import { visibleRegion } from '@/lib/map/regions';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useLocale, useTranslations } from 'next-intl';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { useCountry } from '@/lib/country/context';
 import { rulingPeriods } from '@/lib/country/logic';
 import type { Locale } from '@/i18n/routing';
@@ -20,45 +20,13 @@ import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
 import type { TimePoint } from '@/lib/time/types';
 import { MapController, type MapHover } from './controller';
+import { PlaceName } from '@/components/ui/PlaceName';
+
+export { PlaceName };
 
 type LayerKey = 'empires' | 'cities' | 'routes';
 const yearOf = (t: TimePoint) => (t.kind === 'year' ? t.year : null);
 const yearText = (y: number, locale: Locale) => formatTime({ kind: 'year', year: y }, locale);
-
-/** A polity or place name: Arabic when we have it, otherwise the English, marked as such. */
-export function PlaceName({
-  en,
-  ar,
-  locale,
-  className,
-}: {
-  en: string;
-  ar: string | null;
-  locale: Locale;
-  className?: string;
-}) {
-  const t = useTranslations('map');
-  if (locale === 'ar' && ar) return <span className={className}>{ar}</span>;
-  return (
-    <span className={className} title={locale === 'ar' ? t('englishName') : undefined}>
-      <span lang="en">{en}</span>
-      {locale === 'ar' ? (
-        <>
-          {' '}
-          {/* Marks an English fallback in the Arabic UI; the title explains it. */}
-          <abbr
-            lang="en"
-            className="t-caption border border-(--line) px-1 align-middle font-normal text-(--fg-muted) no-underline"
-            aria-label={t('englishName')}
-            data-testid="en-marker"
-          >
-            EN
-          </abbr>
-        </>
-      ) : null}
-    </span>
-  );
-}
 
 export function formatPopulation(
   n: number,
@@ -81,11 +49,12 @@ function Stats({ view, meta, locale }: { view: MapView; meta: MapMeta; locale: L
   const pop = view.year === null ? null : populationAt(meta.population, view.year);
   const largest = view.shown[0];
   const lp = largest ? meta.polities[largest.p] : undefined;
-  const item = 'border border-(--line) bg-panel/90 px-3 py-2';
+  const item = 'shrink-0 border border-(--line) bg-panel/90 px-3 py-2';
   return (
     <ul
       aria-label={t('label')}
-      className="pointer-events-auto absolute start-3 top-3 flex max-w-[calc(100%-1.5rem)] flex-wrap gap-2 sm:max-w-[calc(100%-15rem)]"
+      // Phones: one row that scrolls sideways, so the cards never cover the map; wider: wraps.
+      className="pointer-events-auto flex min-w-0 flex-1 items-start gap-2 overflow-x-auto sm:flex-wrap sm:overflow-visible"
       data-testid="map-stats"
     >
       <li className={item}>
@@ -384,6 +353,8 @@ export function WorldMap() {
   const [view, setView] = useState<MapView | null>(null);
   const [hover, setHover] = useState<MapHover | null>(null);
   const [overlaySources, setOverlaySources] = useState<string[]>([]);
+  const [layersOpen, setLayersOpen] = useState(false);
+  const layersId = useId();
   const [layers, setLayers] = useState<Record<LayerKey, boolean>>({
     empires: true,
     cities: true,
@@ -519,35 +490,52 @@ export function WorldMap() {
       </div>
       <div ref={labels} dir="ltr" className="map-labels pointer-events-none absolute inset-0" />
       <div className="pointer-events-none absolute inset-0">
-        {/* The country view shows its stat cards above the map (CountryStats). */}
-        {meta && view && !country ? <Stats view={view} meta={meta} locale={locale} /> : null}
+        {/* One wrapping row: stat cards, then the layers panel (never on top of each other). */}
+        <div className="absolute inset-x-3 top-3 flex flex-wrap items-start gap-2">
+          {/* The country view shows its stat cards above the map (CountryStats). */}
+          {meta && view && !country ? <Stats view={view} meta={meta} locale={locale} /> : null}
 
-        <fieldset className="pointer-events-auto absolute end-3 top-3 border border-(--line) bg-panel/90 px-3 py-1">
-          <legend className="t-caption px-1 text-(--fg-muted)">{t('layers')}</legend>
-          {(['empires', 'cities', 'routes'] as const).map((k) => (
-            <label key={k} className="t-body-sm flex min-h-11 cursor-pointer items-center gap-2">
-              <input
-                type="checkbox"
-                className="size-4 accent-(--accent)"
-                checked={layers[k]}
-                onChange={(e) => setLayers((l) => ({ ...l, [k]: e.target.checked }))}
-              />
-              {t(k)}
-            </label>
-          ))}
-          {layers.routes ? (
-            <div className="t-caption max-w-52 pb-2 text-(--fg-muted)">
-              {overlaySources.some((s) => ROUTE_SOURCES.has(s)) ? null : (
-                <p data-testid="routes-no-data">
-                  {tRoot('noData')} {t('routesNoData')}
+          {/* Phones: the layers panel opens from a button (it would cover the small map). */}
+          <button
+            type="button"
+            className="t-label pointer-events-auto ms-auto min-h-11 border border-(--line) bg-panel/90 px-3 text-(--fg) sm:hidden"
+            aria-expanded={layersOpen}
+            aria-controls={layersId}
+            onClick={() => setLayersOpen((o) => !o)}
+            data-testid="layers-toggle"
+          >
+            {t('layers')}
+          </button>
+          <fieldset
+            id={layersId}
+            className={`pointer-events-auto ms-auto border border-(--line) bg-panel/90 px-3 py-1 ${layersOpen ? '' : 'max-sm:hidden'}`}
+          >
+            <legend className="t-caption px-1 text-(--fg-muted)">{t('layers')}</legend>
+            {(['empires', 'cities', 'routes'] as const).map((k) => (
+              <label key={k} className="t-body-sm flex min-h-11 cursor-pointer items-center gap-2">
+                <input
+                  type="checkbox"
+                  className="size-4 accent-(--accent)"
+                  checked={layers[k]}
+                  onChange={(e) => setLayers((l) => ({ ...l, [k]: e.target.checked }))}
+                />
+                {t(k)}
+              </label>
+            ))}
+            {layers.routes ? (
+              <div className="t-caption max-w-52 pb-2 text-(--fg-muted)">
+                {overlaySources.some((s) => ROUTE_SOURCES.has(s)) ? null : (
+                  <p data-testid="routes-no-data">
+                    {tRoot('noData')} {t('routesNoData')}
+                  </p>
+                )}
+                <p data-testid="routes-missing">
+                  {tRoot('noData')} {t('routesMissing')}
                 </p>
-              )}
-              <p data-testid="routes-missing">
-                {tRoot('noData')} {t('routesMissing')}
-              </p>
-            </div>
-          ) : null}
-        </fieldset>
+              </div>
+            ) : null}
+          </fieldset>
+        </div>
 
         {status !== 'ready' ? (
           <p
@@ -562,47 +550,50 @@ export function WorldMap() {
           </p>
         ) : null}
 
-        <div className="pointer-events-auto absolute end-3 bottom-10 flex flex-col gap-1">
-          <button
-            type="button"
-            aria-label={t('zoomIn')}
-            className={control}
-            onClick={() => ctl.current?.zoomBy(1)}
-          >
-            +
-          </button>
-          <button
-            type="button"
-            aria-label={t('zoomOut')}
-            className={control}
-            onClick={() => ctl.current?.zoomBy(-1)}
-          >
-            −
-          </button>
-        </div>
+        {/* Zoom buttons stacked above the credit line, whatever its height. */}
+        <div className="absolute inset-x-0 bottom-0 flex flex-col">
+          <div className="pointer-events-auto mb-2 me-3 flex flex-col gap-1 self-end">
+            <button
+              type="button"
+              aria-label={t('zoomIn')}
+              className={control}
+              onClick={() => ctl.current?.zoomBy(1)}
+            >
+              +
+            </button>
+            <button
+              type="button"
+              aria-label={t('zoomOut')}
+              className={control}
+              onClick={() => ctl.current?.zoomBy(-1)}
+            >
+              −
+            </button>
+          </div>
 
-        <p
-          className="t-caption pointer-events-auto absolute start-0 bottom-0 end-0 bg-obsidian/80 px-2 py-0.5 text-(--fg-muted)"
-          data-testid="map-credit"
-        >
-          {t('credit')} ·{' '}
-          {overlaySources.length ? (
-            <span data-testid="map-credit-overlays">
-              {t('creditOverlays', {
-                list: formatList(
-                  overlaySources.flatMap((s) =>
-                    SOURCE_KEY[s] ? [t(`datasets.${SOURCE_KEY[s]}`)] : [],
+          <p
+            className="t-caption pointer-events-auto bg-obsidian/80 px-2 py-0.5 text-(--fg-muted)"
+            data-testid="map-credit"
+          >
+            {t('credit')} ·{' '}
+            {overlaySources.length ? (
+              <span data-testid="map-credit-overlays">
+                {t('creditOverlays', {
+                  list: formatList(
+                    overlaySources.flatMap((s) =>
+                      SOURCE_KEY[s] ? [t(`datasets.${SOURCE_KEY[s]}`)] : [],
+                    ),
+                    locale,
                   ),
-                  locale,
-                ),
-              })}{' '}
-              ·{' '}
-            </span>
-          ) : null}
-          <Link href="/methodology" className="underline hover:text-(--accent-strong)">
-            {t('methodology')}
-          </Link>
-        </p>
+                })}{' '}
+                ·{' '}
+              </span>
+            ) : null}
+            <Link href="/methodology" className="underline hover:text-(--accent-strong)">
+              {t('methodology')}
+            </Link>
+          </p>
+        </div>
       </div>
       {hover && meta && view?.year != null ? (
         <div dir="ltr" className="pointer-events-none absolute inset-0 z-20">

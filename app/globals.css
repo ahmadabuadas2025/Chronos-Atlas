@@ -64,6 +64,9 @@ body {
   font-size: 1.125rem;
   line-height: 1.55;
 }
+body:lang(ar) {
+  line-height: 1.8;
+}
 
 @layer components {
   .t-display-xl,
@@ -127,6 +130,26 @@ body {
   }
   .t-caption:lang(ar) {
     font-size: 0.9375rem;
+  }
+
+  /*
+   * Arabic line heights (phase 13), from the fonts' measured boxes: Amiri 1.12em above the
+   * baseline + 0.63em below = 1.75em (stacked marks reach further: shadda + fatha, superscript
+   * alef), Reem Kufi 1.1 + 0.4 = 1.5em. A line box at least as tall as the font box keeps
+   * vowel marks off the next line and inside any box that clips (e2e/arabic.spec.ts).
+   */
+  .t-body:lang(ar),
+  .t-body-sm:lang(ar),
+  .t-caption:lang(ar) {
+    line-height: 1.8;
+  }
+  .t-label:lang(ar) {
+    line-height: 1.75;
+  }
+  .t-display-xl:lang(ar),
+  .t-display-lg:lang(ar),
+  .t-display-md:lang(ar) {
+    line-height: 1.5;
   }
 
   /* ---------- Surfaces ----------
@@ -326,7 +349,7 @@ body {
 }
 .map-label:lang(ar) {
   font-family: var(--font-amiri), serif;
-  line-height: 1.6;
+  line-height: 1.8;
 }
 .map-label[data-size='lg'] {
   font-size: 20px;

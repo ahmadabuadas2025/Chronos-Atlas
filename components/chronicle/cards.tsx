@@ -24,6 +24,7 @@ import { lifeRangeText } from '@/lib/figures/lifeRange';
 import { formatCount, formatList } from '@/lib/i18n/text';
 import { formatTime } from '@/lib/time/format';
 import type { TimePoint } from '@/lib/time/types';
+import { ChevronIcon } from '@/components/ui/icons';
 
 /** A stored time value as a moment (central value). */
 export const pointOf = (v: TimeValue): TimePoint =>
@@ -364,8 +365,9 @@ export function FigureProfile({
       <button
         type="button"
         onClick={onBack}
-        className="t-label min-h-11 border border-(--control-line) px-3 hover:text-(--accent)"
+        className="t-label inline-flex min-h-11 items-center gap-1.5 border border-(--control-line) px-3 hover:text-(--accent)"
       >
+        <ChevronIcon to="start" />
         {t('back')}
       </button>
       <div className="mt-3 flex justify-center">

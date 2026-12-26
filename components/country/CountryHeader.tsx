@@ -7,6 +7,7 @@ import type { Locale } from '@/i18n/routing';
 import { Link } from '@/i18n/navigation';
 import { useCountry } from '@/lib/country/context';
 import { useStateQuery } from '@/lib/store/provider';
+import { ChevronIcon } from '@/components/ui/icons';
 
 /** Country view heading: name in both languages, back to the world view (same moment), time. */
 export function CountryHeader() {
@@ -25,9 +26,7 @@ export function CountryHeader() {
             className="t-label inline-flex min-h-11 items-center text-(--fg-muted) hover:text-(--accent-strong)"
             data-testid="back-to-world"
           >
-            <span aria-hidden="true" className="me-2 inline-block rtl:-scale-x-100">
-              ←
-            </span>
+            <ChevronIcon to="start" className="me-1.5 size-4" />
             {t('backToWorld')}
           </Link>
           <h1 className="t-display-lg text-(--accent)" data-testid="country-name">

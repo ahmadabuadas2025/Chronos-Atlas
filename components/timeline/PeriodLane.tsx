@@ -3,6 +3,7 @@
 import { useTranslations } from 'next-intl';
 import { memo, useMemo } from 'react';
 import type { Locale } from '@/i18n/routing';
+import { formatNumber } from '@/lib/i18n/text';
 import { useCountry } from '@/lib/country/context';
 import { colors } from '@/lib/design/tokens';
 import { packPeriods } from '@/lib/country/periodRows';
@@ -112,7 +113,7 @@ export const BandLane = memo(function BandLane({
       const m1 = Math.min(width, Math.max(z, a + 3));
       const text =
         it.kind === 'more'
-          ? t('more', { count: it.periods.length })
+          ? t('more', { count: formatNumber(it.periods.length, locale) })
           : ((locale === 'ar' ? it.period.name.ar : null) ?? it.period.name.en);
       return [{ it, text, m0, m1, lw: Math.ceil(measure(text)) + LABEL_PAD }];
     });
@@ -140,7 +141,7 @@ export const BandLane = memo(function BandLane({
           const more = it.kind === 'more';
           const name = more
             ? t('moreLabel', {
-                count: it.periods.length,
+                count: formatNumber(it.periods.length, locale),
                 names: it.periods
                   .map(
                     (p) =>

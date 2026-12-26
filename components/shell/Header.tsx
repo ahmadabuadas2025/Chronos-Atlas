@@ -11,6 +11,7 @@ import { ui } from '@/lib/i18n/catalog';
 import { useAtlas, useStateQuery } from '@/lib/store/provider';
 import { focusModes } from '@/lib/url/state';
 import { CompassLogo } from './CompassLogo';
+import { SiteSearch, useSearchHandoff } from './SiteSearch';
 
 const navLink =
   't-label inline-flex min-h-11 items-center whitespace-nowrap px-1.5 text-(--fg) hover:text-(--accent-strong) aria-[current=page]:text-(--accent-strong) [&:lang(en)]:text-[0.75rem] [&:lang(en)]:tracking-[1.5px]';
@@ -40,6 +41,7 @@ export function Header() {
   const focus = useAtlas((s) => s.focus);
   const setFocus = useAtlas((s) => s.setFocus);
   const otherLocale: Locale = locale === 'en' ? 'ar' : 'en';
+  useSearchHandoff();
 
   const [searchOpen, setSearchOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -152,15 +154,7 @@ export function Header() {
         <div className="ms-auto flex items-center gap-2">
           {/* Full search field (≥1280px) */}
           <form role="search" className="hidden xl:block" onSubmit={(e) => e.preventDefault()}>
-            <label htmlFor="site-search" className="sr-only">
-              {t('search.label')}
-            </label>
-            <input
-              id="site-search"
-              type="search"
-              placeholder={t('search.placeholder')}
-              className="t-body-sm min-h-11 w-40 border border-(--control-line) bg-obsidian px-3 text-(--fg) placeholder:text-(--fg-muted)"
-            />
+            <SiteSearch id="site-search" inputClassName="w-40" />
           </form>
 
           {/* Search icon (<1280px) */}
@@ -208,15 +202,11 @@ export function Header() {
           className="surface-dark absolute inset-x-0 top-full border-b border-(--line) px-4 py-3 xl:hidden"
           onSubmit={(e) => e.preventDefault()}
         >
-          <label htmlFor="site-search-pop" className="sr-only">
-            {t('search.label')}
-          </label>
-          <input
-            ref={searchInput}
+          <SiteSearch
             id="site-search-pop"
-            type="search"
-            placeholder={t('search.placeholder')}
-            className="t-body-sm min-h-11 w-full border border-(--control-line) bg-obsidian px-3 text-(--fg) placeholder:text-(--fg-muted)"
+            inputRef={searchInput}
+            inputClassName="w-full"
+            onPicked={() => setSearchOpen(false)}
           />
         </form>
       ) : null}

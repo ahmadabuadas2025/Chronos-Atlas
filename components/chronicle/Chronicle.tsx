@@ -36,6 +36,7 @@ import {
   FigureProfile,
   ImageCard,
 } from './cards';
+import { ChevronIcon } from '@/components/ui/icons';
 
 const TABS = ['overview', 'documents', 'images', 'people'] as const;
 type Tab = (typeof TABS)[number];
@@ -281,8 +282,9 @@ const ChronicleView = memo(function ChronicleView({
                   )?.focus(),
                 );
               }}
-              className="t-label min-h-11 self-start border border-(--control-line) px-3 hover:text-(--accent)"
+              className="t-label inline-flex min-h-11 items-center gap-1.5 self-start border border-(--control-line) px-3 hover:text-(--accent)"
             >
+              <ChevronIcon to="start" />
               {t('backToOverview')}
             </button>
             <EventCard

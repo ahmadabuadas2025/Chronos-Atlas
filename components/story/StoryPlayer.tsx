@@ -12,6 +12,7 @@ import { formatCount, formatNumber } from '@/lib/i18n/text';
 import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
 import type { StoryStepView } from '@/lib/story/types';
 import { STORY_HANDOFF, useStories } from './useStories';
+import { ChevronIcon } from '@/components/ui/icons';
 
 /** Seconds per step while the story plays by itself. */
 const STEP_SECONDS = 7;
@@ -200,11 +201,12 @@ export function StoryPlayer() {
       <div className="mt-3 flex flex-wrap gap-1.5">
         <button
           type="button"
-          className="t-label min-h-11 border border-(--control-line) px-3 text-(--fg) hover:border-(--accent) disabled:opacity-50"
+          className="t-label inline-flex min-h-11 items-center gap-1.5 border border-(--control-line) px-3 text-(--fg) hover:border-(--accent) disabled:opacity-50"
           onClick={() => go(index - 1)}
           disabled={index === 0}
           data-testid="story-prev"
         >
+          <ChevronIcon to="start" />
           {t('prev')}
         </button>
         <button
@@ -218,12 +220,13 @@ export function StoryPlayer() {
         </button>
         <button
           type="button"
-          className="t-label min-h-11 border border-(--control-line) px-3 text-(--fg) hover:border-(--accent) disabled:opacity-50"
+          className="t-label inline-flex min-h-11 items-center gap-1.5 border border-(--control-line) px-3 text-(--fg) hover:border-(--accent) disabled:opacity-50"
           onClick={() => go(index + 1)}
           disabled={index >= total - 1}
           data-testid="story-next"
         >
           {t('next')}
+          <ChevronIcon to="end" />
         </button>
         <button
           type="button"

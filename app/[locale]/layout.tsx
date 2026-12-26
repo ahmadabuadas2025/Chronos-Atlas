@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Amiri, Cinzel, Cormorant_Garamond, Reem_Kufi } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
+import { DigitShaper } from '@/components/shell/DigitShaper';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { ReactNode } from 'react';
 import { dirFor, routing } from '@/i18n/routing';
@@ -52,7 +53,10 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={dirFor(locale)} className={fontVars}>
       <body className="min-h-dvh antialiased">
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          {children}
+          <DigitShaper />
+        </NextIntlClientProvider>
       </body>
     </html>
   );

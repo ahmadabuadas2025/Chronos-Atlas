@@ -4,7 +4,13 @@ A bilingual (English + Arabic) interactive world-history simulator, from the Big
 One global timeline drives a map of civilizations, empires, borders, trade routes and stats, plus a Chronicle
 of events, primary sources and key figures. Every fact shows its certainty and sources.
 
-**Status:** phase 12 (animation pass and story mode) done: borders morph part by part (plans
+**Status:** phase 13 (Arabic/RTL polish) done: search finds people and the 200 priority places in
+either script (hamza, ta marbuta, alef maqsura, vowel marks and tatweel do not matter; "al-Qahira"
+finds القاهرة), every number in Arabic uses Arabic-Indic digits with a setting for Latin digits,
+directional icons mirror in Arabic, a lint rule rejects left/right CSS, Arabic line heights come
+from the fonts' measured boxes, and every page is screenshot in Arabic at 375, 768, 1280 and
+1920 px with an overlap test (`docs/screenshots/ar-sweep/`).
+Phase 12 (animation pass and story mode): borders morph part by part (plans
 precomputed at build), Play drifts the camera towards the biggest change and sends an ink wave
 from the capital of a polity that gains land, travellers glow along the sourced roads (deck.gl),
 the year rolls like an odometer (Arabic-Indic digits in Arabic), the timeline handle springs,

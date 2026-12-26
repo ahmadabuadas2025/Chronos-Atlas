@@ -69,3 +69,21 @@ export function BookIcon({ className = 'size-5' }: { className?: string }) {
     </svg>
   );
 }
+
+/**
+ * A chevron pointing to the reading direction's end (`to="end"`: next, forward, into) or start
+ * (`to="start"`: previous, back). Mirrored in RTL, like every directional icon (data-directional).
+ */
+export function ChevronIcon({
+  to = 'end',
+  className = 'size-4',
+}: {
+  to?: 'start' | 'end';
+  className?: string;
+}) {
+  return (
+    <svg {...svgProps} className={`${className} rtl:-scale-x-100`} data-directional={to}>
+      <path d={to === 'end' ? 'M9 5l7 7-7 7' : 'M15 5l-7 7 7 7'} />
+    </svg>
+  );
+}

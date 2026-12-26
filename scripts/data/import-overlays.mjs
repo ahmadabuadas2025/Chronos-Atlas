@@ -675,7 +675,7 @@ function writePack(packs, { id, kind, minzoom, maxzoom, features, tiled = false 
  */
 function writePriorityDoc(places, stats) {
   const LIMIT = 200;
-  /** @type {{ key: string, en: string, ar: string | null, source: string, why: string, today?: string }[]} */
+  /** @type {{ key: string, en: string, ar: string | null, source: string, why: string, today?: string, search: SearchPlace }[]} */
   const rows = [];
   const seen = new Set();
   const push = (/** @type {typeof rows[number]} */ r) => {
@@ -685,13 +685,22 @@ function writePriorityDoc(places, stats) {
     rows.push(r);
   };
   const polities = readJson(join(ROOT, 'data', 'polities.json'));
-  /** @type {Map<string, { en: string, ar: string | null, qid: string | null, n: number }>} */
+  /** @type {Map<string, { en: string, ar: string | null, qid: string | null, n: number, lon: number, lat: number, s: number, e: number }>} */
   const caps = new Map();
   for (const p of polities)
     for (const c of p.capitals ?? []) {
       const k = c.name.en;
       const prev = caps.get(k);
-      caps.set(k, { en: k, ar: c.name.ar, qid: c.wikidata_qid ?? null, n: (prev?.n ?? 0) + 1 });
+      caps.set(k, {
+        en: k,
+        ar: c.name.ar,
+        qid: c.wikidata_qid ?? null,
+        n: (prev?.n ?? 0) + 1,
+        lon: prev?.lon ?? c.lon,
+        lat: prev?.lat ?? c.lat,
+        s: Math.min(prev?.s ?? Infinity, c.valid.start),
+        e: Math.max(prev?.e ?? -Infinity, c.valid.end),
+      });
     }
   // Capitals take at most 120 rows (most-used first), so map places get a share of the list.
   const CAPITALS = 120;
@@ -704,14 +713,50 @@ function writePriorityDoc(places, stats) {
       ar: c.ar,
       source: c.ar ? 'wikidata (capital)' : '',
       why: `capital (${c.n} ${c.n === 1 ? 'polity' : 'polities'})`,
+      search: {
+        key: c.qid ? `wikidata:${c.qid}` : `capital:${c.en}`,
+        kind: 'capital',
+        en: c.en,
+        ar: c.ar,
+        ar_from: c.ar ? 'wikidata' : null,
+        today_en: null,
+        today_ar: null,
+        lon: c.lon,
+        lat: c.lat,
+        start: c.s,
+        end: c.e,
+        dataset: 'cliopatria',
+      },
     });
   const label = (/** @type {Place} */ p) =>
     p.a ? (p.as === 'wd' ? 'wikidata' : p.d === 'pleiades' ? 'pleiades' : p.d) : '';
   const latestPop = (/** @type {Place} */ p) => (p.pop?.length ? p.pop[p.pop.length - 1][1] : 0);
+  /** @returns {SearchPlace} */
+  const searchOf = (/** @type {Place} */ p) => ({
+    key: p.i,
+    kind: 'place',
+    en: p.n,
+    ar: p.a ?? null,
+    ar_from: p.a ? (p.as === 'wd' ? 'wikidata' : p.d) : null,
+    today_en: p.me ?? null,
+    today_ar: p.m ?? null,
+    lon: p.lon,
+    lat: p.lat,
+    start: p.s,
+    end: p.e,
+    dataset: p.d,
+  });
   for (const p of places
     .filter((p) => latestPop(p) > 0)
     .sort((a, b) => latestPop(b) - latestPop(a)))
-    push({ key: p.i, en: p.n, ar: p.a ?? null, source: label(p), why: 'population (SEDAC)' });
+    push({
+      key: p.i,
+      en: p.n,
+      ar: p.a ?? null,
+      source: label(p),
+      why: 'population (SEDAC)',
+      search: searchOf(p),
+    });
   // Event places: every event's `place` is still null (docs/data-gaps.md), so none yet.
   const prominent = places
     .filter((p) => p.d === 'pleiades' || p.d === 'althurayya')
@@ -725,6 +770,7 @@ function writePriorityDoc(places, stats) {
       source: label(p),
       why:
         p.d === 'pleiades' ? 'Pleiades: urban/polis, most connections' : 'al-Thurayya: metropole',
+      search: searchOf(p),
     });
   const cell = (/** @type {string} */ v) => v.replace(/\|/g, '\\|');
   const lines = [
@@ -759,7 +805,19 @@ function writePriorityDoc(places, stats) {
     '',
   ];
   writeFileSync(join(ROOT, 'docs', 'arabic-places-priority.md'), lines.join('\n'));
+  // The same 200 places for the site search (lib/search): names in both scripts, the modern
+  // name where Wikidata links the living city, coordinates and years.
+  writeFileSync(
+    join(ROOT, 'lib', 'search', 'places.generated.json'),
+    JSON.stringify(rows.map((r) => r.search), null, 1) + '\n',
+  );
 }
+
+/**
+ * @typedef {{ key: string, kind: 'capital' | 'place', en: string, ar: string | null,
+ *   ar_from: string | null, today_en: string | null, today_ar: string | null, lon: number,
+ *   lat: number, start: number, end: number, dataset: string }} SearchPlace
+ */
 
 async function main() {
   await ensureDownloads();

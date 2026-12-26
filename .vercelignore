@@ -9,3 +9,4 @@ docs/screenshots/
 .env*
 !.env.example
 docs/videos/
+docs/screenshots/ar-sweep/
