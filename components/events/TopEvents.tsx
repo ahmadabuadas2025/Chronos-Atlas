@@ -280,7 +280,8 @@ const Cards = memo(function Cards({
                 data-nearest={hot ? 'true' : 'false'}
                 aria-current={hot ? 'true' : undefined}
               >
-                <span className="t-caption text-(--fg-muted)">
+                {/* On the highlighted card (gold at 10%) muted text is under 4.5:1: full colour. */}
+                <span className={`t-caption ${hot ? 'text-(--fg)' : 'text-(--fg-muted)'}`}>
                   <bdi>{formatTime(when as TimePoint, locale, { hijri })}</bdi>
                 </span>
                 <span
@@ -288,7 +289,7 @@ const Cards = memo(function Cards({
                 >
                   {e.title[locale]}
                 </span>
-                <span className="t-caption mt-auto text-(--fg-muted)">
+                <span className={`t-caption mt-auto ${hot ? 'text-(--fg)' : 'text-(--fg-muted)'}`}>
                   {tc(`categories.${e.category}`)}
                 </span>
               </button>

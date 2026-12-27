@@ -154,7 +154,8 @@ export function Header() {
         <div className="ms-auto flex items-center gap-2">
           {/* Full search field (≥1280px) */}
           <form role="search" className="hidden xl:block" onSubmit={(e) => e.preventDefault()}>
-            <SiteSearch id="site-search" inputClassName="w-40" />
+            {/* Narrower below 1440px: the English row has little slack at 1280px (wider text on Linux). */}
+            <SiteSearch id="site-search" inputClassName="w-28 min-[1440px]:w-40" />
           </form>
 
           {/* Search icon (<1280px) */}
