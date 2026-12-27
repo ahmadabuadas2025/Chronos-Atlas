@@ -130,7 +130,7 @@ function Particles({ onDone }: { onDone: () => void }) {
   );
 }
 
-/** The intro's WebGL scene (three.js via react-three-fiber), loaded on demand by IntroGate. */
+/** The intro's WebGL scene (three.js via react-three-fiber), loaded on demand by IntroButton. */
 export default function IntroScene({ onDone }: { onDone: () => void }) {
   return (
     <Canvas

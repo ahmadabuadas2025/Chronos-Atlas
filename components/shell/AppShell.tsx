@@ -15,7 +15,6 @@ import { AtlasStoreProvider } from '@/lib/store/provider';
 import { MotionProvider } from './MotionProvider';
 import type { ZoneView } from '@/lib/time/view';
 import type { UrlState } from '@/lib/url/state';
-import { IntroGate } from '@/components/intro/IntroGate';
 import { Header } from './Header';
 import { TimeLabel } from './TimeLabel';
 import { UrlStateSync } from './UrlStateSync';
@@ -73,7 +72,6 @@ export async function AppShell({
           <Suspense fallback={null}>
             <UrlStateSync />
           </Suspense>
-          {country ? null : <IntroGate />}
           <div className="grid min-h-dvh grid-cols-[minmax(0,1fr)] grid-rows-[auto_1fr]">
             <Header />
             <div className="grid min-h-0 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_24rem]">

@@ -9,8 +9,9 @@ on the map pages (was ~540 kB; CI fails over 250 kB), axe finds no WCAG A/AA iss
 either language, every timeline button is at least 24 px, the map has a text summary for screen
 readers, and each page has localized titles, descriptions, canonical URLs with the time and focus,
 hreflang, a sitemap and a share image drawn for its moment and country (Arabic shaped with
-HarfBuzz). Lighthouse (local build): accessibility 97–100, best practices 100, SEO 92–100,
-performance 88–97 on desktop but 36–68 on mobile (the map and the intro; see CLAUDE.md).
+HarfBuzz). The map shows as a picture (WebP, same style and camera) until MapLibre loads; effects
+step down by themselves on slow devices. Lighthouse (local build): accessibility 100, best practices 100,
+SEO 92–100, performance 91–98 on desktop and 61–81 on mobile (see CLAUDE.md).
 Phase 13 (Arabic/RTL polish): search finds people and the 200 priority places in
 either script (hamza, ta marbuta, alef maqsura, vowel marks and tatweel do not matter; "al-Qahira"
 finds القاهرة), every number in Arabic uses Arabic-Indic digits with a setting for Latin digits,
@@ -34,7 +35,7 @@ events put Islamic history first, and Qur'an references fetch their verses on re
 stored). Phase 10 (Deep time): `/en/deep-time` shows a log scale from 13.82 billion years
 ago to 5000 BCE (eons, spans, sourced markers that cluster and split as you zoom, cards with
 ranges and licensed pictures), the sacred-history lane (ordered, undated, reviewed records only)
-and a zoom into recorded history at 5000 BCE; a skippable first-visit intro (react-three-fiber).
+and a zoom into recorded history at 5000 BCE; an opt-in intro, "Watch the origin of everything" (react-three-fiber).
 Phase 9 (Country view): `/en/country/egy` (and nine more) zooms to the country,
 draws its modern border, rivers and the ruling polity in gold, with stat cards (ruler, capital,
 ruling polity, population, language), a dynasty band on the timeline (Egypt: 49 periods), and the

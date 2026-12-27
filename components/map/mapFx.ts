@@ -72,6 +72,13 @@ export class MapFx {
     if (!on) this.clearWaves();
   }
 
+  private wavesOn = true;
+  /** Conquest waves alone (adaptive quality turns them off before morphing). */
+  setWaves(on: boolean) {
+    this.wavesOn = on;
+    if (!on) this.clearWaves();
+  }
+
   setPlaying(on: boolean) {
     if (on && !this.playing) this.userMoved = false;
     this.playing = on;
@@ -114,6 +121,7 @@ export class MapFx {
       }
     }
 
+    if (!this.wavesOn) return;
     for (const w of waveCandidates(changes)) {
       const cap = this.o.capitalOf(w.polity, year);
       if (!cap || w.lon === null || w.lat === null) continue;

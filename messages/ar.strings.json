@@ -109,7 +109,9 @@
     "summaryWithCapital": "{name} (عاصمتها {capital})",
     "summaryMuslim": "الدول التي حكمها مسلمون، مظلَّلة بالأخضر: {count}، منها {names}.",
     "summaryRuling": "تحكم البلد الآن: {names}.",
-    "summarySelected": "المحدَّدة: {name}."
+    "summarySelected": "المحدَّدة: {name}.",
+    "effectsReduced": "خُفِّفت المؤثرات ليبقى العرض سلسًا",
+    "effectsRestore": "أعِد المؤثرات"
   },
   "stats": {
     "label": "إحصاءات رئيسية",
@@ -580,7 +582,8 @@
   },
   "intro": {
     "label": "افتتاحية: من الانفجار العظيم إلى الأرض",
-    "skip": "تخطَّ المقدمة"
+    "skip": "تخطَّ المقدمة",
+    "watch": "شاهد أصل كل شيء"
   },
   "quran": {
     "refs": "القرآن",

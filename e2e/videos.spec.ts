@@ -26,13 +26,6 @@ async function record(
   });
   let video: ReturnType<Page['video']> = null;
   try {
-    await ctx.addInitScript(() => {
-      try {
-        localStorage.setItem('chronos-intro-seen', '1');
-      } catch {
-        /* about:blank */
-      }
-    });
     const page = await ctx.newPage();
     await page.goto(url);
     await expect(page.locator('[data-hydrated="true"]').first()).toBeAttached({ timeout: 30_000 });

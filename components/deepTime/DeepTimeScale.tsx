@@ -1,5 +1,6 @@
 'use client';
 
+import { IntroButton } from '@/components/intro/IntroButton';
 import { useLocale, useTranslations } from 'next-intl';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useElementWidth, useTextMeasure } from '@/components/timeline/hooks';
@@ -290,7 +291,10 @@ export function DeepTimeScale({
                   <button
                     type="button"
                     className="t-caption absolute top-0 -ms-[22px] grid h-11 w-11 place-items-center"
-                    aria-label={t('cluster', { count: formatNumber(p.items.length, locale), names: names.join(', ') })}
+                    aria-label={t('cluster', {
+                      count: formatNumber(p.items.length, locale),
+                      names: names.join(', '),
+                    })}
                     title={names.join(' · ')}
                     onClick={() => {
                       const fs = p.items.map((m) => agoToFraction(m.start.value));
@@ -343,6 +347,7 @@ export function DeepTimeScale({
       </div>
 
       <div className="flex flex-wrap items-center justify-end gap-3">
+        <IntroButton />
         {time.kind === 'year' ? (
           <p className="t-body-sm text-(--fg-muted)" data-testid="deep-in-history">
             {t('inHistory')}

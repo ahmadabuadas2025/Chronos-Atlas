@@ -77,6 +77,11 @@ export interface ControllerOptions {
    * and fill the ruling polity in gold (`setRuling`).
    */
   country?: { iso: string; bbox: readonly [number, number, number, number] } | null;
+  /**
+   * The opening camera (lib/map/poster.ts cameraFor), shared with the map picture shown
+   * before MapLibre loads, so the two line up exactly. Without it: the old bounds/centre.
+   */
+  camera?: { lon: number; lat: number; zoom: number } | null;
 }
 
 /** Islamic focus state for the map (setIslamFocus). */
@@ -319,6 +324,7 @@ export class MapController {
       fixedCamera: !!this.o.country,
     });
     this.fx.setEnabled(!this.o.reducedMotion);
+    this.fx.setWaves(this.effectsLevel < 2);
     this.fx.setPlaying(this.playing);
     return this.fx;
   }
@@ -346,15 +352,17 @@ export class MapController {
       container: o.container,
       style: style(),
       // The country view opens fitted to the country; the world view on the Middle East.
-      ...(o.country
-        ? {
-            bounds: [
-              [o.country.bbox[0], o.country.bbox[1]],
-              [o.country.bbox[2], o.country.bbox[3]],
-            ] as [[number, number], [number, number]],
-            fitBoundsOptions: { padding: 32 },
-          }
-        : { center: [45, 32] as [number, number], zoom: 1.4 }),
+      ...(o.camera
+        ? { center: [o.camera.lon, o.camera.lat] as [number, number], zoom: o.camera.zoom }
+        : o.country
+          ? {
+              bounds: [
+                [o.country.bbox[0], o.country.bbox[1]],
+                [o.country.bbox[2], o.country.bbox[3]],
+              ] as [[number, number], [number, number]],
+              fitBoundsOptions: { padding: 32 },
+            }
+          : { center: [45, 32] as [number, number], zoom: 1.4 }),
       minZoom: 0.8,
       maxZoom: 7,
       renderWorldCopies: false,
@@ -367,6 +375,9 @@ export class MapController {
     this.map.touchZoomRotate.disableRotation();
     this.map.keyboard.disableRotation();
     this.map.on('load', () => {
+      // For tests: the opening camera, to compare with the map picture's (lib/map/poster.ts).
+      const c0 = this.map.getCenter();
+      o.container.dataset.camera = `${c0.lng},${c0.lat},${this.map.getZoom()}`;
       this.map.addImage('hatch', hatchImage());
       this.overlays = new OverlayLayers(this.map, o.onSources);
       // The open event's region (Natural Earth outline): a faint dashed gold line on top.
@@ -439,7 +450,12 @@ export class MapController {
 
   /** Travellers on the roads: Roads layer on, motion enabled, a pack in force (lazy chunk). */
   private updateTrips() {
-    const show = this.ready && this.layers.routes && !this.o.reducedMotion && this.year !== null;
+    const show =
+      this.ready &&
+      this.layers.routes &&
+      !this.o.reducedMotion &&
+      this.effectsLevel < 1 &&
+      this.year !== null;
     if (this.trips) {
       void this.trips.update(this.year, show);
       return;
@@ -504,6 +520,21 @@ export class MapController {
     this.o.labels.style.display = this.layers.empires ? '' : 'none';
     this.o.onHover(null);
     this.updateOverlays();
+  }
+
+  private effectsLevel = 0;
+  /**
+   * Adaptive quality (lib/motion/adaptive.ts): 0 all effects, 1 no travellers, 2 no conquest
+   * waves either, 3 no morphing either (snapshots still cross-fade).
+   */
+  setEffectsLevel(level: number) {
+    this.effectsLevel = level;
+    this.o.container.dataset.effectsLevel = String(level);
+    this.o.container.dataset.effectsOff = ['travellers', 'waves', 'morph']
+      .slice(0, level)
+      .join(' ');
+    this.fx?.setWaves(level < 2);
+    this.updateTrips();
   }
 
   setReducedMotion(on: boolean) {
@@ -926,7 +957,7 @@ export class MapController {
         pairs.push([a[0]!, b[0]!, Math.floor(into.props.get(b[0]!)!.s / 100)]);
     }
     const morphs: typeof this.morphs = [];
-    if (pairs.length) {
+    if (pairs.length && this.effectsLevel < 3) {
       const res = await Promise.race([
         this.ask({
           type: 'morph',

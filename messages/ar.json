@@ -488,6 +488,18 @@
       "en": "Selected: {name}.",
       "ar": "المحدَّدة: {name}.",
       "reviewed": false
+    },
+    "effectsReduced": {
+      "en": "Effects reduced for smoothness",
+      "ar": "خُفِّفت المؤثرات ليبقى العرض سلسًا",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "effectsRestore": {
+      "en": "Turn effects back on",
+      "ar": "أعِد المؤثرات",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "stats": {
@@ -2592,6 +2604,12 @@
       "ar": "تخطَّ المقدمة",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "watch": {
+      "en": "Watch the origin of everything",
+      "ar": "شاهد أصل كل شيء",
+      "reviewed": true,
+      "notes": "Wording given by the owner (phase 14)."
     }
   },
   "quran": {

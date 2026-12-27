@@ -109,7 +109,9 @@
     "summaryWithCapital": "{name} (capital {capital})",
     "summaryMuslim": "Muslim-ruled, highlighted in green: {count}, among them {names}.",
     "summaryRuling": "Ruling the country now: {names}.",
-    "summarySelected": "Selected: {name}."
+    "summarySelected": "Selected: {name}.",
+    "effectsReduced": "Effects reduced for smoothness",
+    "effectsRestore": "Turn effects back on"
   },
   "stats": {
     "label": "Key statistics",
@@ -580,7 +582,8 @@
   },
   "intro": {
     "label": "Opening: from the Big Bang to the Earth",
-    "skip": "Skip intro"
+    "skip": "Skip intro",
+    "watch": "Watch the origin of everything"
   },
   "quran": {
     "refs": "Qur'an",

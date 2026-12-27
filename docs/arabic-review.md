@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 512 reviewed
+- UI strings: 1 of 515 reviewed
 - Data strings: 1 of 3745 reviewed
 
 ## UI strings (messages/ar.json)
@@ -108,6 +108,8 @@ sets the entry back to unreviewed.
 | `map.summaryMuslim` | Muslim-ruled, highlighted in green: {count}, among them {names}. | الدول التي حكمها مسلمون، مظلَّلة بالأخضر: {count}، منها {names}. |  |
 | `map.summaryRuling` | Ruling the country now: {names}. | تحكم البلد الآن: {names}. |  |
 | `map.summarySelected` | Selected: {name}. | المحدَّدة: {name}. |  |
+| `map.effectsReduced` | Effects reduced for smoothness | خُفِّفت المؤثرات ليبقى العرض سلسًا | Needs translation. |
+| `map.effectsRestore` | Turn effects back on | أعِد المؤثرات | Needs translation. |
 | `stats.label` | Key statistics | إحصاءات رئيسية |  |
 | `stats.population` | World population | سكان العالم |  |
 | `stats.millions` | ≈ {n} million | ≈ {n} مليون |  |
@@ -493,6 +495,7 @@ sets the entry back to unreviewed.
 | `topEvents.position` | Where the selected moment sits in the window | موضع اللحظة المختارة في النافذة |  |
 | `intro.label` | Opening: from the Big Bang to the Earth | افتتاحية: من الانفجار العظيم إلى الأرض | Needs translation. |
 | `intro.skip` | Skip intro | تخطَّ المقدمة | Needs translation. |
+| `intro.watch` | Watch the origin of everything | شاهد أصل كل شيء | Reviewed. Wording given by the owner (phase 14). |
 | `quran.refs` | Qur'an | القرآن | Needs translation. |
 | `quran.show` | Show verses | اعرض الآيات | Needs translation. |
 | `quran.hide` | Hide verses | أخفِ الآيات | Needs translation. |

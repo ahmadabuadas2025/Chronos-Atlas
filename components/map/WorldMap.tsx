@@ -20,6 +20,10 @@ import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
 import type { TimePoint } from '@/lib/time/types';
 import type { MapController, MapHover } from './controller';
+import { MapPoster } from './MapPoster';
+import { useAdaptiveEffects } from './useAdaptiveEffects';
+import { cameraFor } from '@/lib/map/poster';
+import type { PosterView } from '@/lib/map/posterServer';
 import { PlaceName } from '@/components/ui/PlaceName';
 
 export { PlaceName };
@@ -365,17 +369,65 @@ export function WorldMap() {
   // MapLibre (~270 kB gzipped) and the controller load in their own chunk once the map mounts,
   // so they are not part of any page's first-load JS (phase 14 budget).
   const [controllerMod, setControllerMod] = useState<typeof import('./controller') | null>(null);
+  // Until then the map is a picture (MapPoster). When MapLibre loads: on phones and tablets
+  // (coarse pointer, no hover) at the first touch, key press or wheel on the map, or when
+  // something needs the live map (Play, a camera move, a selection); elsewhere once the page
+  // is idle after loading, with no interaction needed.
+  const root = useRef<HTMLDivElement>(null);
+  const [wantMap, setWantMap] = useState(false);
   useEffect(() => {
+    if (wantMap) return;
+    const go = () => setWantMap(true);
+    const el = root.current;
+    const events = ['pointerdown', 'touchstart', 'keydown', 'wheel'] as const;
+    for (const e of events) el?.addEventListener(e, go, { once: true, passive: true });
+    const unsubscribe = store.subscribe((s, prev) => {
+      if (
+        (s.playing && !prev.playing) ||
+        s.camera !== prev.camera ||
+        s.selectedEvent !== prev.selectedEvent ||
+        s.polity !== prev.polity
+      )
+        go();
+    });
+    const coarse = matchMedia('(hover: none) and (pointer: coarse)').matches;
+    let idle = 0;
+    const whenIdle = () => {
+      idle =
+        'requestIdleCallback' in window
+          ? requestIdleCallback(go, { timeout: 3000 })
+          : Number(globalThis.setTimeout(go, 1500));
+    };
+    if (!coarse) {
+      if (document.readyState === 'complete') whenIdle();
+      else window.addEventListener('load', whenIdle, { once: true });
+    }
+    return () => {
+      for (const e of events) el?.removeEventListener(e, go);
+      unsubscribe();
+      window.removeEventListener('load', whenIdle);
+      if (idle && 'cancelIdleCallback' in window) cancelIdleCallback(idle);
+      else if (idle) clearTimeout(idle);
+    };
+  }, [wantMap, store]);
+  useEffect(() => {
+    if (!wantMap) return;
     let live = true;
     void import('./controller').then((m) => live && setControllerMod(m));
     return () => {
       live = false;
     };
-  }, []);
+  }, [wantMap]);
+  // The live map has drawn its first borders (or found none): the picture fades out.
+  const [liveReady, setLiveReady] = useState(false);
+  // Slow frames while playing or dragging turn effects off one by one (lib/motion/adaptive.ts).
+  const effects = useAdaptiveEffects(ctl, liveReady, !reduced);
   useEffect(() => {
     if (!controllerMod || !meta || !box.current || !labels.current) return;
     const c = new controllerMod.MapController({
       country: country ? { iso: country.iso, bbox: country.bbox } : null,
+      // The picture's camera (lib/map/poster.ts), so the swap shows no jump.
+      camera: cameraFor(country, box.current.clientWidth, box.current.clientHeight),
       container: box.current,
       labels: labels.current,
       meta,
@@ -384,6 +436,7 @@ export function WorldMap() {
       onView: (v) => {
         setView(v);
         store.getState().setMapView(v);
+        if (v.status === 'ready' || v.status === 'empty') setLiveReady(true);
       },
       onHover: setHover,
       onSelect: (p) => store.getState().setPolity(p),
@@ -487,16 +540,41 @@ export function WorldMap() {
         : '',
     [meta, view, locale, focus, rulingKey, selectedPolity],
   );
-  const status = !meta ? 'loading' : (view?.status ?? 'loading');
+  // Tests and the status line mean the live map; the picture reports its own view below.
+  const status = !meta || !liveReady ? 'loading' : (view?.status ?? 'loading');
+  const posterTime = useAtlas((s) => s.time);
+  const onPosterView = (v: PosterView) => {
+    if (liveReady) return;
+    const pv: MapView = {
+      year: v.year,
+      status: v.year === null ? 'empty' : 'ready',
+      shown: v.shown.map(([p, a, c]) => ({
+        id: p,
+        p,
+        s: v.year ?? 0,
+        e: v.year ?? 0,
+        c,
+        a,
+        lx: null,
+        ly: null,
+      })),
+      firstYear: v.firstYear,
+    };
+    setView(pv);
+    store.getState().setMapView(pv);
+  };
   const width = box.current?.clientWidth ?? 0;
   const control =
     'grid min-h-11 min-w-11 place-items-center border border-(--line) bg-panel/90 text-(--fg) hover:text-(--accent-strong)';
 
   return (
     <div
-      className="absolute inset-0"
+      ref={root}
+      // container-type: the picture's country fit uses the box's container units.
+      className="absolute inset-0 [container-type:size]"
       data-testid="world-map"
       data-status={status}
+      data-live={controllerMod ? 'true' : 'false'}
       data-ruling={country ? rulingKey.split(' ')[0] : undefined}
       data-ruling-all={country ? rulingKey : undefined}
       data-islam={focus === 'islam' ? 'true' : undefined}
@@ -521,8 +599,15 @@ export function WorldMap() {
           <p>{summary}</p>
         </div>
       ) : null}
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 overflow-hidden">
         <div ref={box} className="h-full w-full" />
+        <MapPoster
+          year={posterTime.kind === 'year' ? posterTime.year : null}
+          focus={focus}
+          country={country ? { iso: country.iso, bbox: country.bbox } : null}
+          hidden={liveReady}
+          onView={onPosterView}
+        />
       </div>
       <div ref={labels} dir="ltr" className="map-labels pointer-events-none absolute inset-0" />
       <div className="pointer-events-none absolute inset-0">
@@ -573,7 +658,25 @@ export function WorldMap() {
           </fieldset>
         </div>
 
-        {status !== 'ready' ? (
+        {effects.level > 0 && !reduced ? (
+          <p
+            role="status"
+            className="t-body-sm pointer-events-auto absolute top-16 start-1/2 flex -translate-x-1/2 flex-wrap items-center gap-2 border border-(--line) bg-panel/95 px-3 py-1 text-(--fg) rtl:translate-x-1/2"
+            data-testid="effects-note"
+          >
+            {t('effectsReduced')}
+            <button
+              type="button"
+              className="min-h-11 px-2 text-(--accent) underline hover:text-(--accent-strong)"
+              onClick={effects.restore}
+              data-testid="effects-restore"
+            >
+              {t('effectsRestore')}
+            </button>
+          </p>
+        ) : null}
+        {/* While the picture is up its own view stands in; the line is for the live map. */}
+        {(liveReady ? status !== 'ready' : !view) ? (
           <p
             role="status"
             className="t-body-sm absolute bottom-14 start-1/2 -translate-x-1/2 border border-(--line) bg-panel/90 px-3 py-1 text-(--fg-muted) rtl:translate-x-1/2"

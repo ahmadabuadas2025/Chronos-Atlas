@@ -1,53 +1,63 @@
 import { expect, test } from '@playwright/test';
 
-/** Phase 10: the cinematic intro (first visit only, skippable, never under reduced motion). */
-
-const fresh = { storageState: { cookies: [], origins: [] } };
-
+/**
+ * The cinematic intro is opt-in (phase 14): it never plays by itself; the deep-time page's
+ * "Watch the origin of everything" button opens it; Skip and Escape end it and focus returns
+ * to the button; no button while animations are off.
+ */
 test.describe('intro', () => {
-  test.use({ ...fresh, viewport: { width: 1440, height: 900 } });
+  test.use({ viewport: { width: 1440, height: 900 } });
 
-  test('plays on the first visit after the page has painted; Skip ends it for good', async ({
+  test('never plays by itself, on any page', async ({ page }) => {
+    for (const url of ['/en', '/en/deep-time', '/ar']) {
+      await page.goto(url);
+      await page.waitForTimeout(2500);
+      await expect(page.getByTestId('intro')).toHaveCount(0);
+    }
+  });
+
+  test('the deep-time button opens it; Skip ends it and focus returns to the button', async ({
     page,
   }) => {
-    await page.goto('/en');
-    // The page is there first; the intro comes after (idle), on top.
-    await expect(page.locator('h1')).toBeVisible();
+    await page.goto('/en/deep-time');
+    const open = page.getByTestId('intro-open');
+    await expect(open).toHaveText('Watch the origin of everything');
+    await open.click();
     const intro = page.getByTestId('intro');
-    await expect(intro).toBeVisible({ timeout: 10_000 });
+    await expect(intro).toBeVisible();
     await expect(page.getByTestId('intro-skip')).toBeFocused();
     await page.screenshot({ path: 'docs/screenshots/intro-en.png' });
     await page.getByTestId('intro-skip').click();
     await expect(intro).toHaveCount(0);
-    expect(await page.evaluate(() => localStorage.getItem('chronos-intro-seen'))).toBe('1');
-    await page.reload();
-    await page.waitForTimeout(2500);
-    await expect(intro).toHaveCount(0);
+    await expect(open).toBeFocused();
   });
 
   test('Escape skips it (Arabic)', async ({ page }) => {
-    await page.goto('/ar');
-    await expect(page.getByTestId('intro')).toBeVisible({ timeout: 10_000 });
-    await expect(page.getByTestId('intro-skip')).toHaveText('تخطَّ المقدمة');
+    await page.goto('/ar/deep-time');
+    // "Watch the origin of everything", checked by code point.
+    await expect(page.getByTestId('intro-open')).toHaveText('شاهد أصل كل شيء');
+    await page.getByTestId('intro-open').click();
+    await expect(page.getByTestId('intro')).toBeVisible();
+    await page.screenshot({ path: 'docs/screenshots/intro-ar.png' });
     await page.keyboard.press('Escape');
     await expect(page.getByTestId('intro')).toHaveCount(0);
   });
 
-  test('it ends by itself and hands over to the map', async ({ page }) => {
-    await page.goto('/en');
-    await expect(page.getByTestId('intro')).toBeVisible({ timeout: 10_000 });
+  test('it ends by itself', async ({ page }) => {
+    await page.goto('/en/deep-time');
+    await page.getByTestId('intro-open').click();
+    await expect(page.getByTestId('intro')).toBeVisible();
     await expect(page.getByTestId('intro')).toHaveCount(0, { timeout: 20_000 });
-    await expect(page.getByTestId('world-map')).toBeVisible();
   });
 });
 
 test.describe('intro under reduced motion', () => {
-  test.use({ ...fresh, reducedMotion: 'reduce' });
+  test.use({ reducedMotion: 'reduce' });
 
-  test('never plays', async ({ page }) => {
-    await page.goto('/en');
-    await expect(page.locator('h1')).toBeVisible();
-    await page.waitForTimeout(3000);
+  test('no button, never plays', async ({ page }) => {
+    await page.goto('/en/deep-time');
+    await page.waitForTimeout(1500);
+    await expect(page.getByTestId('intro-open')).toHaveCount(0);
     await expect(page.getByTestId('intro')).toHaveCount(0);
   });
 });
