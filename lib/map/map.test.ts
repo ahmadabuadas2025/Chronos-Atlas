@@ -162,8 +162,13 @@ describe('label placement', () => {
 });
 
 const geo = join(__dirname, '..', '..', 'public', 'data', 'geo');
-describe.skipIf(!existsSync(join(geo, 'manifest.json')))('built border files', () => {
-  const m = JSON.parse(readFileSync(join(geo, 'manifest.json'), 'utf8')) as Manifest;
+const built = existsSync(join(geo, 'manifest.json'));
+describe.skipIf(!built)('built border files', () => {
+  // The body runs while tests are collected, even when skipped: read only when built (CI's
+  // check job has no border files).
+  const m = (
+    built ? JSON.parse(readFileSync(join(geo, 'manifest.json'), 'utf8')) : { lod0: [] }
+  ) as Manifest;
 
   it('load under 300 KB for any moment at world zoom (one bucket per moment)', () => {
     for (const [, , bytes] of m.lod0) expect(bytes).toBeLessThan(300 * 1024);

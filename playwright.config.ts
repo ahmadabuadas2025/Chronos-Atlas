@@ -17,6 +17,8 @@ export default defineConfig({
   outputDir: `test-results/${process.env.E2E_RUN_ID}`,
   reporter: [
     ['list'],
+    // In CI each failure also becomes a job annotation (readable without the full log).
+    ...(process.env.CI ? [['github'] as ['github']] : []),
     ['json', { outputFile: `test-results/${process.env.E2E_RUN_ID}/results.json` }],
   ],
   use: {
