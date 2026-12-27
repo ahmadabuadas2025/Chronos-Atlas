@@ -54,7 +54,7 @@ export async function GET(
     const { view } = await renderPoster(req);
     return Response.json(view, { headers: { 'Cache-Control': cache } });
   }
-  const { webp } = await renderPosterWebp(req, key.kind === '2x' ? 2 : 1);
+  const { webp } = await renderPosterWebp(req, key.kind);
   return new Response(new Uint8Array(webp), {
     headers: { 'Content-Type': 'image/webp', 'Cache-Control': cache },
   });

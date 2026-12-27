@@ -3,6 +3,7 @@ import {
   cameraFor,
   mercX,
   mercY,
+  PHONE_MAX_PX,
   posterCrop,
   posterPixels,
   posterSvg,
@@ -48,6 +49,29 @@ describe('map picture', () => {
       expect(y - bh / 2 / k).toBeGreaterThanOrEqual(crop.y - 1e-9);
       expect(y + bh / 2 / k).toBeLessThanOrEqual(crop.y + crop.h + 1e-9);
     }
+  });
+
+  it('the phone crop holds a phone map box (up to 600 x 480) in the world and country views', () => {
+    const world = posterCrop(null, 'phone');
+    const k = 2 ** WORLD_CAMERA.zoom;
+    expect(world.w * k).toBeCloseTo(600, 6);
+    expect(mercX(WORLD_CAMERA.lon) - world.x).toBeCloseTo(world.w / 2, 6);
+    const crop = posterCrop(EGY, 'phone');
+    for (const [bw, bh] of [
+      [326, 446],
+      [412, 446],
+      [566, 446],
+    ] as const) {
+      const c = cameraFor(EGY, bw, bh);
+      const kk = 2 ** c.zoom;
+      expect(mercX(c.lon) - bw / 2 / kk).toBeGreaterThanOrEqual(crop.x - 1e-9);
+      expect(mercX(c.lon) + bw / 2 / kk).toBeLessThanOrEqual(crop.x + crop.w + 1e-9);
+      expect(mercY(c.lat) - bh / 2 / kk).toBeGreaterThanOrEqual(crop.y - 1e-9);
+      expect(mercY(c.lat) + bh / 2 / kk).toBeLessThanOrEqual(crop.y + crop.h + 1e-9);
+    }
+    expect(Math.max(...posterPixels(world, 1.5, 2, PHONE_MAX_PX))).toBeLessThanOrEqual(
+      PHONE_MAX_PX,
+    );
   });
 
   it('pixel sizes follow the zoom and density, capped for memory', () => {
@@ -106,6 +130,7 @@ describe('map picture', () => {
       [parts[0], '0', ...parts.slice(2)],
       [...parts.slice(0, 4), '1.3', parts[5]],
       [...parts.slice(0, 5), 'svg'],
+      [...parts.slice(0, 5), 'toString'],
       [...parts.slice(0, 3), 'EGY', ...parts.slice(4)],
     ])
       expect(parsePosterKey(bad as string[])).toBeNull();

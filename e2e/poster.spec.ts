@@ -17,7 +17,9 @@ const mercY = (lat: number) =>
 async function posterCamera(page: Page) {
   return page.evaluate(() => {
     const el = document.querySelector<HTMLElement>('[data-testid="map-poster"]')!;
-    const [cx, cy, cw] = el.dataset.crop!.split(',').map(Number) as [number, number, number];
+    // Phones (viewport up to 600 px) show the phone crop.
+    const which = innerWidth <= 600 ? el.dataset.cropPhone! : el.dataset.crop!;
+    const [cx, cy, cw] = which.split(',').map(Number) as [number, number, number];
     const img = el.getBoundingClientRect();
     const box = document.querySelector('[data-testid="world-map"]')!.getBoundingClientRect();
     const scale = img.width / cw; // screen px per world unit
@@ -44,6 +46,7 @@ test('the server HTML already has the picture (no JS)', async ({ browser }) => {
     expect(await img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(
       true,
     );
+    await expect(page.locator('picture source')).toHaveAttribute('srcset', /phone\.webp$/);
   } finally {
     await ctx.close();
   }

@@ -15,6 +15,7 @@ import { bucketIndex, type Manifest } from './geoIndex';
 import { buildMapMeta, type MapMeta } from './meta';
 import generated from '@/lib/country/countries.generated.json';
 import {
+  PHONE_MAX_PX,
   posterCrop,
   posterPixels,
   posterSvg,
@@ -22,10 +23,13 @@ import {
   type Crop,
   type GeoShapes,
   type PosterPaint,
+  type PosterVariant,
 } from './poster';
 
 const countryBbox = (iso: string) =>
-  (generated as unknown as Record<string, { bbox: [number, number, number, number] } | undefined>)[iso];
+  (generated as unknown as Record<string, { bbox: [number, number, number, number] } | undefined>)[
+    iso
+  ];
 
 const PUBLIC = path.join(process.cwd(), 'public');
 
@@ -73,17 +77,22 @@ export interface PosterRequest {
 /** The picture as WebP (decoded off the main thread, compressed whatever serves it). */
 export async function renderPosterWebp(
   req: PosterRequest,
-  density: number,
+  kind: '1x' | '2x' | 'phone',
 ): Promise<{ webp: Buffer; view: PosterView }> {
-  const { svg, view, crop } = await renderPoster(req);
-  const [w, h] = posterPixels(crop, req.zoom, density);
+  const variant: PosterVariant = kind === 'phone' ? 'phone' : 'wide';
+  const { svg, view, crop } = await renderPoster(req, variant);
+  const [w, h] =
+    kind === 'phone'
+      ? posterPixels(crop, req.zoom, 2, PHONE_MAX_PX)
+      : posterPixels(crop, req.zoom, kind === '2x' ? 2 : 1);
   const { default: sharp } = await import('sharp');
   const webp = await sharp(Buffer.from(svg), {
     density: (72 * w) / crop.w,
     limitInputPixels: false,
   })
     .resize(w, h, { fit: 'fill' })
-    .webp({ quality: 80, effort: 4 })
+    // Phones: quality 65 keeps the file near 50 kB (flat colours hide the loss at 2x).
+    .webp(kind === 'phone' ? { quality: 65, effort: 6 } : { quality: 80, effort: 4 })
     .toBuffer();
   return { webp, view };
 }
@@ -97,6 +106,7 @@ export interface PosterView {
 
 export async function renderPoster(
   req: PosterRequest,
+  variant: PosterVariant = 'wide',
 ): Promise<{ svg: string; view: PosterView; crop: Crop }> {
   const manifest = await once('manifest', () => geoJson<Manifest>('manifest.json'));
   const meta = await once<MapMeta>('meta', () => buildMapMeta(getDataSource()));
@@ -114,7 +124,7 @@ export async function renderPoster(
   );
 
   let paint: PosterPaint = { kind: 'default' };
-  let crop = posterCrop(null);
+  let crop = posterCrop(null, variant);
   let rivers: GeoShapes | null = null;
   let border: GeoShapes | null = null;
   if (req.iso && isCountryIso(req.iso)) {
@@ -142,7 +152,7 @@ export async function renderPoster(
           ];
     paint = { kind: 'country', ruling };
     const c = countryBbox(iso);
-    if (c) crop = posterCrop(c);
+    if (c) crop = posterCrop(c, variant);
     rivers = await once<GeoShapes>('rivers', () => publicJson('data/base/rivers-50m.json'));
     border = await once<GeoShapes>(`country/${iso}`, () =>
       publicJson(`data/countries/${iso}.json`),

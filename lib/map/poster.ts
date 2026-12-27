@@ -93,26 +93,60 @@ export interface Crop {
  */
 export function posterCrop(
   country: { bbox: readonly [number, number, number, number] } | null,
+  variant: PosterVariant = 'wide',
 ): Crop {
-  if (!country) return { x: 0, y: 0, w: WORLD, h: WORLD };
+  const clamp = (v: number, size: number) => Math.min(WORLD - size, Math.max(0, v));
+  const around = (cx: number, cy: number, cw: number, ch: number): Crop => {
+    const w = Math.min(WORLD, cw);
+    const h = Math.min(WORLD, ch);
+    return { x: clamp(cx - w / 2, w), y: clamp(cy - h / 2, h), w, h };
+  };
+  if (!country) {
+    if (variant === 'wide') return { x: 0, y: 0, w: WORLD, h: WORLD };
+    const k = 2 ** WORLD_CAMERA.zoom;
+    return around(
+      mercX(WORLD_CAMERA.lon),
+      mercY(WORLD_CAMERA.lat),
+      PHONE_BOX[0] / k,
+      PHONE_BOX[1] / k,
+    );
+  }
   const [w, s, e, n] = country.bbox;
   const dx = mercX(e) - mercX(w);
   const dy = mercY(s) - mercY(n);
-  const cw = Math.min(WORLD, Math.max(dx, 2.4 * dy) * 1.3);
-  const ch = Math.min(WORLD, Math.max(dy, 2 * dx) * 1.3);
-  const cx = (mercX(w) + mercX(e)) / 2;
-  const cy = (mercY(n) + mercY(s)) / 2;
-  const clamp = (v: number, size: number) => Math.min(WORLD - size, Math.max(0, v));
-  return { x: clamp(cx - cw / 2, cw), y: clamp(cy - ch / 2, ch), w: cw, h: ch };
+  // Box shapes covered: wide from 1:2 to 2.4:1, phone from 0.7:1 to 1.35:1.
+  const [tall, wide] = variant === 'wide' ? [0.5, 2.4] : [0.7, 1.35];
+  return around(
+    (mercX(w) + mercX(e)) / 2,
+    (mercY(n) + mercY(s)) / 2,
+    Math.max(dx, wide * dy) * 1.3,
+    Math.max(dy, dx / tall) * 1.3,
+  );
 }
+
+/**
+ * The picture for phones (viewport ≤ PHONE_MAX_VW): a map box up to PHONE_BOX CSS px (the map
+ * is the viewport width less 34 px, 446 px tall there), so a few hundred kilobytes of world
+ * become one small file.
+ */
+export type PosterVariant = 'wide' | 'phone';
+export const PHONE_MAX_VW = 600;
+export const PHONE_BOX = [600, 480] as const;
+/** Phone pictures are drawn at 2x, at most this many pixels a side. */
+export const PHONE_MAX_PX = 1600;
 
 /** Longest side of a picture in pixels (memory on phones; the picture is temporary). */
 export const POSTER_MAX_PX = 3072;
 
 /** Pixel size of a picture of `crop` at `zoom` for a device pixel ratio of `density`. */
-export function posterPixels(crop: Crop, zoom: number, density: number): [number, number] {
+export function posterPixels(
+  crop: Crop,
+  zoom: number,
+  density: number,
+  maxPx = POSTER_MAX_PX,
+): [number, number] {
   const k = 2 ** zoom;
-  const d = Math.min(density, POSTER_MAX_PX / (Math.max(crop.w, crop.h) * k));
+  const d = Math.min(density, maxPx / (Math.max(crop.w, crop.h) * k));
   return [Math.max(1, Math.round(crop.w * k * d)), Math.max(1, Math.round(crop.h * k * d))];
 }
 

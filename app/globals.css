@@ -400,3 +400,14 @@ body:lang(ar) {
 .skeleton {
   background: color-mix(in srgb, var(--fg) 12%, transparent);
 }
+
+/* Map picture (components/map/MapPoster.tsx): --k picks the phone crop's placement at the
+   same breakpoint as its <source media> (PHONE_MAX_VW in lib/map/poster.ts). */
+.map-poster {
+  --k: 0;
+}
+@media (max-width: 600px) {
+  .map-poster {
+    --k: 1;
+  }
+}

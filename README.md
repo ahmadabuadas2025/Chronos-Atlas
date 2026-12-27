@@ -4,14 +4,17 @@ A bilingual (English + Arabic) interactive world-history simulator, from the Big
 One global timeline drives a map of civilizations, empires, borders, trade routes and stats, plus a Chronicle
 of events, primary sources and key figures. Every fact shows its certainty and sources.
 
-**Status:** phase 14 (performance, accessibility, SEO) done: first-load JS is 226–228 kB gzipped
+**Status:** phases 0–14 done; phase 15 (deploy) prepared but not deployed: the launch checklist
+is in `docs/launch-checklist.md` (accounts, secrets, domain and reviews the owner has to provide);
+Vercel Web Analytics, Speed Insights and Sentry error monitoring are wired in and stay off until
+configured. Phase 14 (performance, accessibility, SEO): first-load JS is 226–228 kB gzipped
 on the map pages (was ~540 kB; CI fails over 250 kB), axe finds no WCAG A/AA issue on any page in
 either language, every timeline button is at least 24 px, the map has a text summary for screen
 readers, and each page has localized titles, descriptions, canonical URLs with the time and focus,
 hreflang, a sitemap and a share image drawn for its moment and country (Arabic shaped with
 HarfBuzz). The map shows as a picture (WebP, same style and camera) until MapLibre loads; effects
 step down by themselves on slow devices. Lighthouse (local build): accessibility 100, best practices 100,
-SEO 92–100, performance 91–98 on desktop and 61–81 on mobile (see CLAUDE.md).
+SEO 92–100, performance 89–99 on desktop and 68–79 on mobile, first paint 0.9 s (see CLAUDE.md).
 Phase 13 (Arabic/RTL polish): search finds people and the 200 priority places in
 either script (hamza, ta marbuta, alef maqsura, vowel marks and tatweel do not matter; "al-Qahira"
 finds القاهرة), every number in Arabic uses Arabic-Indic digits with a setting for Latin digits,

@@ -1,0 +1,140 @@
+{
+  "preload": {
+    "en": ["cinzel-400-latin", "cormorant-400-latin"],
+    "ar": ["reemkufi-400-arabic", "amiri-400-arabic"]
+  },
+  "critical": {
+    "en": "@font-face{font-family:'Cinzel';font-style:normal;font-weight:400 900;font-display:swap;src:url(/fonts/web/cinzel-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/web/cormorant-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Cinzel Fallback';src:local('Times New Roman');ascent-override:71.31%;descent-override:27.18%;line-gap-override:0%;size-adjust:136.86%}@font-face{font-family:'Cormorant Garamond Fallback';src:local('Times New Roman');ascent-override:95.27%;descent-override:29.59%;line-gap-override:0%;size-adjust:96.98%}@font-face{font-family:'Reem Kufi Fallback';src:local('Arial');ascent-override:113.51%;descent-override:41.28%;line-gap-override:0%;size-adjust:96.90%}@font-face{font-family:'Amiri Fallback';src:local('Times New Roman');ascent-override:112.47%;descent-override:63.44%;line-gap-override:0%;size-adjust:99.94%}:root{--font-cinzel:'Cinzel','Cinzel Fallback';--font-cormorant:'Cormorant Garamond','Cormorant Garamond Fallback';--font-reem-kufi:'Reem Kufi','Reem Kufi Fallback';--font-amiri:'Amiri','Amiri Fallback'}",
+    "ar": "@font-face{font-family:'Reem Kufi';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/web/reemkufi-400-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+200C-200F,U+2010-2011,U+204F,U+2E41,U+FD3E-FD3F,U+FDF2,U+FDFA,U+FDFB,U+FDFD,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/web/amiri-400-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+200C-200F,U+2010-2011,U+204F,U+2E41,U+FD3E-FD3F,U+FDF2,U+FDFA,U+FDFB,U+FDFD,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:'Cinzel Fallback';src:local('Times New Roman');ascent-override:71.31%;descent-override:27.18%;line-gap-override:0%;size-adjust:136.86%}@font-face{font-family:'Cormorant Garamond Fallback';src:local('Times New Roman');ascent-override:95.27%;descent-override:29.59%;line-gap-override:0%;size-adjust:96.98%}@font-face{font-family:'Reem Kufi Fallback';src:local('Arial');ascent-override:113.51%;descent-override:41.28%;line-gap-override:0%;size-adjust:96.90%}@font-face{font-family:'Amiri Fallback';src:local('Times New Roman');ascent-override:112.47%;descent-override:63.44%;line-gap-override:0%;size-adjust:99.94%}:root{--font-cinzel:'Cinzel','Cinzel Fallback';--font-cormorant:'Cormorant Garamond','Cormorant Garamond Fallback';--font-reem-kufi:'Reem Kufi','Reem Kufi Fallback';--font-amiri:'Amiri','Amiri Fallback'}"
+  },
+  "files": {
+    "cinzel-400-latin-ext": {
+      "bytes": 14540,
+      "sha256": "8fc2606f8ae6c569f444e138dba052d9a6e3f0657f9031796503bbb94eced600"
+    },
+    "cinzel-400-latin": {
+      "bytes": 25904,
+      "sha256": "09941fb1c169c38fd414536b37690057fc01b3117a5c63dd6571186540c8f370"
+    },
+    "cormorant-400-cyrillic-ext": {
+      "bytes": 23416,
+      "sha256": "a4d7cf345b8091e1d2c8c5c8fa3bd0f9bb9d00bc8988185471db398ddb5ae4c4"
+    },
+    "cormorant-400-cyrillic": {
+      "bytes": 21168,
+      "sha256": "017fab69b4be8ffc08ca312823327989ade6dc3d948f0afa125e12ec2e5e7ca1"
+    },
+    "cormorant-400-vietnamese": {
+      "bytes": 11220,
+      "sha256": "6252e819a7665ae512c2d046308a9016ada63c06d0d8f96984c4b29f6c9e1bd2"
+    },
+    "cormorant-400-latin-ext": {
+      "bytes": 33736,
+      "sha256": "cfa9a397d86f66c5c51775a2500a712d5f632a04f0c5eca6930dfaf612d4566d"
+    },
+    "cormorant-400-latin": {
+      "bytes": 37640,
+      "sha256": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235"
+    },
+    "cormorant-500-cyrillic-ext": {
+      "bytes": 23416,
+      "sha256": "a4d7cf345b8091e1d2c8c5c8fa3bd0f9bb9d00bc8988185471db398ddb5ae4c4"
+    },
+    "cormorant-500-cyrillic": {
+      "bytes": 21168,
+      "sha256": "017fab69b4be8ffc08ca312823327989ade6dc3d948f0afa125e12ec2e5e7ca1"
+    },
+    "cormorant-500-vietnamese": {
+      "bytes": 11220,
+      "sha256": "6252e819a7665ae512c2d046308a9016ada63c06d0d8f96984c4b29f6c9e1bd2"
+    },
+    "cormorant-500-latin-ext": {
+      "bytes": 33736,
+      "sha256": "cfa9a397d86f66c5c51775a2500a712d5f632a04f0c5eca6930dfaf612d4566d"
+    },
+    "cormorant-500-latin": {
+      "bytes": 37640,
+      "sha256": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235"
+    },
+    "cormorant-600-cyrillic-ext": {
+      "bytes": 23416,
+      "sha256": "a4d7cf345b8091e1d2c8c5c8fa3bd0f9bb9d00bc8988185471db398ddb5ae4c4"
+    },
+    "cormorant-600-cyrillic": {
+      "bytes": 21168,
+      "sha256": "017fab69b4be8ffc08ca312823327989ade6dc3d948f0afa125e12ec2e5e7ca1"
+    },
+    "cormorant-600-vietnamese": {
+      "bytes": 11220,
+      "sha256": "6252e819a7665ae512c2d046308a9016ada63c06d0d8f96984c4b29f6c9e1bd2"
+    },
+    "cormorant-600-latin-ext": {
+      "bytes": 33736,
+      "sha256": "cfa9a397d86f66c5c51775a2500a712d5f632a04f0c5eca6930dfaf612d4566d"
+    },
+    "cormorant-600-latin": {
+      "bytes": 37640,
+      "sha256": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235"
+    },
+    "cormorant-700-cyrillic-ext": {
+      "bytes": 23416,
+      "sha256": "a4d7cf345b8091e1d2c8c5c8fa3bd0f9bb9d00bc8988185471db398ddb5ae4c4"
+    },
+    "cormorant-700-cyrillic": {
+      "bytes": 21168,
+      "sha256": "017fab69b4be8ffc08ca312823327989ade6dc3d948f0afa125e12ec2e5e7ca1"
+    },
+    "cormorant-700-vietnamese": {
+      "bytes": 11220,
+      "sha256": "6252e819a7665ae512c2d046308a9016ada63c06d0d8f96984c4b29f6c9e1bd2"
+    },
+    "cormorant-700-latin-ext": {
+      "bytes": 33736,
+      "sha256": "cfa9a397d86f66c5c51775a2500a712d5f632a04f0c5eca6930dfaf612d4566d"
+    },
+    "cormorant-700-latin": {
+      "bytes": 37640,
+      "sha256": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235"
+    },
+    "reemkufi-400-arabic": {
+      "bytes": 10852,
+      "sha256": "60b062ac33bcf7627b3f27cd33bc8d5b0c0e2870d6d4326725250a05cc45f4fe"
+    },
+    "reemkufi-400-vietnamese": {
+      "bytes": 7524,
+      "sha256": "458d952d2d5028d2db0a745b5405846422b0ab135d0002c2a6520c541212f066"
+    },
+    "reemkufi-400-latin-ext": {
+      "bytes": 17000,
+      "sha256": "5c5b7ab546e75cdcce1624374b63db48b4fd7d9b270ded2adee8fcbceb36f471"
+    },
+    "reemkufi-400-latin": {
+      "bytes": 20356,
+      "sha256": "99554d5210754377fe095595168cd44ea16fa84c6c21b3a37157f58a5fd66e8a"
+    },
+    "amiri-400-arabic": {
+      "bytes": 94084,
+      "sha256": "cdb14db5c4f95ffaef7031a52b97a1078dd04d361e36fbdbd4b503d3ed081593"
+    },
+    "amiri-400-latin-ext": {
+      "bytes": 10444,
+      "sha256": "199be132b6fbb2fef143b30bae2eb04c63268758d29c03ff057b52cbee91636e"
+    },
+    "amiri-400-latin": {
+      "bytes": 19544,
+      "sha256": "d600850a2b0f3d862559d0bb040bca877e0f75cf9ee71a893bbd5089a224e3cd"
+    },
+    "amiri-700-arabic": {
+      "bytes": 94284,
+      "sha256": "d7eff66a8ade471454fe071b0531808088ccddbbd62f6268aa8cb5e1f2449b4a"
+    },
+    "amiri-700-latin-ext": {
+      "bytes": 10860,
+      "sha256": "caca5182eb8536799ec861cbf33c14ed6f5213f3abcd99fffd61adadbc9c66d0"
+    },
+    "amiri-700-latin": {
+      "bytes": 20300,
+      "sha256": "f53eb332acb23ec7e09e2487909c56cf841d649c970084d6a74d82aa9534f737"
+    }
+  }
+}
