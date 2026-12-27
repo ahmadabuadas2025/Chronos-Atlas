@@ -20,9 +20,16 @@ import { CLIOPATRIA, ROOT } from './cliopatria.mjs';
 /** Bump when the compact geometry encoding changes (lib/map/geoCodec.ts). */
 export const ENCODING_VERSION = 1;
 
+/**
+ * Text as committed (LF): a Windows checkout with core.autocrlf has CRLF in the working copy,
+ * and the versions must be the same there, in CI and on Vercel.
+ * @param {string} text
+ */
+const lf = (text) => text.replace(/\r\n/g, '\n');
+
 export function geoVersion() {
   const src = ['build-geo.mjs', 'cliopatria.mjs', 'morph-match.mjs']
-    .map((f) => readFileSync(join(ROOT, 'scripts', 'data', f), 'utf8'))
+    .map((f) => lf(readFileSync(join(ROOT, 'scripts', 'data', f), 'utf8')))
     .join('');
   return createHash('sha256')
     .update(`${CLIOPATRIA.sha256}|${ENCODING_VERSION}|${src}`)
@@ -48,7 +55,7 @@ export function overlaysVersion() {
   for (const f of files(dir))
     h.update(relative(dir, f).split(sep).join('/'))
       .update('\0')
-      .update(readFileSync(f))
+      .update(/\.(json|txt|md)$/.test(f) ? lf(readFileSync(f, 'utf8')) : readFileSync(f))
       .update('\0');
   return h.digest('hex').slice(0, 16);
 }
