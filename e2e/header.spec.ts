@@ -30,10 +30,19 @@ for (const locale of ['en', 'ar'] as const) {
       expect(height).toBeLessThan(64);
       await expect(page.locator('#site-search')).toBeVisible();
       // No horizontal overflow.
-      const overflow = await page.evaluate(
-        () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
-      );
-      expect(overflow).toBe(false);
+      // On failure, name what sticks out past the edge.
+      const overflow = await page.evaluate(() => {
+        const cw = document.documentElement.clientWidth;
+        if (document.documentElement.scrollWidth <= cw) return [];
+        return [...document.querySelectorAll('body *')]
+          .filter((el) => el.getBoundingClientRect().right > cw + 0.5)
+          .slice(0, 8)
+          .map(
+            (el) =>
+              `${el.tagName.toLowerCase()}${el.id ? '#' + el.id : ''}[${el.getAttribute('data-testid') ?? ''}] .${String((el as HTMLElement).className).slice(0, 60)} right=${Math.round(el.getBoundingClientRect().right)} text=${(el.textContent ?? '').trim().slice(0, 40)}`,
+          );
+      });
+      expect(overflow, `sticks out at ${width}px`).toEqual([]);
     });
   }
 
