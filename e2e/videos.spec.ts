@@ -24,23 +24,27 @@ async function record(
     viewport: SIZE,
     recordVideo: { dir: 'test-results/videos-raw', size: VIDEO },
   });
-  await ctx.addInitScript(() => {
-    try {
-      localStorage.setItem('chronos-intro-seen', '1');
-    } catch {
-      /* about:blank */
-    }
-  });
-  const page = await ctx.newPage();
-  await page.goto(url);
-  await expect(page.locator('[data-hydrated="true"]').first()).toBeAttached({ timeout: 30_000 });
-  const map = page.getByTestId('world-map');
-  if (await map.count())
-    await expect(map).toHaveAttribute('data-status', 'ready', { timeout: 30_000 });
-  await act(page);
-  const video = page.video()!;
-  await ctx.close();
-  await video.saveAs(`${OUT}/${name}.webm`);
+  let video: ReturnType<Page['video']> = null;
+  try {
+    await ctx.addInitScript(() => {
+      try {
+        localStorage.setItem('chronos-intro-seen', '1');
+      } catch {
+        /* about:blank */
+      }
+    });
+    const page = await ctx.newPage();
+    await page.goto(url);
+    await expect(page.locator('[data-hydrated="true"]').first()).toBeAttached({ timeout: 30_000 });
+    const map = page.getByTestId('world-map');
+    if (await map.count())
+      await expect(map).toHaveAttribute('data-status', 'ready', { timeout: 30_000 });
+    await act(page);
+    video = page.video();
+  } finally {
+    await ctx.close();
+  }
+  await video!.saveAs(`${OUT}/${name}.webm`);
 }
 
 test('video: border morphs, conquest waves and camera drift while playing', async ({ browser }) => {

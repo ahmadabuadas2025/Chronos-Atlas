@@ -1,0 +1,77 @@
+# End-to-end tests on every push and pull request: one job builds the app (and the border
+# files, from the pinned Cliopatria release) once, then four jobs each run a quarter of the
+# Playwright suite against that build (--shard=N/4). Traces, videos and screenshots of
+# failures are uploaded as artifacts. The frame-time specs (*-perf.spec.ts) are not run here:
+# runners have no GPU. They run locally with `npm run test:perf` before each phase report.
+name: e2e
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Cache Cliopatria download
+        uses: actions/cache@v4
+        with:
+          path: data/raw/cliopatria
+          key: cliopatria-${{ hashFiles('scripts/data/cliopatria.mjs') }}
+      - name: Border files
+        run: node --max-old-space-size=12288 scripts/data/build-geo.mjs
+      - name: Build
+        run: npm run build
+      - name: Pack the build
+        # One archive: the border files are ~23k small files.
+        run: tar --exclude=.next/cache -czf build.tgz .next public/data/geo
+      - uses: actions/upload-artifact@v4
+        with:
+          name: build
+          path: build.tgz
+          retention-days: 1
+
+  e2e:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: build
+      - run: tar -xzf build.tgz && rm build.tgz
+      - name: Browser
+        run: npx playwright install --with-deps chromium
+      - name: Playwright (shard ${{ matrix.shard }}/4, perf specs excluded)
+        env:
+          E2E_RUN_ID: shard-${{ matrix.shard }}
+        run: npx playwright test --project=chromium --shard=${{ matrix.shard }}/4
+      - name: Upload traces and screenshots of failures
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-failures-shard-${{ matrix.shard }}
+          path: test-results/shard-${{ matrix.shard }}/
+          retention-days: 14

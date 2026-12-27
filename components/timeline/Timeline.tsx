@@ -17,6 +17,7 @@ import { ERA_SPANS, SEAM, fromPosition, snapForDrag, toPosition } from '@/lib/ti
 import { ticksForView } from '@/lib/time/ticks';
 import {
   ZONE_VIEWS,
+  MIN_SPAN,
   clampView,
   fromViewFraction,
   revealInView,
@@ -128,6 +129,11 @@ export function Timeline({
   }, [playing, store]);
 
   const [view, setView] = useState<View>(ZONE_VIEWS[initialZone]);
+  // Grouped markers and bands zoom the view to their span (with a margin).
+  const zoomTo = useCallback((from: number, to: number) => {
+    const pad = Math.max((to - from) * 0.6, MIN_SPAN);
+    setView(clampView({ start: from - pad, end: to + pad }));
+  }, []);
   // Set once React has attached the handlers (tests wait for it before pressing keys).
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
@@ -305,15 +311,14 @@ export function Timeline({
             <Button
               variant="secondary"
               className="px-2 aria-pressed:border-(--accent) aria-pressed:text-(--accent-strong)"
-              aria-label={t('latinDigits')}
               aria-pressed={digits === 'latn'}
               onClick={() => setDigitStyle(digits === 'latn' ? 'arab' : 'latn')}
               data-testid="digits-toggle"
               title={t('latinDigitsHint')}
             >
-              <span lang="en" aria-hidden="true">
-                123
-              </span>
+              {/* Visible "123" is part of the name (WCAG 2.5.3), the rest is for screen readers. */}
+              <span lang="en">123</span>
+              <span className="sr-only">{t('latinDigitsName')}</span>
             </Button>
           ) : null}
           <StoryMenu />
@@ -482,13 +487,34 @@ export function Timeline({
             width={width}
             locale={locale}
             onSelect={setTime}
+            onZoomTo={zoomTo}
           />
 
           {/* People: Prophets and Rulers */}
-          <FigureLane kind="prophets" view={view} width={width} locale={locale} measure={measure} />
-          <FigureLane kind="rulers" view={view} width={width} locale={locale} measure={measure} />
+          <FigureLane
+            kind="prophets"
+            view={view}
+            width={width}
+            locale={locale}
+            measure={measure}
+            onZoomTo={zoomTo}
+          />
+          <FigureLane
+            kind="rulers"
+            view={view}
+            width={width}
+            locale={locale}
+            measure={measure}
+            onZoomTo={zoomTo}
+          />
           {country ? (
-            <PeriodLane view={view} width={width} locale={locale} measure={measure} />
+            <PeriodLane
+              view={view}
+              width={width}
+              locale={locale}
+              measure={measure}
+              onZoomTo={zoomTo}
+            />
           ) : null}
           {islam ? (
             <BandLane
@@ -502,6 +528,7 @@ export function Timeline({
               testId="lane-islamic-eras"
               label={t('laneIslamicEras')}
               empty={t('noIslamicEras')}
+              onZoomTo={zoomTo}
             />
           ) : null}
 

@@ -1,7 +1,6 @@
 'use client';
 
 import { visibleRegion } from '@/lib/map/regions';
-import 'maplibre-gl/dist/maplibre-gl.css';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { useCountry } from '@/lib/country/context';
@@ -13,13 +12,14 @@ import { formatList, formatNumber } from '@/lib/i18n/text';
 import { capitalsAt, placesAt, populationAt, rulersAt, type MapMeta } from '@/lib/map/meta';
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { isDatasetKey, isPlaceType } from '@/lib/map/overlays';
+import { mapSummary } from '@/lib/map/summary';
 import { certaintyOf, type MapView } from '@/lib/map/view';
 import { motionEnabled, useMotion } from '@/lib/motion/settings';
 import { useChronicleData } from '@/lib/chronicle/useChronicleData';
 import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
 import type { TimePoint } from '@/lib/time/types';
-import { MapController, type MapHover } from './controller';
+import type { MapController, MapHover } from './controller';
 import { PlaceName } from '@/components/ui/PlaceName';
 
 export { PlaceName };
@@ -362,9 +362,19 @@ export function WorldMap() {
   });
 
   const country = useCountry();
+  // MapLibre (~270 kB gzipped) and the controller load in their own chunk once the map mounts,
+  // so they are not part of any page's first-load JS (phase 14 budget).
+  const [controllerMod, setControllerMod] = useState<typeof import('./controller') | null>(null);
   useEffect(() => {
-    if (!meta || !box.current || !labels.current) return;
-    const c = new MapController({
+    let live = true;
+    void import('./controller').then((m) => live && setControllerMod(m));
+    return () => {
+      live = false;
+    };
+  }, []);
+  useEffect(() => {
+    if (!controllerMod || !meta || !box.current || !labels.current) return;
+    const c = new controllerMod.MapController({
       country: country ? { iso: country.iso, bbox: country.bbox } : null,
       container: box.current,
       labels: labels.current,
@@ -401,7 +411,7 @@ export function WorldMap() {
       c.destroy();
       ctl.current = null;
     };
-  }, [meta, locale, store, country]);
+  }, [controllerMod, meta, locale, store, country]);
 
   // Country view: who rules the country now (lib/country/logic.ts rulingPeriods, main first).
   const year = view?.year ?? null;
@@ -413,7 +423,7 @@ export function WorldMap() {
   }, [country, year, shown]);
   useEffect(() => {
     ctl.current?.setRuling(rulingKey ? rulingKey.split(' ') : []);
-  }, [rulingKey, meta]);
+  }, [rulingKey, meta, controllerMod]);
 
   // Islamic focus: Muslim-ruled polities highlighted, the marked places that exist now.
   // The key changes only when a place appears or is renamed, so the controller is not
@@ -430,10 +440,10 @@ export function WorldMap() {
       focus === 'islam' ? { muslim: meta.muslim, places: placesNow } : null,
     );
     // eslint-disable-next-line react-hooks/exhaustive-deps -- placesKey stands for placesNow
-  }, [focus, meta, placesKey]);
+  }, [focus, meta, controllerMod, placesKey]);
 
-  useEffect(() => ctl.current?.setReducedMotion(reduced), [reduced]);
-  useEffect(() => ctl.current?.setPlaying(playing), [playing]);
+  useEffect(() => ctl.current?.setReducedMotion(reduced), [reduced, controllerMod]);
+  useEffect(() => ctl.current?.setPlaying(playing), [playing, controllerMod]);
 
   // The event open in the Chronicle: outline its region while it stays open.
   const selectedEvent = useAtlas((s) => s.selectedEvent);
@@ -457,11 +467,26 @@ export function WorldMap() {
     return () => {
       live = false;
     };
-  }, [regionId, meta]);
+  }, [regionId, meta, controllerMod]);
   useEffect(() => {
     for (const k of Object.keys(layers) as LayerKey[]) ctl.current?.setLayer(k, layers[k]);
-  }, [layers, meta]);
+  }, [layers, meta, controllerMod]);
 
+  const selectedPolity = useAtlas((s) => s.polity);
+  const summary = useMemo(
+    () =>
+      meta && view
+        ? mapSummary({
+            view,
+            meta,
+            locale,
+            islam: focus === 'islam',
+            ruling: rulingKey ? rulingKey.split(' ') : [],
+            selected: selectedPolity,
+          })
+        : '',
+    [meta, view, locale, focus, rulingKey, selectedPolity],
+  );
   const status = !meta ? 'loading' : (view?.status ?? 'loading');
   const width = box.current?.clientWidth ?? 0;
   const control =
@@ -484,6 +509,17 @@ export function WorldMap() {
             </li>
           ))}
         </ul>
+      ) : null}
+      {/* The map as text for screen readers: what is drawn at this moment (lib/map/summary). */}
+      {meta && view ? (
+        <div
+          role="region"
+          aria-label={t('summaryLabel')}
+          className="sr-only"
+          data-testid="map-summary"
+        >
+          <p>{summary}</p>
+        </div>
       ) : null}
       <div className="absolute inset-0">
         <div ref={box} className="h-full w-full" />
@@ -571,13 +607,14 @@ export function WorldMap() {
             </button>
           </div>
 
-          <p
+          {/* The fixed credit never changes size; datasets on screen get their own line
+              (a growing line was re-reported as the page's largest paint seconds later). */}
+          <div
             className="t-caption pointer-events-auto bg-obsidian/80 px-2 py-0.5 text-(--fg-muted)"
             data-testid="map-credit"
           >
-            {t('credit')} ·{' '}
             {overlaySources.length ? (
-              <span data-testid="map-credit-overlays">
+              <p data-testid="map-credit-overlays">
                 {t('creditOverlays', {
                   list: formatList(
                     overlaySources.flatMap((s) =>
@@ -585,14 +622,16 @@ export function WorldMap() {
                     ),
                     locale,
                   ),
-                })}{' '}
-                ·{' '}
-              </span>
+                })}
+              </p>
             ) : null}
-            <Link href="/methodology" className="underline hover:text-(--accent-strong)">
-              {t('methodology')}
-            </Link>
-          </p>
+            <p>
+              {t('credit')} ·{' '}
+              <Link href="/methodology" className="underline hover:text-(--accent-strong)">
+                {t('methodology')}
+              </Link>
+            </p>
+          </div>
         </div>
       </div>
       {hover && meta && view?.year != null ? (

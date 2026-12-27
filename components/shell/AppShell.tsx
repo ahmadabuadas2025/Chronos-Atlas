@@ -12,6 +12,7 @@ import { CountryHeader } from '@/components/country/CountryHeader';
 import { CountryProvider } from '@/lib/country/context';
 import type { CountryInfo } from '@/lib/country/logic';
 import { AtlasStoreProvider } from '@/lib/store/provider';
+import { MotionProvider } from './MotionProvider';
 import type { ZoneView } from '@/lib/time/view';
 import type { UrlState } from '@/lib/url/state';
 import { IntroGate } from '@/components/intro/IntroGate';
@@ -67,80 +68,82 @@ export async function AppShell({
 
   return (
     <AtlasStoreProvider initialState={initialState}>
-      <CountryProvider country={country ?? null}>
-        <Suspense fallback={null}>
-          <UrlStateSync />
-        </Suspense>
-        {country ? null : <IntroGate />}
-        <div className="grid min-h-dvh grid-rows-[auto_1fr]">
-          <Header />
-          <div className="grid min-h-0 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_24rem]">
-            <main className="surface-obsidian flex min-w-0 flex-col">
-              {country ? (
-                <CountryHeader />
-              ) : (
-                <div className="px-4 pt-3">
-                  <h1 className="t-display-lg text-(--accent)">{title}</h1>
-                  {subtitle ? <p className="t-body text-(--fg-muted)">{subtitle}</p> : null}
-                </div>
-              )}
+      <MotionProvider>
+        <CountryProvider country={country ?? null}>
+          <Suspense fallback={null}>
+            <UrlStateSync />
+          </Suspense>
+          {country ? null : <IntroGate />}
+          <div className="grid min-h-dvh grid-cols-[minmax(0,1fr)] grid-rows-[auto_1fr]">
+            <Header />
+            <div className="grid min-h-0 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_24rem]">
+              <main className="surface-obsidian flex min-w-0 flex-col">
+                {country ? (
+                  <CountryHeader />
+                ) : (
+                  <div className="px-4 pt-3">
+                    <h1 className="t-display-lg text-(--accent)">{title}</h1>
+                    {subtitle ? <p className="t-body text-(--fg-muted)">{subtitle}</p> : null}
+                  </div>
+                )}
 
-              <div className="m-4 flex min-h-0 flex-1 flex-col gap-3 xl:flex-row">
-                <section
-                  id="map-stage"
-                  tabIndex={-1}
-                  aria-label={t('map.label')}
-                  className="relative min-h-[28rem] min-w-0 flex-1 overflow-hidden border border-(--line) bg-ocean"
-                >
-                  {stage ?? (
-                    <>
-                      <ul
-                        aria-label={t('stats.label')}
-                        className="absolute start-3 top-3 flex flex-wrap gap-2"
-                      >
-                        <li className="t-caption border border-(--line) bg-panel px-3 py-1 text-(--fg-muted)">
-                          {t('noData')}
-                        </li>
-                      </ul>
-                      <div className="t-body grid h-full place-items-center p-8 text-center text-(--fg-muted)">
-                        {children ?? <p>{t('map.placeholder')}</p>}
-                      </div>
-                    </>
-                  )}
-                  <StoryPlayer />
-                </section>
-                {/* Key figures beside the map (below it on narrower screens). A fixed box: the
+                <div className="m-4 flex min-h-0 flex-1 flex-col gap-3 xl:flex-row">
+                  <section
+                    id="map-stage"
+                    tabIndex={-1}
+                    aria-label={t('map.label')}
+                    className="relative min-h-[28rem] min-w-0 flex-1 overflow-hidden border border-(--line) bg-ocean"
+                  >
+                    {stage ?? (
+                      <>
+                        <ul
+                          aria-label={t('stats.label')}
+                          className="absolute start-3 top-3 flex flex-wrap gap-2"
+                        >
+                          <li className="t-caption border border-(--line) bg-panel px-3 py-1 text-(--fg-muted)">
+                            {t('noData')}
+                          </li>
+                        </ul>
+                        <div className="t-body grid h-full place-items-center p-8 text-center text-(--fg-muted)">
+                          {children ?? <p>{t('map.placeholder')}</p>}
+                        </div>
+                      </>
+                    )}
+                    <StoryPlayer />
+                  </section>
+                  {/* Key figures beside the map (below it on narrower screens). A fixed box: the
                   list scrolls inside it, so who is listed never resizes the map canvas. */}
-                <div className="relative h-80 xl:h-auto xl:w-80">{aside ?? <KeyFigures />}</div>
-              </div>
+                  <div className="relative h-80 xl:h-auto xl:w-80">{aside ?? <KeyFigures />}</div>
+                </div>
 
-              <TopEvents />
+                <TopEvents />
 
-              <Timeline
-                deepEras={lane.eras}
-                markers={lane.markers}
-                initialZone={timelineZone}
-                islamicEras={islamicEras}
-              />
-            </main>
+                <Timeline
+                  deepEras={lane.eras}
+                  markers={lane.markers}
+                  initialZone={timelineZone}
+                  islamicEras={islamicEras}
+                />
+              </main>
 
-            <aside
-              aria-label={t('chronicle.title')}
-              className="surface-parchment relative border-(--line) lg:border-s"
-            >
-              {/* On wide screens the Chronicle scrolls in its own column, so its length never
+              <aside
+                aria-label={t('chronicle.title')}
+                className="surface-parchment relative border-(--line) lg:border-s"
+              >
+                {/* On wide screens the Chronicle scrolls in its own column, so its length never
                 changes the row height (and with it the map's size). */}
-              <div className="p-5 lg:absolute lg:inset-0 lg:overflow-y-auto">
-                <h2 className="t-display-md">{t('chronicle.title')}</h2>
-                <hr className="rule-double my-3" />
-                <p className="t-label text-(--fg-muted)">{t('chronicle.selectedYear')}</p>
-                <TimeLabel className="t-display-lg block" testId="chronicle-time" />
-                <Chronicle overviewExtra={sidebar} />
-              </div>
-            </aside>
+                <div className="p-5 lg:absolute lg:inset-0 lg:overflow-y-auto">
+                  <h2 className="t-display-md">{t('chronicle.title')}</h2>
+                  <hr className="rule-double my-3" />
+                  <p className="t-label text-(--fg-muted)">{t('chronicle.selectedYear')}</p>
+                  <TimeLabel className="t-display-lg block" testId="chronicle-time" />
+                  <Chronicle overviewExtra={sidebar} />
+                </div>
+              </aside>
+            </div>
           </div>
-        </div>
-      </CountryProvider>
+        </CountryProvider>
+      </MotionProvider>
     </AtlasStoreProvider>
   );
 }

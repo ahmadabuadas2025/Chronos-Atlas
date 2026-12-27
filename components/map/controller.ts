@@ -6,6 +6,8 @@
  * (300 ms) or, for one polity changing shape, morph; both are skipped while scrubbing and
  * under reduced motion.
  */
+// MapLibre's stylesheet loads with this chunk (the map is lazy), not in the page's CSS.
+import 'maplibre-gl/dist/maplibre-gl.css';
 import { MapFx } from './mapFx';
 import maplibregl, {
   type ExpressionSpecification,

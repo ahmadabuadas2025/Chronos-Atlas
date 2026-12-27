@@ -147,10 +147,13 @@ test('the seam under reduced motion is a plain jump', async ({ browser }) => {
     reducedMotion: 'reduce',
     viewport: { width: 1440, height: 900 },
   });
-  const page = await ctx.newPage();
-  await page.goto('/en/deep-time');
-  await ready(page);
-  await page.getByTestId('deep-to-history').click();
-  await expect(page).toHaveURL(/\/en\?t=-5000$/, { timeout: 15_000 });
-  await ctx.close();
+  try {
+    const page = await ctx.newPage();
+    await page.goto('/en/deep-time');
+    await ready(page);
+    await page.getByTestId('deep-to-history').click();
+    await expect(page).toHaveURL(/\/en\?t=-5000$/, { timeout: 15_000 });
+  } finally {
+    await ctx.close();
+  }
 });

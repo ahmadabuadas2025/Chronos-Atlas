@@ -175,9 +175,10 @@ export function Header() {
             locale={otherLocale}
             lang={otherLocale}
             className={`${iconButton} t-label px-2`}
-            aria-label={ui('locale.endonym')[otherLocale]}
           >
+            {/* The visible short name starts the accessible name (WCAG 2.5.3 label in name). */}
             {ui('locale.short')[otherLocale]}
+            <span className="sr-only"> {ui('locale.endonym')[otherLocale]}</span>
           </Link>
 
           {/* Menu (<900px) */}

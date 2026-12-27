@@ -2,7 +2,7 @@
 
 import { QuranRefs } from '@/components/ui/QuranRefs';
 import { visibleRegion } from '@/lib/map/regions';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
 import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
@@ -311,7 +311,7 @@ export function FigureCard({
   const t = useTranslations('chronicle');
   const named = useFigureName()(figure, locale);
   return (
-    <motion.li layoutId={`figure-${figure.id}`} className={card} data-testid="chronicle-figure">
+    <m.li layoutId={`figure-${figure.id}`} className={card} data-testid="chronicle-figure">
       <button
         type="button"
         className="flex min-h-11 w-full flex-col items-start text-start"
@@ -332,7 +332,7 @@ export function FigureCard({
           <LifeSpan f={figure} locale={locale} />
         </span>
       </button>
-    </motion.li>
+    </m.li>
   );
 }
 
@@ -356,7 +356,7 @@ export function FigureProfile({
   // Prophets and companions are never pictured, whatever the data says.
   const picture = imageForFigure({ ...figure, image });
   return (
-    <motion.section
+    <m.section
       layoutId={`figure-${figure.id}`}
       className={card}
       aria-labelledby="figure-profile-name"
@@ -408,7 +408,7 @@ export function FigureProfile({
         sources={sources}
         locale={locale}
       />
-    </motion.section>
+    </m.section>
   );
 }
 

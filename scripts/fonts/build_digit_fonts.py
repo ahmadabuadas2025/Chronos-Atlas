@@ -68,7 +68,52 @@ def build(key: str, url: str) -> None:
     print(" ->", path.relative_to(OUT.parents[1]), path.stat().st_size, "bytes")
 
 
+# Static TTFs for the generated Open Graph images (app/api/og): Satori reads TTF/OTF only and
+# no variable fonts, so the variable families are instanced at one weight.
+OG_SOURCES = {
+    "Cinzel-SemiBold.ttf": (f"{BASE}/cinzel/Cinzel%5Bwght%5D.ttf", {"wght": 600}),
+    "CormorantGaramond-Medium.ttf": (f"{BASE}/cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf", {"wght": 500}),
+    "Amiri-Regular.ttf": (f"{BASE}/amiri/Amiri-Regular.ttf", None),
+    "ReemKufi-Medium.ttf": (f"{BASE}/reemkufi/ReemKufi%5Bwght%5D.ttf", {"wght": 500}),
+}
+OG_OUT = pathlib.Path(__file__).resolve().parents[2] / "assets" / "og-fonts"
+
+
+def build_og(name: str, url: str, axes) -> None:
+    from fontTools.varLib import instancer
+
+    raw = urllib.request.urlopen(url, timeout=60).read()
+    print(name, "source sha256", hashlib.sha256(raw).hexdigest())
+    font = TTFont(io.BytesIO(raw))
+    if axes:
+        font = instancer.instantiateVariableFont(font, axes)
+    if "Cinzel" in name or "Cormorant" in name:  # Latin only (with transliteration marks)
+        opts = subset.Options()
+        opts.layout_features = ["*"]
+        opts.name_IDs = ["*"]
+        sub = subset.Subsetter(opts)
+        sub.populate(
+            unicodes=[*range(0x20, 0x250), *range(0x2BB, 0x2C0), *range(0x1E00, 0x1F00),
+                      *range(0x2000, 0x2070), 0x2212]
+        )
+        sub.subset(font)
+    if "GSUB" in font:
+        # Satori's OpenType reader stops at contextual substitutions it does not implement
+        # (type 5, and type 6 formats 1-2). Empty those lookups: the Arabic joining forms
+        # (single substitutions) and ligatures stay; only refinements are lost in the OG images.
+        for lookup in font["GSUB"].table.LookupList.Lookup:
+            fmt = getattr(lookup.SubTable[0], "Format", None) if lookup.SubTable else None
+            if lookup.LookupType == 5 or (lookup.LookupType == 6 and fmt in (1, 2)):
+                lookup.SubTable = []
+                lookup.SubTableCount = 0
+    OG_OUT.mkdir(parents=True, exist_ok=True)
+    font.save(str(OG_OUT / name))
+    print(" ->", (OG_OUT / name).stat().st_size, "bytes")
+
+
 if __name__ == "__main__":
     for k, u in SOURCES.items():
         build(k, u)
+    for n, (u, axes) in OG_SOURCES.items():
+        build_og(n, u, axes)
     sys.exit(0)

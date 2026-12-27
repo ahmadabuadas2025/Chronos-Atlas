@@ -8,6 +8,7 @@ import { cookies } from 'next/headers';
 import { DIGITS_COOKIE, digitStyleFrom } from '@/lib/i18n/digitsCookie';
 import type { ReactNode } from 'react';
 import { dirFor, routing } from '@/i18n/routing';
+import { siteUrl } from '@/lib/seo/site';
 import '../globals.css';
 
 const cinzel = Cinzel({ subsets: ['latin'], variable: '--font-cinzel', display: 'swap' });
@@ -36,7 +37,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'app' });
-  return { title: t('name'), description: t('tagline') };
+  return {
+    metadataBase: new URL(siteUrl()),
+    title: { default: t('name'), template: `%s · ${t('name')}` },
+    description: t('tagline'),
+    applicationName: t('name'),
+  };
 }
 
 export default async function LocaleLayout({

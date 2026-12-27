@@ -47,3 +47,6 @@ data/raw/
 
 # Map border files: built from the pinned Cliopatria release by npm run geo:build
 public/data/geo/
+
+# Lighthouse reports (summary.json is committed)
+docs/lighthouse/**/*.report.*

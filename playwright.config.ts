@@ -9,6 +9,9 @@ process.env.E2E_RUN_ID ??= new Date().toISOString().replace(/[:.]/g, '-');
 export default defineConfig({
   testDir: './e2e',
   fullyParallel: true,
+  // Two workers locally (the development machine has ~12 GB RAM; more crashed the browsers);
+  // CI decides for itself and shards the suite across jobs (.github/workflows/e2e.yml).
+  workers: process.env.CI ? undefined : 2,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   outputDir: `test-results/${process.env.E2E_RUN_ID}`,
@@ -61,6 +64,7 @@ export default defineConfig({
       workers: 1,
     },
   ],
+  // One production server for the whole run, reused if one is already listening on the port.
   webServer: {
     command: `npx next start -p ${PORT}`,
     url: `http://localhost:${PORT}/en`,

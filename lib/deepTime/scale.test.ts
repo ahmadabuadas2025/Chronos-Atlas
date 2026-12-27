@@ -91,3 +91,13 @@ describe('sacred lane records', () => {
     expect(sacredEntry.safeParse(base).success).toBe(true);
   });
 });
+
+describe('clusterMarkers spacing', () => {
+  it('no two placed centres are closer than the gap', () => {
+    const xs = [0, 20, 30, 50, 60, 75, 140, 150, 300];
+    const placed = clusterMarkers(xs, (x) => x, 400);
+    for (let k = 1; k < placed.length; k++)
+      expect(placed[k]!.x - placed[k - 1]!.x).toBeGreaterThanOrEqual(28);
+    expect(placed.reduce((n, p) => n + p.items.length, 0)).toBe(xs.length);
+  });
+});

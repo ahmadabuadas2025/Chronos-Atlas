@@ -1,6 +1,6 @@
 'use client';
 
-import { AnimatePresence, LayoutGroup, MotionConfig, motion } from 'motion/react';
+import { AnimatePresence, LayoutGroup, MotionConfig, m } from 'motion/react';
 import { useLocale, useTranslations } from 'next-intl';
 import {
   memo,
@@ -399,7 +399,7 @@ const ChronicleView = memo(function ChronicleView({
             }}
           />
         ) : sel.figures.length ? (
-          <motion.ul key="list" className="flex flex-col gap-3">
+          <m.ul key="list" className="flex flex-col gap-3">
             {sel.figures.map((f) => (
               <FigureCard
                 key={f.id}
@@ -413,7 +413,7 @@ const ChronicleView = memo(function ChronicleView({
                 }}
               />
             ))}
-          </motion.ul>
+          </m.ul>
         ) : (
           <Empty key="empty">{t('noPeople')}</Empty>
         )}
@@ -452,7 +452,7 @@ const ChronicleView = memo(function ChronicleView({
                   </span>
                 ) : null}
                 {tab === k ? (
-                  <motion.span
+                  <m.span
                     layoutId="chronicle-tab-indicator"
                     className="absolute inset-x-0 -bottom-px h-0.5 bg-(--accent)"
                   />

@@ -12,7 +12,9 @@ import { useAtlasStoreApi } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
 import { toPosition } from '@/lib/time/scale';
 import { toViewFraction, type View } from '@/lib/time/view';
+import { hitGroups } from '@/lib/time/hitGroups';
 import { LANE_ROW } from './FigureLane';
+import { LaneGroup } from './LaneGroup';
 
 export const PERIOD_ROWS = 3;
 /** Islamic focus era lane: at most four bands overlap (about 1180: Abbasid, al-Andalus, Seljuk, Ayyubid). */
@@ -37,6 +39,8 @@ interface LaneProps {
   width: number;
   locale: Locale;
   measure: (text: string) => number;
+  /** Zoom the timeline to [from, to] (positions 0..1): used by grouped narrow bands. */
+  onZoomTo?: (from: number, to: number) => void;
 }
 
 /**
@@ -89,6 +93,7 @@ export const BandLane = memo(function BandLane({
   label,
   empty,
   handover = false,
+  onZoomTo,
 }: LaneProps & {
   bands: readonly LaneBand[];
   maxRows: number;
@@ -118,11 +123,14 @@ export const BandLane = memo(function BandLane({
       return [{ it, text, m0, m1, lw: Math.ceil(measure(text)) + LABEL_PAD }];
     });
     // A label starts at its band and shows only if it ends before the next band on its row.
-    return xs.map((x, k) => {
+    const labelled = xs.map((x, k) => {
       const next = xs.slice(k + 1).find((y) => y.it.row === x.it.row);
       const limit = Math.min(width, next ? next.m0 : width);
-      return { ...x, label: x.m0 + x.lw <= limit };
+      const label = x.m0 + x.lw <= limit;
+      return { ...x, label, row: x.it.row, x0: x.m0, x1: Math.max(x.m1, label ? x.m0 + x.lw : 0) };
     });
+    // Every button at least 24px wide; narrow neighbours share a group button.
+    return hitGroups(labelled, width);
   }, [rows, view, width, measure, locale, t]);
 
   return (
@@ -133,7 +141,30 @@ export const BandLane = memo(function BandLane({
         </p>
       ) : null}
       <ul className="relative h-full overflow-hidden" aria-label={label}>
-        {placed.map((x) => {
+        {placed.map((unit) => {
+          if (unit.items.length > 1)
+            return (
+              <LaneGroup
+                key={`group-${unit.items.map((x) => (x.it.kind === 'more' ? `more-${x.it.start}` : x.it.period.id)).join('-')}`}
+                unit={{
+                  ...unit,
+                  items: unit.items.map((x) => ({
+                    ...x,
+                    id: x.it.kind === 'more' ? `more-${x.it.start}` : x.it.period.id,
+                    color: x.it.kind === 'more' ? colors.bronze : x.it.period.color,
+                    name: `${x.text} (${formatTime({ kind: 'year', year: x.it.start }, locale)} – ${formatTime({ kind: 'year', year: x.it.end }, locale)})`,
+                    p0: yearPos(x.it.start),
+                    p1: yearPos(x.it.end),
+                    count: x.it.kind === 'more' ? x.it.periods.length : 1,
+                  })),
+                }}
+                rowHeight={LANE_ROW}
+                markTop={MARK_TOP}
+                locale={locale}
+                onZoomTo={onZoomTo}
+              />
+            );
+          const x = unit.items[0]!;
           const { it } = x;
           const range = (a: number, b: number) =>
             `${formatTime({ kind: 'year', year: a }, locale)} – ${formatTime({ kind: 'year', year: b }, locale)}`;
@@ -155,7 +186,7 @@ export const BandLane = memo(function BandLane({
                   : ''
               }`;
           const color = more ? colors.bronze : it.period.color;
-          const x1 = Math.max(x.m1, x.m0 + 12, x.label ? x.m0 + x.lw : 0);
+          const off = x.m0 - unit.x0;
           const key = more ? `more-${it.start}` : it.period.id;
           return (
             <li
@@ -163,9 +194,9 @@ export const BandLane = memo(function BandLane({
               data-marker
               className="absolute"
               style={{
-                insetInlineStart: x.m0,
+                insetInlineStart: unit.x0,
                 top: it.row * LANE_ROW,
-                width: x1 - x.m0,
+                width: unit.x1 - unit.x0,
                 height: LANE_ROW,
               }}
             >
@@ -186,7 +217,8 @@ export const BandLane = memo(function BandLane({
               >
                 {x.label ? (
                   <span
-                    className="t-caption absolute top-0 start-0 leading-[17px] whitespace-nowrap text-(--fg) group-hover:text-(--accent-strong)"
+                    className="t-caption absolute top-0 leading-[17px] whitespace-nowrap text-(--fg) group-hover:text-(--accent-strong)"
+                    style={{ insetInlineStart: off }}
                     lang={!more && locale === 'ar' && !it.period.name.ar ? 'en' : undefined}
                     data-lane-label
                     data-row={it.row}
@@ -199,7 +231,7 @@ export const BandLane = memo(function BandLane({
                   aria-hidden="true"
                   className={`fx-band absolute h-1.5 border-x border-obsidian opacity-90 group-hover:opacity-100 ${more ? 'bg-[repeating-linear-gradient(90deg,currentColor_0_3px,transparent_3px_5px)]' : ''}`}
                   style={{
-                    insetInlineStart: 0,
+                    insetInlineStart: off,
                     width: x.m1 - x.m0,
                     top: MARK_TOP,
                     ...(more ? { color } : { backgroundColor: color }),

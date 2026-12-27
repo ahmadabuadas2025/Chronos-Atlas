@@ -19,6 +19,14 @@ function seen(): boolean {
   }
 }
 
+function markSeen() {
+  try {
+    localStorage.setItem(INTRO_SEEN_KEY, '1');
+  } catch {
+    /* private mode: fine */
+  }
+}
+
 /**
  * Cinematic intro (Big Bang → cooling into the Earth → the camera dives into the map).
  * First visit only, never under prefers-reduced-motion, skippable (button, Escape), and
@@ -35,6 +43,7 @@ export function IntroGate() {
     if (seen() || prefersReducedMotion()) return;
     const start = () => {
       before.current = document.activeElement;
+      markSeen(); // first visit only, even when the tab closes mid-intro
       setPhase('on');
     };
     const ric = window.requestIdleCallback;
@@ -47,11 +56,7 @@ export function IntroGate() {
   }, []);
 
   const finish = useCallback(() => {
-    try {
-      localStorage.setItem(INTRO_SEEN_KEY, '1');
-    } catch {
-      /* private mode: fine */
-    }
+    markSeen();
     setPhase((p) => (p === 'on' ? 'out' : p));
     window.setTimeout(() => {
       setPhase('off');

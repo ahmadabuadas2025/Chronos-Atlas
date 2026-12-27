@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 0 of 480 reviewed
+- UI strings: 0 of 512 reviewed
 - Data strings: 1 of 3745 reviewed
 
 ## UI strings (messages/ar.json)
@@ -100,6 +100,14 @@ sets the entry back to unreviewed.
 | `map.today` | Today: {name} | اليوم: {name} |  |
 | `map.focusPlaces` | Places marked in the Islamic focus | أماكن مُعلَّمة في التركيز الإسلامي | Needs translation. |
 | `map.placeShownFrom` | Shown from {year} (earliest sourced date) | تظهر منذ {year} (أقدم تاريخ موثّق) |  |
+| `map.summaryLabel` | What the map shows | ما تعرضه الخريطة |  |
+| `map.summaryNone` | The map shows recorded history only (from 5000 BCE); choose a year to see its borders. | تعرض الخريطة التاريخ المدوَّن فقط (منذ ٥٠٠٠ ق.م)؛ اختر سنة لترى حدودها. |  |
+| `map.summaryHead` | Map at {time}: {count} drawn. | الخريطة في {time}: {count}. |  |
+| `map.summaryLargest` | Largest by area: {names}. | الأكبر مساحةً: {names}. |  |
+| `map.summaryWithCapital` | {name} (capital {capital}) | {name} (عاصمتها {capital}) |  |
+| `map.summaryMuslim` | Muslim-ruled, highlighted in green: {count}, among them {names}. | الدول التي حكمها مسلمون، مظلَّلة بالأخضر: {count}، منها {names}. |  |
+| `map.summaryRuling` | Ruling the country now: {names}. | تحكم البلد الآن: {names}. |  |
+| `map.summarySelected` | Selected: {name}. | المحدَّدة: {name}. |  |
 | `stats.label` | Key statistics | إحصاءات رئيسية |  |
 | `stats.population` | World population | سكان العالم |  |
 | `stats.millions` | ≈ {n} million | ≈ {n} مليون |  |
@@ -197,6 +205,8 @@ sets the entry back to unreviewed.
 | `timeline.animationsHint` | Decorative animation on or off (always off when your system asks for reduced motion) | تشغيل الحركة الزخرفية أو إيقافها (تبقى متوقفة إذا طلب نظامك تقليل الحركة) |  |
 | `timeline.latinDigits` | Latin digits (123) | أرقام لاتينية (123) |  |
 | `timeline.latinDigitsHint` | Show numbers with Latin digits instead of Arabic-Indic digits | عرض الأعداد بالأرقام اللاتينية بدل الأرقام العربية الهندية |  |
+| `timeline.markerCluster` | {count} markers: {names}. Zoom in to separate them | {count} علامات: {names}. قرّب العرض لفصلها | Needs translation. |
+| `timeline.latinDigitsName` | Latin digits | أرقام لاتينية | Needs translation. |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
 | `country.backToWorld` | Back to world | العودة إلى العالم | Needs translation. |
@@ -330,6 +340,12 @@ sets the entry back to unreviewed.
 | `count.searchResults.few` | {n} results | {n} نتائج |  |
 | `count.searchResults.many` | {n} results | {n} نتيجة |  |
 | `count.searchResults.other` | {n} results | {n} نتيجة |  |
+| `count.polities.zero` | no polities | لا دول |  |
+| `count.polities.one` | {n} polity | دولة واحدة |  |
+| `count.polities.two` | {n} polities | دولتان |  |
+| `count.polities.few` | {n} polities | {n} دول |  |
+| `count.polities.many` | {n} polities | {n} دولة |  |
+| `count.polities.other` | {n} polities | {n} دولة |  |
 | `time.ce` | {n} CE | {n} م | {n} is the year in Arabic-Indic digits, no grouping: ٦٣٢ م |
 | `time.bce` | {n} BCE | {n} ق.م | {n} is the year: ٥٠٠ ق.م |
 | `time.ah` | {n} AH | {n} هـ | Must be U+0647 U+0640 (heh, then tatweel). {n} is the Hijri year in Arabic-Indic digits. |
@@ -494,6 +510,22 @@ sets the entry back to unreviewed.
 | `story.pause` | Pause story | إيقاف القصة |  |
 | `story.close` | Close story | إغلاق القصة |  |
 | `story.note` | Each caption is the title and summary of the sourced record the step shows. | كل تعليق هو عنوان السجل الموثّق الذي تعرضه الخطوة وملخّصه. |  |
+| `seo.worldTitle` | The world in {time} | العالم في {time} |  |
+| `seo.worldDescription` | Empires, borders, cities and roads of the world in {time}, with the people and events of the time. Every fact carries its sources and how certain it is. | إمبراطوريات العالم وحدوده ومدنه وطرقه في {time}، مع أعلام ذلك الزمن وأحداثه. لكل معلومة مصادرها ودرجة اليقين فيها. |  |
+| `seo.countryTitle` | {country} in {time} | {country} في {time} |  |
+| `seo.countryDescription` | Who ruled the land of today’s {country} in {time}: territory, rulers, capital, population and events, each with its sources and certainty. | من حكم أرض {country} اليوم في {time}: الإقليم والحكّام والعاصمة والسكان والأحداث، ولكل منها مصادره ودرجة اليقين فيه. |  |
+| `seo.deepTimeTitle` | Deep time: {time} | الزمن السحيق: {time} |  |
+| `seo.deepTimeDescription` | From the Big Bang to 5000 BCE on one logarithmic scale: the Earth, life, the dinosaurs and the first humans, with published dates and their ranges. | من الانفجار العظيم إلى ٥٠٠٠ ق.م على مقياس لوغاريتمي واحد: الأرض والحياة والديناصورات وأوائل البشر، بتواريخها المنشورة ونطاقاتها. |  |
+| `seo.methodologyDescription` | The datasets behind Chronos Atlas, their licences, how certainty is shown and the known gaps in the data. | مجموعات البيانات التي يقوم عليها أطلس الزمن، وتراخيصها، وكيف تُعرض درجة اليقين، والثغرات المعروفة في البيانات. |  |
+| `seo.styleguideDescription` | The colours, type and components of Chronos Atlas in English and Arabic. | ألوان أطلس الزمن وخطوطه ومكوّناته بالعربية والإنجليزية. |  |
+| `seo.notFoundTitle` | Not found | غير موجود |  |
+| `seo.ogKind.world` | World | العالم |  |
+| `seo.ogKind.country` | Country | البلد |  |
+| `seo.ogKind.deepTime` | Deep time | الزمن السحيق |  |
+| `seo.ogLargest` | Largest polity | أكبر دولة |  |
+| `seo.ogRuling` | Ruled by | تحت حكم |  |
+| `seo.ogPopulation` | World population | سكان العالم |  |
+| `seo.ogPopulationValue` | about {n} million | نحو {n} مليون | Needs translation. |
 
 ## Data strings (data/*.json; key = table/id field)
 

@@ -1,5 +1,6 @@
 import { DISABLED_SOURCES } from '@/lib/flags';
 import type { Metadata } from 'next';
+import { ogImageUrl, pageMetadata } from '@/lib/seo/metadata';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
 import { Link } from '@/i18n/navigation';
@@ -12,9 +13,16 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params;
+  const locale = (await params).locale as Locale;
   const t = await getTranslations({ locale, namespace: 'methodology' });
-  return { title: `${t('title')} · Chronos Atlas` };
+  const s = await getTranslations({ locale, namespace: 'seo' });
+  return pageMetadata({
+    locale,
+    path: '/methodology',
+    title: t('title'),
+    description: s('methodologyDescription'),
+    image: ogImageUrl(locale, 'page', { title: t('title') }),
+  });
 }
 
 /** The datasets behind the map, with their licences, and how certainty is shown. */

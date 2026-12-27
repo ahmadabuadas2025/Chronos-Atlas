@@ -1,7 +1,7 @@
 'use client';
 
 import { visibleRegion } from '@/lib/map/regions';
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
+import { AnimatePresence, m, useReducedMotion } from 'motion/react';
 import { useLocale, useTranslations } from 'next-intl';
 import { memo, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { dirFor, type Locale } from '@/i18n/routing';
@@ -166,7 +166,7 @@ export function TopEvents() {
             />
           );
         })}
-        <motion.span
+        <m.span
           ref={nowRef}
           aria-hidden="true"
           data-testid="top-events-now"
@@ -249,7 +249,7 @@ const Cards = memo(function Cards({
           const hot = e.id === nearest;
           const when = eventStart(e);
           return (
-            <motion.li
+            <m.li
               key={e.id}
               className="min-w-0"
               initial={reduced ? false : { opacity: 0, y: RISE }}
@@ -292,7 +292,7 @@ const Cards = memo(function Cards({
                   {tc(`categories.${e.category}`)}
                 </span>
               </button>
-            </motion.li>
+            </m.li>
           );
         })}
       </AnimatePresence>

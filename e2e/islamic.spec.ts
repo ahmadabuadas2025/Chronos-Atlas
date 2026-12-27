@@ -24,9 +24,11 @@ const bands = (page: Page) =>
     .getByTestId('lane-islamic-eras')
     .locator('button[data-row]')
     .evaluateAll((els) =>
-      els.map((e) => {
+      // A group of narrow bands (24px targets) stands for each of its members.
+      els.flatMap((e) => {
         const r = e.getBoundingClientRect();
-        return [e.getAttribute('data-period'), Number(e.getAttribute('data-row')), r.left, r.right];
+        const ids = e.getAttribute('data-members')?.split(' ') ?? [e.getAttribute('data-period')];
+        return ids.map((id) => [id, Number(e.getAttribute('data-row')), r.left, r.right]);
       }),
     );
 

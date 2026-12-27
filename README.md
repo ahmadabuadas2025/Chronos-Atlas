@@ -4,12 +4,20 @@ A bilingual (English + Arabic) interactive world-history simulator, from the Big
 One global timeline drives a map of civilizations, empires, borders, trade routes and stats, plus a Chronicle
 of events, primary sources and key figures. Every fact shows its certainty and sources.
 
-**Status:** phase 13 (Arabic/RTL polish) done: search finds people and the 200 priority places in
+**Status:** phase 14 (performance, accessibility, SEO) done: first-load JS is 226–228 kB gzipped
+on the map pages (was ~540 kB; CI fails over 250 kB), axe finds no WCAG A/AA issue on any page in
+either language, every timeline button is at least 24 px, the map has a text summary for screen
+readers, and each page has localized titles, descriptions, canonical URLs with the time and focus,
+hreflang, a sitemap and a share image drawn for its moment and country (Arabic shaped with
+HarfBuzz). Lighthouse (local build): accessibility 97–100, best practices 100, SEO 92–100,
+performance 88–97 on desktop but 36–68 on mobile (the map and the intro; see CLAUDE.md).
+Phase 13 (Arabic/RTL polish): search finds people and the 200 priority places in
 either script (hamza, ta marbuta, alef maqsura, vowel marks and tatweel do not matter; "al-Qahira"
 finds القاهرة), every number in Arabic uses Arabic-Indic digits with a setting for Latin digits,
 directional icons mirror in Arabic, a lint rule rejects left/right CSS, Arabic line heights come
 from the fonts' measured boxes, and every page is screenshot in Arabic at 375, 768, 1280 and
 1920 px with an overlap test (`docs/screenshots/ar-sweep/`).
+
 Phase 12 (animation pass and story mode): borders morph part by part (plans
 precomputed at build), Play drifts the camera towards the biggest change and sends an ink wave
 from the capital of a polity that gains land, travellers glow along the sourced roads (deck.gl),
@@ -66,7 +74,10 @@ npm run dev        # http://localhost:3000 -> /en
 | `node scripts/data/fetch-event-places.mjs`                               | Event locations from Wikidata (P625, else P276 → P625; conflicts left empty)                                                                                          |
 | `node scripts/data/fetch-figure-sitelinks.mjs`                           | Wikidata sitelink counts for figures (orders the Key figures panel)                                                                                                   |
 | `npm run i18n`                                                           | Sync `messages/ar.json` and regenerate the review sheet                                                                                                               |
-| `npm run test:e2e`                                                       | Playwright end-to-end tests (run `npm run build` first)                                                                                                               |
+| `npm run test:e2e`                                                       | Playwright end-to-end tests, chromium project (run `npm run build` first; CI runs them in 4 shards)                                                                   |
+| `npm run test:perf`                                                      | Frame-time tests (needs a GPU; run locally before each phase report)                                                                                                  |
+| `npm run budget`                                                         | First-load JS per route, gzipped; fails over 250 kB (after `npm run build`)                                                                                           |
+| `node scripts/perf/lighthouse.mjs [baseUrl]`                             | Lighthouse mobile + desktop on four pages (set `CHROME_PATH`); scores in `docs/lighthouse/`                                                                           |
 | `E2E_VIDEOS=1 npx playwright test e2e/videos.spec.ts --project=chromium` | Record the short animation videos in `docs/videos/` (one per effect, EN + AR where text animates)                                                                     |
 
 ## Routes and shareable URLs

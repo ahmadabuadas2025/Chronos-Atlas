@@ -14,7 +14,9 @@ import { useMapMeta } from '@/lib/map/useMapMeta';
 import { useAtlas } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
 import { toPosition } from '@/lib/time/scale';
+import { hitGroups } from '@/lib/time/hitGroups';
 import { toViewFraction, type View } from '@/lib/time/view';
+import { LaneGroup } from './LaneGroup';
 
 /** Row height in px: a 17px text line over a mark line. */
 export const LANE_ROW = 24;
@@ -51,12 +53,15 @@ export const FigureLane = memo(function FigureLane({
   width,
   locale,
   measure,
+  onZoomTo,
 }: {
   kind: 'prophets' | 'rulers';
   view: View;
   width: number;
   locale: Locale;
   measure: (text: string) => number;
+  /** Zoom the timeline to [from, to] (positions 0..1): used by grouped narrow items. */
+  onZoomTo?: (from: number, to: number) => void;
 }) {
   const t = useTranslations('figures.lanes');
   const tc = useTranslations('chronicle');
@@ -108,7 +113,17 @@ export const FigureLane = memo(function FigureLane({
       })),
       rows,
     );
-    return xs.map((x) => ({ ...x, ...stack.get(x.it.id)! }));
+    const stacked = xs.map((x) => {
+      const st = stack.get(x.it.id)!;
+      return {
+        ...x,
+        ...st,
+        x0: st.label ? Math.min(x.lx, x.m0) : x.m0,
+        x1: st.label ? Math.max(x.lx + x.lw, x.m1) : x.m1,
+      };
+    });
+    // Every button at least 24px wide; narrow neighbours share a group button.
+    return hitGroups(stacked, width);
     // label() depends on locale and messages only.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lane, byId, view, width, measure, rows, locale]);
@@ -149,15 +164,40 @@ export const FigureLane = memo(function FigureLane({
         aria-label={title ?? undefined}
         data-undated={lane?.undated ?? 0}
       >
-        {placed.map((p) => {
+        {placed.map((unit) => {
+          if (unit.items.length > 1)
+            return (
+              <LaneGroup
+                key={`group-${unit.items.map((x) => x.it.id).join('-')}`}
+                unit={{
+                  ...unit,
+                  items: unit.items.map((x) => ({
+                    ...x,
+                    id: x.it.figureId,
+                    color:
+                      kind === 'rulers' && x.it.polityId
+                        ? colors[meta?.polities[x.it.polityId]?.[2] ?? 'gold']
+                        : colors.goldBright,
+                    name: describe(x.it, x.text),
+                    p0: yearPos(x.it.start),
+                    p1: yearPos(x.it.end),
+                  })),
+                }}
+                rowHeight={LANE_ROW}
+                markTop={MARK_TOP}
+                locale={locale}
+                onZoomTo={onZoomTo}
+              />
+            );
+          const p = unit.items[0]!;
           const color =
             kind === 'rulers' && p.it.polityId
               ? colors[meta?.polities[p.it.polityId]?.[2] ?? 'gold']
               : colors.goldBright;
           const top = p.row * LANE_ROW;
           const name = describe(p.it, p.text);
-          const x0 = p.label ? Math.min(p.lx, p.m0) : p.m0;
-          const x1 = p.label ? Math.max(p.lx + p.lw, p.m1) : Math.max(p.m1, p.m0 + 12);
+          const x0 = unit.x0;
+          const x1 = unit.x1;
           return (
             <li
               key={p.it.id}

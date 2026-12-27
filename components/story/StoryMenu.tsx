@@ -29,9 +29,14 @@ export function StoryMenu() {
   const list = useRef<HTMLUListElement>(null);
   const onDeep = pathname.includes('deep-time');
 
+  const loaded = stories !== null;
+  // Focus the first story on open, or as soon as the list arrives if it was still loading.
+  useEffect(() => {
+    if (open && loaded) list.current?.querySelector<HTMLButtonElement>('button')?.focus();
+  }, [open, loaded]);
+
   useEffect(() => {
     if (!open) return;
-    list.current?.querySelector<HTMLButtonElement>('button')?.focus();
     const close = (e: MouseEvent) => {
       if (!list.current?.parentElement?.contains(e.target as Node)) setOpen(false);
     };

@@ -1,0 +1,33 @@
+# Checks on every push and pull request: lint, types, catalogs, data validation, unit tests,
+# then a production build and the first-load JS budget (scripts/perf/bundle-budget.mjs:
+# world, country and deep-time pages <= 250 kB gzipped; the job fails when one is over).
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - name: Build
+        # Border files are not needed to measure the bundles: a CDN URL skips building them
+        # (no request is made to it during the build).
+        env:
+          DATA_CDN_URL: https://data.invalid
+        run: npm run build
+      - name: First-load JS budget
+        run: npm run budget

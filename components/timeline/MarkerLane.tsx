@@ -17,6 +17,8 @@ export type { TimelineMarker };
 const ago = (yearsAgo: number): TimePoint => ({ kind: 'ago', yearsAgo });
 const clamp01 = (f: number) => Math.min(1, Math.max(0, f));
 const pct = (f: number) => `${f * 100}%`;
+/** Smallest target and spacing, in CSS px (WCAG 2.5.8). */
+const MIN_TARGET = 24;
 
 /** A published range drawn on the track, clamped so it never runs past either end of the view. */
 function Whisker({ view, b, testId }: { view: View; b: LaneBound; testId: string }) {
@@ -57,6 +59,7 @@ export function MarkerLane({
   width,
   locale,
   onSelect,
+  onZoomTo,
 }: {
   markers: TimelineMarker[];
   view: View;
@@ -64,19 +67,36 @@ export function MarkerLane({
   width: number;
   locale: Locale;
   onSelect: (t: TimePoint) => void;
+  /** Zoom the timeline so the track positions [from, to] fill the view (clusters). */
+  onZoomTo?: (from: number, to: number) => void;
 }) {
   const t = useTranslations('timeline');
   const [active, setActive] = useState<string | null>(null);
   const baseId = useId();
-  const fs = markers.map((m) => toViewFraction(view, toPosition(ago(m.start.value))));
-  const xs = fs.map((f) => f * width);
-  /** Hit-area width: 44px, narrowed to the space between neighbours (min 16px). */
-  const hitWidth = (i: number) => {
-    const gaps = [xs[i - 1], xs[i + 1]]
+  const ps = markers.map((m) => toPosition(ago(m.start.value)));
+  const fs = ps.map((p) => toViewFraction(view, p));
+  // Targets are at least 24px apart (WCAG 2.5.8): markers closer than that on screen merge
+  // into one numbered button that zooms the timeline in until they separate.
+  const visible = markers
+    .map((_, i) => i)
+    .filter((i) => fs[i]! >= 0 && fs[i]! <= 1)
+    .sort((a, b) => fs[a]! - fs[b]!);
+  const groups: number[][] = [];
+  for (const i of visible) {
+    const g = groups[groups.length - 1];
+    if (g && (fs[i]! - fs[g[g.length - 1]!]!) * width < MIN_TARGET) g.push(i);
+    else groups.push([i]);
+  }
+  const centre = (g: number[]) => g.reduce((s, i) => s + fs[i]!, 0) / g.length;
+  const cx = groups.map((g) => centre(g) * width);
+  /** Hit-area width: 44px, narrowed to the space between neighbours (min 24px). */
+  const hitWidth = (k: number) => {
+    const gaps = [cx[k - 1], cx[k + 1]]
       .filter((x): x is number => x !== undefined)
-      .map((x) => Math.abs(x - xs[i]!));
-    return Math.max(16, Math.min(44, ...gaps));
+      .map((x) => Math.abs(x - cx[k]!));
+    return Math.max(MIN_TARGET, Math.min(44, ...gaps));
   };
+  const singles = new Map(groups.flatMap((g, k) => (g.length === 1 ? [[g[0]!, k]] : [])));
 
   return (
     <div className="relative">
@@ -110,10 +130,44 @@ export function MarkerLane({
       </div>
 
       <ul className="relative h-full" aria-label={t('laneMarkers')}>
+        {groups.map((g, k) => {
+          if (g.length === 1) return null;
+          const hit = hitWidth(k);
+          const names = g.map((i) => markers[i]!.label[locale]).join(locale === 'ar' ? '\u060C ' : ', ');
+          const from = Math.min(...g.map((i) => ps[i]!));
+          const to = Math.max(...g.map((i) => ps[i]!));
+          return (
+            <li
+              key={`cluster-${g.map((i) => markers[i]!.id).join('-')}`}
+              data-marker
+              className="absolute inset-y-0 w-0"
+              style={{ insetInlineStart: pct(centre(g)) }}
+            >
+              <button
+                type="button"
+                className="t-caption absolute top-0 grid h-11 place-items-center text-(--accent-strong)"
+                style={{ width: hit, marginInlineStart: -hit / 2 }}
+                aria-label={t('markerCluster', { count: formatNumber(g.length, locale), names })}
+                title={names}
+                onClick={() => onZoomTo?.(from, to)}
+                data-testid="marker-cluster"
+                data-count={g.length}
+              >
+                <span
+                  aria-hidden="true"
+                  className="grid size-5 place-items-center rounded-full border border-gold bg-obsidian leading-none"
+                >
+                  {formatNumber(g.length, locale)}
+                </span>
+              </button>
+            </li>
+          );
+        })}
         {markers.map((m, i) => {
-          const hit = hitWidth(i);
+          const k = singles.get(i);
+          if (k === undefined) return null;
+          const hit = hitWidth(k);
           const f = fs[i]!;
-          if (f < 0 || f > 1) return null;
           const open = active === m.id;
           const tipId = `${baseId}-${m.id}`;
           const start = formatTime(ago(m.start.value), locale);

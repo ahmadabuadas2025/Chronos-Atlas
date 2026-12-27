@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { ogImageUrl, pageMetadata } from '@/lib/seo/metadata';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { ReactNode } from 'react';
 import { Button } from '@/components/ui/Button';
@@ -33,9 +34,17 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'styleguide' });
-  return { title: t('title'), robots: { index: false } };
+  const l = (await params).locale as Locale;
+  const t = await getTranslations({ locale: l, namespace: 'styleguide' });
+  const s = await getTranslations({ locale: l, namespace: 'seo' });
+  return pageMetadata({
+    locale: l,
+    path: '/styleguide',
+    title: t('title'),
+    description: s('styleguideDescription'),
+    image: ogImageUrl(l, 'page', { title: t('title') }),
+    noindex: true,
+  });
 }
 
 /** "4.50:1" / "٤٫٥٠:١" */
@@ -206,7 +215,8 @@ export default async function StyleguidePage({ params }: { params: Promise<{ loc
                 <tr key={`${p.fg}-${p.bg}-${p.use}`}>
                   <td className="border-b border-(--line) p-2">
                     <span
-                      className="me-2 inline-block border border-(--line) px-2"
+                      // Large-text pairings (3:1) are shown at large-text size (24px), as rated.
+                      className={`me-2 inline-block border border-(--line) px-2 ${p.use === 'large-text' ? 'text-[1.5rem]' : ''}`}
                       style={{ color: colors[p.fg], backgroundColor: colors[p.bg] }}
                       aria-hidden="true"
                     >

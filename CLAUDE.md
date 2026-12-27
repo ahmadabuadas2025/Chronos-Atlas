@@ -56,24 +56,24 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 
 ## Phases
 
-| #   | Phase                                                                     | Status |
-| --- | ------------------------------------------------------------------------- | ------ |
-| 0   | Setup: CLAUDE.md, tooling, .gitignore, .env.example                       | done   |
-| 1   | Scaffold: routes, Zustand + URL sync, shell, next-intl + RTL              | done   |
-| 2   | Design system + /styleguide                                               | done   |
-| 3   | Time scale + timeline (`/lib/time/scale.ts`, tests)                       | done   |
-| 4   | Data layer: Zod schemas, loaders, seed scripts, validation, first dataset | done   |
-| 5   | World map: styles, polities, morphing, certainty, layers                  | done   |
-| 6   | Chronicle sidebar                                                         | done   |
-| 7   | Key figures + Prophets/Rulers lanes                                       | done   |
-| 8   | Top events window                                                         | done   |
-| 9   | Country view                                                              | done   |
-| 10  | Deep time view + sacred lane + cinematic intro                            | done   |
-| 11  | Islamic focus + Hijri                                                     | done   |
-| 12  | Advanced animation pass + story mode                                      | done   |
-| 13  | Arabic/RTL polish (search normalization, digits, mirroring)               | done   |
-| 14  | Performance, a11y, SEO (Lighthouse ≥ 90, axe, OG images)                  | todo   |
-| 15  | Deploy + Methodology page                                                 | todo   |
+| #   | Phase                                                                     | Status                                |
+| --- | ------------------------------------------------------------------------- | ------------------------------------- |
+| 0   | Setup: CLAUDE.md, tooling, .gitignore, .env.example                       | done                                  |
+| 1   | Scaffold: routes, Zustand + URL sync, shell, next-intl + RTL              | done                                  |
+| 2   | Design system + /styleguide                                               | done                                  |
+| 3   | Time scale + timeline (`/lib/time/scale.ts`, tests)                       | done                                  |
+| 4   | Data layer: Zod schemas, loaders, seed scripts, validation, first dataset | done                                  |
+| 5   | World map: styles, polities, morphing, certainty, layers                  | done                                  |
+| 6   | Chronicle sidebar                                                         | done                                  |
+| 7   | Key figures + Prophets/Rulers lanes                                       | done                                  |
+| 8   | Top events window                                                         | done                                  |
+| 9   | Country view                                                              | done                                  |
+| 10  | Deep time view + sacred lane + cinematic intro                            | done                                  |
+| 11  | Islamic focus + Hijri                                                     | done                                  |
+| 12  | Advanced animation pass + story mode                                      | done                                  |
+| 13  | Arabic/RTL polish (search normalization, digits, mirroring)               | done                                  |
+| 14  | Performance, a11y, SEO (Lighthouse ≥ 90, axe, OG images)                  | done (mobile perf < 90, see phase 14) |
+| 15  | Deploy + Methodology page                                                 | todo                                  |
 
 ## Code map
 
@@ -95,7 +95,7 @@ Map: ocean `#18232a` + graticule, land `#3a3125`, bronze coasts, polities at 70%
 - `lib/i18n/catalog.ts`: `ui(key)` → `{en, ar}`, `uiText`, `countForms`; `arMessages` (the Arabic projection given to next-intl).
 - `scripts/i18n.mjs`: `npm run i18n` syncs `messages/ar.json` with `en.json` (new/changed English → `reviewed: false`) and writes `docs/arabic-review.md`; `--check` fails if either is stale.
 - `/[locale]/styleguide`: every token and component in EN + AR, on dark and parchment, with contrast ratios.
-- Scripts: `npm run dev | build | lint | typecheck | test | check | validate:data`; `npm run test:e2e` (Playwright, needs `npm run build` first).
+- Scripts: `npm run dev | build | lint | typecheck | test | check | validate:data | budget`; `npm run test:e2e` (Playwright chromium project, needs `npm run build` first); `npm run test:perf` (frame-time specs, local only, before each phase report).
 
 ## URL format
 
@@ -239,10 +239,26 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 
 ## Test runs and perf
 
+- Local runs use 2 workers and one production server (`reuseExistingServer`); start `npx next start -p 3100` yourself to share it between runs.
 - Each Playwright run writes to `test-results/<run id>/` (traces, videos and screenshots of failures, `results.json`); nothing is overwritten. Set `E2E_RUN_ID` to name a run.
 - The `perf` project records **no video and no trace screenshots**: screen capture runs every frame and was itself the cause of failed frame-time runs. Scrub test assertions: median < 18 ms, ≤ 20% of frames over 20 ms, p95 ≤ 34 ms (at most one missed vsync), no long task > 100 ms. Frame times snap to 16.7 / 33.3 ms, so a p90 limit flipped between runs. The Chronicle burst test times its key presses inside the page.
 - This development machine has ~12 GB RAM and often < 2 GB free; perf numbers vary a lot with memory pressure. Run perf tests with the browser and other apps closed.
 - Perf (2026-12-19, apps closed): 20 × 4 perf specs, one worker, no video/screenshots: 80/80 passed, so they stay in the default suite.
+
+## Performance, accessibility, SEO (phase 14)
+
+- **Bundles**: MapLibre (and its CSS) is a dynamic import of `components/map/controller.ts` from `WorldMap`; Motion uses `LazyMotion` + `m.*` (`components/shell/MotionProvider.tsx`, `lib/motion/features.ts`); the client gets only the Arabic strings (`messages/ar.strings.json`, written by `npm run i18n`, not the review metadata). three.js (intro), deck.gl and GSAP were already on demand; the review page and styleguide are separate routes. `npm run budget` (`scripts/perf/bundle-budget.mjs`): first-load JS per route, gzip -9 of the build manifest's chunks, nomodule polyfills reported apart; fails over 250 kB for world, country, deep time, methodology, styleguide. Now: world 226 kB, country 226 kB, deep time 228 kB, methodology/styleguide ~120 kB (was ~540 kB).
+- **CI** (`.github/workflows/ci.yml`): check + build (`DATA_CDN_URL=https://data.invalid`, no border files) + budget. **e2e** (`.github/workflows/e2e.yml`): one build job (border files from the cached Cliopatria download), then 4 shards of the chromium project; failures upload `test-results/shard-N/` (traces, videos, screenshots). Perf specs are not run in CI (no GPU).
+- **Local runs**: `workers: 2` (more crashed the browsers on this 12 GB machine); one `next start` reused for the run; contexts opened by hand close in `finally`.
+- **Layout shift**: the shell grid has a `minmax(0,1fr)` column (before the fonts loaded the header widened it: CLS 0.22 on desktop). The map's credit line never changes size; dataset credits get their own line.
+- **Targets (WCAG 2.5.8)**: every timeline button is ≥ 24px wide. `lib/time/hitGroups.ts` (pure, tested): per lane row a narrow item grows into free space, else merges with its nearest neighbour into a group button (`components/timeline/LaneGroup.tsx`: each member's mark, "+N", names all, zooms the view to them; `data-lane-group`, `data-members`); overlapping items are trimmed first. Deep-time markers closer than 24px form `marker-cluster` buttons (zoom in); `clusterMarkers` merges groups whose centres come within the gap. Lane buttons carry `data-marker` so the track never starts a scrub under them.
+- **Label in name (2.5.3)**: the language link, key-figure rows and the Latin-digits button use their visible text as the start of the accessible name (extra words in `sr-only`).
+- **Map for screen readers**: `lib/map/summary.ts` `mapSummary()` (tested): moment (Hijri in Islamic focus), polities drawn (`count.polities`, Arabic plural forms), the five largest with their capitals at t, Muslim-ruled ones in Islamic focus, the polities ruling the country (country view), the selection; in a visually hidden `role="region"` beside the canvas (`data-testid="map-summary"`).
+- **Story menu**: focus moves to the first story when the menu opens, or as soon as the list loads.
+- **SEO**: `lib/seo/site.ts` `siteUrl()` (`NEXT_PUBLIC_SITE_URL`, else Vercel's production/deployment URL, else localhost:3000); `lib/seo/metadata.ts` `pageMetadata()` per page: localized title (`%s · أطلس الزمن / Chronos Atlas` template) and description (`seo.*` messages), canonical **with `t` and `focus`** (`serializeUrlState`), hreflang en/ar/x-default, Open Graph + Twitter card with the page's OG image; styleguide and review `noindex`. `htmlLimitedBots: /.*/` in `next.config.ts` keeps metadata in `<head>` for every client (Next 15 otherwise streams it into `<body>`). `app/sitemap.ts`: world, deep time, methodology, the 10 countries and the key moments (`lib/seo/moments.ts`: start of every published event of importance ≥ 4, one per moment; deep-time ones on the deep-time page), each in both languages with alternates (60 URLs). `app/robots.ts`: everything but `/api/` (except `/api/og`) and `/review`.
+- **OG images** `app/api/og/route.tsx` (nodejs; `?locale&kind=world|country|deep-time|page&t&focus&iso&title`, cached a day / a week at the CDN): 1200×630 PNG, text column + picture mirrored in Arabic. World: land, capitals of the 40 largest polities, the largest polity and world population at t (never interpolated). Country: the modern border, the capital, the ruling polity at t. Deep time: the log scale with the eon/era bands from the data, a dot per event and the moment (`lib/og/deepSvg.ts`). Text is shaped by HarfBuzz (`harfbuzzjs`, `lib/og/text.ts`: Arabic words right to left, numbers as left-to-right islands, a range keeps its first number on the right like Unicode bidi; tested) into SVG paths, rasterised by `@resvg/resvg-js` (Satori cannot join Arabic). Fonts `assets/og-fonts/` (OFL: Cinzel, Cormorant Garamond Latin subsets; Amiri, Reem Kufi with their contextual GSUB lookups (types 5 and 6) emptied, left from the Satori attempt; HarfBuzz joins the letters without them, and the images match Chromium's rendering), built by `scripts/fonts/build_digit_fonts.py` (`build_og`).
+- **Lighthouse** `scripts/perf/lighthouse.mjs [baseUrl] [--out dir]` (Lighthouse 12, mobile + desktop on /en, /ar, /en/country/egy?t=632, /en/deep-time?t=-66Ma; set `CHROME_PATH`); reports in `docs/lighthouse/<out>/<host>/`, only `summary.json` committed. Local production build (2026-12-27): accessibility 97–100, best practices 100, SEO 92–100 (world pages: the local canonical points at :3000 while the server runs on :3100); performance desktop 88–97, mobile 36–68.
+- **Tests**: `e2e/a11y.spec.ts` (axe WCAG 2.0/2.1/2.2 A+AA on world, country, deep time, methodology, styleguide (EN + AR) and the Arabic 404; a keyboard-only path: skip link, slider, map polity list, Chronicle tabs, story menu → player → Escape; the map summary EN + AR); `lib/seo/seo.test.ts`, `lib/og/text.test.ts`, `lib/time/hitGroups.test.ts`.
 
 ## Data CDN and deploy
 
@@ -261,14 +277,13 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 
 - The Arabic UI copy was written by Claude; the owner (a native speaker) reviews it via `docs/arabic-review.md` and sets `reviewed: true` in `messages/ar.json`.
 - Recorded-history era boundaries are conventional and Eurasia-centred (they only shape the scale); revisit with regional era lanes.
-- Client components that format time import the message catalog (both JSON files, ~10 kB gzipped); trim in phase 14.
 - `next build` lists `/[locale]` and `/deep-time` as SSG (●), but they read `searchParams` and render per request (verified: server HTML contains the URL's year).
 - Silk Road / Indian Ocean routes: no sourced dataset (owner to choose). City populations: SEDAC file pending from the owner; then map its Certainty codes and import.
 - al-Ṯurayyā data is georeferenced from Cornu's atlas; its licence excludes "source-derived material" unless otherwise noted. Owner to confirm the reading in `docs/data-gaps.md`.
 - ~10,100 place names (Pleiades, Pažout) have no Arabic; they render in English with an "EN" marker. 1,073 Pleiades places use unreviewed Wikidata labels. City labels are not drawn on the map yet (tooltips only).
 - Prophets lane: only Muhammad ﷺ has dates; Adam, Nuh, Ibrahim, Musa and Isa (peace be upon them) are undated and not placed (their place is the deep-time sacred lane, phase 10).
 - Chronicle: event `place` is still null everywhere, so events are not drawn on the map; most religious records stay hidden until approved.
-- `/[locale]` first-load JS is ~508 kB (501 kB before phase 12; MapLibre is ~1 MB raw of it); deck.gl and GSAP load on demand. Consider `next/dynamic` for the map in phase 14.
+- Mobile Lighthouse performance is below 90 on the map pages (local: world 36–39, country 43, deep time 68; desktop 88–97). Costs at 4× CPU with software WebGL: MapLibre ~2.7–4.1 s scripting, the first-visit intro's three.js ~1.3–1.9 s, the Next/React runtime ~1.3–2 s. Options for the owner: a static map poster until first interaction (same borders, MapLibre loaded on demand), and an opt-in intro.
 - Detail zooms prefetch only the next century index, not the snapshot files.
 - Polity labels sit at Cliopatria's most-interior point of the snapshot; they don't follow a morph mid-animation.
 - Next 15's bundled postcss is pinned via `overrides` to clear advisories (`npm audit --omit=dev` is clean).

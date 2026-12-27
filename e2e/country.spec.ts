@@ -113,10 +113,10 @@ for (const locale of ['en', 'ar'] as const) {
     const shown = await page.evaluate(() => {
       const lane = document.querySelector('[data-testid="lane-periods"]')!;
       const bands = lane.querySelectorAll('[data-period]').length;
-      const grouped = [...lane.querySelectorAll<HTMLElement>('[data-period-more]')].reduce(
-        (n, el) => n + Number(el.dataset.periodMore),
-        0,
-      );
+      // "+N" bands and 24px-target groups (lib/time/hitGroups.ts) count what they stand for.
+      const grouped = [
+        ...lane.querySelectorAll<HTMLElement>('[data-period-more], [data-lane-group]'),
+      ].reduce((n, el) => n + Number(el.dataset.periodMore ?? el.dataset.laneGroup), 0);
       const rows = [...lane.querySelectorAll<HTMLElement>('button[data-row]')].map((el) =>
         Number(el.dataset.row),
       );

@@ -1,3 +1,5 @@
+import type { Metadata } from 'next';
+import { ogImageUrl, pageMetadata, timeForTitle } from '@/lib/seo/metadata';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { DeepTimeScale } from '@/components/deepTime/DeepTimeScale';
 import { SacredLane } from '@/components/deepTime/SacredLane';
@@ -11,6 +13,30 @@ import { serializeTime } from '@/lib/url/state';
 
 /** The deep-time view opens at the Big Bang unless the URL names a moment. */
 const BIG_BANG = { kind: 'ago', yearsAgo: 13_800_000_000 } as const;
+
+export async function generateMetadata({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<SearchParamsRecord>;
+}): Promise<Metadata> {
+  const locale = (await params).locale as Locale;
+  const raw = await searchParams;
+  const parsed = await initialStateFrom(Promise.resolve(raw));
+  // Without `t` the page redirects to the Big Bang: describe that moment.
+  const state = raw.t === undefined ? { ...parsed, time: BIG_BANG } : parsed;
+  const t = await getTranslations({ locale, namespace: 'seo' });
+  const time = timeForTitle(state, locale);
+  return pageMetadata({
+    locale,
+    path: '/deep-time',
+    state,
+    title: t('deepTimeTitle', { time }),
+    description: t('deepTimeDescription'),
+    image: ogImageUrl(locale, 'deep-time', { state }),
+  });
+}
 
 export default async function DeepTimePage({
   params,

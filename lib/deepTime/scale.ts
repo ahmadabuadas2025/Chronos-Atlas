@@ -68,8 +68,9 @@ export interface Placed<M> {
 }
 
 /**
- * Group markers whose positions (px) lie within `gap` of the group's first one. A group of
- * one is a marker; larger groups are clusters. Off-screen markers are left out.
+ * Group markers whose positions (px) lie within `gap` of the group's first one, then merge
+ * groups whose centres are closer than `gap`. A group of one is a marker; larger groups are
+ * clusters. Off-screen markers are left out.
  */
 export function clusterMarkers<M>(
   items: readonly M[],
@@ -81,19 +82,27 @@ export function clusterMarkers<M>(
     .map((m) => ({ m, x: xOf(m) }))
     .filter((p) => p.x >= -1 && p.x <= width + 1)
     .sort((a, b) => a.x - b.x);
-  const out: Placed<M>[] = [];
-  let first = -Infinity;
+  const groups: { lo: number; hi: number; items: M[] }[] = [];
   for (const p of on) {
-    const last = out[out.length - 1];
-    if (last && p.x - first < gap) {
+    const last = groups[groups.length - 1];
+    if (last && p.x - last.lo < gap) {
       last.items.push(p.m);
-      last.x = (first + p.x) / 2;
-    } else {
-      out.push({ x: p.x, items: [p.m] });
-      first = p.x;
-    }
+      last.hi = p.x;
+    } else groups.push({ lo: p.x, hi: p.x, items: [p.m] });
   }
-  return out;
+  // A group sits at the middle of its members, which can bring it within `gap` of the next:
+  // merge until every centre is at least `gap` from its neighbours (44px buttons then leave
+  // each other a 24px target, WCAG 2.5.8).
+  const mid = (g: { lo: number; hi: number }) => (g.lo + g.hi) / 2;
+  for (let k = 0; k + 1 < groups.length; ) {
+    const a = groups[k]!;
+    const b = groups[k + 1]!;
+    if (mid(b) - mid(a) < gap) {
+      groups.splice(k, 2, { lo: a.lo, hi: b.hi, items: [...a.items, ...b.items] });
+      k = Math.max(0, k - 1);
+    } else k++;
+  }
+  return groups.map((g) => ({ x: mid(g), items: g.items }));
 }
 
 /** A "nice" step (1, 2 or 5 × 10^k) near `raw`. */

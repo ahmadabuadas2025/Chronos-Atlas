@@ -25,19 +25,22 @@ const DEFAULT_YEAR_AR = '١٠٠٠'; // DEFAULT_TIME is 1000 CE
 test.describe('first paint uses the URL state', () => {
   test('server HTML already shows the year from the URL (no JS)', async ({ browser }) => {
     const context = await browser.newContext({ javaScriptEnabled: false });
-    const page = await context.newPage();
-    await page.goto(URL);
+    try {
+      const page = await context.newPage();
+      await page.goto(URL);
 
-    const label = page.getByTestId('chronicle-time');
-    await expect(label).toHaveText(EXPECTED);
-    await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
-    await expect(page.getByRole('button', { name: 'التاريخ الإسلامي' }).first()).toHaveAttribute(
-      'aria-pressed',
-      'true',
-    );
-    // Rendered text only: the message catalog in the page data legitimately contains ١٠٠٠.
-    expect(await page.locator('body').innerText()).not.toContain(DEFAULT_YEAR_AR);
-    await context.close();
+      const label = page.getByTestId('chronicle-time');
+      await expect(label).toHaveText(EXPECTED);
+      await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+      await expect(page.getByRole('button', { name: 'التاريخ الإسلامي' }).first()).toHaveAttribute(
+        'aria-pressed',
+        'true',
+      );
+      // Rendered text only: the message catalog in the page data legitimately contains ١٠٠٠.
+      expect(await page.locator('body').innerText()).not.toContain(DEFAULT_YEAR_AR);
+    } finally {
+      await context.close();
+    }
   });
 
   test('Latin-digits setting (cookie): the server marks the page and the first paint draws Latin digits (no JS)', async ({
@@ -45,30 +48,36 @@ test.describe('first paint uses the URL state', () => {
     baseURL,
   }) => {
     const context = await browser.newContext({ javaScriptEnabled: false });
-    await context.addCookies([{ name: 'chronos-digits', value: 'latn', url: baseURL! }]);
-    const page = await context.newPage();
-    await page.goto(URL);
+    try {
+      await context.addCookies([{ name: 'chronos-digits', value: 'latn', url: baseURL! }]);
+      const page = await context.newPage();
+      await page.goto(URL);
 
-    await expect(page.locator('html')).toHaveAttribute('data-digits', 'latn');
-    const label = page.getByTestId('chronicle-time');
-    await expect(label).toHaveText(EXPECTED); // the text is unchanged without scripts...
-    // ...but every digit is drawn by the Latin-glyph digit font (Chromium reports the fonts it
-    // used for the label's text).
-    const fonts = await renderedFonts(page, '[data-testid="chronicle-time"]');
-    const digits = [...EXPECTED].filter((c) => /[٠-٩]/.test(c)).length;
-    // (At least one glyph per digit: nested nodes can be counted more than once.)
-    expect(fonts['Chronos Digits Reem Kufi']).toBeGreaterThanOrEqual(digits);
-    await context.close();
+      await expect(page.locator('html')).toHaveAttribute('data-digits', 'latn');
+      const label = page.getByTestId('chronicle-time');
+      await expect(label).toHaveText(EXPECTED); // the text is unchanged without scripts...
+      // ...but every digit is drawn by the Latin-glyph digit font (Chromium reports the fonts it
+      // used for the label's text).
+      const fonts = await renderedFonts(page, '[data-testid="chronicle-time"]');
+      const digits = [...EXPECTED].filter((c) => /[٠-٩]/.test(c)).length;
+      // (At least one glyph per digit: nested nodes can be counted more than once.)
+      expect(fonts['Chronos Digits Reem Kufi']).toBeGreaterThanOrEqual(digits);
+    } finally {
+      await context.close();
+    }
   });
 
   test('without the cookie, Arabic-Indic digits are drawn as such (no JS)', async ({ browser }) => {
     const context = await browser.newContext({ javaScriptEnabled: false });
-    const page = await context.newPage();
-    await page.goto(URL);
-    await expect(page.locator('html')).toHaveAttribute('data-digits', 'arab');
-    const fonts = await renderedFonts(page, '[data-testid="chronicle-time"]');
-    expect(Object.keys(fonts).some((f) => f.startsWith('Chronos Digits'))).toBe(false);
-    await context.close();
+    try {
+      const page = await context.newPage();
+      await page.goto(URL);
+      await expect(page.locator('html')).toHaveAttribute('data-digits', 'arab');
+      const fonts = await renderedFonts(page, '[data-testid="chronicle-time"]');
+      expect(Object.keys(fonts).some((f) => f.startsWith('Chronos Digits'))).toBe(false);
+    } finally {
+      await context.close();
+    }
   });
 
   test('the label never shows the default year while hydrating', async ({ page }) => {

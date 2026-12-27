@@ -1,4 +1,7 @@
 import { notFound } from 'next/navigation';
+import type { Metadata } from 'next';
+import { ogImageUrl, pageMetadata, timeForTitle } from '@/lib/seo/metadata';
+import { getTranslations } from 'next-intl/server';
 import { setRequestLocale } from 'next-intl/server';
 import { PolityPanel } from '@/components/map/PolityPanel';
 import { WorldMap } from '@/components/map/WorldMap';
@@ -14,6 +17,31 @@ type Generated = Record<
   string,
   { bbox: [number, number, number, number]; capital: { name: string; lon: number; lat: number } }
 >;
+
+export async function generateMetadata({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string; iso: string }>;
+  searchParams: Promise<SearchParamsRecord>;
+}): Promise<Metadata> {
+  const { locale: l, iso } = await params;
+  const locale = l as Locale;
+  const key = iso.toLowerCase();
+  if (!isCountryIso(key)) return {};
+  const state = await initialStateFrom(searchParams);
+  const t = await getTranslations({ locale, namespace: 'seo' });
+  const time = timeForTitle(state, locale);
+  const country = deepDiveCountries[key][locale];
+  return pageMetadata({
+    locale,
+    path: `/country/${key}`,
+    state,
+    title: t('countryTitle', { country, time }),
+    description: t('countryDescription', { country, time }),
+    image: ogImageUrl(locale, 'country', { state, iso: key }),
+  });
+}
 
 export default async function CountryPage({
   params,

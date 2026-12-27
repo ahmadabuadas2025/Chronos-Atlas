@@ -20,7 +20,16 @@ const PATHS = {
   ar: join(ROOT, 'messages', 'ar.json'),
   data: join(ROOT, 'data'),
   review: join(ROOT, 'docs', 'arabic-review.md'),
+  // The Arabic strings only (key -> Arabic), what the app ships: no English copy, review flags
+  // or notes in the browser bundle (phase 14 budget).
+  arStrings: join(ROOT, 'messages', 'ar.strings.json'),
 };
+
+/** The Arabic catalog's strings, in the same tree shape. */
+export function arabicStrings(node) {
+  if (isArLeaf(node)) return node.ar;
+  return Object.fromEntries(Object.entries(node).map(([k, v]) => [k, arabicStrings(v)]));
+}
 
 /** @typedef {{ en: string; ar: string; reviewed: boolean; notes?: string }} ArLeaf */
 
@@ -119,7 +128,7 @@ const isDataText = (v) =>
   v !== null &&
   typeof (/** @type {any} */ (v).ar_reviewed) === 'boolean' &&
   typeof (/** @type {any} */ (v).en) === 'string' &&
-  (typeof (/** @type {any} */ (v).ar) === 'string' || (/** @type {any} */ (v).ar) === null);
+  (typeof (/** @type {any} */ (v).ar) === 'string' || /** @type {any} */ (v).ar === null);
 
 /**
  * Every localized field of every record, keyed "table/id field.path".
@@ -201,17 +210,24 @@ export function run({ check = false } = {}) {
   );
   const sheet = renderReviewSheet(next, dataTexts(tables));
   const arText = json(next);
+  const stringsText = json(arabicStrings(next));
 
-  let current = { ar: '', review: '' };
+  let current = { ar: '', review: '', strings: '' };
   try {
-    current = { ar: readText(PATHS.ar), review: readText(PATHS.review) };
+    current = {
+      ar: readText(PATHS.ar),
+      review: readText(PATHS.review),
+      strings: readText(PATHS.arStrings),
+    };
   } catch {
-    // review sheet not generated yet
+    // review sheet or strings not generated yet
   }
-  const outdated = current.ar !== arText || current.review !== sheet;
+  const outdated =
+    current.ar !== arText || current.review !== sheet || current.strings !== stringsText;
   if (check) return { outdated, changes };
   writeFileSync(PATHS.ar, arText);
   writeFileSync(PATHS.review, sheet);
+  writeFileSync(PATHS.arStrings, stringsText);
   return { outdated, changes };
 }
 
@@ -221,7 +237,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const summary = `added ${changes.added.length}, English changed ${changes.stale.length}, removed ${changes.removed.length}`;
   if (check && outdated) {
     console.error(
-      `messages/ar.json or docs/arabic-review.md is out of date (${summary}). Run: npm run i18n`,
+      `messages/ar.json, messages/ar.strings.json or docs/arabic-review.md is out of date (${summary}). Run: npm run i18n`,
     );
     process.exit(1);
   }

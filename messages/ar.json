@@ -448,6 +448,46 @@
       "en": "Shown from {year} (earliest sourced date)",
       "ar": "تظهر منذ {year} (أقدم تاريخ موثّق)",
       "reviewed": false
+    },
+    "summaryLabel": {
+      "en": "What the map shows",
+      "ar": "ما تعرضه الخريطة",
+      "reviewed": false
+    },
+    "summaryNone": {
+      "en": "The map shows recorded history only (from 5000 BCE); choose a year to see its borders.",
+      "ar": "تعرض الخريطة التاريخ المدوَّن فقط (منذ ٥٠٠٠ ق.م)؛ اختر سنة لترى حدودها.",
+      "reviewed": false
+    },
+    "summaryHead": {
+      "en": "Map at {time}: {count} drawn.",
+      "ar": "الخريطة في {time}: {count}.",
+      "reviewed": false
+    },
+    "summaryLargest": {
+      "en": "Largest by area: {names}.",
+      "ar": "الأكبر مساحةً: {names}.",
+      "reviewed": false
+    },
+    "summaryWithCapital": {
+      "en": "{name} (capital {capital})",
+      "ar": "{name} (عاصمتها {capital})",
+      "reviewed": false
+    },
+    "summaryMuslim": {
+      "en": "Muslim-ruled, highlighted in green: {count}, among them {names}.",
+      "ar": "الدول التي حكمها مسلمون، مظلَّلة بالأخضر: {count}، منها {names}.",
+      "reviewed": false
+    },
+    "summaryRuling": {
+      "en": "Ruling the country now: {names}.",
+      "ar": "تحكم البلد الآن: {names}.",
+      "reviewed": false
+    },
+    "summarySelected": {
+      "en": "Selected: {name}.",
+      "ar": "المحدَّدة: {name}.",
+      "reviewed": false
     }
   },
   "stats": {
@@ -962,6 +1002,18 @@
       "en": "Show numbers with Latin digits instead of Arabic-Indic digits",
       "ar": "عرض الأعداد بالأرقام اللاتينية بدل الأرقام العربية الهندية",
       "reviewed": false
+    },
+    "markerCluster": {
+      "en": "{count} markers: {names}. Zoom in to separate them",
+      "ar": "{count} علامات: {names}. قرّب العرض لفصلها",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "latinDigitsName": {
+      "en": "Latin digits",
+      "ar": "أرقام لاتينية",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "country": {
@@ -1696,6 +1748,38 @@
       "other": {
         "en": "{n} results",
         "ar": "{n} نتيجة",
+        "reviewed": false
+      }
+    },
+    "polities": {
+      "zero": {
+        "en": "no polities",
+        "ar": "لا دول",
+        "reviewed": false
+      },
+      "one": {
+        "en": "{n} polity",
+        "ar": "دولة واحدة",
+        "reviewed": false
+      },
+      "two": {
+        "en": "{n} polities",
+        "ar": "دولتان",
+        "reviewed": false
+      },
+      "few": {
+        "en": "{n} polities",
+        "ar": "{n} دول",
+        "reviewed": false
+      },
+      "many": {
+        "en": "{n} polities",
+        "ar": "{n} دولة",
+        "reviewed": false
+      },
+      "other": {
+        "en": "{n} polities",
+        "ar": "{n} دولة",
         "reviewed": false
       }
     }
@@ -2604,6 +2688,91 @@
       "en": "Each caption is the title and summary of the sourced record the step shows.",
       "ar": "كل تعليق هو عنوان السجل الموثّق الذي تعرضه الخطوة وملخّصه.",
       "reviewed": false
+    }
+  },
+  "seo": {
+    "worldTitle": {
+      "en": "The world in {time}",
+      "ar": "العالم في {time}",
+      "reviewed": false
+    },
+    "worldDescription": {
+      "en": "Empires, borders, cities and roads of the world in {time}, with the people and events of the time. Every fact carries its sources and how certain it is.",
+      "ar": "إمبراطوريات العالم وحدوده ومدنه وطرقه في {time}، مع أعلام ذلك الزمن وأحداثه. لكل معلومة مصادرها ودرجة اليقين فيها.",
+      "reviewed": false
+    },
+    "countryTitle": {
+      "en": "{country} in {time}",
+      "ar": "{country} في {time}",
+      "reviewed": false
+    },
+    "countryDescription": {
+      "en": "Who ruled the land of today’s {country} in {time}: territory, rulers, capital, population and events, each with its sources and certainty.",
+      "ar": "من حكم أرض {country} اليوم في {time}: الإقليم والحكّام والعاصمة والسكان والأحداث، ولكل منها مصادره ودرجة اليقين فيه.",
+      "reviewed": false
+    },
+    "deepTimeTitle": {
+      "en": "Deep time: {time}",
+      "ar": "الزمن السحيق: {time}",
+      "reviewed": false
+    },
+    "deepTimeDescription": {
+      "en": "From the Big Bang to 5000 BCE on one logarithmic scale: the Earth, life, the dinosaurs and the first humans, with published dates and their ranges.",
+      "ar": "من الانفجار العظيم إلى ٥٠٠٠ ق.م على مقياس لوغاريتمي واحد: الأرض والحياة والديناصورات وأوائل البشر، بتواريخها المنشورة ونطاقاتها.",
+      "reviewed": false
+    },
+    "methodologyDescription": {
+      "en": "The datasets behind Chronos Atlas, their licences, how certainty is shown and the known gaps in the data.",
+      "ar": "مجموعات البيانات التي يقوم عليها أطلس الزمن، وتراخيصها، وكيف تُعرض درجة اليقين، والثغرات المعروفة في البيانات.",
+      "reviewed": false
+    },
+    "styleguideDescription": {
+      "en": "The colours, type and components of Chronos Atlas in English and Arabic.",
+      "ar": "ألوان أطلس الزمن وخطوطه ومكوّناته بالعربية والإنجليزية.",
+      "reviewed": false
+    },
+    "notFoundTitle": {
+      "en": "Not found",
+      "ar": "غير موجود",
+      "reviewed": false
+    },
+    "ogKind": {
+      "world": {
+        "en": "World",
+        "ar": "العالم",
+        "reviewed": false
+      },
+      "country": {
+        "en": "Country",
+        "ar": "البلد",
+        "reviewed": false
+      },
+      "deepTime": {
+        "en": "Deep time",
+        "ar": "الزمن السحيق",
+        "reviewed": false
+      }
+    },
+    "ogLargest": {
+      "en": "Largest polity",
+      "ar": "أكبر دولة",
+      "reviewed": false
+    },
+    "ogRuling": {
+      "en": "Ruled by",
+      "ar": "تحت حكم",
+      "reviewed": false
+    },
+    "ogPopulation": {
+      "en": "World population",
+      "ar": "سكان العالم",
+      "reviewed": false
+    },
+    "ogPopulationValue": {
+      "en": "about {n} million",
+      "ar": "نحو {n} مليون",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   }
 }

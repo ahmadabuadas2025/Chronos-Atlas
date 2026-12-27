@@ -138,7 +138,6 @@ function FigureRow({ k }: { k: Row }) {
         type="button"
         className="flex min-h-11 w-full items-start gap-3 px-2 py-2 text-start hover:bg-(--fg)/5 focus-visible:bg-(--fg)/5"
         onClick={() => open(f)}
-        aria-label={`${name}${honorific ? ` ${honorific}` : ''}: ${t('open')}`}
         data-key-figure={f.id}
       >
         <MedallionMark name={name} lang={locale} />
@@ -170,6 +169,8 @@ function FigureRow({ k }: { k: Row }) {
               <bdi>{formatTime({ kind: 'year', year: reign.valid.end }, locale)}</bdi>
             </span>
           ) : null}
+          {/* The button's name is its visible text (WCAG 2.5.3), then what it does. */}
+          <span className="sr-only">{t('open')}</span>
         </span>
       </button>
     </li>

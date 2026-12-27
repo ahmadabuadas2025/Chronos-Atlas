@@ -101,7 +101,15 @@
     "arFromWikidata": "Arabic name from Wikidata, not yet reviewed",
     "today": "Today: {name}",
     "focusPlaces": "Places marked in the Islamic focus",
-    "placeShownFrom": "Shown from {year} (earliest sourced date)"
+    "placeShownFrom": "Shown from {year} (earliest sourced date)",
+    "summaryLabel": "What the map shows",
+    "summaryNone": "The map shows recorded history only (from 5000 BCE); choose a year to see its borders.",
+    "summaryHead": "Map at {time}: {count} drawn.",
+    "summaryLargest": "Largest by area: {names}.",
+    "summaryWithCapital": "{name} (capital {capital})",
+    "summaryMuslim": "Muslim-ruled, highlighted in green: {count}, among them {names}.",
+    "summaryRuling": "Ruling the country now: {names}.",
+    "summarySelected": "Selected: {name}."
   },
   "stats": {
     "label": "Key statistics",
@@ -216,7 +224,9 @@
     "animations": "Animations",
     "animationsHint": "Decorative animation on or off (always off when your system asks for reduced motion)",
     "latinDigits": "Latin digits (123)",
-    "latinDigitsHint": "Show numbers with Latin digits instead of Arabic-Indic digits"
+    "latinDigitsHint": "Show numbers with Latin digits instead of Arabic-Indic digits",
+    "markerCluster": "{count} markers: {names}. Zoom in to separate them",
+    "latinDigitsName": "Latin digits"
   },
   "country": {
     "title": "Country view",
@@ -379,6 +389,14 @@
       "few": "{n} results",
       "many": "{n} results",
       "other": "{n} results"
+    },
+    "polities": {
+      "zero": "no polities",
+      "one": "{n} polity",
+      "two": "{n} polities",
+      "few": "{n} polities",
+      "many": "{n} polities",
+      "other": "{n} polities"
     }
   },
   "time": {
@@ -584,5 +602,25 @@
     "pause": "Pause story",
     "close": "Close story",
     "note": "Each caption is the title and summary of the sourced record the step shows."
+  },
+  "seo": {
+    "worldTitle": "The world in {time}",
+    "worldDescription": "Empires, borders, cities and roads of the world in {time}, with the people and events of the time. Every fact carries its sources and how certain it is.",
+    "countryTitle": "{country} in {time}",
+    "countryDescription": "Who ruled the land of today’s {country} in {time}: territory, rulers, capital, population and events, each with its sources and certainty.",
+    "deepTimeTitle": "Deep time: {time}",
+    "deepTimeDescription": "From the Big Bang to 5000 BCE on one logarithmic scale: the Earth, life, the dinosaurs and the first humans, with published dates and their ranges.",
+    "methodologyDescription": "The datasets behind Chronos Atlas, their licences, how certainty is shown and the known gaps in the data.",
+    "styleguideDescription": "The colours, type and components of Chronos Atlas in English and Arabic.",
+    "notFoundTitle": "Not found",
+    "ogKind": {
+      "world": "World",
+      "country": "Country",
+      "deepTime": "Deep time"
+    },
+    "ogLargest": "Largest polity",
+    "ogRuling": "Ruled by",
+    "ogPopulation": "World population",
+    "ogPopulationValue": "about {n} million"
   }
 }

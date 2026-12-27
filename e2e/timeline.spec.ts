@@ -134,7 +134,14 @@ test('a deep-time marker tooltip shows the central value, range and source', asy
   await page.goto('/en');
   await hydrated(page);
   await page.locator('[data-zone="deep"]').click();
-  await page.getByTestId('marker-first-life').hover();
+  // Markers closer than 24px share a group button (WCAG 2.5.8); choosing it zooms in.
+  const marker = page.getByTestId('marker-first-life');
+  const group = page.locator('[data-testid="marker-cluster"][title*="Earliest evidence of life"]');
+  for (let i = 0; i < 6 && !(await marker.count()); i++) {
+    await group.first().click();
+    await expect(page).toHaveURL(/\/en$/); // zooming in never moves time
+  }
+  await marker.hover();
   const tip = page.getByTestId('marker-tooltip');
   await expect(tip).toContainText('3.7 billion years ago');
   await expect(tip).toContainText('Range: 4.1 billion years ago – 3.48 billion years ago');
