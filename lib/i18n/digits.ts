@@ -2,15 +2,20 @@
 
 import { useSyncExternalStore } from 'react';
 
+import { DIGITS_COOKIE, digitStyleFrom, type DigitStyle } from './digitsCookie';
+
+export type { DigitStyle };
+
 /**
- * Digit setting for the Arabic UI (phase 13): Arabic-Indic digits by default, Latin digits on
- * request. Stored in localStorage (`chronos-digits` = "latn"), mirrored to
- * <html data-digits="arab|latn">. Formatting always produces Arabic-Indic digits in Arabic (the
- * server cannot know a browser's setting); when Latin is chosen, `DigitShaper` rewrites the
- * digits on the page and keeps doing so as it updates.
+ * Digit setting for the Arabic UI: Arabic-Indic digits by default, Latin digits on request.
+ * Stored in a cookie (`chronos-digits=latn`, one year) that the server reads, so the first paint
+ * is right: the layout sets <html data-digits="latn">, and the digit fonts in globals.css draw
+ * Arabic-Indic digits with Latin glyphs before any script runs. After hydration `DigitShaper`
+ * rewrites the text itself (copy and paste, assistive technology) and keeps doing so as the page
+ * updates. Formatting code always produces Arabic-Indic digits in Arabic.
  */
-const KEY = 'chronos-digits';
-export type DigitStyle = 'arab' | 'latn';
+const KEY = DIGITS_COOKIE;
+const YEAR = 365 * 24 * 3600;
 const listeners = new Set<() => void>();
 
 const ARABIC_INDIC_ZERO = 0x0660;
@@ -39,7 +44,8 @@ export function latinizeDigits(s: string): string {
   let out = '';
   for (const ch of s) {
     const cp = ch.codePointAt(0)!;
-    if (cp >= ARABIC_INDIC_ZERO && cp <= ARABIC_INDIC_ZERO + 9) out += String(cp - ARABIC_INDIC_ZERO);
+    if (cp >= ARABIC_INDIC_ZERO && cp <= ARABIC_INDIC_ZERO + 9)
+      out += String(cp - ARABIC_INDIC_ZERO);
     else if (cp >= EXT_ARABIC_INDIC_ZERO && cp <= EXT_ARABIC_INDIC_ZERO + 9)
       out += String(cp - EXT_ARABIC_INDIC_ZERO);
     else if (cp === ARABIC_THOUSANDS) out += ',';
@@ -49,13 +55,40 @@ export function latinizeDigits(s: string): string {
   return out;
 }
 
-export function digitStyle(): DigitStyle {
-  if (typeof window === 'undefined') return 'arab';
-  try {
-    return localStorage.getItem(KEY) === 'latn' ? 'latn' : 'arab';
-  } catch {
-    return 'arab';
+function readCookie(): string | undefined {
+  for (const part of document.cookie.split(';')) {
+    const [k, v] = part.trim().split('=');
+    if (k === KEY) return v;
   }
+  return undefined;
+}
+
+function writeCookie(style: DigitStyle) {
+  document.cookie =
+    style === 'latn'
+      ? `${KEY}=latn; path=/; max-age=${YEAR}; samesite=lax`
+      : `${KEY}=; path=/; max-age=0; samesite=lax`;
+}
+
+let migrated = false;
+/** The phase-13 setting lived in localStorage: move it to the cookie once. */
+function migrate() {
+  if (migrated) return;
+  migrated = true;
+  try {
+    if (localStorage.getItem(KEY) === 'latn') {
+      localStorage.removeItem(KEY);
+      if (readCookie() !== 'latn') writeCookie('latn');
+    }
+  } catch {
+    /* storage unavailable */
+  }
+}
+
+export function digitStyle(): DigitStyle {
+  if (typeof document === 'undefined') return 'arab';
+  migrate();
+  return digitStyleFrom(readCookie());
 }
 
 function sync() {
@@ -64,23 +97,15 @@ function sync() {
 }
 
 export function setDigitStyle(style: DigitStyle) {
-  try {
-    if (style === 'latn') localStorage.setItem(KEY, 'latn');
-    else localStorage.removeItem(KEY);
-  } catch {
-    /* private mode: lasts for this page only */
-  }
+  writeCookie(style);
   sync();
 }
 
 function subscribe(onChange: () => void) {
   listeners.add(onChange);
-  const onStorage = (e: StorageEvent) => e.key === KEY && sync();
-  window.addEventListener('storage', onStorage);
   if (listeners.size === 1) sync();
   return () => {
     listeners.delete(onChange);
-    window.removeEventListener('storage', onStorage);
   };
 }
 

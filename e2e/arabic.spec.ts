@@ -211,8 +211,11 @@ test('Latin digits setting: switches every number, persists, and switches back',
   await expect(label).not.toContainText('632');
   await expect(label).toContainText(/6\d\d/);
   expect(await page.locator('body').innerText()).not.toMatch(ARABIC_INDIC);
-  // Persists across a reload.
+  // Persists across a reload: a cookie the server reads (html data-digits from the first byte).
+  const cookie = (await page.context().cookies()).find((c) => c.name === 'chronos-digits');
+  expect(cookie?.value).toBe('latn');
   await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-digits', 'latn');
   await settle(page, true);
   await expect(label).toContainText(/6\d\d/);
   expect(await label.textContent()).not.toMatch(ARABIC_INDIC);

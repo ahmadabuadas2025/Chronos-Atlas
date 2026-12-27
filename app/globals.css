@@ -47,6 +47,40 @@
   --font-label: var(--font-amiri), 'Noto Naskh Arabic', serif;
 }
 
+/*
+ * Latin digits setting (Arabic UI): the server sets <html data-digits="latn"> from the
+ * `chronos-digits` cookie. These fonts (scripts/fonts/build_digit_fonts.py, OFL) hold only
+ * U+0660-0669 and U+066B/066C drawn with the same typeface's Latin digits, "." and ",", so the
+ * first paint already shows Latin digits; DigitShaper rewrites the text itself after hydration.
+ */
+@font-face {
+  font-family: 'Chronos Digits Amiri';
+  src: url('/fonts/digits-amiri-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: block;
+  unicode-range: U+0660-0669, U+066B-066C;
+}
+@font-face {
+  font-family: 'Chronos Digits Amiri';
+  src: url('/fonts/digits-amiri-700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: block;
+  unicode-range: U+0660-0669, U+066B-066C;
+}
+@font-face {
+  font-family: 'Chronos Digits Reem Kufi';
+  src: url('/fonts/digits-reemkufi.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: block;
+  unicode-range: U+0660-0669, U+066B-066C;
+}
+html[data-digits='latn']:lang(ar),
+html[data-digits='latn'] :lang(ar) {
+  --font-display: 'Chronos Digits Reem Kufi', var(--font-reem-kufi), 'Noto Kufi Arabic', sans-serif;
+  --font-body: 'Chronos Digits Amiri', var(--font-amiri), 'Noto Naskh Arabic', serif;
+  --font-label: 'Chronos Digits Amiri', var(--font-amiri), 'Noto Naskh Arabic', serif;
+}
+
 :root {
   color-scheme: dark;
 }
@@ -348,7 +382,7 @@ body:lang(ar) {
   letter-spacing: 0.08em;
 }
 .map-label:lang(ar) {
-  font-family: var(--font-amiri), serif;
+  font-family: var(--font-body);
   line-height: 1.8;
 }
 .map-label[data-size='lg'] {
@@ -356,7 +390,7 @@ body:lang(ar) {
 }
 /* Reem Kufi only at display sizes (20px and up). */
 .map-label[data-size='lg']:lang(ar) {
-  font-family: var(--font-reem-kufi), serif;
+  font-family: var(--font-display);
 }
 .map-label[data-selected='true'] {
   color: var(--color-gold-bright);

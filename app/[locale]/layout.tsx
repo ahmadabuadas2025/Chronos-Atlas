@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { DigitShaper } from '@/components/shell/DigitShaper';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { cookies } from 'next/headers';
+import { DIGITS_COOKIE, digitStyleFrom } from '@/lib/i18n/digitsCookie';
 import type { ReactNode } from 'react';
 import { dirFor, routing } from '@/i18n/routing';
 import '../globals.css';
@@ -49,9 +51,26 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const fontVars = [cinzel, cormorant, reemKufi, amiri].map((f) => f.variable).join(' ');
+  // The digit setting is read here, so the first paint already uses the chosen digits.
+  const digits =
+    locale === 'ar' ? digitStyleFrom((await cookies()).get(DIGITS_COOKIE)?.value) : 'arab';
 
   return (
-    <html lang={locale} dir={dirFor(locale)} className={fontVars}>
+    <html lang={locale} dir={dirFor(locale)} className={fontVars} data-digits={digits}>
+      {digits === 'latn' ? (
+        <head>
+          {['amiri-400', 'amiri-700', 'reemkufi'].map((f) => (
+            <link
+              key={f}
+              rel="preload"
+              href={`/fonts/digits-${f}.woff2`}
+              as="font"
+              type="font/woff2"
+              crossOrigin="anonymous"
+            />
+          ))}
+        </head>
+      ) : null}
       <body className="min-h-dvh antialiased">
         <NextIntlClientProvider>
           {children}
