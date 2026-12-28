@@ -6,8 +6,7 @@ import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
 import { Link } from '@/i18n/navigation';
 import { dirFor, type Locale } from '@/i18n/routing';
 import { counts, isReviewTable, queue, REVIEW_TABLES, type QueueFilter } from '@/lib/data/review';
-import { reviewAccess } from '@/lib/data/reviewAccess';
-import { readEvidence, readTables } from '@/lib/data/reviewStore';
+import { readEvidence, readTables, reviewEnabled } from '@/lib/data/reviewStore';
 import type { Certainty } from '@/lib/design/labels';
 import type { TimeValue, When } from '@/lib/data/schema';
 import { localizedFields } from '@/lib/data/validate';
@@ -39,9 +38,7 @@ export default async function ReviewPage({
   params: Promise<{ locale: string }>;
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
-  const access = await reviewAccess();
-  if (!access) notFound();
-  const readOnly = access === 'read';
+  if (!reviewEnabled()) notFound();
   const { locale: raw } = await params;
   const locale = raw as Locale;
   setRequestLocale(locale);
@@ -66,8 +63,7 @@ export default async function ReviewPage({
   const page = Math.min(pages, Math.max(1, Number(one('page')) || 1));
   const shown = items.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const tally = counts(data);
-  // Read-only (production): no reviewer, so every action button stays disabled.
-  const reviewer = readOnly ? '' : await getReviewer();
+  const reviewer = await getReviewer();
   const sources = new Map(
     (data.sources as { id: string; title: string; url: string | null; doi: string | null }[]).map(
       (s) => [s.id, s],
@@ -86,16 +82,7 @@ export default async function ReviewPage({
         <header className="space-y-2">
           <h1 className="t-display-lg">{t('title')}</h1>
           <p className="t-body text-(--fg-muted)">{t('intro')}</p>
-          {readOnly ? (
-            <p
-              role="note"
-              className="t-body-sm border border-(--line) p-3"
-              data-testid="review-read-only"
-            >
-              {t('readOnly')}
-            </p>
-          ) : null}
-          <form action={setReviewer} className="flex flex-wrap items-end gap-3" hidden={readOnly}>
+          <form action={setReviewer} className="flex flex-wrap items-end gap-3">
             <input type="hidden" name="return" value={here} />
             <label className="t-body-sm flex flex-col gap-1">
               {t('reviewer')}

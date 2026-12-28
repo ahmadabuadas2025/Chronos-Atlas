@@ -131,15 +131,13 @@ badge until a person reviews them; `HIDE_AGENT_RECORDS=1` hides them all. See `a
 
 ## Deploying (Netlify)
 
-- **Build:** Netlify builds from git (`netlify.toml`: `node scripts/deploy/netlify-build.mjs`, publish `.next`, Node from `.nvmrc`) with its own Next.js adapter (OpenNext, kept current by Netlify). The build script refuses to run without `DATA_CDN_URL` (border files and overlay packs come from Cloudflare R2, published by `.github/workflows/data-cdn.yml`) and on Windows (Next does not apply its trace exclusions there).
-- **Environment variables** go in Netlify's UI, not `netlify.toml`: `DATA_CDN_URL`, `SENTRY_DSN` / `NEXT_PUBLIC_SENTRY_DSN`, optional `PLAUSIBLE_DOMAIN`; Production only: `NEXT_PUBLIC_SITE_URL`, the admin sign-in (`AUTH_*`, `ADMIN_GITHUB_LOGINS`, `NEXTAUTH_URL`, `RESEARCH_LAB_URL`), the error-report token. Full list: `docs/launch-checklist.md`.
-- **Deploy Previews** per pull request. `.github/workflows/preview-checks.yml` runs `e2e/preview.spec.ts` against each one Netlify reports (religious drafts hidden, al-Ṯurayyā off, attribution, Arabic first paint, data from the CDN); by hand: `PREVIEW_URL=<url> npx playwright test --project=preview`.
+- **Build:** Netlify builds from git (`netlify.toml`: `node scripts/deploy/netlify-build.mjs`, publish `.next`, Node from `.nvmrc`) with its own Next.js adapter (OpenNext, kept current by Netlify). The map's border files are never built on Netlify: the build script downloads them from the GitHub Release `geo-<version>` (made by `.github/workflows/geo-release.yml`, no secrets) and publishes them with the site, or skips them when `DATA_CDN_URL` points at Cloudflare R2 (`.github/workflows/data-cdn.yml`, optional). It refuses to run on Windows (Next does not apply its trace exclusions there).
+- **Environment variables** go in Netlify's UI, not `netlify.toml`: `SENTRY_DSN` / `NEXT_PUBLIC_SENTRY_DSN`, optional `PLAUSIBLE_DOMAIN`, `DATA_CDN_URL` only with R2; Production only: `NEXT_PUBLIC_SITE_URL`, the error-report token. Full list: `docs/launch-checklist.md`.
+- **Deploy Previews** per pull request. `.github/workflows/preview-checks.yml` runs `e2e/preview.spec.ts` against each one Netlify reports (religious drafts hidden, al-Ṯurayyā off, attribution, Arabic first paint, border files load); by hand: `PREVIEW_URL=<url> npx playwright test --project=preview`.
 - **Custom domain:** Netlify > Domain management, then set `NEXT_PUBLIC_SITE_URL` and redeploy.
 
-## Admin access and chronos-research-crew
+## chronos-research-crew
 
-- **Admins** sign in with GitHub (`/api/admin/login`; next-auth 4). Only logins in `ADMIN_GITHUB_LOGINS` can sign in; visitors never do and make no auth request, so the public pages stay static. Setup: `.env.example` (`AUTH_GITHUB_ID`, `AUTH_GITHUB_SECRET`, `AUTH_SECRET`).
-- Signed-in admins see **Research Lab** / **مختبر البحث** in the header, which opens `RESEARCH_LAB_URL` in a new tab. In production `/review` is admin-only and read-only.
 - **Data contract**: `schema/data-contract.json` (JSON Schema 2020-12 of every table and of the evidence file, plus the rules and source tiers), regenerated on every build; `npm run contract:check` fails when it is stale.
 - **Crew pull requests** come from `research-crew/*` branches and must pass the same required checks as the Historian agents' PRs. Religious records can only be drafts. With the repository variable `AGENT_AUTOMERGE=on`, auto-merge turns on and the PR merges once every check passes; it stays `off` for now.
 

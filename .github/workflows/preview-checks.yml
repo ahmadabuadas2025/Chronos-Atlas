@@ -1,6 +1,6 @@
 # Release checks against a Netlify deployment (e2e/preview.spec.ts): religious drafts hidden,
-# al-Ṯurayyā off, every dataset credited, Arabic right on the first paint, border files from
-# the data CDN. Runs when Netlify reports a successful deploy to GitHub (its GitHub app creates
+# al-Ṯurayyā off, every dataset credited, Arabic right on the first paint, border files that
+# load (set the repository variable DATA_CDN_HOST when they come from R2). Runs when Netlify reports a successful deploy to GitHub (its GitHub app creates
 # a deployment per Deploy Preview and production deploy), or by hand with a URL
 # (Actions > preview-checks > Run workflow). Nothing is built here: it only browses the URL.
 name: preview-checks
@@ -41,6 +41,7 @@ jobs:
           PREVIEW_URL: ${{ inputs.url || github.event.deployment_status.environment_url || github.event.deployment_status.target_url }}
           # What every deployment must have until the owner confirms al-Ṯurayyā's licence.
           ENABLE_ALTHURAYYA: '0'
+          DATA_CDN_HOST: ${{ vars.DATA_CDN_HOST }}
           E2E_RUN_ID: preview
         run: |
           echo "Checking $PREVIEW_URL"

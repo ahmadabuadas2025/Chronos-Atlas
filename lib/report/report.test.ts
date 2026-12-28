@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { handleReport } from './handler';
+import { handleReport, reportsEnabled } from './handler';
 import { buildIssue, neutralize, reportInput } from './issue';
 import { RateLimiter } from './rateLimit';
 
@@ -84,5 +84,17 @@ describe('RateLimiter', () => {
     expect(l.hit('a', 0)).toBe(0);
     expect(l.hit('a', 500)).toBe(500);
     expect(l.hit('a', 1000)).toBe(0);
+  });
+});
+
+describe('reportsEnabled', () => {
+  it('is on only with a token and an owner/name repository', () => {
+    expect(reportsEnabled({})).toBe(false);
+    expect(reportsEnabled({ ERROR_REPORTS_GITHUB_TOKEN: 't', ERROR_REPORTS_REPO: 'o/r' })).toBe(
+      true,
+    );
+    expect(reportsEnabled({ ERROR_REPORTS_GITHUB_TOKEN: 't', ERROR_REPORTS_REPO: 'nope' })).toBe(
+      false,
+    );
   });
 });

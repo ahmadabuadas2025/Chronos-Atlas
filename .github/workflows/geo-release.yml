@@ -1,0 +1,73 @@
+# Publishes the map's border files (public/data/geo, ~23k files, ~113 MB) as one archive on a
+# GitHub Release tagged geo-<version> (version: lib/data/cdn.generated.json). The Netlify build
+# downloads it (scripts/deploy/netlify-build.mjs) when DATA_CDN_URL is not set, and the files are
+# served from Netlify's own CDN. No secrets: the repository's GITHUB_TOKEN creates the release.
+# A version that already has a release is skipped.
+name: geo-release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/data/build-geo.mjs'
+      - 'scripts/data/cliopatria.mjs'
+      - 'scripts/data/data-version.mjs'
+      - 'scripts/data/morph-match.mjs'
+      - 'lib/data/cdn.generated.json'
+      - 'scripts/deploy/**'
+      - '.github/workflows/geo-release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geo-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version
+        id: v
+        run: echo "geo=$(node -p "require('./lib/data/cdn.generated.json').geo")" >> "$GITHUB_OUTPUT"
+      - name: Already released?
+        id: have
+        run: |
+          if gh release view "geo-${{ steps.v.outputs.geo }}" >/dev/null 2>&1; then
+            echo "Release geo-${{ steps.v.outputs.geo }} exists; nothing to do."; echo "done=true" >> "$GITHUB_OUTPUT"
+          else echo "done=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@v4
+        if: steps.have.outputs.done == 'false'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - if: steps.have.outputs.done == 'false'
+        run: npm ci
+      - name: Committed versions are current
+        if: steps.have.outputs.done == 'false'
+        run: node scripts/data/data-version.mjs --check
+      - name: Cache Cliopatria download
+        if: steps.have.outputs.done == 'false'
+        uses: actions/cache@v4
+        with:
+          path: data/raw/cliopatria
+          key: cliopatria-${{ hashFiles('scripts/data/cliopatria.mjs') }}
+      - name: Build border files
+        if: steps.have.outputs.done == 'false'
+        run: node --max-old-space-size=12288 scripts/data/build-geo.mjs
+      - name: Archive and release
+        if: steps.have.outputs.done == 'false'
+        run: |
+          tag="geo-${{ steps.v.outputs.geo }}"
+          tar -czf "$tag.tar.gz" -C public/data geo
+          sha256sum "$tag.tar.gz" | cut -d' ' -f1 > "$tag.tar.gz.sha256"
+          ls -la "$tag.tar.gz"
+          gh release create "$tag" "$tag.tar.gz" "$tag.tar.gz.sha256" \
+            --title "Border files $tag" --latest=false \
+            --notes "Map border files (Cliopatria v0.2.2, CC BY 4.0; built by scripts/data/build-geo.mjs) for data version ${{ steps.v.outputs.geo }}. Downloaded by the Netlify build."

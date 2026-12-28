@@ -2360,11 +2360,6 @@
       "en": "Evidence",
       "ar": "الأدلة",
       "reviewed": false
-    },
-    "readOnly": {
-      "en": "Read-only on the deployed site: approve, reject or edit records locally (npm run dev with ATLAS_SHOW_DRAFTS=1) or through a pull request.",
-      "ar": "للقراءة فقط على الموقع المنشور: اقبل السجلات أو ارفضها أو عدّلها محليًا (npm run dev مع ATLAS_SHOW_DRAFTS=1) أو عبر طلب دمج.",
-      "reviewed": false
     }
   },
   "methodology": {
@@ -2890,19 +2885,6 @@
       "ar": "نحو {n} مليون",
       "reviewed": false,
       "notes": "Needs translation."
-    }
-  },
-  "header": {
-    "researchLab": {
-      "en": "Research Lab",
-      "ar": "مختبر البحث",
-      "reviewed": true,
-      "notes": "Wording given by the owner."
-    },
-    "opensInNewTab": {
-      "en": "(opens in a new tab)",
-      "ar": "(يفتح في تبويب جديد)",
-      "reviewed": false
     }
   }
 }

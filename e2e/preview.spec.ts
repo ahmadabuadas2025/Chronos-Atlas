@@ -6,7 +6,7 @@ import { expect, test, type Page } from '@playwright/test';
  * (.github/workflows/preview-checks.yml does this when Netlify reports a finished preview), and
  * against the local production build in the normal suite. What a deployment must never get
  * wrong: religious drafts hidden, al-Ṯurayyā off until its reuse is confirmed, every dataset
- * credited, Arabic right on the first paint, and (deployments only) data from the CDN.
+ * credited, Arabic right on the first paint, and (deployments only) border files that load.
  */
 test.use({ viewport: { width: 1440, height: 900 } });
 
@@ -140,11 +140,13 @@ test('Arabic first paint (no JavaScript): URL state, RTL, Arabic digits and the 
 test.describe('deployment only', () => {
   test.skip(!PREVIEW, 'set PREVIEW_URL to check a deployment');
 
-  test('border files come from the data CDN, the map picture from the site', async ({ page }) => {
-    const geo: string[] = [];
-    page.on('request', (r) => {
+  test('border files load (from R2 when DATA_CDN_HOST is given), the map picture from the site', async ({
+    page,
+  }) => {
+    const geo: { url: string; status: number }[] = [];
+    page.on('response', (r) => {
       if (/\/geo\/[^/]+\/(lod\d|manifest)/.test(r.url()) || r.url().includes('/data/geo/'))
-        geo.push(r.url());
+        geo.push({ url: r.url(), status: r.status() });
     });
     await page.goto('/en?t=632');
     // It fades out once the live map has drawn, so wait for it to load, not to be visible.
@@ -161,8 +163,10 @@ test.describe('deployment only', () => {
     expect(res.headers()['content-type']).toBe('image/webp');
     await mapReady(page);
     expect(geo.length).toBeGreaterThan(0);
-    const site = new URL(PREVIEW).host;
-    for (const u of geo) expect(new URL(u).host, u).not.toBe(site);
+    for (const g of geo) expect(g.status, g.url).toBeLessThan(400);
+    // Default: published with the site (GitHub Release archive); with R2: from its host.
+    const host = process.env.DATA_CDN_HOST || new URL(PREVIEW).host;
+    for (const g of geo) expect(new URL(g.url).host, g.url).toBe(host);
   });
 
   test('canonical links and the sitemap use an https origin, never localhost', async ({

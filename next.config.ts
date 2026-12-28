@@ -20,23 +20,30 @@ const nextConfig: NextConfig = {
   // Titles, descriptions, canonical and hreflang in <head> for every client, not streamed
   // into <body> (Next 15 streams them for browsers it does not list as "HTML-limited").
   htmlLimitedBots: /.*/,
-  // Never in a server function: the raw downloads (data/raw, ~500 MB, gitignored) and the
-  // border files (public/data/geo, 23k files), which production reads from DATA_CDN_URL.
-  // Without this, the file reads in /review and the map pictures pull in whole folders.
+  // Never in a server function: the raw downloads (data/raw, ~500 MB, gitignored), the detail
+  // border files (public/data/geo/lod1, lod2, morph: 23k files, served to the browser from the
+  // CDN), overlay packs and docs. Without this, the file reads in /review and the map pictures
+  // pull in whole folders.
   outputFileTracingExcludes: {
     '**': [
       './data/raw/**/*',
-      './public/data/geo/**/*',
+      './public/data/geo/lod1/**/*',
+      './public/data/geo/lod2/**/*',
+      './public/data/geo/morph/**/*',
       './public/data/overlays/**/*',
       './docs/**/*',
     ],
   },
   outputFileTracingIncludes: {
-    // /review reads the data files at request time (admins, read-only in production).
-    '/[locale]/review': ['./data/*.json'],
-    // Map pictures read the land, rivers and country outlines from public/ at request time;
-    // on Netlify public/ is served by the CDN, so they must be in the function as well.
-    '/api/poster/[...key]': ['./public/data/base/*.json', './public/data/countries/*.json'],
+    // Map pictures read the land, rivers, country outlines and (without DATA_CDN_URL) the
+    // world-zoom border files (lod0, ~14 MB) from public/ at request time; on Netlify public/ is
+    // served by the CDN, not the function, so they are packed into the function as well.
+    '/api/poster/[...key]': [
+      './public/data/base/*.json',
+      './public/data/countries/*.json',
+      './public/data/geo/manifest.json',
+      './public/data/geo/lod0/*.json',
+    ],
     '/api/og': [
       './assets/og-fonts/*.ttf',
       './public/data/base/land-110m.json',

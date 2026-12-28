@@ -2,8 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 /**
  * Records written by agents (the Historian pipeline, chronos-research-crew): the AI-verified
- * badge, "Report an error" and the admin-only Research Lab link. al-Saffah (750–754) and
- * al-Mansur came in through PR #1. HIDE_AGENT_RECORDS is covered in lib/data/data.test.ts.
+ * badge and "Report an error". al-Saffah (750–754) and al-Mansur came in through PR #1. HIDE_AGENT_RECORDS is covered in lib/data/data.test.ts.
  */
 test.use({ viewport: { width: 1440, height: 900 } });
 
@@ -67,29 +66,4 @@ test('Report an error on an agent record (only when the server can file reports)
   await page.keyboard.press('Escape');
   await expect(dialog).toBeHidden();
   await expect(button).toBeFocused();
-});
-
-test('Research Lab: hidden from visitors, who never ask the admin endpoint', async ({
-  page,
-  context,
-}) => {
-  const asked: string[] = [];
-  page.on('request', (r) => r.url().includes('/api/admin/') && asked.push(r.url()));
-  await page.goto('/en');
-  await expect(page.getByRole('banner')).toBeVisible();
-  await page.waitForTimeout(1500);
-  await expect(page.getByTestId('research-lab')).toHaveCount(0);
-  expect(asked).toEqual([]);
-  // A stale or forged hint cookie is not enough: the server says no, the link stays hidden.
-  await context.addCookies([{ name: 'chronos-admin', value: '1', url: page.url() }]);
-  const me = page.waitForResponse('**/api/admin/me');
-  await page.reload();
-  expect(await (await me).json()).toEqual({ admin: false });
-  await page.waitForTimeout(500);
-  await expect(page.getByTestId('research-lab')).toHaveCount(0);
-});
-
-test('/review and the admin endpoints refuse visitors', async ({ request }) => {
-  expect((await request.get('/en/review')).status()).toBe(404);
-  expect(await (await request.get('/api/admin/me')).json()).toEqual({ admin: false });
 });

@@ -524,8 +524,7 @@
     },
     "filterSample": "Random 5% of AI-verified",
     "sampleIntro": "A random 5% sample of the AI-verified records ({shown} of {total}), drawn anew each day (seed {seed}). Check each one against its evidence, then approve or reject it.",
-    "evidence": "Evidence",
-    "readOnly": "Read-only on the deployed site: approve, reject or edit records locally (npm run dev with ATLAS_SHOW_DRAFTS=1) or through a pull request."
+    "evidence": "Evidence"
   },
   "methodology": {
     "title": "Methodology",
@@ -648,9 +647,5 @@
     "ogRuling": "Ruled by",
     "ogPopulation": "World population",
     "ogPopulationValue": "about {n} million"
-  },
-  "header": {
-    "researchLab": "Research Lab",
-    "opensInNewTab": "(opens in a new tab)"
   }
 }
