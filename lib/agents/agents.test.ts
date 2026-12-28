@@ -241,7 +241,11 @@ describe('review sample', () => {
   });
   it('samples only AI-verified records', () => {
     const data = {
-      figures: [...figures, ...Array.from({ length: 40 }, (_, i) => agentRec(`agent-${i}`))],
+      // Only the 40 made here are AI-verified (the real data may hold some too).
+      figures: [
+        ...figures.filter((f) => f.review_status !== 'agent_verified'),
+        ...Array.from({ length: 40 }, (_, i) => agentRec(`agent-${i}`)),
+      ],
     } as unknown as Tables;
     const s = queue(data, 'figures', 'sample', 'seed');
     expect(s).toHaveLength(2);
