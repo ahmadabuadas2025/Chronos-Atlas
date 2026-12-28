@@ -8,7 +8,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 sets the entry back to unreviewed.
 
 - UI strings: 1 of 533 reviewed
-- Data strings: 1 of 3745 reviewed
+- Data strings: 1 of 3749 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -764,6 +764,10 @@ sets the entry back to unreviewed.
 | `figures/zakariyya summary` | Guardian of Maryam; given Yahya in his old age. | كفل مريم، ووُهب يحيى على الكِبَر. |  |
 | `figures/yahya name` | Yahya | يحيى |  |
 | `figures/yahya summary` | Son of Zakariyya, given wisdom as a child. | ابن زكريا، آتاه الله الحكم صبيًّا. |  |
+| `figures/al-saffah name` | al-Saffah | أبو العباس السفاح |  |
+| `figures/al-saffah summary` | Caliph of the Abbasid Caliphate, 750–754. Al-Saffah was an Abbasid caliph whose reign is dated 750 to 754. | خليفة الدولة العباسية، ٧٥٠–٧٥٤م. كان السفاح خليفةً عباسيًا يُؤرَّخ عهده من سنة ٧٥٠م إلى سنة ٧٥٤م. |  |
+| `figures/al-mansur name` | Al-Mansur | أبو جعفر المنصور |  |
+| `figures/al-mansur summary` | Caliph of the Abbasid Caliphate, 754–775. Al-Mansur's accession was challenged by his paternal uncle Abd Allah b. Ali, whom he defeated and imprisoned in 754–5. | خليفة الدولة العباسية، ٧٥٤–٧٧٥م. نازع المنصورَ في توليه الخلافةَ عمُّه عبد الله بن علي، فهزمه المنصور وسجنه في ٧٥٤–٧٥٥م. |  |
 | `sacred_sequence/sacred-creation title` | Creation of the heavens and the earth | خلق السماوات والأرض |  |
 | `sacred_sequence/sacred-creation summary` | God creates the heavens and the earth in six days. | خلق الله السماوات والأرض في ستة أيام. |  |
 | `sacred_sequence/sacred-adam title` | Adam | آدم |  |
