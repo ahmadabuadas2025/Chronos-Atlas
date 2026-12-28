@@ -90,7 +90,10 @@ Items marked **owner** need the owner's accounts or decisions; nothing here is d
 - [ ] **Repository setup (owner):** `GITHUB_ADMIN_TOKEN=... node scripts/agents/setup-repo.mjs`
       (auto-merge, branch protection with the agent-checks jobs, `AGENT_AUTOMERGE=off`, labels).
 - [ ] Review the first three agent PRs by hand; then set `AGENT_AUTOMERGE` to `on`.
-- [ ] **Error reports:** `NEXT_PUBLIC_ERROR_REPORTS=1`, `ERROR_REPORTS_GITHUB_TOKEN` (Issues: write
+- [ ] **Admin sign-in:** a GitHub OAuth app (callback `<site>/api/auth/callback/github`), then
+      `AUTH_GITHUB_ID`, `AUTH_GITHUB_SECRET`, `AUTH_SECRET`, `ADMIN_GITHUB_LOGINS=ahmadabuadas2025`,
+      `RESEARCH_LAB_URL` (the Cloudflare Access URL) in Vercel.
+- [ ] **Error reports:** `ERROR_REPORTS_GITHUB_TOKEN` (Issues: write
       on one repository), `ERROR_REPORTS_REPO` in Vercel; a Vercel firewall rate-limit rule on
       `/api/report-error`.
 - [ ] `HIDE_AGENT_RECORDS=1` is the kill switch: set it in Vercel and redeploy to hide every

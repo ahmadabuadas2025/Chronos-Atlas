@@ -1,0 +1,31 @@
+# Auto-merge for agent pull requests: chronos-research-crew (research-crew/*) and the Historian
+# pipeline (agents/*). Only when the repository variable AGENT_AUTOMERGE is "on" (it stays off
+# until the owner has looked at the first three PRs) and the branch is in this repository (never
+# a fork). This only turns auto-merge on: GitHub merges (squash) once every required check in the
+# branch protection of main has passed (agent-checks.yml: quote-check, source-rule, conflicts,
+# religious-drafts, data-validation; ci.yml: check). A failed check leaves the PR open.
+name: agent-automerge
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  enable:
+    if: >-
+      vars.AGENT_AUTOMERGE == 'on' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !github.event.pull_request.draft &&
+      (startsWith(github.head_ref, 'research-crew/') || startsWith(github.head_ref, 'agents/'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Turn on auto-merge (squash)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.html_url }}
+        run: gh pr merge "$PR" --auto --squash

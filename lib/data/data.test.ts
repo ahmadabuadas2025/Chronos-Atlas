@@ -177,6 +177,20 @@ describe('StaticJsonSource', () => {
   const drafts = new StaticJsonSource(data, { publishedOnly: false });
   const published = new StaticJsonSource(data, { publishedOnly: true });
 
+  it('HIDE_AGENT_RECORDS hides AI-verified records everywhere they are read (Chronicle, rulers)', async () => {
+    const agent = data.figures.filter((f) => f.review_status === 'agent_verified').map((f) => f.id);
+    expect(agent.length).toBeGreaterThan(0); // al-Saffah and al-Mansur (PR #1)
+    const hidden = new StaticJsonSource(data, { publishedOnly: true, hideAgentRecords: true });
+    const shownIds = (await published.getChronicle()).figures.map((f) => f.id);
+    const hiddenIds = (await hidden.getChronicle()).figures.map((f) => f.id);
+    for (const id of agent) {
+      expect(shownIds).toContain(id);
+      expect(hiddenIds).not.toContain(id);
+    }
+    const rulers = (await hidden.getRulers()).map((f) => f.id);
+    for (const id of agent) expect(rulers).not.toContain(id);
+  });
+
   it('getWorldAt(117 CE) has the six polities of the 117 screen', async () => {
     const w = await drafts.getWorldAt({ kind: 'year', year: 117 });
     const ids = w.polities.map((p) => p.polity.id);

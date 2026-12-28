@@ -24,7 +24,7 @@ export interface AgentCheckInput {
   tiers: TierConfig;
   /** "table/id" → record JSON on the base branch (empty: everything counts as new). */
   base?: Map<string, string>;
-  /** The change comes from an agent branch (agents/…). */
+  /** The change comes from an agent branch (agents/… or research-crew/…; see isAgentBranch). */
   agentPr?: boolean;
   /** Full page text by SHA-256, when the snapshot is on disk (local runs). */
   readSnapshot?: (sha256: string) => { text: string; sha256: string } | null;

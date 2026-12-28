@@ -1,5 +1,6 @@
 'use client';
 
+import { ResearchLabLink } from '@/components/shell/ResearchLabLink';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Chip } from '@/components/ui/Chip';
@@ -152,6 +153,8 @@ export function Header() {
         <div className="hidden nav:block">{focusChips}</div>
 
         <div className="ms-auto flex items-center gap-2">
+          {/* Signed-in admins only (renders nothing for visitors). */}
+          <ResearchLabLink />
           {/* Full search field (≥1280px) */}
           <form role="search" className="hidden xl:block" onSubmit={(e) => e.preventDefault()}>
             {/* Narrower below 1440px: the English row has little slack at 1280px (wider text on Linux). */}

@@ -1,11 +1,18 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { useId, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import type { Locale } from '@/i18n/routing';
 
-/** Shown only when the site is built with NEXT_PUBLIC_ERROR_REPORTS=1 (and the route has its token). */
-export const ERROR_REPORTS = process.env.NEXT_PUBLIC_ERROR_REPORTS === '1';
+/**
+ * Shown only when the server can file reports: the layout marks <html data-error-reports="1">
+ * when ERROR_REPORTS_GITHUB_TOKEN and ERROR_REPORTS_REPO are set (no rebuild needed).
+ */
+function useReportsEnabled(): boolean {
+  const [on, setOn] = useState(false);
+  useEffect(() => setOn(document.documentElement.dataset.errorReports === '1'), []);
+  return on;
+}
 
 type State = 'idle' | 'sending' | 'sent' | 'limited' | 'failed';
 
@@ -27,7 +34,8 @@ export function ReportError({
   const opener = useRef<HTMLButtonElement>(null);
   const [state, setState] = useState<State>('idle');
   const id = useId();
-  if (!ERROR_REPORTS) return null;
+  const enabled = useReportsEnabled();
+  if (!enabled) return null;
 
   const close = () => {
     dialog.current?.close();

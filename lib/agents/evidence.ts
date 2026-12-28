@@ -93,6 +93,11 @@ function inTier(url: string, t: TierConfig['tier1']): boolean {
 /** Wikidata statements are rendered one per line, ending in "| refs: …" or "| refs: none". */
 export const WIKIDATA_NO_REFS = '| refs: none';
 
+/** Branches whose pull requests come from agents: the Historian pipeline and chronos-research-crew. */
+export const AGENT_BRANCH_PREFIXES = ['agents/', 'research-crew/'] as const;
+export const isAgentBranch = (branch: string) =>
+  AGENT_BRANCH_PREFIXES.some((p) => branch.startsWith(p));
+
 /**
  * The tier of one source. Wikidata is tier 1 only when the quoted statement line has a real
  * reference; otherwise it is tier 3 (it still helps find sources).

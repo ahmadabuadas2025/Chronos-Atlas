@@ -60,5 +60,6 @@ if (v === 422) console.log('AGENT_AUTOMERGE already exists: left as it is');
 for (const [name, color, description] of [
   ['agents', 'c9a24a', 'Opened by the Historian agents'],
   ['error-report', '9c3d26', 'Filed from the site (Report an error)'],
+  ['research-crew', '2f5d8a', 'Opened by chronos-research-crew'],
 ])
   await call('POST', `/repos/${repo}/labels`, { name, color, description });

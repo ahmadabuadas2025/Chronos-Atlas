@@ -1,7 +1,9 @@
-# Required checks for the Historian agents' pull requests (branches agents/*). They run on every
-# pull request, so branch protection can require them; on other PRs they check the same rules
-# (an agent_verified record must always pass them), and the religious-drafts rule is stricter
-# only on agents/* branches. Deterministic: no model is called here.
+# Required checks for agent pull requests: the Historian pipeline (agents/*) and
+# chronos-research-crew (research-crew/*). They run on every pull request, so branch protection
+# can require them; on other PRs they check the same rules (an agent_verified record must always
+# pass them), and the religious-drafts rule is stricter on agent branches (a changed religious
+# record must stay a draft). Deterministic: no model is called here. Auto-merge:
+# agent-automerge.yml.
 name: agent-checks
 
 on:
@@ -60,5 +62,7 @@ jobs:
         run: npm run validate:data
       - name: Arabic review sheet in sync
         run: npm run i18n:check
+      - name: Data contract current (schema/data-contract.json)
+        run: npm run contract:check
       - name: Arabic code points (logical order) and schema rules
         run: npx vitest run lib/i18n/arabicOrder.test.ts lib/data lib/agents

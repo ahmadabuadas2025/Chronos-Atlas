@@ -257,3 +257,14 @@ describe('review sample', () => {
     expect(figureSchema.safeParse(human).success).toBe(false);
   });
 });
+
+import { isAgentBranch } from '@/lib/agents/evidence';
+
+describe('agent branches', () => {
+  it('covers the Historian pipeline and chronos-research-crew', () => {
+    expect(isAgentBranch('agents/abbasid-caliphs-2026-12-28')).toBe(true);
+    expect(isAgentBranch('research-crew/umayyad-caliphs-2026-12-29')).toBe(true);
+    expect(isAgentBranch('feature/research-crew')).toBe(false);
+    expect(isAgentBranch('main')).toBe(false);
+  });
+});

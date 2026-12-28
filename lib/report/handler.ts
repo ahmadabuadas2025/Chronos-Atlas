@@ -18,6 +18,13 @@ export interface ReportDeps {
   now?: number;
 }
 
+/** Reports are on when the server can file them (read by the layout and by the route). */
+export function reportsEnabled(env: Record<string, string | undefined> = process.env): boolean {
+  return (
+    !!env.ERROR_REPORTS_GITHUB_TOKEN && /^[\w.-]+\/[\w.-]+$/.test(env.ERROR_REPORTS_REPO ?? '')
+  );
+}
+
 const perClient = new RateLimiter(PER_CLIENT);
 const global = new RateLimiter(GLOBAL);
 

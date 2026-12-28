@@ -14,6 +14,8 @@ const nextConfig: NextConfig = {
   // into <body> (Next 15 streams them for browsers it does not list as "HTML-limited").
   htmlLimitedBots: /.*/,
   outputFileTracingIncludes: {
+    // /review reads the data files at request time (admins, read-only in production).
+    '/[locale]/review': ['./data/*.json'],
     '/api/og': [
       './assets/og-fonts/*.ttf',
       './public/data/base/land-110m.json',

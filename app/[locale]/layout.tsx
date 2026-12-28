@@ -1,3 +1,4 @@
+import { reportsEnabled } from '@/lib/report/handler';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
@@ -54,7 +55,13 @@ export default async function LocaleLayout({
     locale === 'ar' ? digitStyleFrom((await cookies()).get(DIGITS_COOKIE)?.value) : 'arab';
 
   return (
-    <html lang={locale} dir={dirFor(locale)} data-digits={digits}>
+    <html
+      lang={locale}
+      dir={dirFor(locale)}
+      data-digits={digits}
+      // "Report an error" buttons show when the server can file reports (lib/report/handler.ts).
+      data-error-reports={reportsEnabled() ? '1' : undefined}
+    >
       <head>
         {/* Generated at build from our own font list (no user input). */}
         <style dangerouslySetInnerHTML={{ __html: critical }} />

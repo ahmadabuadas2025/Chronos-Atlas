@@ -129,6 +129,13 @@ against quoted, archived sources with a separate verifier, and opens a pull requ
 deterministic checks (`.github/workflows/agent-checks.yml`). Its records show an "AI-verified"
 badge until a person reviews them; `HIDE_AGENT_RECORDS=1` hides them all. See `agents/README.md`.
 
+## Admin access and chronos-research-crew
+
+- **Admins** sign in with GitHub (`/api/admin/login`; next-auth 4). Only logins in `ADMIN_GITHUB_LOGINS` can sign in; visitors never do and make no auth request, so the public pages stay static. Setup: `.env.example` (`AUTH_GITHUB_ID`, `AUTH_GITHUB_SECRET`, `AUTH_SECRET`).
+- Signed-in admins see **Research Lab** / **مختبر البحث** in the header, which opens `RESEARCH_LAB_URL` in a new tab. In production `/review` is admin-only and read-only.
+- **Data contract**: `schema/data-contract.json` (JSON Schema 2020-12 of every table and of the evidence file, plus the rules and source tiers), regenerated on every build; `npm run contract:check` fails when it is stale.
+- **Crew pull requests** come from `research-crew/*` branches and must pass the same required checks as the Historian agents' PRs. Religious records can only be drafts. With the repository variable `AGENT_AUTOMERGE=on`, auto-merge turns on and the PR merges once every check passes; it stays `off` for now.
+
 ## Screenshots
 
 `docs/screenshots/map-{en,ar}-{117ce,632ce,1259bce}.png`, `map-en-117ce-tooltip.png`,

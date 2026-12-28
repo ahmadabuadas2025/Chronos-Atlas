@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 1 of 533 reviewed
+- UI strings: 2 of 536 reviewed
 - Data strings: 1 of 3749 reviewed
 
 ## UI strings (messages/ar.json)
@@ -449,6 +449,7 @@ sets the entry back to unreviewed.
 | `review.filterSample` | Random 5% of AI-verified | عيّنة عشوائية ٥٪ من التحقق الآلي |  |
 | `review.sampleIntro` | A random 5% sample of the AI-verified records ({shown} of {total}), drawn anew each day (seed {seed}). Check each one against its evidence, then approve or reject it. | عيّنة عشوائية نسبتها ٥٪ من السجلات التي تحقّق منها الذكاء الاصطناعي ({shown} من {total})، تُسحب من جديد كل يوم (البذرة {seed}). راجع كل سجل مقابل أدلته، ثم اقبله أو ارفضه. |  |
 | `review.evidence` | Evidence | الأدلة |  |
+| `review.readOnly` | Read-only on the deployed site: approve, reject or edit records locally (npm run dev with ATLAS_SHOW_DRAFTS=1) or through a pull request. | للقراءة فقط على الموقع المنشور: اقبل السجلات أو ارفضها أو عدّلها محليًا (npm run dev مع ATLAS_SHOW_DRAFTS=1) أو عبر طلب دمج. |  |
 | `methodology.title` | Methodology | المنهجية |  |
 | `methodology.back` | Back to the atlas | العودة إلى الأطلس |  |
 | `methodology.intro` | Every border, number and name on the map comes from a published dataset, listed here with its licence. Where no source exists the atlas shows [NO DATA] instead of a guess. | كل حدّ ورقم واسم على الخريطة مأخوذ من مجموعة بيانات منشورة، مذكورة هنا مع رخصتها. وحيث لا يوجد مصدر يعرض الأطلس [لا توجد بيانات] بدلاً من التخمين. |  |
@@ -547,6 +548,8 @@ sets the entry back to unreviewed.
 | `seo.ogRuling` | Ruled by | تحت حكم |  |
 | `seo.ogPopulation` | World population | سكان العالم |  |
 | `seo.ogPopulationValue` | about {n} million | نحو {n} مليون | Needs translation. |
+| `header.researchLab` | Research Lab | مختبر البحث | Reviewed. Wording given by the owner. |
+| `header.opensInNewTab` | (opens in a new tab) | (يفتح في تبويب جديد) |  |
 
 ## Data strings (data/*.json; key = table/id field)
 
