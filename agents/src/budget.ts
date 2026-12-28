@@ -10,8 +10,13 @@
  * with small runs.
  */
 export const RESERVE = 0.08;
-/** The reserve is never less than this (one long turn of a large model). */
+/** The reserve is never less than this (one long turn of a large model)… */
 export const MIN_RESERVE_USD = 0.5;
+
+/** …except in a small run, where it is at most a quarter of the run (and a cheaper model is used). */
+export function reserveFor(total: number): number {
+  return Math.max(total * RESERVE, Math.min(MIN_RESERVE_USD, total * 0.25));
+}
 
 export class Budget {
   private spent = 0;
@@ -39,7 +44,7 @@ export class Budget {
 
   /** The part of the total that may be handed out. */
   get spendable(): number {
-    return this.total - Math.max(this.total * RESERVE, MIN_RESERVE_USD);
+    return this.total - reserveFor(this.total);
   }
 
   /**
