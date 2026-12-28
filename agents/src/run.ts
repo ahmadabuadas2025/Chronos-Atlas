@@ -24,7 +24,7 @@ import { Budget } from './budget.ts';
 import { AGENTS_DIR, MAX_RECORDS, MODEL, REPO, RUNS, runBudgetUsd, SNAPSHOTS, tiers } from './config.ts';
 import { gapReport } from './gapReport.ts';
 import { commitOnBranch, enableAutoMerge, openPr, token, writeDryRun } from './github.ts';
-import { snapshotsTaken } from './snapshot.ts';
+import { snapshot, snapshotsTaken } from './snapshot.ts';
 import { reserveRun, settleRun } from './spend.ts';
 import {
   coordinate,
@@ -158,6 +158,16 @@ async function main() {
     subjects = earlier.roster.map((n) => ({ key: slugify(n), name_en: n, wikidata_qid: qid(slugify(n)) }));
     researched.push(...subjects.filter((s) => todo.some((c) => c.subject === s.key)));
     claims.push(...todo);
+    // The code gate accepts only pages this run fetched: fetch them again (no model call).
+    for (const url of new Set(todo.map((c) => c.url))) {
+      const q = /Special:EntityData.(Q[0-9]+)[.]json$/.exec(url)?.[1];
+      try {
+        if (q) await wikidataItem(q);
+        else await snapshot(url);
+      } catch (e) {
+        log(`could not fetch ${url} again: ${(e as Error).message}`);
+      }
+    }
     log(`${claims.length} unverified claims from ${args.resume}, ${researched.length} people`);
   } else {
   const known = (base.figures ?? []).filter((f) => (f.reigns as { polity_id: string }[]).some((r) => r.polity_id === piece.polity_id)).map((f) => (f.name as { en: string }).en);
