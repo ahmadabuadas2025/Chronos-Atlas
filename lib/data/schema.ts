@@ -131,7 +131,12 @@ export const yearSpan = z
 
 // ---------- Provenance ----------
 
-export const reviewStatus = z.enum(['draft', 'verified', 'approved', 'rejected']);
+/**
+ * `agent_verified`: written by the Historian agents and checked by their verifier and the
+ * agent-checks CI jobs (agents/README.md), not yet by a person. Shown with an "AI-verified"
+ * badge; HIDE_AGENT_RECORDS=1 hides them all. Never used for religious records.
+ */
+export const reviewStatus = z.enum(['draft', 'agent_verified', 'verified', 'approved', 'rejected']);
 export type ReviewStatus = z.infer<typeof reviewStatus>;
 
 const provenanceFields = {
@@ -169,6 +174,12 @@ function checkProvenance(r: Prov, ctx: z.RefinementCtx) {
       code: 'custom',
       path: ['agent_model'],
       message: 'human-created records have no agent_model',
+    });
+  if (r.review_status === 'agent_verified' && r.created_by !== 'agent')
+    ctx.addIssue({
+      code: 'custom',
+      path: ['review_status'],
+      message: 'only agent-created records are agent_verified',
     });
   if ((r.review_status === 'verified' || r.review_status === 'approved') && !r.verified_by)
     ctx.addIssue({

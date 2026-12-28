@@ -1,0 +1,64 @@
+# Required checks for the Historian agents' pull requests (branches agents/*). They run on every
+# pull request, so branch protection can require them; on other PRs they check the same rules
+# (an agent_verified record must always pass them), and the religious-drafts rule is stricter
+# only on agents/* branches. Deterministic: no model is called here.
+name: agent-checks
+
+on:
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: agent-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  rules:
+    name: ${{ matrix.check }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - check: quote-check
+            rule: quote-check
+          - check: source-rule
+            rule: source-rule
+          - check: conflicts
+            rule: conflicts
+          - check: religious-drafts
+            rule: religious
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: ${{ matrix.check }}
+        env:
+          BASE_REF: origin/${{ github.base_ref }}
+          HEAD_REF: ${{ github.head_ref }}
+        run: npx tsx scripts/agents/checks.ts ${{ matrix.rule }}
+
+  data-validation:
+    name: data-validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Schemas, references, evidence file
+        run: npm run validate:data
+      - name: Arabic review sheet in sync
+        run: npm run i18n:check
+      - name: Arabic code points (logical order) and schema rules
+        run: npx vitest run lib/i18n/arabicOrder.test.ts lib/data lib/agents

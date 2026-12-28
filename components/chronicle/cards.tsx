@@ -5,7 +5,9 @@ import { visibleRegion } from '@/lib/map/regions';
 import { m } from 'motion/react';
 import { useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
+import { AiVerifiedBadge } from '@/components/ui/AiVerifiedBadge';
 import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
+import { ReportError } from '@/components/chronicle/ReportError';
 import { Medallion } from '@/components/ui/Medallion';
 import { PictureFrame } from '@/components/ui/PictureFrame';
 import type { SourceRef } from '@/lib/chronicle/select';
@@ -67,23 +69,36 @@ function RangeText({ when, locale, label }: { when: When; locale: Locale; label:
   );
 }
 
-/** Certainty and a source count that opens to the list of sources. */
+/**
+ * Certainty, the "AI-verified" badge for records the Historian agents published, a source
+ * count that opens to the list of sources, and "Report an error" (when reports are on).
+ */
 export function RecordMeta({
   certainty,
   sourceIds,
   sources,
   locale,
+  status,
+  record,
+  title,
 }: {
   certainty: AtlasEvent['certainty'];
   sourceIds: readonly string[];
   sources: ReadonlyMap<string, SourceRef>;
   locale: Locale;
+  /** The record's review_status. */
+  status: string;
+  /** "events/<id>", "figures/<id>", "documents/<id>". */
+  record: string;
+  /** The record's title or name as shown. */
+  title: string;
 }) {
   const t = useTranslations('chronicle');
   const list = sourceIds.map((id) => sources.get(id)).filter((s) => s !== undefined);
   return (
     <div className="mt-2 flex flex-col gap-1">
       <CertaintyBadge level={certainty} locale={locale} />
+      {status === 'agent_verified' ? <AiVerifiedBadge /> : null}
       <details className="t-caption text-(--fg-muted)">
         <summary className="inline-flex min-h-11 cursor-pointer items-center underline-offset-2 hover:underline">
           {formatCount(sourceIds.length, sourceCountForms, locale)}
@@ -103,6 +118,7 @@ export function RecordMeta({
           ))}
         </ul>
       </details>
+      <ReportError record={record} title={title} locale={locale} />
     </div>
   );
 }
@@ -198,6 +214,9 @@ export function EventCard({
         sourceIds={event.source_ids}
         sources={sources}
         locale={locale}
+        status={event.review_status}
+        record={`events/${event.id}`}
+        title={text(event.title, locale)}
       />
     </article>
   );
@@ -251,6 +270,9 @@ export function DocumentCard({
         sourceIds={doc.source_ids}
         sources={sources}
         locale={locale}
+        status={doc.review_status}
+        record={`documents/${doc.id}`}
+        title={text(doc.title, locale)}
       />
     </article>
   );
@@ -316,7 +338,7 @@ export function FigureCard({
         type="button"
         className="flex min-h-11 w-full flex-col items-start text-start"
         onClick={(e) => onOpen(figure.id, e.currentTarget)}
-        aria-label={`${t('openProfile')}: ${named.name}`}
+        aria-label={`${t('openProfile')}: ${named.name}${figure.review_status === 'agent_verified' ? `, ${t('aiVerified')}` : ''}`}
         data-figure={figure.id}
       >
         <span className="t-caption text-(--fg-muted)">
@@ -331,6 +353,7 @@ export function FigureCard({
         <span className="t-caption text-(--fg-muted)">
           <LifeSpan f={figure} locale={locale} />
         </span>
+        {figure.review_status === 'agent_verified' ? <AiVerifiedBadge compact /> : null}
       </button>
     </m.li>
   );
@@ -407,6 +430,9 @@ export function FigureProfile({
         sourceIds={figure.source_ids}
         sources={sources}
         locale={locale}
+        status={figure.review_status}
+        record={`figures/${figure.id}`}
+        title={text(figure.name, locale)}
       />
     </m.section>
   );

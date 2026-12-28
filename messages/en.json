@@ -200,7 +200,25 @@
     },
     "regionOutline": "Region outline: {source}",
     "regionHull": "Approximate outline: the places {source} assigns to this province",
-    "range": "Range"
+    "range": "Range",
+    "aiVerified": "AI-verified",
+    "aiVerifiedHint": "Researched and checked against its sources by AI agents; not yet reviewed by a person.",
+    "report": {
+      "button": "Report an error",
+      "title": "Report an error",
+      "about": "Record:",
+      "message": "What is wrong, and what should it say?",
+      "source": "A source that shows it (link, optional)",
+      "privacy": "This files a public issue on the project’s GitHub page. Nothing about you is collected; please do not include personal details.",
+      "close": "Close",
+      "send": "Send report",
+      "states": {
+        "sending": "Sending…",
+        "sent": "Thank you. Your report was filed and will be checked against the sources.",
+        "limited": "Too many reports from here for now. Please try again later.",
+        "failed": "The report could not be sent. Please try again later."
+      }
+    }
   },
   "timeline": {
     "label": "Timeline",
@@ -499,10 +517,14 @@
     },
     "statuses": {
       "draft": "Draft",
+      "agent_verified": "AI-verified",
       "verified": "Verified",
       "approved": "Approved",
       "rejected": "Rejected"
-    }
+    },
+    "filterSample": "Random 5% of AI-verified",
+    "sampleIntro": "A random 5% sample of the AI-verified records ({shown} of {total}), drawn anew each day (seed {seed}). Check each one against its evidence, then approve or reject it.",
+    "evidence": "Evidence"
   },
   "methodology": {
     "title": "Methodology",

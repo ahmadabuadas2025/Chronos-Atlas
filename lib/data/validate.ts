@@ -4,6 +4,7 @@
  * and the unit tests both call `validateDataset`.
  */
 import type { z } from 'zod';
+import { isReligiousRecord } from '@/lib/agents/evidence';
 import { neverPictured } from '@/lib/figures/imagePolicy';
 import { MAX_YEARS_AGO } from '@/lib/time/types';
 import {
@@ -232,11 +233,19 @@ export function validateDataset(
     if (im.subject.kind === 'figure' && noImage(figById.get(im.subject.id)))
       errors.push(`images/${im.id}: depicts ${im.subject.id}, a prophet or companion`);
   for (const name of ['events', 'figures', 'documents', 'sacred_sequence'] as const) {
-    for (const r of data[name] as { id: string; religious: boolean; review_status: string }[])
+    for (const r of data[name] as { id: string; religious: boolean; review_status: string }[]) {
+      if (
+        isReligiousRecord(name, r as unknown as Record<string, unknown>) &&
+        r.review_status === 'agent_verified'
+      )
+        errors.push(
+          `${name}/${r.id}: religious records are never agent-verified (draft until a person approves)`,
+        );
       if (r.religious && r.review_status !== 'approved')
         warnings.push(
           `${name}/${r.id}: religious record not approved yet (hidden when publishing)`,
         );
+    }
   }
   for (const s of data.sacred_sequence)
     if (!s.reviewed_by) warnings.push(`sacred_sequence/${s.id}: no reviewed_by yet`);

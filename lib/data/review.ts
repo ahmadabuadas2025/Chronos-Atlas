@@ -25,7 +25,32 @@ export type ReviewTable = (typeof REVIEW_TABLES)[number];
 export const isReviewTable = (t: string): t is ReviewTable =>
   (REVIEW_TABLES as readonly string[]).includes(t);
 
-export type QueueFilter = 'pending' | 'arabic' | 'all';
+/** `sample`: a random 5% of the AI-verified records (spot checks; see sampleOf). */
+export type QueueFilter = 'pending' | 'arabic' | 'all' | 'sample';
+
+/** Share of AI-verified records the sample view shows. */
+export const SAMPLE_SHARE = 0.05;
+
+/** A number in [0, 1) from a string (FNV-1a), so a seed always picks the same records. */
+function unit(s: string): number {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 0x01000193) >>> 0;
+  return h / 2 ** 32;
+}
+
+/**
+ * A random sample of `share` of the items (at least one when there are any), the same for the
+ * same seed (default: the day, so it changes daily and two reviewers on one day see one list).
+ */
+export function sampleOf<T extends { id: string }>(
+  items: T[],
+  seed: string,
+  share = SAMPLE_SHARE,
+): T[] {
+  if (!items.length) return [];
+  const k = Math.max(1, Math.ceil(items.length * share));
+  return [...items].sort((a, b) => unit(`${seed}|${a.id}`) - unit(`${seed}|${b.id}`)).slice(0, k);
+}
 
 export interface QueueItem {
   table: ReviewTable;
@@ -36,8 +61,13 @@ export interface QueueItem {
   unreviewedArabic: string[];
 }
 
-export function queue(data: Tables, table: ReviewTable, filter: QueueFilter): QueueItem[] {
-  return (data[table] ?? [])
+export function queue(
+  data: Tables,
+  table: ReviewTable,
+  filter: QueueFilter,
+  seed = new Date().toISOString().slice(0, 10),
+): QueueItem[] {
+  const items = (data[table] ?? [])
     .map((record) => ({
       table,
       id: String(record.id),
@@ -52,8 +82,11 @@ export function queue(data: Tables, table: ReviewTable, filter: QueueFilter): Qu
         ? true
         : filter === 'arabic'
           ? q.unreviewedArabic.length > 0
-          : q.status === 'draft' || q.status === 'verified',
+          : filter === 'sample'
+            ? q.status === 'agent_verified'
+            : q.status === 'draft' || q.status === 'verified',
     );
+  return filter === 'sample' ? sampleOf(items, seed) : items;
 }
 
 export function counts(data: Tables) {

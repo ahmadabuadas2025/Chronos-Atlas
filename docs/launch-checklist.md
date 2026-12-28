@@ -82,3 +82,16 @@ Items marked **owner** need the owner's accounts or decisions; nothing here is d
 - [ ] Methodology page lists every dataset in use with its licence and credit.
 - [ ] Production smoke test in EN and AR: world at 632 CE, Egypt, deep time, a story, search,
       share a URL and open it elsewhere.
+
+## Historian agents and error reports
+
+- [ ] **Agent secrets (owner):** `ANTHROPIC_API_KEY` and `AGENT_GITHUB_TOKEN` (fine-grained PAT,
+      contents + pull requests write on this repository) as GitHub repository secrets.
+- [ ] **Repository setup (owner):** `GITHUB_ADMIN_TOKEN=... node scripts/agents/setup-repo.mjs`
+      (auto-merge, branch protection with the agent-checks jobs, `AGENT_AUTOMERGE=off`, labels).
+- [ ] Review the first three agent PRs by hand; then set `AGENT_AUTOMERGE` to `on`.
+- [ ] **Error reports:** `NEXT_PUBLIC_ERROR_REPORTS=1`, `ERROR_REPORTS_GITHUB_TOKEN` (Issues: write
+      on one repository), `ERROR_REPORTS_REPO` in Vercel; a Vercel firewall rate-limit rule on
+      `/api/report-error`.
+- [ ] `HIDE_AGENT_RECORDS=1` is the kill switch: set it in Vercel and redeploy to hide every
+      AI-verified record.

@@ -21,6 +21,22 @@ export function readTables(): Tables {
   ) as Tables;
 }
 
+/** data/evidence.json (the Historian agents' evidence; empty when there is none). */
+export function readEvidence(): {
+  record: string;
+  field: string;
+  value: string;
+  verdict: string;
+  certainty: string;
+  sources: { url: string; quote: string; archive_url: string | null }[];
+}[] {
+  try {
+    return JSON.parse(readFileSync(join(dataDir(), 'evidence.json'), 'utf8'));
+  } catch {
+    return [];
+  }
+}
+
 /** Apply, validate and write the changed table. Returns the validation errors on refusal. */
 export async function commitChange(change: Change): Promise<ChangeResult> {
   if (!reviewEnabled()) return { ok: false, errors: ['Review is disabled (ATLAS_SHOW_DRAFTS).'] };

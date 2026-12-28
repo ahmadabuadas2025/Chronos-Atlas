@@ -17,7 +17,7 @@ const PHYSICAL_STYLE =
 const MESSAGE = 'Physical left/right CSS: use logical classes or properties (start/end, ms/me, ps/pe).';
 
 const config = [
-  { ignores: ['.next/**', 'node_modules/**', 'next-env.d.ts', 'coverage/**'] },
+  { ignores: ['.next/**', 'node_modules/**', 'next-env.d.ts', 'coverage/**', 'agents/**'] },
   ...compat.extends('next/core-web-vitals', 'next/typescript', 'prettier'),
   {
     files: ['app/**/*.{ts,tsx}', 'components/**/*.{ts,tsx}'],

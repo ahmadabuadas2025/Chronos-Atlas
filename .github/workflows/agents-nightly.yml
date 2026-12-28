@@ -1,0 +1,74 @@
+# The Historian agents: one piece per night (agents/src/run.ts --auto). The coordinator picks
+# a piece from the gap report; the pipeline opens one PR (branch agents/<piece>-<date>) whose
+# required checks (agent-checks.yml) decide whether it can merge. Auto-merge only when the
+# repository variable AGENT_AUTOMERGE is "on" (keep it off for the first three PRs).
+#
+# Secrets: ANTHROPIC_API_KEY (billed per run, capped by AGENT_RUN_BUDGET_USD, default 5) and
+# AGENT_GITHUB_TOKEN (fine-grained PAT: contents + pull requests write on this repository; a
+# PR opened with the default GITHUB_TOKEN would not start the required checks).
+name: agents-nightly
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: agents-nightly
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  piece:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Secrets present
+        id: gate
+        env:
+          A: ${{ secrets.ANTHROPIC_API_KEY }}
+          G: ${{ secrets.AGENT_GITHUB_TOKEN }}
+        run: |
+          if [ -z "$A" ] || [ -z "$G" ]; then
+            echo "::notice::ANTHROPIC_API_KEY or AGENT_GITHUB_TOKEN is not set; nothing to do."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.AGENT_GITHUB_TOKEN }}
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            agents/package-lock.json
+      - if: steps.gate.outputs.run == 'true'
+        run: npm ci && npm ci --prefix agents
+      - name: Run one piece
+        if: steps.gate.outputs.run == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AGENT_GITHUB_TOKEN: ${{ secrets.AGENT_GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.AGENT_GITHUB_TOKEN }}
+          AGENT_RUN_BUDGET_USD: ${{ vars.AGENT_RUN_BUDGET_USD || '5' }}
+          AGENT_AUTOMERGE: ${{ vars.AGENT_AUTOMERGE || 'off' }}
+        run: |
+          git config user.name "Historian agents"
+          git config user.email "agents@users.noreply.github.com"
+          npm --prefix agents run run-piece -- --auto
+      - name: Keep the run report
+        if: always() && steps.gate.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-run
+          path: agents/runs/
+          if-no-files-found: ignore
+          retention-days: 30

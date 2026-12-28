@@ -4,3 +4,4 @@ docs/arabic-review.md
 data/*.json
 public/data/
 scripts/data/seed/
+agents/node_modules/

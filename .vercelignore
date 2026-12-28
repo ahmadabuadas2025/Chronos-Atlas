@@ -11,3 +11,5 @@ docs/screenshots/
 docs/videos/
 docs/screenshots/ar-sweep/
 docs/lighthouse/
+# The Historian agent pipeline runs in GitHub Actions, not on Vercel.
+agents/

@@ -6,7 +6,7 @@ import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
 import { Link } from '@/i18n/navigation';
 import { dirFor, type Locale } from '@/i18n/routing';
 import { counts, isReviewTable, queue, REVIEW_TABLES, type QueueFilter } from '@/lib/data/review';
-import { readTables, reviewEnabled } from '@/lib/data/reviewStore';
+import { readEvidence, readTables, reviewEnabled } from '@/lib/data/reviewStore';
 import type { Certainty } from '@/lib/design/labels';
 import type { TimeValue, When } from '@/lib/data/schema';
 import { localizedFields } from '@/lib/data/validate';
@@ -18,7 +18,7 @@ export const dynamic = 'force-dynamic';
 export const metadata: Metadata = { robots: { index: false } };
 
 const PAGE_SIZE = 20;
-const FILTERS: QueueFilter[] = ['pending', 'arabic', 'all'];
+const FILTERS: QueueFilter[] = ['pending', 'arabic', 'all', 'sample'];
 
 function timeText(v: TimeValue, locale: Locale) {
   return 'ago' in v
@@ -53,7 +53,12 @@ export default async function ReviewPage({
     ? (one('filter') as QueueFilter)
     : 'pending';
   const data = readTables();
-  const items = queue(data, table, filter);
+  const seed = new Date().toISOString().slice(0, 10);
+  const items = queue(data, table, filter, seed);
+  const agentTotal = ((data[table] ?? []) as { review_status?: string }[]).filter(
+    (r) => r.review_status === 'agent_verified',
+  ).length;
+  const evidence = readEvidence();
   const pages = Math.max(1, Math.ceil(items.length / PAGE_SIZE));
   const page = Math.min(pages, Math.max(1, Number(one('page')) || 1));
   const shown = items.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
@@ -116,7 +121,15 @@ export default async function ReviewPage({
               aria-current={f === filter ? 'page' : undefined}
               className={`t-body-sm inline-flex min-h-11 items-center rounded-full border px-3 ${f === filter ? 'border-(--accent) text-(--accent)' : 'border-(--control-line)'}`}
             >
-              {t(f === 'pending' ? 'filterPending' : f === 'arabic' ? 'filterArabic' : 'filterAll')}
+              {t(
+                f === 'pending'
+                  ? 'filterPending'
+                  : f === 'arabic'
+                    ? 'filterArabic'
+                    : f === 'sample'
+                      ? 'filterSample'
+                      : 'filterAll',
+              )}
             </Link>
           ))}
         </nav>
@@ -134,6 +147,11 @@ export default async function ReviewPage({
           </p>
         ) : null}
 
+        {filter === 'sample' ? (
+          <p className="t-body-sm text-(--fg-muted)" data-testid="review-sample-intro">
+            {t('sampleIntro', { shown: n(items.length), total: n(agentTotal), seed })}
+          </p>
+        ) : null}
         {shown.length === 0 ? <p className="t-body">{t('empty')}</p> : null}
         <ol className="space-y-4">
           {shown.map((item) => {
@@ -232,6 +250,56 @@ export default async function ReviewPage({
                     </fieldset>
                   ))}
 
+                  {(() => {
+                    const facts = evidence.filter((e) => e.record === `${table}/${item.id}`);
+                    if (!facts.length) return null;
+                    return (
+                      <details data-testid="review-evidence">
+                        <summary className="t-caption inline-flex min-h-11 cursor-pointer items-center text-(--accent)">
+                          {t('evidence')} ({n(facts.length)})
+                        </summary>
+                        <ul className="t-caption flex flex-col gap-2 ps-4" lang="en" dir="ltr">
+                          {facts.map((e) => (
+                            <li key={e.field}>
+                              <strong>{e.field}</strong> = {e.value} · {e.verdict} · {e.certainty}
+                              <ul className="list-disc ps-5">
+                                {e.sources.map((s, i) => (
+                                  <li key={i}>
+                                    <a
+                                      href={s.url}
+                                      target="_blank"
+                                      rel="noreferrer"
+                                      className="text-(--accent) underline"
+                                    >
+                                      {s.url}
+                                    </a>
+                                    {s.archive_url ? (
+                                      <>
+                                        {' '}
+                                        (
+                                        <a
+                                          href={s.archive_url}
+                                          target="_blank"
+                                          rel="noreferrer"
+                                          className="underline"
+                                        >
+                                          archive
+                                        </a>
+                                        )
+                                      </>
+                                    ) : null}
+                                    <blockquote className="border-s border-(--line) ps-2">
+                                      {s.quote}
+                                    </blockquote>
+                                  </li>
+                                ))}
+                              </ul>
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    );
+                  })()}
                   {r.source_ids?.length ? (
                     <div>
                       <p className="t-caption text-(--fg-muted)">{t('sources')}:</p>

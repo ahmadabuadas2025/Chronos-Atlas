@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 1 of 515 reviewed
+- UI strings: 1 of 533 reviewed
 - Data strings: 1 of 3745 reviewed
 
 ## UI strings (messages/ar.json)
@@ -183,6 +183,20 @@ sets the entry back to unreviewed.
 | `chronicle.regionOutline` | Region outline: {source} | حدود الإقليم: {source} | Needs translation. |
 | `chronicle.regionHull` | Approximate outline: the places {source} assigns to this province | حدود تقريبية: الأماكن التي ينسبها {source} إلى هذا الإقليم | Needs translation. |
 | `chronicle.range` | Range | المدى | Needs translation. |
+| `chronicle.aiVerified` | AI-verified | تحقّق آلي |  |
+| `chronicle.aiVerifiedHint` | Researched and checked against its sources by AI agents; not yet reviewed by a person. | جمعه وكلاء ذكاء اصطناعي وتحقّقوا منه بمقارنته بمصادره؛ لم يراجعه إنسان بعد. |  |
+| `chronicle.report.button` | Report an error | الإبلاغ عن خطأ |  |
+| `chronicle.report.title` | Report an error | الإبلاغ عن خطأ |  |
+| `chronicle.report.about` | Record: | السجل: |  |
+| `chronicle.report.message` | What is wrong, and what should it say? | ما الخطأ، وما الصواب؟ |  |
+| `chronicle.report.source` | A source that shows it (link, optional) | مصدر يثبت ذلك (رابط، اختياري) |  |
+| `chronicle.report.privacy` | This files a public issue on the project’s GitHub page. Nothing about you is collected; please do not include personal details. | يُنشئ هذا بلاغًا علنيًا في صفحة المشروع على GitHub. لا نجمع أي معلومات عنك؛ فلا تكتب بيانات شخصية. |  |
+| `chronicle.report.close` | Close | إغلاق |  |
+| `chronicle.report.send` | Send report | إرسال البلاغ |  |
+| `chronicle.report.states.sending` | Sending… | جارٍ الإرسال… |  |
+| `chronicle.report.states.sent` | Thank you. Your report was filed and will be checked against the sources. | شكرًا لك. سُجّل بلاغك، وسيُراجَع بمقارنته بالمصادر. |  |
+| `chronicle.report.states.limited` | Too many reports from here for now. Please try again later. | وصلت بلاغات كثيرة من هنا الآن. يُرجى المحاولة لاحقًا. |  |
+| `chronicle.report.states.failed` | The report could not be sent. Please try again later. | تعذّر إرسال البلاغ. يُرجى المحاولة لاحقًا. |  |
 | `timeline.label` | Timeline | الخط الزمني |  |
 | `timeline.earlier` | Earlier | أقدم |  |
 | `timeline.later` | Later | أحدث |  |
@@ -428,9 +442,13 @@ sets the entry back to unreviewed.
 | `review.tables.polities` | Polities | الكيانات السياسية |  |
 | `review.tables.country_periods` | Country periods | فترات الدول |  |
 | `review.statuses.draft` | Draft | مسودة |  |
+| `review.statuses.agent_verified` | AI-verified | تحقّق آلي |  |
 | `review.statuses.verified` | Verified | متحقق منه |  |
 | `review.statuses.approved` | Approved | معتمد |  |
 | `review.statuses.rejected` | Rejected | مرفوض |  |
+| `review.filterSample` | Random 5% of AI-verified | عيّنة عشوائية ٥٪ من التحقق الآلي |  |
+| `review.sampleIntro` | A random 5% sample of the AI-verified records ({shown} of {total}), drawn anew each day (seed {seed}). Check each one against its evidence, then approve or reject it. | عيّنة عشوائية نسبتها ٥٪ من السجلات التي تحقّق منها الذكاء الاصطناعي ({shown} من {total})، تُسحب من جديد كل يوم (البذرة {seed}). راجع كل سجل مقابل أدلته، ثم اقبله أو ارفضه. |  |
+| `review.evidence` | Evidence | الأدلة |  |
 | `methodology.title` | Methodology | المنهجية |  |
 | `methodology.back` | Back to the atlas | العودة إلى الأطلس |  |
 | `methodology.intro` | Every border, number and name on the map comes from a published dataset, listed here with its licence. Where no source exists the atlas shows [NO DATA] instead of a guess. | كل حدّ ورقم واسم على الخريطة مأخوذ من مجموعة بيانات منشورة، مذكورة هنا مع رخصتها. وحيث لا يوجد مصدر يعرض الأطلس [لا توجد بيانات] بدلاً من التخمين. |  |

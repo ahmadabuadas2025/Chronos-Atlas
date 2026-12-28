@@ -78,6 +78,12 @@ export interface StaticJsonSourceOptions {
    * entries only with a reviewer). Rejected records are never shown.
    */
   publishedOnly: boolean;
+  /**
+   * HIDE_AGENT_RECORDS=1: leave out every record the Historian agents published
+   * (`agent_verified`), at once, without touching the data. Pages are static, so it takes
+   * effect on the next build (on Vercel: set the variable, then redeploy).
+   */
+  hideAgentRecords?: boolean;
 }
 
 export class StaticJsonSource implements DataSource {
@@ -89,6 +95,7 @@ export class StaticJsonSource implements DataSource {
   ) {
     const visible = <T extends { review_status: string; religious?: boolean }>(r: T) =>
       r.review_status !== 'rejected' &&
+      !(opts.hideAgentRecords && r.review_status === 'agent_verified') &&
       (!opts.publishedOnly || !r.religious || r.review_status === 'approved');
     this.d = {
       ...data,
@@ -365,7 +372,10 @@ export function getDataSource(): DataSource {
       sacred_sequence: sacredSequence,
       stories,
     }),
-    { publishedOnly: process.env.ATLAS_SHOW_DRAFTS !== '1' },
+    {
+      publishedOnly: process.env.ATLAS_SHOW_DRAFTS !== '1',
+      hideAgentRecords: process.env.HIDE_AGENT_RECORDS === '1',
+    },
   );
   return cached;
 }

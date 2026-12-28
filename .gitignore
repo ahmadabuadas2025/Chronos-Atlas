@@ -50,3 +50,6 @@ public/data/geo/
 
 # Lighthouse reports (summary.json is committed)
 docs/lighthouse/**/*.report.*
+
+# Historian agents: dry-run output (agents/runs/<run>.json reports are committed with their PR)
+agents/runs/dry/

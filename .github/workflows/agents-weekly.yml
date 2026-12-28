@@ -1,0 +1,26 @@
+# Weekly summary of the Historian agents as an issue: PRs opened, merged and closed, records
+# added, rejected claims, failed required checks, and "Report an error" issues from the site.
+name: agents-weekly
+
+on:
+  schedule:
+    - cron: '0 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+  checks: read
+
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/agents/weekly-summary.mjs

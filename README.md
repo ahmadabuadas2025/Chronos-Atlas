@@ -122,6 +122,13 @@ approves them (`ATLAS_SHOW_DRAFTS=1` shows drafts locally). With that flag, `/en
 and unreviewed Arabic with their sources; Approve / Reject / Edit write back to `data/*.json`
 (validated first) and refresh the Arabic review sheet.
 
+## Historian agents
+
+An AI pipeline (`agents/`, pilot) researches one piece of history per night, checks every fact
+against quoted, archived sources with a separate verifier, and opens a pull request that must pass
+deterministic checks (`.github/workflows/agent-checks.yml`). Its records show an "AI-verified"
+badge until a person reviews them; `HIDE_AGENT_RECORDS=1` hides them all. See `agents/README.md`.
+
 ## Screenshots
 
 `docs/screenshots/map-{en,ar}-{117ce,632ce,1259bce}.png`, `map-en-117ce-tooltip.png`,

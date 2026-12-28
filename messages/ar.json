@@ -890,6 +890,80 @@
       "ar": "المدى",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "aiVerified": {
+      "en": "AI-verified",
+      "ar": "تحقّق آلي",
+      "reviewed": false
+    },
+    "aiVerifiedHint": {
+      "en": "Researched and checked against its sources by AI agents; not yet reviewed by a person.",
+      "ar": "جمعه وكلاء ذكاء اصطناعي وتحقّقوا منه بمقارنته بمصادره؛ لم يراجعه إنسان بعد.",
+      "reviewed": false
+    },
+    "report": {
+      "button": {
+        "en": "Report an error",
+        "ar": "الإبلاغ عن خطأ",
+        "reviewed": false
+      },
+      "title": {
+        "en": "Report an error",
+        "ar": "الإبلاغ عن خطأ",
+        "reviewed": false
+      },
+      "about": {
+        "en": "Record:",
+        "ar": "السجل:",
+        "reviewed": false
+      },
+      "message": {
+        "en": "What is wrong, and what should it say?",
+        "ar": "ما الخطأ، وما الصواب؟",
+        "reviewed": false
+      },
+      "source": {
+        "en": "A source that shows it (link, optional)",
+        "ar": "مصدر يثبت ذلك (رابط، اختياري)",
+        "reviewed": false
+      },
+      "privacy": {
+        "en": "This files a public issue on the project’s GitHub page. Nothing about you is collected; please do not include personal details.",
+        "ar": "يُنشئ هذا بلاغًا علنيًا في صفحة المشروع على GitHub. لا نجمع أي معلومات عنك؛ فلا تكتب بيانات شخصية.",
+        "reviewed": false
+      },
+      "close": {
+        "en": "Close",
+        "ar": "إغلاق",
+        "reviewed": false
+      },
+      "send": {
+        "en": "Send report",
+        "ar": "إرسال البلاغ",
+        "reviewed": false
+      },
+      "states": {
+        "sending": {
+          "en": "Sending…",
+          "ar": "جارٍ الإرسال…",
+          "reviewed": false
+        },
+        "sent": {
+          "en": "Thank you. Your report was filed and will be checked against the sources.",
+          "ar": "شكرًا لك. سُجّل بلاغك، وسيُراجَع بمقارنته بالمصادر.",
+          "reviewed": false
+        },
+        "limited": {
+          "en": "Too many reports from here for now. Please try again later.",
+          "ar": "وصلت بلاغات كثيرة من هنا الآن. يُرجى المحاولة لاحقًا.",
+          "reviewed": false
+        },
+        "failed": {
+          "en": "The report could not be sent. Please try again later.",
+          "ar": "تعذّر إرسال البلاغ. يُرجى المحاولة لاحقًا.",
+          "reviewed": false
+        }
+      }
     }
   },
   "timeline": {
@@ -2251,6 +2325,11 @@
         "ar": "مسودة",
         "reviewed": false
       },
+      "agent_verified": {
+        "en": "AI-verified",
+        "ar": "تحقّق آلي",
+        "reviewed": false
+      },
       "verified": {
         "en": "Verified",
         "ar": "متحقق منه",
@@ -2266,6 +2345,21 @@
         "ar": "مرفوض",
         "reviewed": false
       }
+    },
+    "filterSample": {
+      "en": "Random 5% of AI-verified",
+      "ar": "عيّنة عشوائية ٥٪ من التحقق الآلي",
+      "reviewed": false
+    },
+    "sampleIntro": {
+      "en": "A random 5% sample of the AI-verified records ({shown} of {total}), drawn anew each day (seed {seed}). Check each one against its evidence, then approve or reject it.",
+      "ar": "عيّنة عشوائية نسبتها ٥٪ من السجلات التي تحقّق منها الذكاء الاصطناعي ({shown} من {total})، تُسحب من جديد كل يوم (البذرة {seed}). راجع كل سجل مقابل أدلته، ثم اقبله أو ارفضه.",
+      "reviewed": false
+    },
+    "evidence": {
+      "en": "Evidence",
+      "ar": "الأدلة",
+      "reviewed": false
     }
   },
   "methodology": {
