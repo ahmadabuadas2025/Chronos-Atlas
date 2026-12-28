@@ -9,19 +9,21 @@ test('a call never gets more than its share, the stage cap or the reserve', () =
   b.book('x', 2.9, 3);
   assert.ok(Math.abs(b.allowance(0.12) - 0.1) < 1e-9);
   b.phase(1);
-  assert.ok(Math.abs(b.allowance(1) - (5 * (1 - RESERVE) - 2.9)) < 1e-9);
+  assert.ok(Math.abs(b.allowance(1) - (b.spendable - 2.9)) < 1e-9); // $4.50 spendable: $0.50 reserve
+  const small = new Budget(3.1);
+  assert.ok(Math.abs(small.spendable - 2.6) < 1e-9); // reserve: $0.50, more than 8%
 });
 
 test('a worst-case run (every call one turn over, some crashing) stays within the total', () => {
-  for (const total of [1, 5, 20]) {
+  for (const total of [1, 3.1, 5, 20]) {
     const b = new Budget(total);
-    const turn = total * 0.07; // one late turn: up to 7% of the run, under the 8% reserve
+    const turn = Math.max(total * RESERVE, 0.5) * 0.9; // one late turn, just under the reserve
     let calls = 0;
     const call = (share: number) => {
       const a = b.allowance(share);
       if (a < 0.05) return false;
       calls++;
-      b.book('agent', calls % 4 === 0 ? a : Math.min(a + turn, b.total * (1 - RESERVE) - b.used + turn), a);
+      b.book('agent', calls % 4 === 0 ? a : Math.min(a + turn, b.spendable - b.used + turn), a);
       return true;
     };
     call(0.08); // roster

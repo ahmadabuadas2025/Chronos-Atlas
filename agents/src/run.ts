@@ -25,6 +25,7 @@ import { AGENTS_DIR, MAX_RECORDS, MODEL, REPO, RUNS, runBudgetUsd, SNAPSHOTS, ti
 import { gapReport } from './gapReport.ts';
 import { commitOnBranch, enableAutoMerge, openPr, token, writeDryRun } from './github.ts';
 import { snapshotsTaken } from './snapshot.ts';
+import { reserveRun, settleRun } from './spend.ts';
 import {
   coordinate,
   evidenceSource,
@@ -109,7 +110,8 @@ async function main() {
     throw new Error('ANTHROPIC_API_KEY is not set. The pipeline bills an API key only (never a Claude Code or claude.ai sign-in).');
   const dry = args['dry-run'];
   if (!dry && !token()) throw new Error('No GitHub token (AGENT_GITHUB_TOKEN). Use --dry-run to run without opening a PR.');
-  const budget = new Budget(runBudgetUsd());
+  const budget = new Budget(reserveRun(runId, runBudgetUsd()));
+  process.on('exit', () => settleRun(runId, budget.used + budget.inFlight, `ended (exit); calls: ${budget.log.length}`));
   const base = baseTables();
   const done = ledger();
   log(`run ${runId}, model ${MODEL}, budget $${budget.total}`);

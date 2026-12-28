@@ -47,6 +47,7 @@ function agentEnv(): Record<string, string | undefined> {
 export async function runAgent<T>(c: AgentCall): Promise<AgentResult<T>> {
   const allowance = c.budget.allowance(c.share);
   if (allowance < 0.05) return { output: null, usd: 0, error: 'budget exhausted', turns: 0 };
+  c.budget.inFlight = allowance;
   const builtins = c.web ? ['WebSearch'] : [];
   const q = query({
     prompt: c.prompt,

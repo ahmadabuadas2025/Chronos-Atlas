@@ -39,9 +39,14 @@ Nothing it writes reaches the site unless that PR passes the required checks and
   tier 1 only for a statement that has its own reference.
 - **Religious records** (prophets, companions, religious events, the sacred lane) are only ever
   `draft`; nothing religious is `agent_verified`.
-- **Budget** (`src/budget.ts`, tested): `AGENT_RUN_BUDGET_USD` (default 5) caps one run. Each
+- **Project cap** (`spend.json`, `src/spend.ts`, tested): all runs together may spend at most
+  `cap_usd` (now $5). Each run gets min(`AGENT_RUN_BUDGET_USD`, what is left), is booked at that
+  whole amount before its first call and corrected to its real cost when it ends, so a killed
+  run still counts. Below $0.50 left, no run starts. The nightly schedule is off while the cap
+  holds. For a hard stop outside this code, also set a spend limit in the Anthropic Console.
+- **Run budget** (`src/budget.ts`, tested): `AGENT_RUN_BUDGET_USD` (default 5) caps one run. Each
   call gets a share as its SDK `maxBudgetUsd`; stages are capped (research ≤ 60%, verification
-  ≤ 80%); 8% is never handed out, because the SDK checks between turns and a call can end one
+  ≤ 80%); 8% (at least $0.50) is never handed out, because the SDK checks between turns and a call can end one
   turn late; a call that crashes is booked at its full allowance. The run report shows every
   call's cost and allowance and `within: true|false`.
 
