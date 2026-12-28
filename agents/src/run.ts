@@ -270,7 +270,7 @@ async function main() {
   const ar = new Map<string, { name_ar: string; summary_ar: string; uncertain: { term: string; note: string }[] }>();
   if (drafts.length) {
     budget.phase(1);
-    const t = await translate(drafts.map((d) => ({ key: d.subject.key, name_en: d.name_en, summary_en: d.summary_en, wikidata_label_ar: d.label_ar })), budget);
+    const t = await translate(drafts.map((d) => ({ key: d.subject.key, name_en: d.name_en, summary_en: d.summary_en, wikidata_label_ar: d.label_ar })), budget, budget.splitShare(1, 0.15));
     for (const i of t.output?.items ?? []) if (/[؀-ۿ]/.test(i.name_ar) && /[؀-ۿ]/.test(i.summary_ar)) ar.set(i.key, { name_ar: i.name_ar.trim(), summary_ar: i.summary_ar.trim(), uncertain: i.uncertain_terms });
     if (!t.output) log(`translator failed: ${t.error}`);
   }

@@ -1,0 +1,113 @@
+{
+  "run_id": "2026-12-28-cc99d1",
+  "piece": {
+    "id": "abbasid-caliphs-750-1258",
+    "title": "Abbasid caliphs 750–1258",
+    "kind": "rulers",
+    "polity_id": "abbasid-caliphate",
+    "polity_name": "Abbasid Caliphate",
+    "start": 750,
+    "end": 1258,
+    "office": "caliph",
+    "muslim_ruled": true
+  },
+  "model": "claude-sonnet-5-6",
+  "started": "2026-12-28",
+  "budget": {
+    "total": 0.33,
+    "used": 0.07,
+    "within": true,
+    "log": [
+      {
+        "agent": "verifier",
+        "usd": 0.0287,
+        "allowance": 0.0701,
+        "note": ""
+      },
+      {
+        "agent": "verifier",
+        "usd": 0.0298,
+        "allowance": 0.0908,
+        "note": ""
+      },
+      {
+        "agent": "verifier",
+        "usd": 0.0104,
+        "allowance": 0.1518,
+        "note": ""
+      }
+    ]
+  },
+  "roster": [
+    "al-Saffah",
+    "al-Mansur"
+  ],
+  "researched": [
+    "al-saffah",
+    "al-mansur"
+  ],
+  "claims": 14,
+  "records": [],
+  "rejected": [
+    {
+      "claim": null,
+      "subject": "al-saffah",
+      "stage": "code",
+      "reason": "no Arabic draft"
+    },
+    {
+      "claim": null,
+      "subject": "al-mansur",
+      "stage": "code",
+      "reason": "no Arabic draft"
+    }
+  ],
+  "conflicts": [
+    {
+      "claim": {
+        "field": "born",
+        "value": "714",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P569 date of birth = 714 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q19938912 (BnF authorities) || stated in = Q1340194 (Encyclopædia Universalis)",
+        "id": "al-mansur#3",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "conflict",
+      "reason": "Birth year: 714 (Wikidata Q31066, citing BnF authorities and Encyclopædia Universalis) vs 713 (citing Ibn al-Athīr, al-Kāmil) vs 709 (citing Lex). The 713/714 gap is only one year, but 709 is a substantive disagreement."
+    },
+    {
+      "claim": {
+        "field": "born",
+        "value": "713",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P569 date of birth = 713 | refs: stated in = Q123225171 (al-Kāmil fī al-tārīkh, Ibn al-Athīr (Bayt al-afkār, 2005)); page(s) = 663",
+        "id": "al-mansur#4",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "conflict",
+      "reason": "Birth year: 713 (Wikidata Q31066, citing Ibn al-Athīr, al-Kāmil) vs 714 (citing BnF authorities and Encyclopædia Universalis) vs 709 (citing Lex). The 713/714 gap is only one year, but 709 is a substantive disagreement."
+    },
+    {
+      "claim": {
+        "field": "born",
+        "value": "709",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P569 date of birth = 709 | refs: stated in = Q136450325 (Lex); P8313 = Abu_Jafar_al-Mansur",
+        "id": "al-mansur#5",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "conflict",
+      "reason": "Birth year: 709 (Wikidata Q31066, citing Lex) vs 714 (citing BnF authorities and Encyclopædia Universalis) and 713 (citing Ibn al-Athīr, al-Kāmil)."
+    }
+  ],
+  "arabic_uncertain": {},
+  "preflight": {
+    "data_errors": [],
+    "evidence_schema": [],
+    "findings": []
+  },
+  "pr": null
+}

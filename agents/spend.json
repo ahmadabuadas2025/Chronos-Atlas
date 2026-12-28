@@ -36,6 +36,13 @@
       "usd": 0,
       "status": "final",
       "note": "ended (exit); calls: 0"
+    },
+    {
+      "run_id": "2026-12-28-cc99d1",
+      "date": "2026-12-28",
+      "usd": 0.0689,
+      "status": "final",
+      "note": "ended (exit); calls: 3"
     }
   ]
 }

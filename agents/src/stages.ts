@@ -327,6 +327,7 @@ export async function settle(
 export async function translate(
   items: { key: string; name_en: string; summary_en: string; wikidata_label_ar: string | null }[],
   budget: Budget,
+  share = 0.15,
 ) {
   return runAgent<{ items: { key: string; name_ar: string; summary_ar: string; uncertain_terms: { term: string; note: string }[] }[] }>({
     name: 'translator',
@@ -359,7 +360,7 @@ export async function translate(
     web: false,
     sources: false,
     budget,
-    share: 0.15,
+    share,
     effort: 'low',
     maxTurns: 3,
   });
