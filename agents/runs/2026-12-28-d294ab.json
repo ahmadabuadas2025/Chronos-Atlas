@@ -1,0 +1,126 @@
+{
+  "run_id": "2026-12-28-d294ab",
+  "piece": {
+    "id": "abbasid-caliphs-750-1258",
+    "title": "Abbasid caliphs 750–1258",
+    "kind": "rulers",
+    "polity_id": "abbasid-caliphate",
+    "polity_name": "Abbasid Caliphate",
+    "start": 750,
+    "end": 1258,
+    "office": "caliph",
+    "muslim_ruled": true
+  },
+  "model": "claude-sonnet-5-6",
+  "started": "2026-12-28",
+  "budget": {
+    "total": 0.26,
+    "used": 0.05,
+    "within": true,
+    "log": [
+      {
+        "agent": "verifier",
+        "usd": 0.0149,
+        "allowance": 0.0553,
+        "note": ""
+      },
+      {
+        "agent": "verifier",
+        "usd": 0.0202,
+        "allowance": 0.0754,
+        "note": ""
+      },
+      {
+        "agent": "verifier",
+        "usd": 0.0077,
+        "allowance": 0.1306,
+        "note": ""
+      },
+      {
+        "agent": "translator",
+        "usd": 0.0098,
+        "allowance": 0.1522,
+        "note": ""
+      }
+    ]
+  },
+  "roster": [
+    "al-Saffah",
+    "al-Mansur"
+  ],
+  "researched": [
+    "al-saffah",
+    "al-mansur"
+  ],
+  "claims": 14,
+  "records": [
+    "al-saffah",
+    "al-mansur"
+  ],
+  "rejected": [],
+  "conflicts": [
+    {
+      "claim": {
+        "field": "born",
+        "value": "714",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P569 date of birth = 714 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q19938912 (BnF authorities) || stated in = Q1340194 (Encyclopædia Universalis)",
+        "id": "al-mansur#3",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "conflict",
+      "reason": "Birth year is disputed: 714 (BnF authorities, Encyclopædia Universalis), 713 (Ibn al-Athīr, al-Kāmil) and 709 (Lex), all as referenced statements on Wikidata Q31066."
+    },
+    {
+      "claim": {
+        "field": "born",
+        "value": "713",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P569 date of birth = 713 | refs: stated in = Q123225171 (al-Kāmil fī al-tārīkh, Ibn al-Athīr (Bayt al-afkār, 2005)); page(s) = 663",
+        "id": "al-mansur#4",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "conflict",
+      "reason": "Birth year is disputed: 713 (Ibn al-Athīr, al-Kāmil), 714 (BnF authorities, Encyclopædia Universalis) and 709 (Lex), all as referenced statements on Wikidata Q31066."
+    },
+    {
+      "claim": {
+        "field": "born",
+        "value": "709",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P569 date of birth = 709 | refs: stated in = Q136450325 (Lex); P8313 = Abu_Jafar_al-Mansur",
+        "id": "al-mansur#5",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "conflict",
+      "reason": "Birth year is disputed: 709 (Lex) against 714 (BnF authorities, Encyclopædia Universalis) and 713 (Ibn al-Athīr, al-Kāmil), all on Wikidata Q31066."
+    }
+  ],
+  "arabic_uncertain": {
+    "al-saffah": [
+      {
+        "term": "السفاح",
+        "note": "لقب اشتهر به في كتب التاريخ، وفي دلالته وظروف إطلاقه عليه خلاف؛ يُرجى تأكيد اعتماده في الاسم المعروض."
+      }
+    ],
+    "al-mansur": [
+      {
+        "term": "المنصور",
+        "note": "لقب الخلافة؛ وقد ورد مع الكنية «أبو جعفر» وفق تسمية ويكي بيانات."
+      },
+      {
+        "term": "عمُّه",
+        "note": "الأصل الإنجليزي يحدد أنه عمه من جهة الأب، و«عم» بالعربية تفيد ذلك."
+      }
+    ]
+  },
+  "preflight": {
+    "data_errors": [],
+    "evidence_schema": [],
+    "findings": []
+  },
+  "pr": "https://github.com/ahmadabuadas2025/Chronos-Atlas/pull/1"
+}
