@@ -331,6 +331,7 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 - Detail zooms prefetch only the next century index, not the snapshot files.
 - Polity labels sit at Cliopatria's most-interior point of the snapshot; they don't follow a morph mid-animation.
 - Next 15's bundled postcss is pinned via `overrides` to clear advisories (`npm audit --omit=dev` is clean).
+- **Lockfile and npm versions**: CI and Netlify run Node 22 (`.nvmrc`), so npm 10; this machine has npm 11, whose lockfile npm 10's `npm ci` rejected ("Missing: lerc, geotiff, zstddec, @swc/helpers from lock file": every CI run failed at `npm ci` from 0c6df17 to 010aadc). After any `npm install` here, run `npx npm@10 install --package-lock-only` and check with `npx npm@10 ci --ignore-scripts --dry-run` in a scratch copy.
 
 - Search covers people and the 200 priority places; events and polities are not indexed yet.
 
