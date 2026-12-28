@@ -94,7 +94,10 @@ export default async function LocaleLayout({
           : null}
         <VercelInsights />
       </head>
-      <body className="min-h-dvh antialiased">
+      {/* Browser extensions (e.g. Grammarly: data-gr-ext-installed) add attributes to <body>
+          before React hydrates. This ignores attribute differences on this one element only;
+          mismatches inside the page are still reported. */}
+      <body className="min-h-dvh antialiased" suppressHydrationWarning>
         <NextIntlClientProvider>
           {children}
           <DigitShaper />
