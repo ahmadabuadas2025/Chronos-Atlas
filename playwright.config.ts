@@ -1,6 +1,8 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const PORT = Number(process.env.E2E_PORT ?? 3100);
+// A deployment to check (a Netlify Deploy Preview): no local server, only the preview project.
+const PREVIEW_URL = process.env.PREVIEW_URL?.replace(/\/+$/, '');
 // One results folder per run (traces, videos, screenshots of failures), so a later run never
 // overwrites the evidence of a flaky one. Set once in the runner; workers inherit it.
 process.env.E2E_RUN_ID ??= new Date().toISOString().replace(/[:.]/g, '-');
@@ -22,7 +24,7 @@ export default defineConfig({
     ['json', { outputFile: `test-results/${process.env.E2E_RUN_ID}/results.json` }],
   ],
   use: {
-    baseURL: `http://localhost:${PORT}`,
+    baseURL: PREVIEW_URL ?? `http://localhost:${PORT}`,
     trace: 'retain-on-failure',
     video: 'retain-on-failure',
     // Use the hardware GPU when there is one: software GL draws the map at ~2 fps, which
@@ -37,6 +39,14 @@ export default defineConfig({
         launchOptions: { args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] },
       },
       testIgnore: /-perf.spec.ts$/,
+    },
+    // Release checks for a deployment (e2e/preview.spec.ts): PREVIEW_URL=… --project=preview.
+    // They also run in the chromium project against the local production build.
+    {
+      name: 'preview',
+      use: { ...devices['Desktop Chrome'] },
+      testMatch: /preview\.spec\.ts$/,
+      retries: 1,
     },
     // Frame-time tests run alone, after the rest, so other tests don't share the GPU.
     {
@@ -57,10 +67,12 @@ export default defineConfig({
     },
   ],
   // One production server for the whole run, reused if one is already listening on the port.
-  webServer: {
-    command: `npx next start -p ${PORT}`,
-    url: `http://localhost:${PORT}/en`,
-    reuseExistingServer: !process.env.CI,
-    timeout: 120_000,
-  },
+  webServer: PREVIEW_URL
+    ? undefined
+    : {
+        command: `npx next start -p ${PORT}`,
+        url: `http://localhost:${PORT}/en`,
+        reuseExistingServer: !process.env.CI,
+        timeout: 120_000,
+      },
 });

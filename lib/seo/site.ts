@@ -1,14 +1,11 @@
+import { DEPLOY_URL } from '@/lib/deploy';
+
 /**
  * The site's absolute origin, for canonical links, hreflang, the sitemap and OG images:
- * NEXT_PUBLIC_SITE_URL when set; on Vercel the production domain (production) or the
- * deployment's own URL (previews); locally http://localhost:3000.
+ * NEXT_PUBLIC_SITE_URL when set; on Netlify the site's main URL (production) or the Deploy
+ * Preview's own URL (baked in at build, lib/deploy.ts); locally http://localhost:3000.
  */
 export function siteUrl(): string {
-  const explicit = process.env.NEXT_PUBLIC_SITE_URL;
-  if (explicit) return explicit.replace(/\/+$/, '');
-  const host =
-    process.env.VERCEL_ENV === 'production'
-      ? (process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL)
-      : process.env.VERCEL_URL;
-  return host ? `https://${host}` : 'http://localhost:3000';
+  const origin = process.env.NEXT_PUBLIC_SITE_URL || DEPLOY_URL || 'http://localhost:3000';
+  return origin.replace(/\/+$/, '');
 }

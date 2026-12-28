@@ -1,7 +1,7 @@
 /**
- * Sliding-window rate limits for error reports, kept in memory. On Vercel each function
- * instance has its own memory (Fluid Compute reuses instances, so this holds for bursts);
- * a firewall rate-limit rule on /api/report-error is the stronger guard (launch checklist).
+ * Sliding-window rate limits for error reports, kept in memory. Each server function
+ * instance has its own memory (a warm instance serves a burst, so this holds for bursts);
+ * a rate-limit rule on /api/report-error at the host is the stronger guard (launch checklist).
  * Keys are hashes, never raw IP addresses.
  */
 export interface Limit {

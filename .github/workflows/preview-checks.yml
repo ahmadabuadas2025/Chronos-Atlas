@@ -1,0 +1,54 @@
+# Release checks against a Netlify deployment (e2e/preview.spec.ts): religious drafts hidden,
+# al-Ṯurayyā off, every dataset credited, Arabic right on the first paint, border files from
+# the data CDN. Runs when Netlify reports a successful deploy to GitHub (its GitHub app creates
+# a deployment per Deploy Preview and production deploy), or by hand with a URL
+# (Actions > preview-checks > Run workflow). Nothing is built here: it only browses the URL.
+name: preview-checks
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Deployment URL (e.g. https://deploy-preview-12--<site>.netlify.app)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       startsWith(github.event.deployment_status.environment_url || github.event.deployment_status.target_url, 'https://'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The tests of the commit that was deployed.
+          ref: ${{ github.event.deployment.sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Browser
+        run: npx playwright install --with-deps chromium
+      - name: Preview checks
+        env:
+          PREVIEW_URL: ${{ inputs.url || github.event.deployment_status.environment_url || github.event.deployment_status.target_url }}
+          # What every deployment must have until the owner confirms al-Ṯurayyā's licence.
+          ENABLE_ALTHURAYYA: '0'
+          E2E_RUN_ID: preview
+        run: |
+          echo "Checking $PREVIEW_URL"
+          npx playwright test --project=preview
+      - name: Upload traces and screenshots of failures
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-check-failures
+          path: test-results/preview/
+          retention-days: 14

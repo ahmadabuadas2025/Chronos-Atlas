@@ -1,5 +1,5 @@
 /**
- * Who may open /review. Locally with ATLAS_SHOW_DRAFTS=1 (not on Vercel): anyone at the machine,
+ * Who may open /review. Locally with ATLAS_SHOW_DRAFTS=1 (not on a deployment): anyone at the machine,
  * with edits written to /data. In production: signed-in admins only, read-only (a deployment
  * cannot write files; changes go through a pull request). Server only.
  */

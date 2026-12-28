@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { DEPLOY_ENV } from '@/lib/deploy';
 import { SENTRY_DATA } from '@/lib/monitoring/sentry';
 
 const DSN = process.env.NEXT_PUBLIC_SENTRY_DSN;
@@ -19,7 +20,7 @@ export function ErrorReporting() {
       sdk ??= import('@sentry/nextjs').then((Sentry) => {
         Sentry.init({
           dsn: DSN,
-          environment: process.env.NEXT_PUBLIC_VERCEL_ENV ?? 'development',
+          environment: DEPLOY_ENV,
           tracesSampleRate: 0,
           dataCollection: SENTRY_DATA,
           // Its own listeners take over from here; the first error is sent below.

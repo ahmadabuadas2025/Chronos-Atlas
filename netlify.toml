@@ -1,0 +1,14 @@
+# Netlify. Next.js runs through Netlify's OpenNext adapter, which Netlify installs and keeps
+# current by itself (not pinned, as Netlify recommends): pages, route handlers, server actions
+# and middleware need no other configuration. Node: .nvmrc.
+#
+# Variables set here do not reach the server function at run time: set DATA_CDN_URL, the
+# Sentry DSNs, the admin sign-in and the error-report token in the Netlify UI (Site
+# configuration > Environment variables). The list: docs/launch-checklist.md.
+
+[build]
+  command = "node scripts/deploy/netlify-build.mjs"
+  publish = ".next"
+
+[build.environment]
+  NEXT_TELEMETRY_DISABLED = "1"

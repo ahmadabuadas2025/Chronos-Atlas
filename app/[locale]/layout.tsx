@@ -5,7 +5,7 @@ import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { DigitShaper } from '@/components/shell/DigitShaper';
 import { LateFonts } from '@/components/shell/LateFonts';
 import { ErrorReporting } from '@/components/shell/ErrorReporting';
-import { VercelInsights } from '@/components/shell/VercelInsights';
+import { Analytics } from '@/components/shell/Analytics';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { cookies } from 'next/headers';
 import { DIGITS_COOKIE, digitStyleFrom } from '@/lib/i18n/digitsCookie';
@@ -92,7 +92,7 @@ export default async function LocaleLayout({
               />
             ))
           : null}
-        <VercelInsights />
+        <Analytics />
       </head>
       {/* Browser extensions (e.g. Grammarly: data-gr-ext-installed) add attributes to <body>
           before React hydrates. This ignores attribute differences on this one element only;

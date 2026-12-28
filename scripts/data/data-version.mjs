@@ -4,7 +4,7 @@
  * every file lives under a path that changes whenever its content would.
  *
  * - geo: hash of the border build's inputs (pinned Cliopatria SHA-256, encoding version, the
- *   build scripts). Known without building, so the Vercel build and CI agree.
+ *   build scripts). Known without building, so the Netlify build and CI agree.
  * - overlays: hash of the committed public/data/overlays/ files.
  *
  *   node scripts/data/data-version.mjs           write lib/data/cdn.generated.json
@@ -22,7 +22,7 @@ export const ENCODING_VERSION = 1;
 
 /**
  * Text as committed (LF): a Windows checkout with core.autocrlf has CRLF in the working copy,
- * and the versions must be the same there, in CI and on Vercel.
+ * and the versions must be the same there, in CI and on Netlify.
  * @param {string} text
  */
 const lf = (text) => text.replace(/\r\n/g, '\n');

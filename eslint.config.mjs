@@ -14,10 +14,20 @@ const PHYSICAL_CLASS =
   '/(^|[\\s:"\'`])-?(m[lr]|p[lr]|border-[lr]|rounded-[lr]|rounded-[tb][lr]|scroll-[mp][lr])-(\\d|px|auto|full|none|\\[)|(^|[\\s:"\'`])-?(left|right)-(\\d|px|auto|full|\\[)|(^|[\\s:"\'`])(text|float|clear)-(left|right)([\\s"\'`]|$)|(^|[\\s:"\'`])(border|rounded)-[lr]([\\s"\'`]|$)/';
 const PHYSICAL_STYLE =
   '/^(left|right|marginLeft|marginRight|paddingLeft|paddingRight|borderLeft|borderRight|borderLeftWidth|borderRightWidth|borderLeftColor|borderRightColor|borderTopLeftRadius|borderTopRightRadius|borderBottomLeftRadius|borderBottomRightRadius)$/';
-const MESSAGE = 'Physical left/right CSS: use logical classes or properties (start/end, ms/me, ps/pe).';
+const MESSAGE =
+  'Physical left/right CSS: use logical classes or properties (start/end, ms/me, ps/pe).';
 
 const config = [
-  { ignores: ['.next/**', 'node_modules/**', 'next-env.d.ts', 'coverage/**', 'agents/**'] },
+  {
+    ignores: [
+      '.next/**',
+      '.next-*/**',
+      'node_modules/**',
+      'next-env.d.ts',
+      'coverage/**',
+      'agents/**',
+    ],
+  },
   ...compat.extends('next/core-web-vitals', 'next/typescript', 'prettier'),
   {
     files: ['app/**/*.{ts,tsx}', 'components/**/*.{ts,tsx}'],

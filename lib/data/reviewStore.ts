@@ -1,8 +1,9 @@
 /**
  * File access for the local review page. Only usable with ATLAS_SHOW_DRAFTS=1, never on a
- * deployment (Vercel's file system is read-only and nothing there should edit data).
+ * deployment (a deployed site's file system is read-only and nothing there should edit data).
  * ATLAS_DATA_DIR points the store at a copy of /data (used by tests).
  */
+import { DEPLOYED } from '@/lib/deploy';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 // @ts-expect-error: plain JS module (checked with // @ts-check)
@@ -10,7 +11,7 @@ import { run as syncReviewSheet } from '../../scripts/i18n.mjs';
 import { applyChange, TABLE_NAMES, type Change, type ChangeResult, type Tables } from './review';
 
 export function reviewEnabled(): boolean {
-  return process.env.ATLAS_SHOW_DRAFTS === '1' && !process.env.VERCEL;
+  return process.env.ATLAS_SHOW_DRAFTS === '1' && !DEPLOYED;
 }
 
 const dataDir = () => process.env.ATLAS_DATA_DIR ?? join(process.cwd(), 'data');

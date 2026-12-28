@@ -230,6 +230,8 @@ export async function GET(req: NextRequest) {
     headers: {
       'Content-Type': 'image/png',
       'Cache-Control': 'public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400',
+      // Netlify's CDN: one render shared by every edge node (durable), a week.
+      'Netlify-CDN-Cache-Control': 'public, durable, s-maxage=604800, stale-while-revalidate=86400',
     },
   });
 }

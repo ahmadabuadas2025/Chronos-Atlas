@@ -2,7 +2,7 @@
 // practices and SEO must each be >= 90. Usage:
 //   node scripts/perf/lighthouse.mjs [baseUrl] [--out dir]
 // baseUrl defaults to http://localhost:3000 (run `npm run build && npm start` first); pass the
-// Vercel preview URL to measure the deployed site. Reports go to docs/lighthouse/<host>/.
+// Netlify Deploy Preview URL to measure the deployed site. Reports go to docs/lighthouse/<host>/.
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';

@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 
-const NEXT = '.next';
+const NEXT = process.env.NEXT_DIST_DIR || '.next';
 const KB = 1024;
 /** Budgets in kB gzipped (owner's target: world and country pages <= 250 kB). */
 export const BUDGETS = {
@@ -72,6 +72,8 @@ if (!process.argv.includes('--json'))
   );
 const over = rows.filter((r) => r.budget && r.kb > r.budget);
 if (over.length) {
-  console.error(`Over budget: ${over.map((r) => `${r.route} ${r.kb} kB > ${r.budget} kB`).join(', ')}`);
+  console.error(
+    `Over budget: ${over.map((r) => `${r.route} ${r.kb} kB > ${r.budget} kB`).join(', ')}`,
+  );
   process.exit(1);
 }

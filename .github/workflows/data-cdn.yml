@@ -1,7 +1,7 @@
 # Builds the map's border files and publishes them, with the overlay packs, to Cloudflare R2
 # (S3-compatible), served at DATA_CDN_URL (the bucket's custom domain). Paths carry the content
 # version (scripts/data/data-version.mjs), so files are uploaded once and cached forever; a
-# version already in the bucket is skipped. The Vercel build never builds these files.
+# version already in the bucket is skipped. The Netlify build never builds these files.
 #
 # Repository secrets (Settings → Secrets and variables → Actions):
 #   R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET

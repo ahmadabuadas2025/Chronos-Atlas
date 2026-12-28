@@ -81,7 +81,7 @@ export interface StaticJsonSourceOptions {
   /**
    * HIDE_AGENT_RECORDS=1: leave out every record the Historian agents published
    * (`agent_verified`), at once, without touching the data. Pages are static, so it takes
-   * effect on the next build (on Vercel: set the variable, then redeploy).
+   * effect on the next build (on Netlify: set the variable, then trigger a deploy).
    */
   hideAgentRecords?: boolean;
 }

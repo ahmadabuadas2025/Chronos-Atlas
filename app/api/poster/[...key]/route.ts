@@ -50,12 +50,21 @@ export async function GET(
     });
   const req = { year: key.year, focus: key.focus, iso: key.iso, zoom: key.zoom };
   const cache = 'public, max-age=31536000, immutable';
+  // Netlify's CDN caches function responses only when told to: `durable` shares one render
+  // across every edge node (the URL carries the data version, so a year is safe).
+  const cdn = 'public, durable, max-age=31536000, immutable';
   if (key.kind === 'json') {
     const { view } = await renderPoster(req);
-    return Response.json(view, { headers: { 'Cache-Control': cache } });
+    return Response.json(view, {
+      headers: { 'Cache-Control': cache, 'Netlify-CDN-Cache-Control': cdn },
+    });
   }
   const { webp } = await renderPosterWebp(req, key.kind);
   return new Response(new Uint8Array(webp), {
-    headers: { 'Content-Type': 'image/webp', 'Cache-Control': cache },
+    headers: {
+      'Content-Type': 'image/webp',
+      'Cache-Control': cache,
+      'Netlify-CDN-Cache-Control': cdn,
+    },
   });
 }

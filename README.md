@@ -6,8 +6,8 @@ of events, primary sources and key figures. Every fact shows its certainty and s
 
 **Status:** phases 0–14 done; phase 15 (deploy) prepared but not deployed: the launch checklist
 is in `docs/launch-checklist.md` (accounts, secrets, domain and reviews the owner has to provide);
-Vercel Web Analytics, Speed Insights and Sentry error monitoring are wired in and stay off until
-configured. Phase 14 (performance, accessibility, SEO): first-load JS is 226–228 kB gzipped
+it deploys to Netlify (`netlify.toml`); Plausible analytics and Sentry error monitoring are wired
+in and stay off until configured. Phase 14 (performance, accessibility, SEO): first-load JS is 226–228 kB gzipped
 on the map pages (was ~540 kB; CI fails over 250 kB), axe finds no WCAG A/AA issue on any page in
 either language, every timeline button is at least 24 px, the map has a text summary for screen
 readers, and each page has localized titles, descriptions, canonical URLs with the time and focus,
@@ -91,7 +91,7 @@ npm run dev        # http://localhost:3000 -> /en
 - `/{locale}/deep-time`: deep time
 
 - `/{locale}/methodology`: datasets, licences and attribution, certainty legend
-- `/{locale}/review`: local review queue (only with `ATLAS_SHOW_DRAFTS=1`, never on Vercel)
+- `/{locale}/review`: local review queue (only with `ATLAS_SHOW_DRAFTS=1`, never on a deployment)
 - `/{locale}/styleguide`: design system reference
 
 Query params: `t` = time (`632` = 632 CE, `-500` = 500 BCE; deep time as `-13.8Ga`, `-66Ma`, `-300ka`; there is no year 0),
@@ -129,6 +129,13 @@ against quoted, archived sources with a separate verifier, and opens a pull requ
 deterministic checks (`.github/workflows/agent-checks.yml`). Its records show an "AI-verified"
 badge until a person reviews them; `HIDE_AGENT_RECORDS=1` hides them all. See `agents/README.md`.
 
+## Deploying (Netlify)
+
+- **Build:** Netlify builds from git (`netlify.toml`: `node scripts/deploy/netlify-build.mjs`, publish `.next`, Node from `.nvmrc`) with its own Next.js adapter (OpenNext, kept current by Netlify). The build script refuses to run without `DATA_CDN_URL` (border files and overlay packs come from Cloudflare R2, published by `.github/workflows/data-cdn.yml`) and on Windows (Next does not apply its trace exclusions there).
+- **Environment variables** go in Netlify's UI, not `netlify.toml`: `DATA_CDN_URL`, `SENTRY_DSN` / `NEXT_PUBLIC_SENTRY_DSN`, optional `PLAUSIBLE_DOMAIN`; Production only: `NEXT_PUBLIC_SITE_URL`, the admin sign-in (`AUTH_*`, `ADMIN_GITHUB_LOGINS`, `NEXTAUTH_URL`, `RESEARCH_LAB_URL`), the error-report token. Full list: `docs/launch-checklist.md`.
+- **Deploy Previews** per pull request. `.github/workflows/preview-checks.yml` runs `e2e/preview.spec.ts` against each one Netlify reports (religious drafts hidden, al-Ṯurayyā off, attribution, Arabic first paint, data from the CDN); by hand: `PREVIEW_URL=<url> npx playwright test --project=preview`.
+- **Custom domain:** Netlify > Domain management, then set `NEXT_PUBLIC_SITE_URL` and redeploy.
+
 ## Admin access and chronos-research-crew
 
 - **Admins** sign in with GitHub (`/api/admin/login`; next-auth 4). Only logins in `ADMIN_GITHUB_LOGINS` can sign in; visitors never do and make no auth request, so the public pages stay static. Setup: `.env.example` (`AUTH_GITHUB_ID`, `AUTH_GITHUB_SECRET`, `AUTH_SECRET`).
@@ -147,4 +154,4 @@ Data flag: `ENABLE_ALTHURAYYA` (see `.env.example`) turns the al-Ṯurayyā road
 off in production builds until the launch checklist item is done (`docs/launch-checklist.md`). Frame-time tests (`e2e/*-perf.spec.ts`) run alone after the others and need a
 hardware GPU (skipped on software GL).
 
-`docs/screenshots/timeline-{en,ar}-{all,deep,history,goe-band,goe-tooltip}.png` are written by the Playwright timeline tests; `story-{en,ar}.png` by the story-mode tests (`e2e/motion.spec.ts`). Videos (`docs/videos/*.webm`, 960×600) come from `e2e/videos.spec.ts` and are not uploaded to Vercel.
+`docs/screenshots/timeline-{en,ar}-{all,deep,history,goe-band,goe-tooltip}.png` are written by the Playwright timeline tests; `story-{en,ar}.png` by the story-mode tests (`e2e/motion.spec.ts`). Videos (`docs/videos/*.webm`, 960×600) come from `e2e/videos.spec.ts` and are not part of the deployment (Netlify publishes only `.next` and `public/`).
