@@ -1226,7 +1226,13 @@ export class MapController {
       }
   }
 
+  /** A layer that exists and is shown (a pointer can move before the style has loaded). */
+  private layerShown(id: string): boolean {
+    return !!this.map.getLayer(id) && this.map.getLayoutProperty(id, 'visibility') !== 'none';
+  }
+
   private hit(e: MapMouseEvent, overlays = true): MapHover | null {
+    if (!this.ready || this.destroyed) return null;
     const { x, y } = e.point;
     if (this.islam?.places.length && this.map.getLayer('focus-places')) {
       const f = this.map.queryRenderedFeatures(
@@ -1239,8 +1245,7 @@ export class MapController {
       const place = f && this.islam.places.find((p) => p.id === f.properties.id);
       if (place) return { kind: 'focus-place', x, y, place };
     }
-    const capLayer = this.map.getLayoutProperty('capitals-dot', 'visibility') !== 'none';
-    if (capLayer && this.year !== null) {
+    if (this.layerShown('capitals-dot') && this.year !== null) {
       const c = this.map.queryRenderedFeatures(
         [
           [x - 4, y - 4],
@@ -1261,7 +1266,7 @@ export class MapController {
     const o = overlays && this.year !== null ? this.overlays?.hit(e.point) : null;
     if (o) return { ...o, x, y } as MapHover;
     const slot = this.slots[this.active];
-    if (this.map.getLayoutProperty(`${slot.name}-fill`, 'visibility') === 'none') return null;
+    if (!this.layerShown(`${slot.name}-fill`)) return null;
     const feats = this.map.queryRenderedFeatures(e.point, { layers: [`${slot.name}-fill`] });
     for (const f of feats) {
       const p = slot.props.get(String(f.properties.id));
