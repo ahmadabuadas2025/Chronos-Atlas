@@ -31,7 +31,7 @@ ${SOURCES}
 
 For each claim:
 1. Does the quote, read in its excerpt, state exactly this value for this person and this field (not a different person, office or year; not a guess)? If not: "rejected".
-2. Look for a second, independent source (a different site) for the same value: read_source, wikidata_item, then check_quote on the passage. Give it as second_source with a quote that check_quote found, or null if you found none.
+2. Only when the claim's source_tier is not 1: look for a second, independent source (a different site) for the same value: read_source, wikidata_item, then check_quote on the passage. Give it as second_source with a quote that check_quote found, or null if you found none. A tier-1 source is enough on its own: do not search for it (second_source: null), just judge the quote.
 3. If a good source gives a different value: "conflict", with a short note naming both values and sources.
 4. Otherwise "confirmed". Certainty: "high" when two good sources agree, "medium" with one strong source or with a one-year disagreement between calendars, "low" when the evidence is thin (prefer "rejected" then).
 Reject what you cannot confirm. Answer only with the requested JSON.`;

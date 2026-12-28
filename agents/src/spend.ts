@@ -36,11 +36,11 @@ export function runAllowance(l: SpendLedger, perRun: number): number {
 }
 
 /** Book the run at its whole budget before it starts. Throws when too little is left. */
-export function reserveRun(runId: string, perRun: number, file = SPEND_FILE): number {
+export function reserveRun(runId: string, perRun: number, file = SPEND_FILE, min = MIN_RUN_USD): number {
   const l = readSpend(file);
   if (!(l.cap_usd > 0)) throw new Error('agents/spend.json: cap_usd must be a positive number');
   const budget = Math.floor(runAllowance(l, perRun) * 100) / 100;
-  if (budget < MIN_RUN_USD)
+  if (budget < min)
     throw new Error(
       `Project API cap reached: $${spentUsd(l).toFixed(2)} of $${l.cap_usd} spent (agents/spend.json). No run started.`,
     );

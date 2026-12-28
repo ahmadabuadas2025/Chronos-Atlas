@@ -56,6 +56,8 @@ const { values: args } = parseArgs({
     auto: { type: 'boolean', default: false },
     'dry-run': { type: 'boolean', default: false },
     'max-subjects': { type: 'string' },
+    /** Verify the claims an earlier run researched but could not verify (no new research). */
+    resume: { type: 'string' },
   },
 });
 
@@ -110,7 +112,8 @@ async function main() {
     throw new Error('ANTHROPIC_API_KEY is not set. The pipeline bills an API key only (never a Claude Code or claude.ai sign-in).');
   const dry = args['dry-run'];
   if (!dry && !token()) throw new Error('No GitHub token (AGENT_GITHUB_TOKEN). Use --dry-run to run without opening a PR.');
-  const budget = new Budget(reserveRun(runId, runBudgetUsd()));
+  // A resumed run only verifies and translates, so a smaller budget is worth starting.
+  const budget = new Budget(reserveRun(runId, runBudgetUsd(), undefined, args.resume ? 0.2 : undefined));
   process.on('exit', () => settleRun(runId, budget.used + budget.inFlight, `ended (exit); calls: ${budget.log.length}`));
   const base = baseTables();
   const done = ledger();
@@ -119,7 +122,14 @@ async function main() {
   // 1. Piece.
   let piece: Piece;
   const muslim = new Set((base.muslim_rule ?? []).map((m) => String(m.polity_id)));
-  if (args.auto) {
+  type Earlier = { piece: Piece; roster: string[]; rejected: Rejected[] };
+  const earlier: Earlier | null = args.resume
+    ? JSON.parse(readFileSync(join(RUNS, `${args.resume.replace(/[^A-Za-z0-9-]/g, '')}.json`), 'utf8'))
+    : null;
+  if (earlier) {
+    piece = earlier.piece;
+    log(`resuming ${args.resume}: ${piece.title}`);
+  } else if (args.auto) {
     const gaps = gapReport(base, done.map((d) => d.id));
     const r = await coordinate(gaps.markdown, done.map((d) => d.title), budget);
     if (!r.output) throw new Error(`coordinator failed: ${r.error}`);
@@ -137,23 +147,33 @@ async function main() {
   const rejected: Rejected[] = [];
   const conflicts: Rejected[] = [];
 
-  // 2. Roster.
+  // 2. Roster (a resumed run takes the earlier run's people and unverified claims).
+  let subjects: Subject[] = [];
+  const claims: Claim[] = [];
+  const researched: Subject[] = [];
+  if (earlier) {
+    const todo = earlier.rejected.filter((r) => r.stage === 'verifier').flatMap((r) => (r.claim ? [r.claim] : []));
+    const qid = (key: string) =>
+      todo.map((c) => (c.subject === key ? /Special:EntityData.(Q[0-9]+)[.]json$/.exec(c.url)?.[1] : undefined)).find(Boolean) ?? null;
+    subjects = earlier.roster.map((n) => ({ key: slugify(n), name_en: n, wikidata_qid: qid(slugify(n)) }));
+    researched.push(...subjects.filter((s) => todo.some((c) => c.subject === s.key)));
+    claims.push(...todo);
+    log(`${claims.length} unverified claims from ${args.resume}, ${researched.length} people`);
+  } else {
   const known = (base.figures ?? []).filter((f) => (f.reigns as { polity_id: string }[]).some((r) => r.polity_id === piece.polity_id)).map((f) => (f.name as { en: string }).en);
   const roster = await researchRoster(piece, known, budget);
   if (!roster.output) throw new Error(`researcher (roster) failed: ${roster.error}`);
   const keys = new Set<string>();
   const cap = Math.min(MAX_RECORDS, Number(args['max-subjects'] ?? MAX_RECORDS));
-  const subjects: Subject[] = roster.output.subjects
+  subjects = roster.output.subjects
     .map((s) => ({ key: slugify(s.name_en), name_en: s.name_en, wikidata_qid: s.wikidata_qid && /^Q\d+$/.test(s.wikidata_qid) ? s.wikidata_qid : null }))
     .filter((s) => s.key && !keys.has(s.key) && keys.add(s.key))
     .slice(0, cap);
   log(`roster: ${subjects.length} people ($${budget.used.toFixed(2)} so far)`);
 
-  // 3. Facts, in batches, until 60% of the budget is spent.
-  const claims: Claim[] = [];
-  const researched: Subject[] = [];
+  // 3. Facts, in batches, until half the budget is spent (verification costs as much).
   const BATCH = 5;
-  budget.phase(0.6);
+  budget.phase(0.5);
   for (let i = 0; i < subjects.length; i += BATCH) {
     const share = budget.splitShare(Math.ceil((subjects.length - i) / BATCH), 0.12);
     if (!budget.canSpend(share)) {
@@ -174,6 +194,7 @@ async function main() {
       s.claims.forEach((c, k) => claims.push({ ...c, id: `${subject.key}#${k}`, subject: subject.key }));
     }
     log(`researched ${researched.length}/${subjects.length} people, ${claims.length} claims ($${budget.used.toFixed(2)})`);
+  }
   }
 
   // 4. Code gate: fetched page, quote on it, value in the quote.

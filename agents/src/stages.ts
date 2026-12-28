@@ -233,7 +233,16 @@ export async function verify(claims: (Claim & { subject_name: string; excerpt: s
     prompt: [
       'Claims to check (each with the excerpt of its page around the quote, as fetched):',
       ...claims.map((c) =>
-        JSON.stringify({ claim_id: c.id, person: c.subject_name, field: c.field, value: c.value, url: c.url, quote: c.quote, excerpt: c.excerpt.slice(0, 1200) }),
+        JSON.stringify({
+          claim_id: c.id,
+          person: c.subject_name,
+          field: c.field,
+          value: c.value,
+          url: c.url,
+          source_tier: tierOf({ url: c.url, quote: c.quote, excerpt: c.excerpt }, tiers),
+          quote: c.quote,
+          excerpt: c.excerpt.slice(0, 1200),
+        }),
       ),
     ].join('\n'),
     schema: {
