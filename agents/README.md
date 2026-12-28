@@ -39,8 +39,11 @@ Nothing it writes reaches the site unless that PR passes the required checks and
   tier 1 only for a statement that has its own reference.
 - **Religious records** (prophets, companions, religious events, the sacred lane) are only ever
   `draft`; nothing religious is `agent_verified`.
-- **Budget**: `AGENT_RUN_BUDGET_USD` (default 5) caps one run; each agent call gets a share and
-  the SDK stops it at its share (`maxBudgetUsd`).
+- **Budget** (`src/budget.ts`, tested): `AGENT_RUN_BUDGET_USD` (default 5) caps one run. Each
+  call gets a share as its SDK `maxBudgetUsd`; stages are capped (research ≤ 60%, verification
+  ≤ 80%); 8% is never handed out, because the SDK checks between turns and a call can end one
+  turn late; a call that crashes is booked at its full allowance. The run report shows every
+  call's cost and allowance and `within: true|false`.
 
 ## Running
 

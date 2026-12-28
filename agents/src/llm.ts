@@ -79,9 +79,10 @@ export async function runAgent<T>(c: AgentCall): Promise<AgentResult<T>> {
       };
     }
   } catch (e) {
-    // Spend before the failure is unknown here; the cap still held it to `allowance`.
-    out = { ...out, error: `agent failed: ${(e as Error).message}` };
+    // The cost of a call that crashed is unknown: book its whole allowance (the most the cap
+    // let it spend), so the run never believes it has more money left than it has.
+    out = { ...out, usd: Math.max(out.usd, allowance), error: `agent failed: ${(e as Error).message}` };
   }
-  c.budget.book(c.name, out.usd, out.error ?? '');
+  c.budget.book(c.name, out.usd, allowance, out.error ?? '');
   return out;
 }

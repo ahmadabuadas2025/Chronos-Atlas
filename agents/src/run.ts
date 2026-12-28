@@ -147,12 +147,16 @@ async function main() {
     .slice(0, cap);
   log(`roster: ${subjects.length} people ($${budget.used.toFixed(2)} so far)`);
 
-  // 3. Facts, in batches, while at most 55% of the budget is spent.
+  // 3. Facts, in batches, until 60% of the budget is spent.
   const claims: Claim[] = [];
   const researched: Subject[] = [];
   const BATCH = 5;
+  budget.phase(0.6);
   for (let i = 0; i < subjects.length; i += BATCH) {
-    if (budget.used > budget.total * 0.55) break;
+    if (!budget.canSpend(0.12)) {
+      log(`research stopped at the stage cap ($${budget.used.toFixed(2)} of $${budget.total}): ${subjects.length - i} people not researched`);
+      break;
+    }
     const batch = subjects.slice(i, i + BATCH);
     const r = await researchFacts(piece, batch, budget, 0.12);
     if (!r.output) {
@@ -179,12 +183,13 @@ async function main() {
   }
   log(`code gate: ${passed.length} passed, ${rejected.length} rejected`);
 
-  // 5. Verifier, blind to the researcher, in batches; keep 12% of the budget for the translator.
+  // 5. Verifier, blind to the researcher, in batches, until 80% (the rest: translator, reserve).
   const verified: Verified[] = [];
   const names = new Map(subjects.map((s) => [s.key, s.name_en]));
   const VBATCH = 18;
+  budget.phase(0.8);
   for (let i = 0; i < passed.length; i += VBATCH) {
-    if (budget.remaining < budget.total * 0.12) {
+    if (!budget.canSpend(0.1)) {
       passed.slice(i).forEach((p) => rejected.push({ claim: p.claim, subject: p.claim.subject, stage: 'verifier', reason: 'not verified: run budget reached' }));
       break;
     }
@@ -227,6 +232,7 @@ async function main() {
   // 7. Arabic drafts.
   const ar = new Map<string, { name_ar: string; summary_ar: string; uncertain: { term: string; note: string }[] }>();
   if (drafts.length) {
+    budget.phase(1);
     const t = await translate(drafts.map((d) => ({ key: d.subject.key, name_en: d.name_en, summary_en: d.summary_en, wikidata_label_ar: d.label_ar })), budget);
     for (const i of t.output?.items ?? []) if (/[؀-ۿ]/.test(i.name_ar) && /[؀-ۿ]/.test(i.summary_ar)) ar.set(i.key, { name_ar: i.name_ar.trim(), summary_ar: i.summary_ar.trim(), uncertain: i.uncertain_terms });
     if (!t.output) log(`translator failed: ${t.error}`);
@@ -294,7 +300,7 @@ async function main() {
     piece,
     model: MODEL,
     started: today,
-    budget: { total: budget.total, used: Math.round(budget.used * 100) / 100, log: budget.log },
+    budget: { total: budget.total, used: Math.round(budget.used * 100) / 100, within: budget.used <= budget.total, log: budget.log },
     roster: subjects.map((s) => s.name_en),
     researched: researched.map((s) => s.key),
     claims: claims.length,

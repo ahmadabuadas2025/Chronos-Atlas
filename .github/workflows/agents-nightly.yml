@@ -63,6 +63,8 @@ jobs:
         run: |
           git config user.name "Historian agents"
           git config user.email "agents@users.noreply.github.com"
+          npm --prefix agents run typecheck
+          npm --prefix agents test
           npm --prefix agents run run-piece -- --auto
       - name: Keep the run report
         if: always() && steps.gate.outputs.run == 'true'
