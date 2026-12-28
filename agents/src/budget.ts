@@ -4,8 +4,10 @@
  *
  * The SDK checks the cap between turns, so a call can end up to one turn past its allowance.
  * A reserve (8% of the total, at least $0.50) is never handed out, so that last turn still
- * fits under the total. Phases cap how far the run may get before the next stage (research ≤ 60%,
- * verification ≤ 80%, translation up to the reserve), so a late stage always has money left.
+ * fits under the total. Phases cap how far the run may get before the next stage (of the
+ * spendable money: research ≤ 60%, verification ≤ 85%, translation the rest), so a late stage
+ * always has money left. Shares and phases are fractions of the spendable money, so they scale
+ * with small runs.
  */
 export const RESERVE = 0.08;
 /** The reserve is never less than this (one long turn of a large model). */
@@ -40,10 +42,17 @@ export class Budget {
     return this.total - Math.max(this.total * RESERVE, MIN_RESERVE_USD);
   }
 
-  /** What one call may spend: its share, within the stage's ceiling, never into the reserve. */
+  /**
+   * What one call may spend: `share` of the spendable money, within the stage's ceiling (also
+   * a fraction of the spendable money), never into the reserve.
+   */
   allowance(share: number): number {
-    const cap = Math.min(this.total * this.ceiling, this.spendable);
-    return Math.max(0, Math.min(this.total * share, cap - this.spent));
+    return Math.max(0, Math.min(this.spendable * share, this.spendable * this.ceiling - this.spent));
+  }
+
+  /** A share that splits what is left in this stage evenly over `calls` calls (at least `min`). */
+  splitShare(calls: number, min: number): number {
+    return Math.max(min, this.allowance(1) / this.spendable / Math.max(1, calls));
   }
 
   book(agent: string, usd: number, allowance: number, note = ''): void {

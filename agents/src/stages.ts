@@ -128,7 +128,7 @@ export async function researchRoster(piece: Piece, known: string[], budget: Budg
     web: true,
     sources: true,
     budget,
-    share: 0.08,
+    share: 0.2,
     effort: 'medium',
     maxTurns: 40,
   });
@@ -350,7 +350,7 @@ export async function translate(
     web: false,
     sources: false,
     budget,
-    share: 0.1,
+    share: 0.15,
     effort: 'low',
     maxTurns: 3,
   });

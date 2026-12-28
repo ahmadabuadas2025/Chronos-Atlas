@@ -155,12 +155,13 @@ async function main() {
   const BATCH = 5;
   budget.phase(0.6);
   for (let i = 0; i < subjects.length; i += BATCH) {
-    if (!budget.canSpend(0.12)) {
+    const share = budget.splitShare(Math.ceil((subjects.length - i) / BATCH), 0.12);
+    if (!budget.canSpend(share)) {
       log(`research stopped at the stage cap ($${budget.used.toFixed(2)} of $${budget.total}): ${subjects.length - i} people not researched`);
       break;
     }
     const batch = subjects.slice(i, i + BATCH);
-    const r = await researchFacts(piece, batch, budget, 0.12);
+    const r = await researchFacts(piece, batch, budget, share);
     if (!r.output) {
       log(`researcher batch ${i / BATCH + 1} failed: ${r.error}`);
       if (r.error === 'budget exhausted' || r.error === 'error_max_budget_usd') break;
@@ -189,14 +190,15 @@ async function main() {
   const verified: Verified[] = [];
   const names = new Map(subjects.map((s) => [s.key, s.name_en]));
   const VBATCH = 18;
-  budget.phase(0.8);
+  budget.phase(0.85);
   for (let i = 0; i < passed.length; i += VBATCH) {
-    if (!budget.canSpend(0.1)) {
+    const vshare = budget.splitShare(Math.ceil((passed.length - i) / VBATCH), 0.1);
+    if (!budget.canSpend(vshare)) {
       passed.slice(i).forEach((p) => rejected.push({ claim: p.claim, subject: p.claim.subject, stage: 'verifier', reason: 'not verified: run budget reached' }));
       break;
     }
     const batch = passed.slice(i, i + VBATCH);
-    const r = await verify(batch.map((p) => ({ ...p.claim, subject_name: names.get(p.claim.subject) ?? p.claim.subject, excerpt: p.first.excerpt })), budget, 0.1);
+    const r = await verify(batch.map((p) => ({ ...p.claim, subject_name: names.get(p.claim.subject) ?? p.claim.subject, excerpt: p.first.excerpt })), budget, vshare);
     for (const p of batch) {
       const v = r.output?.verdicts.find((x) => x.claim_id === p.claim.id);
       const { snapshot: _s, ...first } = p.first;

@@ -3,13 +3,13 @@ import { test } from 'node:test';
 import { Budget, RESERVE } from './budget.ts';
 
 test('a call never gets more than its share, the stage cap or the reserve', () => {
-  const b = new Budget(5);
-  assert.equal(b.allowance(0.12), 0.6);
+  const b = new Budget(5); // $4.50 spendable
+  assert.ok(Math.abs(b.allowance(0.12) - 0.54) < 1e-9);
   b.phase(0.6);
-  b.book('x', 2.9, 3);
+  b.book('x', 2.6, 3);
   assert.ok(Math.abs(b.allowance(0.12) - 0.1) < 1e-9);
   b.phase(1);
-  assert.ok(Math.abs(b.allowance(1) - (b.spendable - 2.9)) < 1e-9); // $4.50 spendable: $0.50 reserve
+  assert.ok(Math.abs(b.allowance(1) - (b.spendable - 2.6)) < 1e-9); // $4.50 spendable: $0.50 reserve
   const small = new Budget(3.1);
   assert.ok(Math.abs(small.spendable - 2.6) < 1e-9); // reserve: $0.50, more than 8%
 });
@@ -29,7 +29,7 @@ test('a worst-case run (every call one turn over, some crashing) stays within th
     call(0.08); // roster
     b.phase(0.6);
     while (call(0.12));
-    b.phase(0.8);
+    b.phase(0.85);
     while (call(0.1));
     b.phase(1);
     call(0.1);
@@ -42,8 +42,16 @@ test('the stage cap leaves money for later stages', () => {
   b.phase(0.6);
   while (b.canSpend(0.12)) b.book('research', b.allowance(0.12), b.allowance(0.12));
   assert.ok(b.used <= 3 + 1e-9);
-  b.phase(0.8);
+  b.phase(0.85);
   assert.ok(b.canSpend(0.1));
+});
+
+test('a small run splits each stage over its calls', () => {
+  const b = new Budget(1.75); // $1.25 spendable
+  b.book('roster', 0.23, 0.25);
+  b.phase(0.6);
+  const share = b.splitShare(1, 0.12); // one research batch gets the whole stage
+  assert.ok(Math.abs(b.allowance(share) - (0.75 - 0.23)) < 1e-9);
 });
 
 test('crashed calls are booked at their allowance, so they still count', () => {
