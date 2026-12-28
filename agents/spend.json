@@ -15,6 +15,13 @@
       "usd": 1.35,
       "status": "estimated",
       "note": "Pilot dry run, 13:04-13:05 UTC. Logged $0.23 after the roster; stopped in research batch 1 (allowance $0.60) + one late turn. Upper bound; correct from the Console."
+    },
+    {
+      "run_id": "2026-12-28-907b1e",
+      "date": "2026-12-28",
+      "usd": 0.9484,
+      "status": "final",
+      "note": "ended (exit); calls: 4"
     }
   ]
 }

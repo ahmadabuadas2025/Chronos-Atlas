@@ -1,0 +1,355 @@
+{
+  "run_id": "2026-12-28-907b1e",
+  "piece": {
+    "id": "abbasid-caliphs-750-1258",
+    "title": "Abbasid caliphs 750–1258",
+    "kind": "rulers",
+    "polity_id": "abbasid-caliphate",
+    "polity_name": "Abbasid Caliphate",
+    "start": 750,
+    "end": 1258,
+    "office": "caliph",
+    "muslim_ruled": true
+  },
+  "model": "claude-opus-5-5",
+  "started": "2026-12-28",
+  "budget": {
+    "total": 1.75,
+    "used": 0.95,
+    "within": true,
+    "log": [
+      {
+        "agent": "researcher",
+        "usd": 0.1802,
+        "allowance": 0.25,
+        "note": ""
+      },
+      {
+        "agent": "researcher",
+        "usd": 0.3341,
+        "allowance": 0.5698,
+        "note": ""
+      },
+      {
+        "agent": "verifier",
+        "usd": 0.2893,
+        "allowance": 0.2741,
+        "note": "agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495) (over its allowance by $0.0152)"
+      },
+      {
+        "agent": "verifier",
+        "usd": 0.1448,
+        "allowance": 0.2589,
+        "note": ""
+      }
+    ]
+  },
+  "roster": [
+    "al-Saffah",
+    "al-Mansur",
+    "al-Mahdi"
+  ],
+  "researched": [
+    "al-saffah",
+    "al-mansur",
+    "al-mahdi"
+  ],
+  "claims": 22,
+  "records": [],
+  "rejected": [
+    {
+      "claim": {
+        "field": "name",
+        "value": "Abu 'l-Abbas al-Saffah",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "The reigns of the first two Abbasid caliphs, Abu 'l-Abbas al-Saffah (r. 750–754) and al-Mansur (r. 754–775)",
+        "id": "al-saffah#0",
+        "subject": "al-saffah"
+      },
+      "subject": "al-saffah",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "reign.start",
+        "value": "750",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "The reigns of the first two Abbasid caliphs, Abu 'l-Abbas al-Saffah (r. 750–754) and al-Mansur (r. 754–775)",
+        "id": "al-saffah#1",
+        "subject": "al-saffah"
+      },
+      "subject": "al-saffah",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "reign.end",
+        "value": "754",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "The reigns of the first two Abbasid caliphs, Abu 'l-Abbas al-Saffah (r. 750–754) and al-Mansur (r. 754–775)",
+        "id": "al-saffah#2",
+        "subject": "al-saffah"
+      },
+      "subject": "al-saffah",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "born",
+        "value": "722",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q252087.json",
+        "quote": "Q252087 | P569 date of birth = 722 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abu-al-Abbas-al-Saffah",
+        "id": "al-saffah#3",
+        "subject": "al-saffah"
+      },
+      "subject": "al-saffah",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "died",
+        "value": "754",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q252087.json",
+        "quote": "Q252087 | P570 date of death = 754 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abu-al-Abbas-al-Saffah",
+        "id": "al-saffah#4",
+        "subject": "al-saffah"
+      },
+      "subject": "al-saffah",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "summary",
+        "value": "Al-Saffah was the first Abbasid caliph; his reign began a period of consolidation that eliminated leaders of the revolutionary movement.",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "The reigns of the first two Abbasid caliphs, Abu 'l-Abbas al-Saffah (r. 750–754) and al-Mansur (r. 754–775)",
+        "id": "al-saffah#5",
+        "subject": "al-saffah"
+      },
+      "subject": "al-saffah",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "name",
+        "value": "Abu Jafar abd-Allah al-Mansur",
+        "url": "https://www.encyclopedia.com/people/history/middle-eastern-history-biographies/al-mansur",
+        "quote": "His name was in full Abu Jafar abd-Allah al-Mansur.",
+        "id": "al-mansur#0",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "reign.start",
+        "value": "754",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "The reigns of the first two Abbasid caliphs, Abu 'l-Abbas al-Saffah (r. 750–754) and al-Mansur (r. 754–775)",
+        "id": "al-mansur#1",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "reign.end",
+        "value": "775",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "The reigns of the first two Abbasid caliphs, Abu 'l-Abbas al-Saffah (r. 750–754) and al-Mansur (r. 754–775)",
+        "id": "al-mansur#2",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "reign.start",
+        "value": "754",
+        "url": "https://www.encyclopedia.com/people/history/middle-eastern-history-biographies/al-mansur",
+        "quote": "al- Mansur (äl-mänsŏŏr´) [Arab.,=the victorious], d. 775, 2d Abbasid caliph (754–75) and founder of the city of Baghdad.",
+        "id": "al-mansur#3",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "died",
+        "value": "775",
+        "url": "https://www.encyclopedia.com/people/history/middle-eastern-history-biographies/al-mansur",
+        "quote": "al- Mansur (äl-mänsŏŏr´) [Arab.,=the victorious], d. 775, 2d Abbasid caliph (754–75) and founder of the city of Baghdad.",
+        "id": "al-mansur#4",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "died",
+        "value": "775",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P570 date of death = 775 | refs: reference URL = https://www.britannica.com/biography/al-Mansur-Abbasid-caliph",
+        "id": "al-mansur#5",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "born",
+        "value": "714",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P569 date of birth = 714 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q19938912 (BnF authorities) || stated in = Q1340194 (Encyclopædia Universalis)",
+        "id": "al-mansur#6",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "born",
+        "value": "713",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P569 date of birth = 713 | refs: stated in = Q123225171 (al-Kāmil fī al-tārīkh, Ibn al-Athīr (Bayt al-afkār, 2005)); page(s) = 663",
+        "id": "al-mansur#7",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "born",
+        "value": "709",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P569 date of birth = 709 | refs: stated in = Q136450325 (Lex); P8313 = Abu_Jafar_al-Mansur",
+        "id": "al-mansur#8",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "summary",
+        "value": "Al-Mansur, second Abbasid caliph, founded Baghdad and is regarded as the real founder of the dynasty.",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "Al-Mansur established Baghdad in the 760s and is properly viewed as the real founder of the dynasty.",
+        "id": "al-mansur#9",
+        "subject": "al-mansur"
+      },
+      "subject": "al-mansur",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "name",
+        "value": "al-Mahdi",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "At its height, under al-Mansur's immediate successors, al-Mahdi (r. 775–785)",
+        "id": "al-mahdi#0",
+        "subject": "al-mahdi"
+      },
+      "subject": "al-mahdi",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "reign.start",
+        "value": "775",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "At its height, under al-Mansur's immediate successors, al-Mahdi (r. 775–785)",
+        "id": "al-mahdi#1",
+        "subject": "al-mahdi"
+      },
+      "subject": "al-mahdi",
+      "stage": "verifier",
+      "reason": "verifier failed: agent failed: Claude Code returned an error result: Reached maximum budget ($0.27409495)"
+    },
+    {
+      "claim": {
+        "field": "reign.end",
+        "value": "785",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "At its height, under al-Mansur's immediate successors, al-Mahdi (r. 775–785)",
+        "id": "al-mahdi#2",
+        "subject": "al-mahdi"
+      },
+      "subject": "al-mahdi",
+      "stage": "source-rule",
+      "reason": "no tier-1 source and fewer than two independent tier-2 sources (encyclopedia.com: tier 3)"
+    },
+    {
+      "claim": {
+        "field": "reign.start",
+        "value": "775",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mahdi-al",
+        "quote": "the name of the third ‘ Abb ā sid caliph al-Mahd ī (775 – 785)",
+        "id": "al-mahdi#3",
+        "subject": "al-mahdi"
+      },
+      "subject": "al-mahdi",
+      "stage": "source-rule",
+      "reason": "no tier-1 source and fewer than two independent tier-2 sources (encyclopedia.com: tier 3)"
+    },
+    {
+      "claim": {
+        "field": "reign.end",
+        "value": "785",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mahdi-al",
+        "quote": "the name of the third ‘ Abb ā sid caliph al-Mahd ī (775 – 785)",
+        "id": "al-mahdi#4",
+        "subject": "al-mahdi"
+      },
+      "subject": "al-mahdi",
+      "stage": "source-rule",
+      "reason": "no tier-1 source and fewer than two independent tier-2 sources (encyclopedia.com: tier 3)"
+    },
+    {
+      "claim": {
+        "field": "summary",
+        "value": "Al-Mahdi was the third Abbasid caliph, succeeding al-Mansur as the empire approached its height.",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-abbasid",
+        "quote": "At its height, under al-Mansur's immediate successors, al-Mahdi (r. 775–785)",
+        "id": "al-mahdi#5",
+        "subject": "al-mahdi"
+      },
+      "subject": "al-mahdi",
+      "stage": "source-rule",
+      "reason": "no tier-1 source and fewer than two independent tier-2 sources (encyclopedia.com: tier 3)"
+    }
+  ],
+  "conflicts": [],
+  "arabic_uncertain": {},
+  "preflight": {
+    "data_errors": [],
+    "evidence_schema": [],
+    "findings": []
+  },
+  "pr": null
+}

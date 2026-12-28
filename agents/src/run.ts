@@ -189,7 +189,9 @@ async function main() {
   // 5. Verifier, blind to the researcher, in batches, until 80% (the rest: translator, reserve).
   const verified: Verified[] = [];
   const names = new Map(subjects.map((s) => [s.key, s.name_en]));
-  const VBATCH = 18;
+  // Small batches: the verifier answers only at the end, so a batch that hits its allowance
+  // loses every verdict in it (the pilot lost 18 claims that way).
+  const VBATCH = 6;
   budget.phase(0.85);
   for (let i = 0; i < passed.length; i += VBATCH) {
     const vshare = budget.splitShare(Math.ceil((passed.length - i) / VBATCH), 0.1);

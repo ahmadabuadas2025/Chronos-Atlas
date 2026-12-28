@@ -60,11 +60,15 @@ export function sourceServer() {
           try {
             const s = await snapshot(url);
             const tier = tierOf({ url: s.url, quote: '', excerpt: '' }, tiers);
+            const weak =
+              tier === 3
+                ? ' This site NEVER counts as a source (tier 3): use it only to find a tier-1 or tier-2 page, and cite that page instead.'
+                : '';
             if (find) {
               const w = windows(s.text, find);
-              return text(fence(s.url, w.length ? w.join('\n[…]\n') : `(no passage contains "${find}")`, `Tier ${tier} site. Page length ${s.text.length} characters.`));
+              return text(fence(s.url, w.length ? w.join('\n[…]\n') : `(no passage contains "${find}")`, `Tier ${tier} site.${weak} Page length ${s.text.length} characters.`));
             }
-            return text(fence(s.url, s.text.slice(0, 12_000), `Tier ${tier} site. ${s.text.length > 12_000 ? `Showing the first 12,000 of ${s.text.length} characters; use find for the rest.` : ''}`));
+            return text(fence(s.url, s.text.slice(0, 12_000), `Tier ${tier} site.${weak} ${s.text.length > 12_000 ? `Showing the first 12,000 of ${s.text.length} characters; use find for the rest.` : ''}`));
           } catch (e) {
             return text(`Could not read ${url}: ${(e as Error).message}`, true);
           }
@@ -81,7 +85,10 @@ export function sourceServer() {
           const s = await p;
           const m = findQuote(s.text, quote);
           if (!m) return text(`NOT FOUND in ${s.url}. Copy the words exactly as the page has them (12-600 characters).`);
-          return text(`FOUND in ${s.url}. Context: ${excerptAround(s.text, m, 150)}`);
+          const tier = tierOf({ url: s.url, quote, excerpt: s.text }, tiers);
+          return text(
+            `FOUND in ${s.url} (tier ${tier}${tier === 3 ? ': does not count as a source; this claim will be rejected unless you cite a tier-1 or tier-2 page' : ''}). Context: ${excerptAround(s.text, m, 150)}`,
+          );
         },
         { annotations: { readOnlyHint: true } },
       ),
