@@ -2,7 +2,7 @@
 # GitHub Release tagged geo-<version> (version: lib/data/cdn.generated.json). The Netlify build
 # downloads it (scripts/deploy/netlify-build.mjs) when DATA_CDN_URL is not set, and the files are
 # served from Netlify's own CDN. No secrets: the repository's GITHUB_TOKEN creates the release.
-# A version that already has a release is skipped.
+# A version that already has a release is skipped (the job then ends in seconds).
 name: geo-release
 
 on:
