@@ -734,5 +734,41 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-26"
+  },
+  {
+    "id": "web-cambridge-org-0de15196",
+    "kind": "web",
+    "title": "Skip to main content",
+    "authors": [],
+    "year": null,
+    "publisher": "cambridge.org",
+    "url": "https://www.cambridge.org/core/books/abs/abbasid-caliphate/appendix-the-abbasid-caliphs/904D8D22AE500E990405F5544D706869",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-sonnet-5-6",
+    "verified_by": null,
+    "review_status": "agent_verified",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "web-cambridge-org-546781b1",
+    "kind": "web",
+    "title": "Skip to main content",
+    "authors": [],
+    "year": null,
+    "publisher": "cambridge.org",
+    "url": "https://www.cambridge.org/core/books/abs/rituals-of-islamic-monarchy/the-consolidation-of-abbasid-power-al-manr-and-al-mahd-754785/6208E8FE08854F8A46AFDCB6A9FDFD42",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-sonnet-5-6",
+    "verified_by": null,
+    "review_status": "agent_verified",
+    "updated_at": "2026-12-28"
   }
 ]

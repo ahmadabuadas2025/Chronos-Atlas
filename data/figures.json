@@ -2029,5 +2029,119 @@
       "wikidata",
       "quran"
     ]
+  },
+  {
+    "id": "al-saffah",
+    "name": {
+      "en": "al-Saffah",
+      "ar": "أبو العباس السفاح",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "is_companion": false,
+    "roles": [
+      "caliph"
+    ],
+    "gender": "male",
+    "born": {
+      "year": 722
+    },
+    "died": {
+      "year": 754
+    },
+    "dating": "historical",
+    "polity_ids": [
+      "abbasid-caliphate"
+    ],
+    "reigns": [
+      {
+        "polity_id": "abbasid-caliphate",
+        "valid": {
+          "start": 750,
+          "end": 754
+        },
+        "title_qid": "Q28541943"
+      }
+    ],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": false,
+    "wikidata_qid": "Q252087",
+    "openiti_id": null,
+    "sitelinks": null,
+    "summary": {
+      "en": "Caliph of the Abbasid Caliphate, 750–754. Al-Saffah was an Abbasid caliph whose reign is dated 750 to 754.",
+      "ar": "خليفة الدولة العباسية، ٧٥٠–٧٥٤م. كان السفاح خليفةً عباسيًا يُؤرَّخ عهده من سنة ٧٥٠م إلى سنة ٧٥٤م.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-sonnet-5-6",
+    "verified_by": null,
+    "review_status": "agent_verified",
+    "updated_at": "2026-12-28",
+    "certainty": "medium",
+    "source_ids": [
+      "web-cambridge-org-0de15196",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "al-mansur",
+    "name": {
+      "en": "Al-Mansur",
+      "ar": "أبو جعفر المنصور",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "is_companion": false,
+    "roles": [
+      "caliph"
+    ],
+    "gender": "male",
+    "born": null,
+    "died": {
+      "year": 775
+    },
+    "dating": "historical",
+    "polity_ids": [
+      "abbasid-caliphate"
+    ],
+    "reigns": [
+      {
+        "polity_id": "abbasid-caliphate",
+        "valid": {
+          "start": 754,
+          "end": 775
+        },
+        "title_qid": "Q28541943"
+      }
+    ],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": false,
+    "wikidata_qid": "Q31066",
+    "openiti_id": null,
+    "sitelinks": null,
+    "summary": {
+      "en": "Caliph of the Abbasid Caliphate, 754–775. Al-Mansur's accession was challenged by his paternal uncle Abd Allah b. Ali, whom he defeated and imprisoned in 754–5.",
+      "ar": "خليفة الدولة العباسية، ٧٥٤–٧٧٥م. نازع المنصورَ في توليه الخلافةَ عمُّه عبد الله بن علي، فهزمه المنصور وسجنه في ٧٥٤–٧٥٥م.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-sonnet-5-6",
+    "verified_by": null,
+    "review_status": "agent_verified",
+    "updated_at": "2026-12-28",
+    "certainty": "medium",
+    "source_ids": [
+      "web-cambridge-org-546781b1",
+      "wikidata"
+    ]
   }
 ]

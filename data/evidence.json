@@ -1,1 +1,310 @@
-[]
+[
+  {
+    "id": "ev-al-saffah-name",
+    "record": "figures/al-saffah",
+    "field": "name",
+    "value": "al-Saffah",
+    "sources": [
+      {
+        "url": "https://www.cambridge.org/core/books/abs/abbasid-caliphate/appendix-the-abbasid-caliphs/904D8D22AE500E990405F5544D706869",
+        "quote": "al-Saffah (132–136/750–754)",
+        "excerpt": "Genealogical Chart of the Caliphs\nMaps\n1 Introduction\n2 From Revolution to Foundations (750–775)\n3 The Golden Age of the Abbasid Caliphate (775–833)\n4 From Triumph to Tribulation (833–990)\n5 The Caliphate as a Religious Authority (990–1225)\n6 The Twilight of the Abbasid Caliphate (1225–1258)\n7 Conclusion\nAppendix: The Abbasid Caliphs\nGlossary\nBibliography\nIndex\nPlate Section\n\nGet access Share\n\nCite\n\nSummary\nal-Saffah (132–136/750–754)\n\nInformation\nType\nChapter\n\nInformation\nThe Abbasid Caliphate A History\n, pp. 286 - 287\nDOI: https://doi.org/10.1017/9781316869567.008 [Opens in a new window]\n\nPublisher: Cambridge University Press\nPrint publication year: 2021\n\nAccess options\nGet access to the full version of this content by using one of the access options below. (Log in options will check for institutional or personal access. Content",
+        "snapshot_sha256": "a6a335ebe02ae14d390cda0797052a5e6cad69d44a3d09cf77d6579412a3f1ae",
+        "archive_url": "https://web.archive.org/web/20261228134831/https://www.cambridge.org/core/books/abs/abbasid-caliphate/appendix-the-abbasid-caliphs/904D8D22AE500E990405F5544D706869",
+        "retrieved_at": "2026-12-28T13:52:34.471Z",
+        "found_by": "researcher",
+        "source_id": "web-cambridge-org-0de15196"
+      }
+    ],
+    "source_ids": [
+      "web-cambridge-org-0de15196"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The quote, from the Cambridge University Press appendix 'The Abbasid Caliphs', names al-Saffah with his reign dates. It rests on one strong source.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-saffah-reign-start",
+    "record": "figures/al-saffah",
+    "field": "reign.start",
+    "value": "750",
+    "sources": [
+      {
+        "url": "https://www.cambridge.org/core/books/abs/abbasid-caliphate/appendix-the-abbasid-caliphs/904D8D22AE500E990405F5544D706869",
+        "quote": "al-Saffah (132–136/750–754)",
+        "excerpt": "Genealogical Chart of the Caliphs\nMaps\n1 Introduction\n2 From Revolution to Foundations (750–775)\n3 The Golden Age of the Abbasid Caliphate (775–833)\n4 From Triumph to Tribulation (833–990)\n5 The Caliphate as a Religious Authority (990–1225)\n6 The Twilight of the Abbasid Caliphate (1225–1258)\n7 Conclusion\nAppendix: The Abbasid Caliphs\nGlossary\nBibliography\nIndex\nPlate Section\n\nGet access Share\n\nCite\n\nSummary\nal-Saffah (132–136/750–754)\n\nInformation\nType\nChapter\n\nInformation\nThe Abbasid Caliphate A History\n, pp. 286 - 287\nDOI: https://doi.org/10.1017/9781316869567.008 [Opens in a new window]\n\nPublisher: Cambridge University Press\nPrint publication year: 2021\n\nAccess options\nGet access to the full version of this content by using one of the access options below. (Log in options will check for institutional or personal access. Content",
+        "snapshot_sha256": "a6a335ebe02ae14d390cda0797052a5e6cad69d44a3d09cf77d6579412a3f1ae",
+        "archive_url": "https://web.archive.org/web/20261228134831/https://www.cambridge.org/core/books/abs/abbasid-caliphate/appendix-the-abbasid-caliphs/904D8D22AE500E990405F5544D706869",
+        "retrieved_at": "2026-12-28T13:52:34.471Z",
+        "found_by": "researcher",
+        "source_id": "web-cambridge-org-0de15196"
+      }
+    ],
+    "source_ids": [
+      "web-cambridge-org-0de15196"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The quote gives 132–136/750–754 for al-Saffah in a list of Abbasid caliphs, so the reign starts in 750 CE. It rests on one strong source. AH 132 began in 749 CE, so a one-year calendar variation is possible.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-saffah-reign-end",
+    "record": "figures/al-saffah",
+    "field": "reign.end",
+    "value": "754",
+    "sources": [
+      {
+        "url": "https://www.cambridge.org/core/books/abs/abbasid-caliphate/appendix-the-abbasid-caliphs/904D8D22AE500E990405F5544D706869",
+        "quote": "al-Saffah (132–136/750–754)",
+        "excerpt": "Genealogical Chart of the Caliphs\nMaps\n1 Introduction\n2 From Revolution to Foundations (750–775)\n3 The Golden Age of the Abbasid Caliphate (775–833)\n4 From Triumph to Tribulation (833–990)\n5 The Caliphate as a Religious Authority (990–1225)\n6 The Twilight of the Abbasid Caliphate (1225–1258)\n7 Conclusion\nAppendix: The Abbasid Caliphs\nGlossary\nBibliography\nIndex\nPlate Section\n\nGet access Share\n\nCite\n\nSummary\nal-Saffah (132–136/750–754)\n\nInformation\nType\nChapter\n\nInformation\nThe Abbasid Caliphate A History\n, pp. 286 - 287\nDOI: https://doi.org/10.1017/9781316869567.008 [Opens in a new window]\n\nPublisher: Cambridge University Press\nPrint publication year: 2021\n\nAccess options\nGet access to the full version of this content by using one of the access options below. (Log in options will check for institutional or personal access. Content",
+        "snapshot_sha256": "a6a335ebe02ae14d390cda0797052a5e6cad69d44a3d09cf77d6579412a3f1ae",
+        "archive_url": "https://web.archive.org/web/20261228134831/https://www.cambridge.org/core/books/abs/abbasid-caliphate/appendix-the-abbasid-caliphs/904D8D22AE500E990405F5544D706869",
+        "retrieved_at": "2026-12-28T13:52:34.471Z",
+        "found_by": "researcher",
+        "source_id": "web-cambridge-org-0de15196"
+      }
+    ],
+    "source_ids": [
+      "web-cambridge-org-0de15196"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The quote gives 132–136/750–754 for al-Saffah, so the reign ends in 754 CE. It rests on one strong source.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-saffah-born",
+    "record": "figures/al-saffah",
+    "field": "born",
+    "value": "722",
+    "sources": [
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q252087.json",
+        "quote": "Q252087 | P569 date of birth = 722 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abu-al-Abbas-al-Saffah || stated in = Q136450325 (Lex); P8313 = Abu_al-Abbas_al-Saffah",
+        "excerpt": "Q252087 | label en = As-Saffah | label ar = أبو العباس السفاح\nQ252087 | P21 sex or gender = Q6581097 (male) | refs: none\nQ252087 | P20 place of death = Q187334 (Al Anbar Governorate) | country = Q12536 (Abbasid Caliphate) | refs: none\nQ252087 | P53 family = Q4437641 (Abbasids) | refs: none\nQ252087 | P31 instance of = Q5 (human) | refs: none\nQ252087 | P569 date of birth = 722 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abu-al-Abbas-al-Saffah || stated in = Q136450325 (Lex); P8313 = Abu_al-Abbas_al-Saffah\nQ252087 | P570 date of death = 754 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abu-al-Abbas-al-Saffah || stated in = Q136450325 (Lex); P8313 = Abu_al-Abbas_al-Saffah\nQ252087 | P570 date of death = 754 | refs: none\nQ252087 | P19 place of birth = Q16121226 (Humayma) | refs: none\nQ252087 | P22 father = Q6892574 (Muhammad ibn Ali al-Abbasi) | refs: none\nQ252087 | P39",
+        "snapshot_sha256": "a069865e4d66f8a46d177156b33e27b5522f5150b8debb05b13e5b7f0229c7f8",
+        "archive_url": "https://web.archive.org/web/20261228134825/https://www.wikidata.org/wiki/Special:EntityData/Q252087.json",
+        "retrieved_at": "2026-12-28T13:52:35.030Z",
+        "found_by": "researcher",
+        "source_id": "wikidata"
+      }
+    ],
+    "source_ids": [
+      "wikidata"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The Wikidata item for As-Saffah (Q252087) has a referenced date of birth of 722, citing Encyclopædia Britannica Online and Lex. The referenced works themselves were not checked.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-saffah-died",
+    "record": "figures/al-saffah",
+    "field": "died",
+    "value": "754",
+    "sources": [
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q252087.json",
+        "quote": "Q252087 | P570 date of death = 754 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abu-al-Abbas-al-Saffah || stated in = Q136450325 (Lex); P8313 = Abu_al-Abbas_al-Saffah",
+        "excerpt": "death = Q187334 (Al Anbar Governorate) | country = Q12536 (Abbasid Caliphate) | refs: none\nQ252087 | P53 family = Q4437641 (Abbasids) | refs: none\nQ252087 | P31 instance of = Q5 (human) | refs: none\nQ252087 | P569 date of birth = 722 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abu-al-Abbas-al-Saffah || stated in = Q136450325 (Lex); P8313 = Abu_al-Abbas_al-Saffah\nQ252087 | P570 date of death = 754 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abu-al-Abbas-al-Saffah || stated in = Q136450325 (Lex); P8313 = Abu_al-Abbas_al-Saffah\nQ252087 | P570 date of death = 754 | refs: none\nQ252087 | P19 place of birth = Q16121226 (Humayma) | refs: none\nQ252087 | P22 father = Q6892574 (Muhammad ibn Ali al-Abbasi) | refs: none\nQ252087 | P39 position held = Q28541943 (Abbasid caliph) | start time = 750 | end time = 754 | replaced by = Q31066 (Al-Mansur) | replaces = Q128371 (Marwan II) | refs: none\nQ252087 | P1559 name in native language",
+        "snapshot_sha256": "a069865e4d66f8a46d177156b33e27b5522f5150b8debb05b13e5b7f0229c7f8",
+        "archive_url": "https://web.archive.org/web/20261228134825/https://www.wikidata.org/wiki/Special:EntityData/Q252087.json",
+        "retrieved_at": "2026-12-28T13:52:35.030Z",
+        "found_by": "researcher",
+        "source_id": "wikidata"
+      }
+    ],
+    "source_ids": [
+      "wikidata"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The Wikidata item for As-Saffah (Q252087) has a referenced date of death of 754, citing Encyclopædia Britannica Online and Lex. This agrees with the reign end in the Cambridge excerpt.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-saffah-summary",
+    "record": "figures/al-saffah",
+    "field": "summary",
+    "value": "Al-Saffah was an Abbasid caliph whose reign is dated 750 to 754.",
+    "sources": [
+      {
+        "url": "https://www.cambridge.org/core/books/abs/abbasid-caliphate/appendix-the-abbasid-caliphs/904D8D22AE500E990405F5544D706869",
+        "quote": "al-Saffah (132–136/750–754)",
+        "excerpt": "Genealogical Chart of the Caliphs\nMaps\n1 Introduction\n2 From Revolution to Foundations (750–775)\n3 The Golden Age of the Abbasid Caliphate (775–833)\n4 From Triumph to Tribulation (833–990)\n5 The Caliphate as a Religious Authority (990–1225)\n6 The Twilight of the Abbasid Caliphate (1225–1258)\n7 Conclusion\nAppendix: The Abbasid Caliphs\nGlossary\nBibliography\nIndex\nPlate Section\n\nGet access Share\n\nCite\n\nSummary\nal-Saffah (132–136/750–754)\n\nInformation\nType\nChapter\n\nInformation\nThe Abbasid Caliphate A History\n, pp. 286 - 287\nDOI: https://doi.org/10.1017/9781316869567.008 [Opens in a new window]\n\nPublisher: Cambridge University Press\nPrint publication year: 2021\n\nAccess options\nGet access to the full version of this content by using one of the access options below. (Log in options will check for institutional or personal access. Content",
+        "snapshot_sha256": "a6a335ebe02ae14d390cda0797052a5e6cad69d44a3d09cf77d6579412a3f1ae",
+        "archive_url": "https://web.archive.org/web/20261228134831/https://www.cambridge.org/core/books/abs/abbasid-caliphate/appendix-the-abbasid-caliphs/904D8D22AE500E990405F5544D706869",
+        "retrieved_at": "2026-12-28T13:52:34.471Z",
+        "found_by": "researcher",
+        "source_id": "web-cambridge-org-0de15196"
+      }
+    ],
+    "source_ids": [
+      "web-cambridge-org-0de15196"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The appendix is titled 'The Abbasid Caliphs' and lists al-Saffah (132–136/750–754), which supports both parts of the summary. It rests on one strong source.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-mansur-name",
+    "record": "figures/al-mansur",
+    "field": "name",
+    "value": "Al-Mansur",
+    "sources": [
+      {
+        "url": "https://www.cambridge.org/core/books/abs/rituals-of-islamic-monarchy/the-consolidation-of-abbasid-power-al-manr-and-al-mahd-754785/6208E8FE08854F8A46AFDCB6A9FDFD42",
+        "quote": "Al-Manṣūr ruled for just over twenty-one years, from about 10 June 754 until about 7 October 775.",
+        "excerpt": "INTRODUCTION\n10 THE CONSOLIDATION OF ABBASID POWER: AL-MANṢŪR AND AL-MAHDĪ (754–785)\n11 THE CALIPHATES OF MŪSĀ AL-HĀDĪ (785–786) AND HĀRŪN AL-RASHĪD (786–809)\n12 ‘DISPOSITIVE DOCUMENTS’ FOR THE EARLY ABBASID SUCCESSION\nPART IV THE MIDDLE ABBASID CALIPHATE (809–865)\nCONCLUSION\nGenealogical table of Quraysh\nGenealogical table of the Abbasid caliphs\nBibliography\nIndex\n\nGet access Share\n\nCite\n\nSummary\nAl-Manṣūr ruled for just over twenty-one years, from about 10 June 754 until about 7 October 775. For much of his reign, his authority was far from secure. Continued upheaval across the caliphate appears to reflect the dislocation caused by the revolution and its aftermath: there were rebellions in the name of descendants of the Prophet in Medina and Basra in the autumn of 762, and syncretist revolts, rooted in pre-Islamic Iranian religion, broke out in Khurasan, such as those led by Sunbādh (755)",
+        "snapshot_sha256": "4cad98012dc9664d67fb4caa703e483db601002a9ba35ddc9f0c3d60a364e5a1",
+        "archive_url": "https://web.archive.org/web/20261228133547/https://www.cambridge.org/core/books/abs/rituals-of-islamic-monarchy/the-consolidation-of-abbasid-power-al-manr-and-al-mahd-754785/6208E8FE08854F8A46AFDCB6A9FDFD42",
+        "retrieved_at": "2026-12-28T13:52:35.368Z",
+        "found_by": "researcher",
+        "source_id": "web-cambridge-org-546781b1"
+      }
+    ],
+    "source_ids": [
+      "web-cambridge-org-546781b1"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The Cambridge chapter summary names the Abbasid caliph Al-Manṣūr. 'Al-Mansur' is the same name without diacritics. This rests on one strong source.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-mansur-reign-start",
+    "record": "figures/al-mansur",
+    "field": "reign.start",
+    "value": "754",
+    "sources": [
+      {
+        "url": "https://www.cambridge.org/core/books/abs/rituals-of-islamic-monarchy/the-consolidation-of-abbasid-power-al-manr-and-al-mahd-754785/6208E8FE08854F8A46AFDCB6A9FDFD42",
+        "quote": "Al-Manṣūr ruled for just over twenty-one years, from about 10 June 754 until about 7 October 775.",
+        "excerpt": "INTRODUCTION\n10 THE CONSOLIDATION OF ABBASID POWER: AL-MANṢŪR AND AL-MAHDĪ (754–785)\n11 THE CALIPHATES OF MŪSĀ AL-HĀDĪ (785–786) AND HĀRŪN AL-RASHĪD (786–809)\n12 ‘DISPOSITIVE DOCUMENTS’ FOR THE EARLY ABBASID SUCCESSION\nPART IV THE MIDDLE ABBASID CALIPHATE (809–865)\nCONCLUSION\nGenealogical table of Quraysh\nGenealogical table of the Abbasid caliphs\nBibliography\nIndex\n\nGet access Share\n\nCite\n\nSummary\nAl-Manṣūr ruled for just over twenty-one years, from about 10 June 754 until about 7 October 775. For much of his reign, his authority was far from secure. Continued upheaval across the caliphate appears to reflect the dislocation caused by the revolution and its aftermath: there were rebellions in the name of descendants of the Prophet in Medina and Basra in the autumn of 762, and syncretist revolts, rooted in pre-Islamic Iranian religion, broke out in Khurasan, such as those led by Sunbādh (755)",
+        "snapshot_sha256": "4cad98012dc9664d67fb4caa703e483db601002a9ba35ddc9f0c3d60a364e5a1",
+        "archive_url": "https://web.archive.org/web/20261228133547/https://www.cambridge.org/core/books/abs/rituals-of-islamic-monarchy/the-consolidation-of-abbasid-power-al-manr-and-al-mahd-754785/6208E8FE08854F8A46AFDCB6A9FDFD42",
+        "retrieved_at": "2026-12-28T13:52:35.368Z",
+        "found_by": "researcher",
+        "source_id": "web-cambridge-org-546781b1"
+      }
+    ],
+    "source_ids": [
+      "web-cambridge-org-546781b1"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The quote says al-Manṣūr ruled from about 10 June 754, which matches the reign start of 754. This rests on one strong source.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-mansur-reign-end",
+    "record": "figures/al-mansur",
+    "field": "reign.end",
+    "value": "775",
+    "sources": [
+      {
+        "url": "https://www.cambridge.org/core/books/abs/rituals-of-islamic-monarchy/the-consolidation-of-abbasid-power-al-manr-and-al-mahd-754785/6208E8FE08854F8A46AFDCB6A9FDFD42",
+        "quote": "Al-Manṣūr ruled for just over twenty-one years, from about 10 June 754 until about 7 October 775.",
+        "excerpt": "INTRODUCTION\n10 THE CONSOLIDATION OF ABBASID POWER: AL-MANṢŪR AND AL-MAHDĪ (754–785)\n11 THE CALIPHATES OF MŪSĀ AL-HĀDĪ (785–786) AND HĀRŪN AL-RASHĪD (786–809)\n12 ‘DISPOSITIVE DOCUMENTS’ FOR THE EARLY ABBASID SUCCESSION\nPART IV THE MIDDLE ABBASID CALIPHATE (809–865)\nCONCLUSION\nGenealogical table of Quraysh\nGenealogical table of the Abbasid caliphs\nBibliography\nIndex\n\nGet access Share\n\nCite\n\nSummary\nAl-Manṣūr ruled for just over twenty-one years, from about 10 June 754 until about 7 October 775. For much of his reign, his authority was far from secure. Continued upheaval across the caliphate appears to reflect the dislocation caused by the revolution and its aftermath: there were rebellions in the name of descendants of the Prophet in Medina and Basra in the autumn of 762, and syncretist revolts, rooted in pre-Islamic Iranian religion, broke out in Khurasan, such as those led by Sunbādh (755)",
+        "snapshot_sha256": "4cad98012dc9664d67fb4caa703e483db601002a9ba35ddc9f0c3d60a364e5a1",
+        "archive_url": "https://web.archive.org/web/20261228133547/https://www.cambridge.org/core/books/abs/rituals-of-islamic-monarchy/the-consolidation-of-abbasid-power-al-manr-and-al-mahd-754785/6208E8FE08854F8A46AFDCB6A9FDFD42",
+        "retrieved_at": "2026-12-28T13:52:35.368Z",
+        "found_by": "researcher",
+        "source_id": "web-cambridge-org-546781b1"
+      }
+    ],
+    "source_ids": [
+      "web-cambridge-org-546781b1"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The quote says al-Manṣūr ruled until about 7 October 775, which matches the reign end of 775. This rests on one strong source.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-mansur-died",
+    "record": "figures/al-mansur",
+    "field": "died",
+    "value": "775",
+    "sources": [
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "quote": "Q31066 | P570 date of death = 775 | refs: reference URL = https://www.britannica.com/biography/al-Mansur-Abbasid-caliph",
+        "excerpt": "Q31066 | label en = Al-Mansur | label ar = أبو جعفر المنصور\nQ31066 | P21 sex or gender = Q6581097 (male) | refs: none\nQ31066 | P53 family = Q4437641 (Abbasids) | refs: none\nQ31066 | P570 date of death = 775 | refs: reference URL = https://www.britannica.com/biography/al-Mansur-Abbasid-caliph\nQ31066 | P570 date of death = 775 | refs: stated in = Q24330356 (?)\nQ31066 | P20 place of death = Q5806 (Mecca) | country = Q12536 (Abbasid Caliphate) | refs: stated in = Q123224476 (تاريخ الأمم والملوك، تاريخ الطبري (بيت الأفكار، 2004)); page(s) = 1588\nQ31066 | P31 instance of = Q5 (human) | refs: none\nQ31066 | P569 date of birth = 714 | instance of = Q26961029 (statement with Gregorian date earlier",
+        "snapshot_sha256": "c57e6adac09663d26a92e17f1e3b2f8f37b859be782e4383db7227fcd94c4c35",
+        "archive_url": "https://web.archive.org/web/20261228130152/https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+        "retrieved_at": "2026-12-28T13:52:35.895Z",
+        "found_by": "researcher",
+        "source_id": "wikidata"
+      }
+    ],
+    "source_ids": [
+      "wikidata"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The quoted Wikidata statement on Q31066 (the Abbasid caliph al-Mansur) gives the date of death as 775 and carries references, including a Britannica URL. It is a tier-1 source, so no second source was sought.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "ev-al-mansur-summary",
+    "record": "figures/al-mansur",
+    "field": "summary",
+    "value": "Al-Mansur's accession was challenged by his paternal uncle Abd Allah b. Ali, whom he defeated and imprisoned in 754–5.",
+    "sources": [
+      {
+        "url": "https://www.cambridge.org/core/books/abs/rituals-of-islamic-monarchy/the-consolidation-of-abbasid-power-al-manr-and-al-mahd-754785/6208E8FE08854F8A46AFDCB6A9FDFD42",
+        "quote": "his accession was challenged by his paternal uncle c Abd Allāh b. c Alī, whom he defeated and imprisoned in 754–5",
+        "excerpt": "Sunbādh (755) and Ustādhsīs (767). The Abbasid army itself was also prone to unruly millenarian and messianic fervour, and so the ceremonial of al-Manṣūr's reign was directed not only at legitimating a dynasty that had just seized power, but also at containing and directing religious enthusiasm among the troops who had installed it.\nAl-Manṣūr also faced the problem of rivalry within the Abbasid family: his accession was challenged by his paternal uncle c Abd Allāh b. c Alī, whom he defeated and imprisoned in 754–5 and killed in 764. This was a military turning-point in al-Manṣūr's promotion of a ‘Manṣūrid’ claim to the caliphate, to the exclusion of other branches of the Abbasid family, notably those of his paternal uncles. The political battle lasted much longer, and was fought against al-Manṣūr's nephew c Īsā b. Mūsā b. Muḥammad b. c Alī, who had widely recognised claims to the succession after al-Manṣūr.",
+        "snapshot_sha256": "4cad98012dc9664d67fb4caa703e483db601002a9ba35ddc9f0c3d60a364e5a1",
+        "archive_url": "https://web.archive.org/web/20261228133547/https://www.cambridge.org/core/books/abs/rituals-of-islamic-monarchy/the-consolidation-of-abbasid-power-al-manr-and-al-mahd-754785/6208E8FE08854F8A46AFDCB6A9FDFD42",
+        "retrieved_at": "2026-12-28T13:52:35.368Z",
+        "found_by": "researcher",
+        "source_id": "web-cambridge-org-546781b1"
+      }
+    ],
+    "source_ids": [
+      "web-cambridge-org-546781b1"
+    ],
+    "verdict": "confirmed",
+    "certainty": "medium",
+    "conflict": null,
+    "verifier_note": "The Cambridge excerpt says that al-Mansur's accession was challenged by his paternal uncle Abd Allah b. Ali, whom he defeated and imprisoned in 754–5, which matches the value. It is a tier-1 source, so no second source was sought.",
+    "run_id": "2026-12-28-d294ab",
+    "agent_model": "claude-sonnet-5-6",
+    "updated_at": "2026-12-28"
+  }
+]
