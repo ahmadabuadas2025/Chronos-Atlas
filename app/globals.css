@@ -259,6 +259,10 @@ body:lang(ar) {
     scale: 1;
   }
 }
+/* Height changes that must stay in step (Top events and the spacer that takes its height). */
+[data-motion='on'] .fx-height {
+  transition: height 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
 [data-motion='on'] .fx-tick {
   animation: fx-pop 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }

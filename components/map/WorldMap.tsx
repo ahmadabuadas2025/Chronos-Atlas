@@ -15,12 +15,14 @@ import { isDatasetKey, isPlaceType } from '@/lib/map/overlays';
 import { mapSummary } from '@/lib/map/summary';
 import { certaintyOf, type MapView } from '@/lib/map/view';
 import { motionEnabled, useMotion } from '@/lib/motion/settings';
-import { useChronicleData } from '@/lib/chronicle/useChronicleData';
+import { useAllChronicleData, useChronicleData } from '@/lib/chronicle/useChronicleData';
 import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
 import type { TimePoint } from '@/lib/time/types';
 import type { MapController, MapHover } from './controller';
 import { MapPoster } from './MapPoster';
+import { ProphetStarTooltip } from './ProphetStarTooltip';
+import { prophetStarsAt } from '@/lib/map/prophetStars';
 import { useAdaptiveEffects } from './useAdaptiveEffects';
 import { cameraFor } from '@/lib/map/poster';
 import type { PosterView } from '@/lib/map/posterServer';
@@ -150,6 +152,8 @@ function Tooltip({
   };
   if (hover.kind === 'place' || hover.kind === 'route')
     return <OverlayTooltip hover={hover} locale={locale} style={style} />;
+  if (hover.kind === 'prophet-star')
+    return <ProphetStarTooltip star={hover.star} locale={locale} style={style} />;
   if (hover.kind === 'focus-place') {
     const f = hover.place;
     return (
@@ -495,6 +499,22 @@ export function WorldMap() {
     // eslint-disable-next-line react-hooks/exhaustive-deps -- placesKey stands for placesNow
   }, [focus, meta, controllerMod, placesKey]);
 
+  // Traditional locations of prophets: stars while the time is inside a prophet's band, or
+  // all of them in the Abrahamic prophets focus (lib/map/prophetStars.ts). Drafts stay hidden
+  // with the figures (only published records reach the client).
+  const chronicleData = useAllChronicleData();
+  const stars = useMemo(
+    () => (chronicleData ? prophetStarsAt(chronicleData.figures, year, focus) : []),
+    [chronicleData, year, focus],
+  );
+  const starsKey = stars.map((st) => st.key).join('|');
+  useEffect(() => {
+    ctl.current?.setProphetStars(stars);
+    // starsKey stands for stars; the others recreate the controller (declared above, so it
+    // already exists when this runs).
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [starsKey, controllerMod, meta, locale, country]);
+
   useEffect(() => ctl.current?.setReducedMotion(reduced), [reduced, controllerMod]);
   useEffect(() => ctl.current?.setPlaying(playing), [playing, controllerMod]);
 
@@ -579,6 +599,18 @@ export function WorldMap() {
       data-ruling-all={country ? rulingKey : undefined}
       data-islam={focus === 'islam' ? 'true' : undefined}
     >
+      {stars.length ? (
+        <ul className="sr-only" aria-label={t('prophetStars')} data-testid="prophet-stars">
+          {stars.map((st) => {
+            const f = chronicleData?.figures.find((x) => x.id === st.figureId);
+            return (
+              <li key={st.key} data-star={st.key} data-certainty={st.place.certainty}>
+                {f ? f.name[locale] : st.figureId}: {st.place.name[locale]}
+              </li>
+            );
+          })}
+        </ul>
+      ) : null}
       {focus === 'islam' && placesNow.length ? (
         <ul className="sr-only" aria-label={t('focusPlaces')} data-testid="focus-places">
           {placesNow.map((p) => (

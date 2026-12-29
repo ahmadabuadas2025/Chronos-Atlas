@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/ahmadabuadas2025/Chronos-Atlas/main/schema/data-contract.json",
   "title": "Chronos Atlas data contract",
-  "version": "1.0",
-  "hash": "300d6d257c9b90b0255fd62323210f7cfc506f81ecf764ad1bf06477286737bb",
+  "version": "1.1",
+  "hash": "04f8b8f4e4be507f90759da7a8923ed33dc9f8b4b6be6a0d079eb252823c4532",
   "generated_from": [
     "lib/data/schema.ts",
     "lib/agents/evidence.ts",
@@ -1570,13 +1570,317 @@
                 "type": "string",
                 "enum": [
                   "historical",
-                  "traditional"
+                  "traditional",
+                  "unknown"
                 ]
               },
               {
                 "type": "null"
               }
             ]
+          },
+          "dating_range": {
+            "default": null,
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "start": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "end": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "on_earth": {
+                    "default": false,
+                    "type": "boolean"
+                  },
+                  "via": {
+                    "default": null,
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "figure_id": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                          },
+                          "relation": {
+                            "type": "string",
+                            "enum": [
+                              "son",
+                              "father",
+                              "brother",
+                              "nephew",
+                              "identified"
+                            ]
+                          },
+                          "source_id": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                          },
+                          "locator": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "figure_id",
+                          "relation",
+                          "source_id",
+                          "locator"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "views": {
+                    "default": [],
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "start": {
+                          "type": "integer",
+                          "minimum": -9007199254740991,
+                          "maximum": 9007199254740991
+                        },
+                        "end": {
+                          "type": "integer",
+                          "minimum": -9007199254740991,
+                          "maximum": 9007199254740991
+                        },
+                        "tradition": {
+                          "type": "string",
+                          "enum": [
+                            "scholarly",
+                            "biblical",
+                            "jewish",
+                            "christian"
+                          ]
+                        },
+                        "source_id": {
+                          "type": "string",
+                          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                        },
+                        "locator": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "quote": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "start",
+                        "end",
+                        "tradition",
+                        "source_id",
+                        "locator",
+                        "quote"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "note": {
+                    "default": null,
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "en": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "ar": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "ar_reviewed": {
+                            "type": "boolean"
+                          }
+                        },
+                        "required": [
+                          "en",
+                          "ar",
+                          "ar_reviewed"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "start",
+                  "end"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "traditional_places": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "name": {
+                  "type": "object",
+                  "properties": {
+                    "en": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "ar": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "ar_reviewed": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "en",
+                    "ar",
+                    "ar_reviewed"
+                  ],
+                  "additionalProperties": false
+                },
+                "lon": {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180
+                },
+                "lat": {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                },
+                "coords": {
+                  "type": "object",
+                  "properties": {
+                    "wikidata": {
+                      "minItems": 1,
+                      "maxItems": 2,
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^Q[1-9]\\d*$"
+                      }
+                    }
+                  },
+                  "required": [
+                    "wikidata"
+                  ],
+                  "additionalProperties": false
+                },
+                "scale": {
+                  "type": "string",
+                  "enum": [
+                    "site",
+                    "region"
+                  ]
+                },
+                "basis": {
+                  "type": "string",
+                  "enum": [
+                    "quran",
+                    "tradition"
+                  ]
+                },
+                "quran_refs": {
+                  "default": [],
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(?:[1-9]\\d?|10\\d|11[0-4]):[1-9]\\d{0,2}(?:-[1-9]\\d{0,2})?$"
+                  }
+                },
+                "source_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "locator": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "certainty": {
+                  "type": "string",
+                  "enum": [
+                    "medium",
+                    "low"
+                  ]
+                },
+                "note": {
+                  "default": null,
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "en": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "ar": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "ar_reviewed": {
+                          "type": "boolean"
+                        }
+                      },
+                      "required": [
+                        "en",
+                        "ar",
+                        "ar_reviewed"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "lon",
+                "lat",
+                "coords",
+                "scale",
+                "basis",
+                "source_id",
+                "locator",
+                "certainty"
+              ],
+              "additionalProperties": false
+            }
           },
           "polity_ids": {
             "default": [],

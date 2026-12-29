@@ -114,13 +114,21 @@ export async function AppShell({
                   <div className="relative h-80 xl:h-auto xl:w-80">{aside ?? <KeyFigures />}</div>
                 </div>
 
-                <TopEvents />
-
+                {/* The timeline directly under the map (its controls next to the track they
+                drive), then Top events. Chosen over splitting the controls above Top events (2026-12-29). */}
                 <Timeline
                   deepEras={lane.eras}
                   markers={lane.markers}
                   initialZone={timelineZone}
                   islamicEras={islamicEras}
+                />
+                <TopEvents />
+                {/* Takes the height Top events gives up when it collapses (TopEvents.tsx), so
+                the map above never resizes. */}
+                <div
+                  aria-hidden="true"
+                  className="fx-height shrink-0"
+                  style={{ height: 'var(--top-events-free, 0px)' }}
                 />
               </main>
 

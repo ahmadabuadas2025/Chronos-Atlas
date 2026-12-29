@@ -1,5 +1,6 @@
 'use client';
 
+import { ProphetDating } from '@/components/figures/ProphetDating';
 import { QuranRefs } from '@/components/ui/QuranRefs';
 import { visibleRegion } from '@/lib/map/regions';
 import { m } from 'motion/react';
@@ -366,6 +367,8 @@ export function FigureProfile({
   sources,
   locale,
   onBack,
+  quranRefs = [],
+  figureName = (id) => id,
 }: {
   figure: Figure;
   image: AtlasImage | null;
@@ -373,6 +376,10 @@ export function FigureProfile({
   sources: ReadonlyMap<string, SourceRef>;
   locale: Locale;
   onBack: () => void;
+  /** Prophets: Qur'an references from the sacred sequence. */
+  quranRefs?: readonly string[];
+  /** Another figure's display name (a prophet dated through a relative). */
+  figureName?: (id: string) => string;
 }) {
   const t = useTranslations('chronicle');
   const named = useFigureName()(figure, locale);
@@ -408,10 +415,15 @@ export function FigureProfile({
         {named.honorific ? <span className="ms-1 text-(--accent)">{named.honorific}</span> : null}
       </h4>
       <dl className="t-body-sm mt-2 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
-        <dt className="text-(--fg-muted)">{t('life')}</dt>
-        <dd>
-          <LifeSpan f={figure} locale={locale} />
-        </dd>
+        {/* Prophets without life dates: their dating tier is below (ProphetDating). */}
+        {figure.kind === 'prophet' && !figure.born && !figure.died ? null : (
+          <>
+            <dt className="text-(--fg-muted)">{t('life')}</dt>
+            <dd>
+              <LifeSpan f={figure} locale={locale} />
+            </dd>
+          </>
+        )}
         {figure.reigns.map((r) => (
           <div key={`${r.polity_id}-${r.valid.start}`} className="contents">
             <dt className="text-(--fg-muted)">{t('reigned')}</dt>
@@ -425,6 +437,12 @@ export function FigureProfile({
       </dl>
       <p className="t-body mt-2">{text(figure.summary, locale)}</p>
       {figure.body ? <p className="t-body-sm mt-2">{text(figure.body, locale)}</p> : null}
+      {figure.kind === 'prophet' ? (
+        <>
+          <QuranRefs refs={quranRefs} locale={locale} />
+          <ProphetDating figure={figure} locale={locale} sources={sources} nameOf={figureName} />
+        </>
+      ) : null}
       <RecordMeta
         certainty={figure.certainty}
         sourceIds={figure.source_ids}

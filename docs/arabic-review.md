@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 1 of 533 reviewed
-- Data strings: 1 of 3749 reviewed
+- UI strings: 1 of 565 reviewed
+- Data strings: 1 of 3810 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -110,6 +110,10 @@ sets the entry back to unreviewed.
 | `map.summarySelected` | Selected: {name}. | المحدَّدة: {name}. |  |
 | `map.effectsReduced` | Effects reduced for smoothness | خُفِّفت المؤثرات ليبقى العرض سلسًا | Needs translation. |
 | `map.effectsRestore` | Turn effects back on | أعِد المؤثرات | Needs translation. |
+| `map.prophetStars` | Traditional locations of prophets | المواضع المأثورة للأنبياء |  |
+| `map.prophetStar` | Traditional location | موضع مأثور |  |
+| `map.starQuran` | Named in the Qur'an ({refs}) | مذكور في القرآن ({refs}) |  |
+| `map.starTradition` | Tradition only: {source}, {locator} | من الروايات فقط: {source}، {locator} |  |
 | `stats.label` | Key statistics | إحصاءات رئيسية |  |
 | `stats.population` | World population | سكان العالم |  |
 | `stats.millions` | ≈ {n} million | ≈ {n} مليون |  |
@@ -506,8 +510,36 @@ sets the entry back to unreviewed.
 | `figures.lanes.rulersIslam` | Muslim rulers | الحكّام المسلمون |  |
 | `figures.lanes.attested` | historical dates | تواريخ من المصادر التاريخية |  |
 | `figures.lanes.traditional` | traditional dates | تواريخ تقليدية |  |
-| `figures.lanes.noProphets` | No prophets with dates in the published data; undated ones are not placed. | لا أنبياء بتواريخ في البيانات المنشورة؛ ولا يوضع غير المؤرَّخين على الخط. |  |
+| `figures.lanes.noProphets` | No prophets in the published data. | لا أنبياء في البيانات المنشورة. |  |
 | `figures.lanes.noRulers` | No dated reigns in the published data for this selection. | لا فترات حكم مؤرَّخة في البيانات المنشورة لهذا الاختيار. |  |
+| `figures.lanes.tierTraditional` | traditional range, not a historical date | مدى تقريبي من الروايات، لا تاريخ ثابت |  |
+| `figures.lanes.tierOrder` | order only, dates unknown | الترتيب فقط، التواريخ غير معروفة |  |
+| `figures.lanes.orderOnlyNote` | Position shows order only; scripture gives no date. | الموضع يدل على الترتيب فقط؛ لا تذكر النصوص تاريخًا. |  |
+| `figures.lanes.orderBandBefore` | Before {name} — dates unknown | قبل {name} — تواريخ غير معروفة |  |
+| `figures.lanes.orderBandBetween` | Order only — dates unknown | الترتيب فقط — تواريخ غير معروفة |  |
+| `figures.lanes.legendHistorical` | historical | تاريخي |  |
+| `figures.lanes.legendTraditional` | traditional range | مدى تقريبي |  |
+| `figures.lanes.legendOrder` | order only | الترتيب فقط |  |
+| `figures.lanes.legendLabel` | Prophets lane key | مفتاح مسار الأنبياء |  |
+| `figures.dating.circa` | c. {range} | نحو {range} |  |
+| `figures.dating.onEarth` | on earth c. {range} | في الأرض نحو {range} |  |
+| `figures.dating.traditions.scholarly` | modern scholarship | الدراسات الحديثة |  |
+| `figures.dating.traditions.biblical` | biblical chronology | التسلسل الزمني التوراتي |  |
+| `figures.dating.traditions.jewish` | Jewish tradition | التقليد اليهودي |  |
+| `figures.dating.traditions.christian` | Christian chronology | التسلسل الزمني المسيحي |  |
+| `figures.dating.via.son` | dated through his father {name} | مؤرَّخ من خلال أبيه {name} |  |
+| `figures.dating.via.father` | dated through his son {name} | مؤرَّخ من خلال ابنه {name} |  |
+| `figures.dating.via.brother` | dated through his brother {name} | مؤرَّخ من خلال أخيه {name} |  |
+| `figures.dating.via.nephew` | dated through his uncle {name} | مؤرَّخ من خلال عمه {name} |  |
+| `figures.dating.via.identified` | dated through {name}, on one identification | مؤرَّخ من خلال {name} على أحد الأقوال |  |
+| `figures.dating.tier` | Dating | التأريخ |  |
+| `figures.dating.tiers.historical` | historical | تاريخي |  |
+| `figures.dating.tiers.traditional` | traditional range (approximate, from the sources below) | مدى تقريبي من الروايات (من المصادر أدناه) |  |
+| `figures.dating.tiers.unknown` | order only: no source gives a date | الترتيب فقط: لا يذكر أي مصدر تاريخًا |  |
+| `figures.dating.views` | Views | الأقوال |  |
+| `figures.dating.places` | Traditional locations | المواضع المأثورة |  |
+| `figures.dating.certainty.medium` | named in the Qur'an | مذكور في القرآن |  |
+| `figures.dating.certainty.low` | tradition only | من الروايات فقط |  |
 | `topEvents.title` | Top events | أبرز الأحداث |  |
 | `topEvents.none` | No published events in this window. | لا أحداث منشورة في هذه النافذة. |  |
 | `topEvents.position` | Where the selected moment sits in the window | موضع اللحظة المختارة في النافذة |  |
@@ -682,6 +714,8 @@ sets the entry back to unreviewed.
 | `events/white-sands-footprints summary` | Human footprints by an ancient lake in White Sands, New Mexico, date to about 23,000–21,000 years ago, during the Last Glacial Maximum. | آثار أقدام بشرية عند بحيرة قديمة في الرمال البيضاء بنيو مكسيكو، تعود إلى نحو ٢٣ ألفًا إلى ٢١ ألف سنة، في ذروة العصر الجليدي الأخير. |  |
 | `figures/muhammad name` | Muhammad | محمد |  |
 | `figures/muhammad summary` | The Prophet of Islam ﷺ; born in Mecca, he died in Medina in 632. | نبي الإسلام ﷺ؛ وُلد في مكة وتوفي في المدينة سنة ٦٣٢. |  |
+| `figures/muhammad traditional_places.0.name` | Mecca | مكة |  |
+| `figures/muhammad traditional_places.1.name` | Medina | المدينة |  |
 | `figures/khadijah name` | Khadija bint Khuwaylid | خديجة بنت خويلد |  |
 | `figures/khadijah summary` | The first wife of the Prophet Muhammad ﷺ and the first to accept Islam. | أولى زوجات النبي محمد ﷺ وأول من آمن به. |  |
 | `figures/abu-bakr name` | Abu Bakr | أبو بكر الصديق |  |
@@ -714,14 +748,38 @@ sets the entry back to unreviewed.
 | `figures/emperor-an-of-han summary` | Eastern Han emperor reigning in 117. | إمبراطور من سلالة هان الشرقية كان يحكم سنة ١١٧. |  |
 | `figures/adam name` | Adam | آدم |  |
 | `figures/adam summary` | The first human and the first prophet in Islamic belief. | أول البشر وأول الأنبياء في العقيدة الإسلامية. |  |
+| `figures/adam traditional_places.0.name` | India (al-Hind) | الهند |  |
+| `figures/adam traditional_places.0.note` | Traditions differ: al-Ḥasan and al-Suddī say Ādam came down in India; Ibn ʿAbbās says at Daḥnā between Mecca and al-Ṭāʾif (Ibn Kathīr 1:26). A region: the star marks its centre. | تختلف الروايات: قال الحسن والسدي إن آدم أُهبط بالهند، وقال ابن عباس بدحنا بين مكة والطائف (ابن كثير ١:٢٦). منطقة: النجمة في وسطها. |  |
+| `figures/adam traditional_places.1.name` | Daḥnā, between Mecca and al-Ṭāʾif | دحنا بين مكة والطائف |  |
+| `figures/adam traditional_places.1.note` | Traditions differ (see India). The site of Daḥnā is not known: the star is midway between Mecca and al-Ṭāʾif. | تختلف الروايات (انظر الهند). موضع دحنا غير معروف: النجمة في منتصف المسافة بين مكة والطائف. |  |
 | `figures/nuh name` | Noah (Nuh) | نوح |  |
 | `figures/nuh summary` | Prophet sent to his people, saved with the believers in the ark. | نبي أُرسل إلى قومه ونجا مع المؤمنين في السفينة. |  |
+| `figures/nuh traditional_places.0.name` | al-Jūdī | الجودي |  |
+| `figures/nuh traditional_places.0.note` | The Qur'an names al-Jūdī; its identification with this mountain is from tradition. | ذكر القرآن الجودي، وتعيينه بهذا الجبل من التقليد. |  |
 | `figures/ibrahim name` | Abraham (Ibrahim) | إبراهيم |  |
 | `figures/ibrahim summary` | Prophet revered as the forefather of the Abrahamic faiths. | نبي يُجلّ بوصفه أبا الأديان الإبراهيمية. |  |
+| `figures/ibrahim dating_range.note` | Many scholars now hold that no date can be recovered for the patriarchs (Dever 2001, quoted in the same articles); those views give no range. | يرى كثير من الباحثين اليوم أنه لا يمكن تحديد زمن للآباء (ديفر ٢٠٠١، في المقالات نفسها)، فلا تعطي هذه الآراء مدى زمنيًا. |  |
+| `figures/ibrahim traditional_places.0.name` | Babylon and its land | بابل وما حولها |  |
+| `figures/ibrahim traditional_places.0.note` | His birthplace in the land of the Chaldeans, "the land of Babylon and its surroundings" (Ibn Kathīr 1:168). | مولده بأرض الكلدانيين، أرض بابل وما والاها (ابن كثير ١:١٦٨). |  |
+| `figures/ibrahim traditional_places.1.name` | Ḥarrān | حران |  |
+| `figures/ibrahim traditional_places.2.name` | Hebron (al-Khalīl) | الخليل |  |
+| `figures/ibrahim traditional_places.2.note` | His burial place (Ibn Kathīr 1:250). | موضع دفنه (ابن كثير ١:٢٥٠). |  |
+| `figures/ibrahim traditional_places.3.name` | Mecca | مكة |  |
+| `figures/ibrahim traditional_places.3.note` | Raising the foundations of the House with Ismāʿīl. | رفع القواعد من البيت مع إسماعيل. |  |
 | `figures/musa name` | Moses (Musa) | موسى |  |
 | `figures/musa summary` | Prophet sent to Pharaoh and the Children of Israel. | نبي أُرسل إلى فرعون وبني إسرائيل. |  |
+| `figures/musa traditional_places.0.name` | Egypt (Miṣr) | مصر |  |
+| `figures/musa traditional_places.0.note` | A region, not a site: the star marks its centre. | منطقة لا موضع محدد: النجمة في وسطها. |  |
+| `figures/musa traditional_places.1.name` | Madyan | مدين |  |
+| `figures/musa traditional_places.1.note` | A region, not a site: the star marks its centre. | منطقة لا موضع محدد: النجمة في وسطها. |  |
+| `figures/musa traditional_places.2.name` | Mount Sinai (al-Ṭūr) | طور سيناء |  |
+| `figures/musa traditional_places.2.note` | The Qur'an names Ṭūr Sīnīn; its identification with this mountain is from tradition. | ذكر القرآن طور سينين، وتعيينه بهذا الجبل من التقليد. |  |
 | `figures/isa name` | Jesus (Isa) | عيسى |  |
 | `figures/isa summary` | Prophet, son of Maryam, in Islamic belief. | نبي، ابن مريم، في العقيدة الإسلامية. |  |
+| `figures/isa dating_range.note` | His time on earth. The Qur'an says he was raised to God (4:157–158): no death date is shown. | مدة وجوده في الأرض. يذكر القرآن أن الله رفعه إليه (٤:١٥٧–١٥٨)، فلا يُعرض تاريخ وفاة. |  |
+| `figures/isa traditional_places.0.name` | Bethlehem | بيت لحم |  |
+| `figures/isa traditional_places.1.name` | Nazareth | الناصرة |  |
+| `figures/isa traditional_places.2.name` | Jerusalem (Bayt al-Maqdis) | بيت المقدس |  |
 | `figures/muawiya name` | Mu'awiya ibn Abi Sufyan | معاوية بن أبي سفيان |  |
 | `figures/muawiya summary` | Governor of Syria under the Rashidun caliphs and founder of the Umayyad Caliphate (661–680), ruling from Damascus. | والي الشام في عهد الخلفاء الراشدين ومؤسس الدولة الأموية (٦٦١–٦٨٠)، وحكم من دمشق. |  |
 | `figures/shith name` | Seth (Shith) | شيث |  |
@@ -730,40 +788,75 @@ sets the entry back to unreviewed.
 | `figures/idris summary` | A truthful prophet whom God raised to a high station. | نبي صدّيق رفعه الله مكانًا عليًّا. |  |
 | `figures/hud name` | Hud | هود |  |
 | `figures/hud summary` | Sent to the people of ʿĀd. | أُرسل إلى قوم عاد. |  |
+| `figures/hud traditional_places.0.name` | al-Aḥqāf | الأحقاف |  |
+| `figures/hud traditional_places.0.note` | Ibn Kathīr (1:120): sand hills in Yemen between ʿUmān and Ḥaḍramawt. The star marks the Ḥaḍramawt region. | ابن كثير (١:١٢٠): جبال الرمل باليمن بين عمان وحضرموت. النجمة في منطقة حضرموت. |  |
 | `figures/salih name` | Salih | صالح |  |
 | `figures/salih summary` | Sent to the people of Thamūd. | أُرسل إلى ثمود. |  |
+| `figures/salih traditional_places.0.name` | al-Ḥijr (Hegra) | الحجر |  |
+| `figures/salih traditional_places.0.note` | Ibn Kathīr (1:145): al-Ḥijr between the Ḥijāz and Tabūk. | ابن كثير (١:١٤٥): الحجر بين الحجاز وتبوك. |  |
 | `figures/lut name` | Lut | لوط |  |
 | `figures/lut summary` | Sent to his people; he and his family were saved when they were destroyed. | أُرسل إلى قومه، ونجا هو وأهله حين هَلَكوا. |  |
+| `figures/lut traditional_places.0.name` | Sodom, in the Ghawr of Zughar | سدوم في غور زغر |  |
+| `figures/lut traditional_places.0.note` | The site of Sodom is not known; the star is at Zoara (Zughar), south of the Dead Sea. | موضع سدوم غير معروف؛ النجمة عند زغر جنوب البحر الميت. |  |
 | `figures/shuayb name` | Shuayb | شعيب |  |
 | `figures/shuayb summary` | Sent to the people of Madyan. | أُرسل إلى مدين. |  |
+| `figures/shuayb dating_range.note` | Dated only on the view that he is Jethro, Mūsā's father-in-law ("Shuaib is sometimes identified with the Hebrew biblical Jethro, Moses's father-in-law"); others reject it ("That would render impossible the identification with Jethro"), and then no date is known. | مؤرَّخ فقط على القول بأنه يثرون حمو موسى، وهو قول يرفضه آخرون، وعلى قولهم لا يُعرف له زمن. |  |
+| `figures/shuayb traditional_places.0.name` | Madyan | مدين |  |
+| `figures/shuayb traditional_places.0.note` | A region, not a site: the star marks its centre. | منطقة لا موضع محدد: النجمة في وسطها. |  |
 | `figures/ismail name` | Ismail | إسماعيل |  |
 | `figures/ismail summary` | Son of Ibrahim; with him he raised the foundations of the House. | ابن إبراهيم، رفع معه القواعد من البيت. |  |
+| `figures/ismail traditional_places.0.name` | Mecca | مكة |  |
 | `figures/ishaq name` | Ishaq | إسحاق |  |
 | `figures/ishaq summary` | Son of Ibrahim, announced to him as glad tidings. | ابن إبراهيم، بُشِّر به. |  |
+| `figures/ishaq traditional_places.0.name` | Hebron (al-Khalīl) | الخليل |  |
+| `figures/ishaq traditional_places.0.note` | His grave, with those of Ibrāhīm and Yaʿqūb (Ibn Kathīr 1:252). | قبره مع قبري إبراهيم ويعقوب (ابن كثير ١:٢٥٢). |  |
 | `figures/yaqub name` | Yaqub | يعقوب |  |
 | `figures/yaqub summary` | Son of Ishaq and father of Yusuf. | ابن إسحاق وأبو يوسف. |  |
+| `figures/yaqub dating_range.note` | Many scholars now hold that no date can be recovered for the patriarchs (Dever 2001, quoted in the same articles); those views give no range. | يرى كثير من الباحثين اليوم أنه لا يمكن تحديد زمن للآباء (ديفر ٢٠٠١، في المقالات نفسها)، فلا تعطي هذه الآراء مدى زمنيًا. |  |
+| `figures/yaqub traditional_places.0.name` | Hebron (al-Khalīl) | الخليل |  |
+| `figures/yaqub traditional_places.1.name` | Egypt (Miṣr) | مصر |  |
+| `figures/yaqub traditional_places.1.note` | A region, not a site: the star marks its centre. | منطقة لا موضع محدد: النجمة في وسطها. |  |
 | `figures/yusuf name` | Yusuf | يوسف |  |
 | `figures/yusuf summary` | Son of Yaqub; his story is told in the surah that bears his name. | ابن يعقوب، تُروى قصته في السورة التي تحمل اسمه. |  |
+| `figures/yusuf dating_range.note` | Many scholars now hold that no date can be recovered for the patriarchs (Dever 2001, quoted in the same articles); those views give no range. | يرى كثير من الباحثين اليوم أنه لا يمكن تحديد زمن للآباء (ديفر ٢٠٠١، في المقالات نفسها)، فلا تعطي هذه الآراء مدى زمنيًا. |  |
+| `figures/yusuf traditional_places.0.name` | Egypt (Miṣr) | مصر |  |
+| `figures/yusuf traditional_places.0.note` | A region, not a site: the star marks its centre. | منطقة لا موضع محدد: النجمة في وسطها. |  |
 | `figures/ayyub name` | Ayyub | أيوب |  |
 | `figures/ayyub summary` | Known for his patience in affliction. | عُرف بصبره على البلاء. |  |
+| `figures/ayyub traditional_places.0.name` | Ḥawrān | حوران |  |
+| `figures/ayyub traditional_places.0.note` | Al-Bathaniyya in Ḥawrān (Ibn Kathīr 1:362). A region: the star marks its centre. | البثنية من أرض حوران (ابن كثير ١:٣٦٢). منطقة: النجمة في وسطها. |  |
 | `figures/dhulkifl name` | Dhul-Kifl | ذو الكفل |  |
 | `figures/dhulkifl summary` | Named among the patient and among the best. | ذُكر مع الصابرين والأخيار. |  |
 | `figures/yunus name` | Yunus | يونس |  |
 | `figures/yunus summary` | Sent to his people; swallowed by the fish, then saved. | أُرسل إلى قومه، والتقمه الحوت ثم نجّاه الله. |  |
+| `figures/yunus traditional_places.0.name` | Nineveh | نينوى |  |
+| `figures/yunus traditional_places.0.note` | "The exegetes said" he was sent to Nineveh (Ibn Kathīr 1:386). | قال أهل التفسير إنه بُعث إلى أهل نينوى (ابن كثير ١:٣٨٦). |  |
 | `figures/harun name` | Harun | هارون |  |
 | `figures/harun summary` | Brother of Musa and his helper in the mission to Pharaoh. | أخو موسى ووزيره في الرسالة إلى فرعون. |  |
+| `figures/harun traditional_places.0.name` | Egypt (Miṣr) | مصر |  |
+| `figures/harun traditional_places.0.note` | A region, not a site: the star marks its centre. | منطقة لا موضع محدد: النجمة في وسطها. |  |
 | `figures/ilyas name` | Ilyas | إلياس |  |
 | `figures/ilyas summary` | Sent to a people who worshipped Baʿl. | أُرسل إلى قوم يعبدون بعلًا. |  |
+| `figures/ilyas traditional_places.0.name` | Baalbek | بعلبك |  |
 | `figures/alyasa name` | al-Yasa | اليسع |  |
 | `figures/alyasa summary` | Named among the best. | ذُكر مع الأخيار. |  |
+| `figures/alyasa traditional_places.0.name` | Baalbek | بعلبك |  |
 | `figures/dawud name` | Dawud | داود |  |
 | `figures/dawud summary` | King and prophet, given the Zabūr. | ملك ونبي، آتاه الله الزبور. |  |
+| `figures/dawud traditional_places.0.name` | Jerusalem (Bayt al-Maqdis) | بيت المقدس |  |
 | `figures/sulayman name` | Sulayman | سليمان |  |
 | `figures/sulayman summary` | Son of Dawud; king and prophet. | ابن داود، ملك ونبي. |  |
+| `figures/sulayman traditional_places.0.name` | Jerusalem (Bayt al-Maqdis) | بيت المقدس |  |
+| `figures/sulayman traditional_places.0.note` | He built Bayt al-Maqdis (Ibn Kathīr 2:301). | بنى بيت المقدس (ابن كثير ٢:٣٠١). |  |
 | `figures/zakariyya name` | Zakariyya | زكريا |  |
 | `figures/zakariyya summary` | Guardian of Maryam; given Yahya in his old age. | كفل مريم، ووُهب يحيى على الكِبَر. |  |
+| `figures/zakariyya traditional_places.0.name` | Jerusalem (Bayt al-Maqdis) | بيت المقدس |  |
 | `figures/yahya name` | Yahya | يحيى |  |
 | `figures/yahya summary` | Son of Zakariyya, given wisdom as a child. | ابن زكريا، آتاه الله الحكم صبيًّا. |  |
+| `figures/yahya traditional_places.0.name` | Jerusalem (Bayt al-Maqdis) | بيت المقدس |  |
+| `figures/yahya traditional_places.0.note` | Two views on where he was killed: at the Rock in Bayt al-Maqdis, or in Damascus (Ibn Kathīr 2:364–365). | قولان في موضع مقتله: على الصخرة ببيت المقدس، أو بدمشق (ابن كثير ٢:٣٦٤–٣٦٥). |  |
+| `figures/yahya traditional_places.1.name` | Damascus | دمشق |  |
+| `figures/yahya traditional_places.1.note` | One of two views on where he was killed (Ibn Kathīr 2:364–365). | أحد قولين في موضع مقتله (ابن كثير ٢:٣٦٤–٣٦٥). |  |
 | `figures/al-saffah name` | al-Saffah | أبو العباس السفاح |  |
 | `figures/al-saffah summary` | Caliph of the Abbasid Caliphate, 750–754. Al-Saffah was an Abbasid caliph whose reign is dated 750 to 754. | خليفة الدولة العباسية، ٧٥٠–٧٥٤م. كان السفاح خليفةً عباسيًا يُؤرَّخ عهده من سنة ٧٥٠م إلى سنة ٧٥٤م. |  |
 | `figures/al-mansur name` | Al-Mansur | أبو جعفر المنصور |  |

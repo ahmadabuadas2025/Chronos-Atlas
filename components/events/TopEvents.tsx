@@ -28,9 +28,11 @@ const RISE = 14;
 /**
  * Top events window, above the timeline: the six most important events around the moment
  * (window sized by era, lib/events/topEvents.ts), in time order, the nearest one in gold, and
- * a bar with a "now" diamond for where the moment sits in the window. The container has a
- * fixed height, so nothing above it (the map) ever moves. Published records only (religious
- * events stay hidden until approved, as everywhere).
+ * a bar with a "now" diamond for where the moment sits in the window. The box has a fixed
+ * height; with no events in the window it collapses to one line. The height it gives up goes
+ * to a spacer at the end of the page column (`--top-events-free` on <main>, AppShell), both
+ * animated together (`.fx-height`), so the map above never changes size. Published records
+ * only (religious events stay hidden until approved, as everywhere).
  */
 interface WindowView {
   list: AtlasEvent[] | null;
@@ -50,11 +52,12 @@ const BURST_MS = 100;
 const SETTLE_MS = 200;
 const PULSE = { scale: [1, 1.45, 1], transition: { duration: 0.9, repeat: Infinity, ease: EASE } };
 const STILL = { scale: 1, transition: { duration: 0 } };
+/** Box heights (Tailwind h-[13.5rem] / h-14): full and collapsed to one line. */
+const FREE_WHEN_EMPTY = 'calc(13.5rem - 3.5rem)';
 
 export function TopEvents() {
   const locale = useLocale() as Locale;
   const t = useTranslations('topEvents');
-  const tRoot = useTranslations();
   const data = useChronicleData();
   const store = useAtlasStoreApi();
   const focus = useAtlas((s) => s.focus);
@@ -68,6 +71,13 @@ export function TopEvents() {
   const nowRef = useRef<HTMLSpanElement>(null);
   const barRef = useRef<HTMLDivElement>(null);
   const [view, setView] = useState<WindowView>({ list: null, nearest: null, key: '' });
+  const sectionRef = useRef<HTMLElement>(null);
+  // Before the data has loaded the box stays full height (most moments have events).
+  const empty = view.list !== null && view.list.length === 0;
+  useLayoutEffect(() => {
+    const main = sectionRef.current?.closest('main');
+    main?.style.setProperty('--top-events-free', empty ? FREE_WHEN_EMPTY : '0px');
+  }, [empty]);
 
   useLayoutEffect(() => {
     /** Range text, "now" diamond and event ticks: direct DOM writes, no render. */
@@ -130,58 +140,70 @@ export function TopEvents() {
 
   return (
     <section
+      ref={sectionRef}
       aria-labelledby="top-events-title"
-      className="surface-dark mx-4 mb-3 flex h-[13.5rem] flex-col overflow-hidden border border-(--line) px-4 py-3"
+      className={`surface-dark fx-height mx-4 my-3 flex shrink-0 flex-col overflow-hidden border border-(--line) px-4 py-3 ${empty ? 'h-14' : 'h-[13.5rem]'}`}
       data-testid="top-events"
+      data-collapsed={empty ? 'true' : 'false'}
     >
-      <div className="flex flex-wrap items-baseline justify-between gap-x-4">
-        <h2 id="top-events-title" className="t-label text-(--accent)">
+      <div
+        className={`flex items-baseline justify-between gap-x-4 ${empty ? 'flex-nowrap' : 'flex-wrap'}`}
+      >
+        <h2 id="top-events-title" className="t-label shrink-0 text-(--accent)">
           {t('title')}
         </h2>
-        <p className="t-caption text-(--fg-muted)">
+        {empty ? (
+          // One line: the message truncates (full text in the title) before the range does.
+          <p
+            className="t-body-sm min-w-0 flex-1 truncate text-(--fg-muted)"
+            data-testid="top-events-empty"
+            title={t('none')}
+          >
+            {t('none')}
+          </p>
+        ) : null}
+        <p className="t-caption shrink-0 text-(--fg-muted)">
           <bdi ref={rangeRef} data-testid="top-events-range">
             {rangeText(win0, locale, hijri)}
           </bdi>
         </p>
       </div>
-      <div
-        ref={barRef}
-        className="relative mt-2 mb-1 h-4"
-        role="img"
-        aria-label={t('position')}
-        data-testid="top-events-bar"
-      >
-        <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-(--control-line)" />
-        {(view.list ?? []).map((e) => {
-          const [a, z] = whenRange(e.when);
-          const fa = windowFraction(win0, a);
-          const fz = windowFraction(win0, z);
-          return (
-            <span
-              key={e.id}
-              data-a={a}
-              data-z={z}
-              className={`absolute top-1/2 h-1.5 min-w-1 -translate-y-1/2 ${e.id === view.nearest ? 'bg-gold-bright' : 'bg-(--fg-muted)'}`}
-              style={{ insetInlineStart: pct(fa), width: pct(fz - fa) }}
+      {empty ? null : (
+        <>
+          <div
+            ref={barRef}
+            className="relative mt-2 mb-1 h-4"
+            role="img"
+            aria-label={t('position')}
+            data-testid="top-events-bar"
+          >
+            <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-(--control-line)" />
+            {(view.list ?? []).map((e) => {
+              const [a, z] = whenRange(e.when);
+              const fa = windowFraction(win0, a);
+              const fz = windowFraction(win0, z);
+              return (
+                <span
+                  key={e.id}
+                  data-a={a}
+                  data-z={z}
+                  className={`absolute top-1/2 h-1.5 min-w-1 -translate-y-1/2 ${e.id === view.nearest ? 'bg-gold-bright' : 'bg-(--fg-muted)'}`}
+                  style={{ insetInlineStart: pct(fa), width: pct(fz - fa) }}
+                />
+              );
+            })}
+            <m.span
+              ref={nowRef}
+              aria-hidden="true"
+              data-testid="top-events-now"
+              className="absolute top-1/2 -ms-1.5 size-3 -translate-y-1/2 rotate-45 border border-obsidian bg-gold-bright"
+              style={{ insetInlineStart: pct(windowFraction(win0, yearsAgoOf(s0.time))) }}
+              animate={pulsing ? PULSE : STILL}
+              data-pulsing={pulsing ? 'true' : 'false'}
             />
-          );
-        })}
-        <m.span
-          ref={nowRef}
-          aria-hidden="true"
-          data-testid="top-events-now"
-          className="absolute top-1/2 -ms-1.5 size-3 -translate-y-1/2 rotate-45 border border-obsidian bg-gold-bright"
-          style={{ insetInlineStart: pct(windowFraction(win0, yearsAgoOf(s0.time))) }}
-          animate={pulsing ? PULSE : STILL}
-          data-pulsing={pulsing ? 'true' : 'false'}
-        />
-      </div>
-      {view.list && view.list.length === 0 ? (
-        <p className="t-body-sm mt-2 text-(--fg-muted)" data-testid="top-events-empty">
-          {tRoot('noData')} {t('none')}
-        </p>
-      ) : (
-        <Cards list={view.list ?? []} nearest={view.nearest} locale={locale} hijri={hijri} />
+          </div>
+          <Cards list={view.list ?? []} nearest={view.nearest} locale={locale} hijri={hijri} />
+        </>
       )}
     </section>
   );

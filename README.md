@@ -122,6 +122,13 @@ approves them (`ATLAS_SHOW_DRAFTS=1` shows drafts locally). With that flag, `/en
 and unreviewed Arabic with their sources; Approve / Reject / Edit write back to `data/*.json`
 (validated first) and refresh the Arabic review sheet.
 
+The 25 prophets named in the Qur'an appear on the Prophets lane in Ibn Kathīr's order, in three
+labelled tiers: historical (Muhammad ﷺ), a traditional range drawn from cited views (never shown
+as a historical date), and order only (no date in any source we can cite). Their traditional
+locations appear as stars on the map, each with a source and a certainty. All of it is draft
+religious content: hidden in production until approved in `/review`. Sources and gaps:
+[docs/data-gaps.md](./docs/data-gaps.md).
+
 ## Historian agents
 
 An AI pipeline (`agents/`, pilot) researches one piece of history per night, checks every fact

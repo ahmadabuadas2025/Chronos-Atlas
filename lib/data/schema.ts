@@ -370,6 +370,73 @@ export const event = z
   .strict()
   .superRefine(checkProvenance);
 
+/** Whose chronology a dating view follows (shown in the Prophets lane tooltip). */
+export const datingTradition = z.enum(['scholarly', 'biblical', 'jewish', 'christian']);
+
+/** One source's dating of a figure whose dates are traditional, in its own words. */
+export const datingView = z
+  .object({
+    start: calendarYear,
+    end: calendarYear,
+    tradition: datingTradition,
+    source_id: slug,
+    /** Where in the source (e.g. a Wikipedia article and revision). */
+    locator: z.string().trim().min(1),
+    /** The source's words that give the date (as published, untranslated). */
+    quote: z.string().trim().min(1),
+  })
+  .strict()
+  .refine((v) => v.start <= v.end, 'start must not be after end');
+
+/**
+ * An approximate range for a figure known from tradition only, never shown as a historical
+ * date. `start`/`end` cover every view (validator). A figure dated through a relative (Lūṭ,
+ * Ibrāhīm's nephew) has `via` instead of views and the relative's range.
+ */
+export const datingRange = z
+  .object({
+    start: calendarYear,
+    end: calendarYear,
+    /** ʿĪsā: `end` closes his time on earth; no death date is shown. */
+    on_earth: z.boolean().default(false),
+    via: z
+      .object({
+        figure_id: slug,
+        relation: z.enum(['son', 'father', 'brother', 'nephew', 'identified']),
+        source_id: slug,
+        locator: z.string().trim().min(1),
+      })
+      .strict()
+      .nullable()
+      .default(null),
+    views: z.array(datingView).default([]),
+    /** Where the sources disagree or a view gives no date. */
+    note: localized.nullable().default(null),
+  })
+  .strict();
+
+/**
+ * A place linked to a prophet in the Qur'an (medium certainty) or in tradition only (low):
+ * a gold star on the map. Coordinates from Wikidata (P625 of `coords.wikidata`; with two items,
+ * the midpoint, explained in `note`).
+ */
+export const traditionalPlace = z
+  .object({
+    id: slug,
+    name: localized,
+    lon: z.number().min(-180).max(180),
+    lat: z.number().min(-90).max(90),
+    coords: z.object({ wikidata: z.array(wikidataQid).min(1).max(2) }).strict(),
+    scale: z.enum(['site', 'region']),
+    basis: z.enum(['quran', 'tradition']),
+    quran_refs: z.array(quranRef).default([]),
+    source_id: slug,
+    locator: z.string().trim().min(1).nullable(),
+    certainty: z.enum(['medium', 'low']),
+    note: localized.nullable().default(null),
+  })
+  .strict();
+
 export const figure = z
   .object({
     id: slug,
@@ -384,10 +451,14 @@ export const figure = z
     died: timeValue.nullable(),
     /**
      * How the life dates are known: 'historical' (from historical record, even if a year is
-     * approximate: see `earliest`/`latest`) or 'traditional' (from tradition only). The
-     * Prophets lane draws traditional dates hollow. Null: not stated (drawn filled).
+     * approximate: see `earliest`/`latest`), 'traditional' (from tradition only: an
+     * approximate `dating_range` from cited sources, drawn as a faint band and a hollow dot)
+     * or 'unknown' (no date in any source: placed by order only). Null: not stated.
      */
-    dating: z.enum(['historical', 'traditional']).nullable().default(null),
+    dating: z.enum(['historical', 'traditional', 'unknown']).nullable().default(null),
+    dating_range: datingRange.nullable().default(null),
+    /** Places linked to a prophet (map stars). */
+    traditional_places: z.array(traditionalPlace).default([]),
     polity_ids: z.array(slug).default([]),
     /** Reigns (Wikidata P39 "position held" with start/end), mapped to our polities. */
     reigns: z
@@ -787,6 +858,9 @@ export type Polity = z.infer<typeof polity>;
 export type BorderSnapshot = z.infer<typeof borderSnapshot>;
 export type AtlasEvent = z.infer<typeof event>;
 export type Figure = z.infer<typeof figure>;
+export type DatingRange = z.infer<typeof datingRange>;
+export type DatingView = z.infer<typeof datingView>;
+export type TraditionalPlace = z.infer<typeof traditionalPlace>;
 export type AtlasDocument = z.infer<typeof documentRecord>;
 export type AtlasImage = z.infer<typeof image>;
 export type Stat = z.infer<typeof stat>;

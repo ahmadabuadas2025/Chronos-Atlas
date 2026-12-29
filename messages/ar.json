@@ -500,6 +500,26 @@
       "ar": "أعِد المؤثرات",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "prophetStars": {
+      "en": "Traditional locations of prophets",
+      "ar": "المواضع المأثورة للأنبياء",
+      "reviewed": false
+    },
+    "prophetStar": {
+      "en": "Traditional location",
+      "ar": "موضع مأثور",
+      "reviewed": false
+    },
+    "starQuran": {
+      "en": "Named in the Qur'an ({refs})",
+      "ar": "مذكور في القرآن ({refs})",
+      "reviewed": false
+    },
+    "starTradition": {
+      "en": "Tradition only: {source}, {locator}",
+      "ar": "من الروايات فقط: {source}، {locator}",
+      "reviewed": false
     }
   },
   "stats": {
@@ -2658,14 +2678,164 @@
         "reviewed": false
       },
       "noProphets": {
-        "en": "No prophets with dates in the published data; undated ones are not placed.",
-        "ar": "لا أنبياء بتواريخ في البيانات المنشورة؛ ولا يوضع غير المؤرَّخين على الخط.",
+        "en": "No prophets in the published data.",
+        "ar": "لا أنبياء في البيانات المنشورة.",
         "reviewed": false
       },
       "noRulers": {
         "en": "No dated reigns in the published data for this selection.",
         "ar": "لا فترات حكم مؤرَّخة في البيانات المنشورة لهذا الاختيار.",
         "reviewed": false
+      },
+      "tierTraditional": {
+        "en": "traditional range, not a historical date",
+        "ar": "مدى تقريبي من الروايات، لا تاريخ ثابت",
+        "reviewed": false
+      },
+      "tierOrder": {
+        "en": "order only, dates unknown",
+        "ar": "الترتيب فقط، التواريخ غير معروفة",
+        "reviewed": false
+      },
+      "orderOnlyNote": {
+        "en": "Position shows order only; scripture gives no date.",
+        "ar": "الموضع يدل على الترتيب فقط؛ لا تذكر النصوص تاريخًا.",
+        "reviewed": false
+      },
+      "orderBandBefore": {
+        "en": "Before {name} — dates unknown",
+        "ar": "قبل {name} — تواريخ غير معروفة",
+        "reviewed": false
+      },
+      "orderBandBetween": {
+        "en": "Order only — dates unknown",
+        "ar": "الترتيب فقط — تواريخ غير معروفة",
+        "reviewed": false
+      },
+      "legendHistorical": {
+        "en": "historical",
+        "ar": "تاريخي",
+        "reviewed": false
+      },
+      "legendTraditional": {
+        "en": "traditional range",
+        "ar": "مدى تقريبي",
+        "reviewed": false
+      },
+      "legendOrder": {
+        "en": "order only",
+        "ar": "الترتيب فقط",
+        "reviewed": false
+      },
+      "legendLabel": {
+        "en": "Prophets lane key",
+        "ar": "مفتاح مسار الأنبياء",
+        "reviewed": false
+      }
+    },
+    "dating": {
+      "circa": {
+        "en": "c. {range}",
+        "ar": "نحو {range}",
+        "reviewed": false
+      },
+      "onEarth": {
+        "en": "on earth c. {range}",
+        "ar": "في الأرض نحو {range}",
+        "reviewed": false
+      },
+      "traditions": {
+        "scholarly": {
+          "en": "modern scholarship",
+          "ar": "الدراسات الحديثة",
+          "reviewed": false
+        },
+        "biblical": {
+          "en": "biblical chronology",
+          "ar": "التسلسل الزمني التوراتي",
+          "reviewed": false
+        },
+        "jewish": {
+          "en": "Jewish tradition",
+          "ar": "التقليد اليهودي",
+          "reviewed": false
+        },
+        "christian": {
+          "en": "Christian chronology",
+          "ar": "التسلسل الزمني المسيحي",
+          "reviewed": false
+        }
+      },
+      "via": {
+        "son": {
+          "en": "dated through his father {name}",
+          "ar": "مؤرَّخ من خلال أبيه {name}",
+          "reviewed": false
+        },
+        "father": {
+          "en": "dated through his son {name}",
+          "ar": "مؤرَّخ من خلال ابنه {name}",
+          "reviewed": false
+        },
+        "brother": {
+          "en": "dated through his brother {name}",
+          "ar": "مؤرَّخ من خلال أخيه {name}",
+          "reviewed": false
+        },
+        "nephew": {
+          "en": "dated through his uncle {name}",
+          "ar": "مؤرَّخ من خلال عمه {name}",
+          "reviewed": false
+        },
+        "identified": {
+          "en": "dated through {name}, on one identification",
+          "ar": "مؤرَّخ من خلال {name} على أحد الأقوال",
+          "reviewed": false
+        }
+      },
+      "tier": {
+        "en": "Dating",
+        "ar": "التأريخ",
+        "reviewed": false
+      },
+      "tiers": {
+        "historical": {
+          "en": "historical",
+          "ar": "تاريخي",
+          "reviewed": false
+        },
+        "traditional": {
+          "en": "traditional range (approximate, from the sources below)",
+          "ar": "مدى تقريبي من الروايات (من المصادر أدناه)",
+          "reviewed": false
+        },
+        "unknown": {
+          "en": "order only: no source gives a date",
+          "ar": "الترتيب فقط: لا يذكر أي مصدر تاريخًا",
+          "reviewed": false
+        }
+      },
+      "views": {
+        "en": "Views",
+        "ar": "الأقوال",
+        "reviewed": false
+      },
+      "places": {
+        "en": "Traditional locations",
+        "ar": "المواضع المأثورة",
+        "reviewed": false
+      },
+      "certainty": {
+        "medium": {
+          "en": "named in the Qur'an",
+          "ar": "مذكور في القرآن",
+          "reviewed": false
+        },
+        "low": {
+          "en": "tradition only",
+          "ar": "من الروايات فقط",
+          "reviewed": false
+        }
       }
     }
   },

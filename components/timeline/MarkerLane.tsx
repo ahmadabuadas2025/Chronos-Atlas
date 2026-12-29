@@ -133,7 +133,9 @@ export function MarkerLane({
         {groups.map((g, k) => {
           if (g.length === 1) return null;
           const hit = hitWidth(k);
-          const names = g.map((i) => markers[i]!.label[locale]).join(locale === 'ar' ? '\u060C ' : ', ');
+          const names = g
+            .map((i) => markers[i]!.label[locale])
+            .join(locale === 'ar' ? '\u060C ' : ', ');
           const from = Math.min(...g.map((i) => ps[i]!));
           const to = Math.max(...g.map((i) => ps[i]!));
           return (

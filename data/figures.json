@@ -40,15 +40,67 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
-      "wikidata"
+      "wikidata",
+      "quran"
     ],
     "sitelinks": {
       "count": 293,
       "retrieved": "2026-12-18"
-    }
+    },
+    "dating_range": null,
+    "traditional_places": [
+      {
+        "id": "mecca",
+        "name": {
+          "en": "Mecca",
+          "ar": "مكة",
+          "ar_reviewed": false
+        },
+        "lon": 39.826111,
+        "lat": 21.4225,
+        "coords": {
+          "wikidata": [
+            "Q5806"
+          ]
+        },
+        "scale": "site",
+        "basis": "quran",
+        "quran_refs": [
+          "48:24"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": null
+      },
+      {
+        "id": "medina",
+        "name": {
+          "en": "Medina",
+          "ar": "المدينة",
+          "ar_reviewed": false
+        },
+        "lon": 39.61,
+        "lat": 24.47,
+        "coords": {
+          "wikidata": [
+            "Q35484"
+          ]
+        },
+        "scale": "site",
+        "basis": "quran",
+        "quran_refs": [
+          "33:60"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": null
+      }
+    ]
   },
   {
     "id": "khadijah",
@@ -915,7 +967,7 @@
     "gender": "male",
     "born": null,
     "died": null,
-    "dating": "traditional",
+    "dating": "unknown",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -935,16 +987,73 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
     ],
     "sitelinks": {
       "count": 43,
       "retrieved": "2026-12-18"
-    }
+    },
+    "dating_range": null,
+    "traditional_places": [
+      {
+        "id": "india",
+        "name": {
+          "en": "India (al-Hind)",
+          "ar": "الهند",
+          "ar_reviewed": false
+        },
+        "lon": 83,
+        "lat": 22.8,
+        "coords": {
+          "wikidata": [
+            "Q668"
+          ]
+        },
+        "scale": "region",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:26",
+        "certainty": "low",
+        "note": {
+          "en": "Traditions differ: al-Ḥasan and al-Suddī say Ādam came down in India; Ibn ʿAbbās says at Daḥnā between Mecca and al-Ṭāʾif (Ibn Kathīr 1:26). A region: the star marks its centre.",
+          "ar": "تختلف الروايات: قال الحسن والسدي إن آدم أُهبط بالهند، وقال ابن عباس بدحنا بين مكة والطائف (ابن كثير ١:٢٦). منطقة: النجمة في وسطها.",
+          "ar_reviewed": false
+        }
+      },
+      {
+        "id": "dahna",
+        "name": {
+          "en": "Daḥnā, between Mecca and al-Ṭāʾif",
+          "ar": "دحنا بين مكة والطائف",
+          "ar_reviewed": false
+        },
+        "lon": 40.121389,
+        "lat": 21.344583,
+        "coords": {
+          "wikidata": [
+            "Q5806",
+            "Q182640"
+          ]
+        },
+        "scale": "region",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:26",
+        "certainty": "low",
+        "note": {
+          "en": "Traditions differ (see India). The site of Daḥnā is not known: the star is midway between Mecca and al-Ṭāʾif.",
+          "ar": "تختلف الروايات (انظر الهند). موضع دحنا غير معروف: النجمة في منتصف المسافة بين مكة والطائف.",
+          "ar_reviewed": false
+        }
+      }
+    ]
   },
   {
     "id": "nuh",
@@ -961,7 +1070,7 @@
     "gender": "male",
     "born": null,
     "died": null,
-    "dating": "traditional",
+    "dating": "unknown",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -981,7 +1090,7 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
@@ -990,7 +1099,38 @@
     "sitelinks": {
       "count": 44,
       "retrieved": "2026-12-18"
-    }
+    },
+    "dating_range": null,
+    "traditional_places": [
+      {
+        "id": "al-judi",
+        "name": {
+          "en": "al-Jūdī",
+          "ar": "الجودي",
+          "ar_reviewed": false
+        },
+        "lon": 42.454314,
+        "lat": 37.377528,
+        "coords": {
+          "wikidata": [
+            "Q1143135"
+          ]
+        },
+        "scale": "site",
+        "basis": "quran",
+        "quran_refs": [
+          "11:44"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "The Qur'an names al-Jūdī; its identification with this mountain is from tradition.",
+          "ar": "ذكر القرآن الجودي، وتعيينه بهذا الجبل من التقليد.",
+          "ar_reviewed": false
+        }
+      }
+    ]
   },
   {
     "id": "ibrahim",
@@ -1027,16 +1167,152 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia",
+      "ibn-kathir-qisas"
     ],
     "sitelinks": {
       "count": 57,
       "retrieved": "2026-12-18"
-    }
+    },
+    "dating_range": {
+      "start": -2000,
+      "end": -1001,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -2000,
+          "end": -1001,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "Abraham, English Wikipedia, revision 1392933864 (2026-12-23)",
+          "quote": "Ernest Wright and biblical scholars such as Albrecht Alt and John Bright believed that the patriarchs and matriarchs were either real individuals or believable composites of people who lived in the \"patriarchal age\", the 2nd millennium BCE."
+        },
+        {
+          "start": -1900,
+          "end": -1801,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "Jacob, English Wikipedia, revision 1393808692 (2026-12-29)",
+          "quote": "Although archaeologist and biblical scholar William F. Albright maintained (c. 1961) that the narratives of Abraham and Jacob could be dated to about the 19th century BCE"
+        }
+      ],
+      "note": {
+        "en": "Many scholars now hold that no date can be recovered for the patriarchs (Dever 2001, quoted in the same articles); those views give no range.",
+        "ar": "يرى كثير من الباحثين اليوم أنه لا يمكن تحديد زمن للآباء (ديفر ٢٠٠١، في المقالات نفسها)، فلا تعطي هذه الآراء مدى زمنيًا.",
+        "ar_reviewed": false
+      }
+    },
+    "traditional_places": [
+      {
+        "id": "babylon",
+        "name": {
+          "en": "Babylon and its land",
+          "ar": "بابل وما حولها",
+          "ar_reviewed": false
+        },
+        "lon": 44.421111,
+        "lat": 32.5425,
+        "coords": {
+          "wikidata": [
+            "Q5684"
+          ]
+        },
+        "scale": "region",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:168",
+        "certainty": "low",
+        "note": {
+          "en": "His birthplace in the land of the Chaldeans, \"the land of Babylon and its surroundings\" (Ibn Kathīr 1:168).",
+          "ar": "مولده بأرض الكلدانيين، أرض بابل وما والاها (ابن كثير ١:١٦٨).",
+          "ar_reviewed": false
+        }
+      },
+      {
+        "id": "harran",
+        "name": {
+          "en": "Ḥarrān",
+          "ar": "حران",
+          "ar_reviewed": false
+        },
+        "lon": 39.025,
+        "lat": 36.870833,
+        "coords": {
+          "wikidata": [
+            "Q199547"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:168",
+        "certainty": "low",
+        "note": null
+      },
+      {
+        "id": "hebron",
+        "name": {
+          "en": "Hebron (al-Khalīl)",
+          "ar": "الخليل",
+          "ar_reviewed": false
+        },
+        "lon": 35.098611,
+        "lat": 31.535,
+        "coords": {
+          "wikidata": [
+            "Q168225"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:250",
+        "certainty": "low",
+        "note": {
+          "en": "His burial place (Ibn Kathīr 1:250).",
+          "ar": "موضع دفنه (ابن كثير ١:٢٥٠).",
+          "ar_reviewed": false
+        }
+      },
+      {
+        "id": "mecca",
+        "name": {
+          "en": "Mecca",
+          "ar": "مكة",
+          "ar_reviewed": false
+        },
+        "lon": 39.826111,
+        "lat": 21.4225,
+        "coords": {
+          "wikidata": [
+            "Q5806"
+          ]
+        },
+        "scale": "site",
+        "basis": "quran",
+        "quran_refs": [
+          "2:127",
+          "3:96"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "Raising the foundations of the House with Ismāʿīl.",
+          "ar": "رفع القواعد من البيت مع إسماعيل.",
+          "ar_reviewed": false
+        }
+      }
+    ]
   },
   {
     "id": "musa",
@@ -1073,16 +1349,145 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia"
     ],
     "sitelinks": {
       "count": 45,
       "retrieved": "2026-12-18"
-    }
+    },
+    "dating_range": {
+      "start": -1592,
+      "end": -1201,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -1300,
+          "end": -1201,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "Moses, English Wikipedia, revision 1393235424 (2026-12-25)",
+          "quote": "The majority of scholars see the biblical Moses as a legendary figure, while retaining the possibility that Moses or a Moses-like figure existed in the 13th century BCE."
+        },
+        {
+          "start": -1391,
+          "end": -1271,
+          "tradition": "jewish",
+          "source_id": "wikipedia",
+          "locator": "Moses, English Wikipedia, revision 1393235424 (2026-12-25)",
+          "quote": "The authors of Seder Olam Rabbah calculated a lifespan of Moses corresponding to 1391–1271 BCE"
+        },
+        {
+          "start": -1592,
+          "end": -1592,
+          "tradition": "christian",
+          "source_id": "wikipedia",
+          "locator": "Moses, English Wikipedia, revision 1393235424 (2026-12-25)",
+          "quote": "Jerome suggested 1592 BCE"
+        },
+        {
+          "start": -1571,
+          "end": -1571,
+          "tradition": "christian",
+          "source_id": "wikipedia",
+          "locator": "Moses, English Wikipedia, revision 1393235424 (2026-12-25)",
+          "quote": "James Ussher suggested 1571 BCE as his birth year"
+        }
+      ],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "egypt",
+        "name": {
+          "en": "Egypt (Miṣr)",
+          "ar": "مصر",
+          "ar_reviewed": false
+        },
+        "lon": 29,
+        "lat": 27,
+        "coords": {
+          "wikidata": [
+            "Q79"
+          ]
+        },
+        "scale": "region",
+        "basis": "quran",
+        "quran_refs": [
+          "10:87"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "A region, not a site: the star marks its centre.",
+          "ar": "منطقة لا موضع محدد: النجمة في وسطها.",
+          "ar_reviewed": false
+        }
+      },
+      {
+        "id": "madyan",
+        "name": {
+          "en": "Madyan",
+          "ar": "مدين",
+          "ar_reviewed": false
+        },
+        "lon": 35,
+        "lat": 28.5,
+        "coords": {
+          "wikidata": [
+            "Q851761"
+          ]
+        },
+        "scale": "region",
+        "basis": "quran",
+        "quran_refs": [
+          "28:22"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "A region, not a site: the star marks its centre.",
+          "ar": "منطقة لا موضع محدد: النجمة في وسطها.",
+          "ar_reviewed": false
+        }
+      },
+      {
+        "id": "sinai",
+        "name": {
+          "en": "Mount Sinai (al-Ṭūr)",
+          "ar": "طور سيناء",
+          "ar_reviewed": false
+        },
+        "lon": 33.9752,
+        "lat": 28.5384,
+        "coords": {
+          "wikidata": [
+            "Q377485"
+          ]
+        },
+        "scale": "site",
+        "basis": "quran",
+        "quran_refs": [
+          "95:2",
+          "23:20"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "The Qur'an names Ṭūr Sīnīn; its identification with this mountain is from tradition.",
+          "ar": "ذكر القرآن طور سينين، وتعيينه بهذا الجبل من التقليد.",
+          "ar_reviewed": false
+        }
+      }
+    ]
   },
   {
     "id": "isa",
@@ -1119,16 +1524,107 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia",
+      "ibn-kathir-qisas"
     ],
     "sitelinks": {
       "count": 78,
       "retrieved": "2026-12-18"
-    }
+    },
+    "dating_range": {
+      "start": -6,
+      "end": 33,
+      "on_earth": true,
+      "via": null,
+      "views": [
+        {
+          "start": -6,
+          "end": 33,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "Jesus, English Wikipedia, revision 1393251302 (2026-12-25)",
+          "quote": "Jesus (c. 6 to 4 BC – AD 30 or 33)"
+        }
+      ],
+      "note": {
+        "en": "His time on earth. The Qur'an says he was raised to God (4:157–158): no death date is shown.",
+        "ar": "مدة وجوده في الأرض. يذكر القرآن أن الله رفعه إليه (٤:١٥٧–١٥٨)، فلا يُعرض تاريخ وفاة.",
+        "ar_reviewed": false
+      }
+    },
+    "traditional_places": [
+      {
+        "id": "bethlehem",
+        "name": {
+          "en": "Bethlehem",
+          "ar": "بيت لحم",
+          "ar_reviewed": false
+        },
+        "lon": 35.206111,
+        "lat": 31.704444,
+        "coords": {
+          "wikidata": [
+            "Q5776"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:411",
+        "certainty": "low",
+        "note": null
+      },
+      {
+        "id": "nazareth",
+        "name": {
+          "en": "Nazareth",
+          "ar": "الناصرة",
+          "ar_reviewed": false
+        },
+        "lon": 35.29785,
+        "lat": 32.702103,
+        "coords": {
+          "wikidata": [
+            "Q430776"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:433",
+        "certainty": "low",
+        "note": null
+      },
+      {
+        "id": "jerusalem",
+        "name": {
+          "en": "Jerusalem (Bayt al-Maqdis)",
+          "ar": "بيت المقدس",
+          "ar_reviewed": false
+        },
+        "lon": 35.234156,
+        "lat": 31.776679,
+        "coords": {
+          "wikidata": [
+            "Q1218"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:416",
+        "certainty": "low",
+        "note": null
+      }
+    ]
   },
   {
     "id": "muawiya",
@@ -1205,7 +1701,7 @@
     "gender": "male",
     "born": null,
     "died": null,
-    "dating": "traditional",
+    "dating": "unknown",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -1225,12 +1721,14 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
       "ibn-kathir-qisas"
-    ]
+    ],
+    "dating_range": null,
+    "traditional_places": []
   },
   {
     "id": "idris",
@@ -1247,7 +1745,7 @@
     "gender": "male",
     "born": null,
     "died": null,
-    "dating": "traditional",
+    "dating": "unknown",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -1267,12 +1765,14 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "dating_range": null,
+    "traditional_places": []
   },
   {
     "id": "hud",
@@ -1289,7 +1789,7 @@
     "gender": "male",
     "born": null,
     "died": null,
-    "dating": "traditional",
+    "dating": "unknown",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -1309,11 +1809,42 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
       "quran"
+    ],
+    "dating_range": null,
+    "traditional_places": [
+      {
+        "id": "al-ahqaf",
+        "name": {
+          "en": "al-Aḥqāf",
+          "ar": "الأحقاف",
+          "ar_reviewed": false
+        },
+        "lon": 49.019556,
+        "lat": 15.982261,
+        "coords": {
+          "wikidata": [
+            "Q1517159"
+          ]
+        },
+        "scale": "region",
+        "basis": "quran",
+        "quran_refs": [
+          "46:21"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "Ibn Kathīr (1:120): sand hills in Yemen between ʿUmān and Ḥaḍramawt. The star marks the Ḥaḍramawt region.",
+          "ar": "ابن كثير (١:١٢٠): جبال الرمل باليمن بين عمان وحضرموت. النجمة في منطقة حضرموت.",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1331,7 +1862,7 @@
     "gender": "male",
     "born": null,
     "died": null,
-    "dating": "traditional",
+    "dating": "unknown",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -1351,11 +1882,42 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
       "quran"
+    ],
+    "dating_range": null,
+    "traditional_places": [
+      {
+        "id": "al-hijr",
+        "name": {
+          "en": "al-Ḥijr (Hegra)",
+          "ar": "الحجر",
+          "ar_reviewed": false
+        },
+        "lon": 37.9475,
+        "lat": 26.814167,
+        "coords": {
+          "wikidata": [
+            "Q27356"
+          ]
+        },
+        "scale": "site",
+        "basis": "quran",
+        "quran_refs": [
+          "15:80"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "Ibn Kathīr (1:145): al-Ḥijr between the Ḥijāz and Tabūk.",
+          "ar": "ابن كثير (١:١٤٥): الحجر بين الحجاز وتبوك.",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1393,11 +1955,53 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -2000,
+      "end": -1001,
+      "on_earth": false,
+      "via": {
+        "figure_id": "ibrahim",
+        "relation": "nephew",
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:168"
+      },
+      "views": [],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "sodom",
+        "name": {
+          "en": "Sodom, in the Ghawr of Zughar",
+          "ar": "سدوم في غور زغر",
+          "ar_reviewed": false
+        },
+        "lon": 35.5025,
+        "lat": 31.046944,
+        "coords": {
+          "wikidata": [
+            "Q218016"
+          ]
+        },
+        "scale": "region",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:198",
+        "certainty": "low",
+        "note": {
+          "en": "The site of Sodom is not known; the star is at Zoara (Zughar), south of the Dead Sea.",
+          "ar": "موضع سدوم غير معروف؛ النجمة عند زغر جنوب البحر الميت.",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1435,11 +2039,59 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia"
+    ],
+    "dating_range": {
+      "start": -1592,
+      "end": -1201,
+      "on_earth": false,
+      "via": {
+        "figure_id": "musa",
+        "relation": "identified",
+        "source_id": "wikipedia",
+        "locator": "Shuaib, English Wikipedia, revision 1386434836 (2026-11-18)"
+      },
+      "views": [],
+      "note": {
+        "en": "Dated only on the view that he is Jethro, Mūsā's father-in-law (\"Shuaib is sometimes identified with the Hebrew biblical Jethro, Moses's father-in-law\"); others reject it (\"That would render impossible the identification with Jethro\"), and then no date is known.",
+        "ar": "مؤرَّخ فقط على القول بأنه يثرون حمو موسى، وهو قول يرفضه آخرون، وعلى قولهم لا يُعرف له زمن.",
+        "ar_reviewed": false
+      }
+    },
+    "traditional_places": [
+      {
+        "id": "madyan",
+        "name": {
+          "en": "Madyan",
+          "ar": "مدين",
+          "ar_reviewed": false
+        },
+        "lon": 35,
+        "lat": 28.5,
+        "coords": {
+          "wikidata": [
+            "Q851761"
+          ]
+        },
+        "scale": "region",
+        "basis": "quran",
+        "quran_refs": [
+          "7:85"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "A region, not a site: the star marks its centre.",
+          "ar": "منطقة لا موضع محدد: النجمة في وسطها.",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1477,11 +2129,51 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
       "quran"
+    ],
+    "dating_range": {
+      "start": -2000,
+      "end": -1001,
+      "on_earth": false,
+      "via": {
+        "figure_id": "ibrahim",
+        "relation": "son",
+        "source_id": "quran",
+        "locator": "14:39"
+      },
+      "views": [],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "mecca",
+        "name": {
+          "en": "Mecca",
+          "ar": "مكة",
+          "ar_reviewed": false
+        },
+        "lon": 39.826111,
+        "lat": 21.4225,
+        "coords": {
+          "wikidata": [
+            "Q5806"
+          ]
+        },
+        "scale": "site",
+        "basis": "quran",
+        "quran_refs": [
+          "2:127",
+          "14:37"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": null
+      }
     ]
   },
   {
@@ -1519,11 +2211,53 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -2000,
+      "end": -1001,
+      "on_earth": false,
+      "via": {
+        "figure_id": "ibrahim",
+        "relation": "son",
+        "source_id": "quran",
+        "locator": "14:39"
+      },
+      "views": [],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "hebron",
+        "name": {
+          "en": "Hebron (al-Khalīl)",
+          "ar": "الخليل",
+          "ar_reviewed": false
+        },
+        "lon": 35.098611,
+        "lat": 31.535,
+        "coords": {
+          "wikidata": [
+            "Q168225"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:252",
+        "certainty": "low",
+        "note": {
+          "en": "His grave, with those of Ibrāhīm and Yaʿqūb (Ibn Kathīr 1:252).",
+          "ar": "قبره مع قبري إبراهيم ويعقوب (ابن كثير ١:٢٥٢).",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1561,11 +2295,94 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -2000,
+      "end": -1001,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -2000,
+          "end": -1001,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "Abraham, English Wikipedia, revision 1392933864 (2026-12-23)",
+          "quote": "Ernest Wright and biblical scholars such as Albrecht Alt and John Bright believed that the patriarchs and matriarchs were either real individuals or believable composites of people who lived in the \"patriarchal age\", the 2nd millennium BCE."
+        },
+        {
+          "start": -1900,
+          "end": -1801,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "Jacob, English Wikipedia, revision 1393808692 (2026-12-29)",
+          "quote": "Although archaeologist and biblical scholar William F. Albright maintained (c. 1961) that the narratives of Abraham and Jacob could be dated to about the 19th century BCE"
+        }
+      ],
+      "note": {
+        "en": "Many scholars now hold that no date can be recovered for the patriarchs (Dever 2001, quoted in the same articles); those views give no range.",
+        "ar": "يرى كثير من الباحثين اليوم أنه لا يمكن تحديد زمن للآباء (ديفر ٢٠٠١، في المقالات نفسها)، فلا تعطي هذه الآراء مدى زمنيًا.",
+        "ar_reviewed": false
+      }
+    },
+    "traditional_places": [
+      {
+        "id": "hebron",
+        "name": {
+          "en": "Hebron (al-Khalīl)",
+          "ar": "الخليل",
+          "ar_reviewed": false
+        },
+        "lon": 35.098611,
+        "lat": 31.535,
+        "coords": {
+          "wikidata": [
+            "Q168225"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:305",
+        "certainty": "low",
+        "note": null
+      },
+      {
+        "id": "egypt",
+        "name": {
+          "en": "Egypt (Miṣr)",
+          "ar": "مصر",
+          "ar_reviewed": false
+        },
+        "lon": 29,
+        "lat": 27,
+        "coords": {
+          "wikidata": [
+            "Q79"
+          ]
+        },
+        "scale": "region",
+        "basis": "quran",
+        "quran_refs": [
+          "12:99"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "A region, not a site: the star marks its centre.",
+          "ar": "منطقة لا موضع محدد: النجمة في وسطها.",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1603,11 +2420,63 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia"
+    ],
+    "dating_range": {
+      "start": -2000,
+      "end": -1001,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -2000,
+          "end": -1001,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "Joseph (Genesis), English Wikipedia, revision 1393097768 (2026-12-24)",
+          "quote": "Some scholars argue that the core of the story could be traced back to a 2nd millennium BCE context."
+        }
+      ],
+      "note": {
+        "en": "Many scholars now hold that no date can be recovered for the patriarchs (Dever 2001, quoted in the same articles); those views give no range.",
+        "ar": "يرى كثير من الباحثين اليوم أنه لا يمكن تحديد زمن للآباء (ديفر ٢٠٠١، في المقالات نفسها)، فلا تعطي هذه الآراء مدى زمنيًا.",
+        "ar_reviewed": false
+      }
+    },
+    "traditional_places": [
+      {
+        "id": "egypt",
+        "name": {
+          "en": "Egypt (Miṣr)",
+          "ar": "مصر",
+          "ar_reviewed": false
+        },
+        "lon": 29,
+        "lat": 27,
+        "coords": {
+          "wikidata": [
+            "Q79"
+          ]
+        },
+        "scale": "region",
+        "basis": "quran",
+        "quran_refs": [
+          "12:21"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "A region, not a site: the star marks its centre.",
+          "ar": "منطقة لا موضع محدد: النجمة في وسطها.",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1625,7 +2494,7 @@
     "gender": "male",
     "born": null,
     "died": null,
-    "dating": "traditional",
+    "dating": "unknown",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -1645,11 +2514,41 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": null,
+    "traditional_places": [
+      {
+        "id": "hawran",
+        "name": {
+          "en": "Ḥawrān",
+          "ar": "حوران",
+          "ar_reviewed": false
+        },
+        "lon": 36.55,
+        "lat": 33.31,
+        "coords": {
+          "wikidata": [
+            "Q1589883"
+          ]
+        },
+        "scale": "region",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:362",
+        "certainty": "low",
+        "note": {
+          "en": "Al-Bathaniyya in Ḥawrān (Ibn Kathīr 1:362). A region: the star marks its centre.",
+          "ar": "البثنية من أرض حوران (ابن كثير ١:٣٦٢). منطقة: النجمة في وسطها.",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1667,7 +2566,7 @@
     "gender": "male",
     "born": null,
     "died": null,
-    "dating": "traditional",
+    "dating": "unknown",
     "polity_ids": [],
     "reigns": [],
     "tags": [
@@ -1687,12 +2586,14 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "dating_range": null,
+    "traditional_places": []
   },
   {
     "id": "yunus",
@@ -1729,11 +2630,58 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -800,
+      "end": -701,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -800,
+          "end": -701,
+          "tradition": "biblical",
+          "source_id": "wikipedia",
+          "locator": "Jonah, English Wikipedia, revision 1392711494 (2026-12-21)",
+          "quote": "was a Jewish prophet from Gath-hepher in the Northern Kingdom of Israel around the 8th century BCE according to the Hebrew Bible"
+        }
+      ],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "nineveh",
+        "name": {
+          "en": "Nineveh",
+          "ar": "نينوى",
+          "ar_reviewed": false
+        },
+        "lon": 43.152778,
+        "lat": 36.359444,
+        "coords": {
+          "wikidata": [
+            "Q5680"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "1:386",
+        "certainty": "low",
+        "note": {
+          "en": "\"The exegetes said\" he was sent to Nineveh (Ibn Kathīr 1:386).",
+          "ar": "قال أهل التفسير إنه بُعث إلى أهل نينوى (ابن كثير ١:٣٨٦).",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1771,11 +2719,54 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
       "quran"
+    ],
+    "dating_range": {
+      "start": -1592,
+      "end": -1201,
+      "on_earth": false,
+      "via": {
+        "figure_id": "musa",
+        "relation": "brother",
+        "source_id": "quran",
+        "locator": "20:29-30"
+      },
+      "views": [],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "egypt",
+        "name": {
+          "en": "Egypt (Miṣr)",
+          "ar": "مصر",
+          "ar_reviewed": false
+        },
+        "lon": 29,
+        "lat": 27,
+        "coords": {
+          "wikidata": [
+            "Q79"
+          ]
+        },
+        "scale": "region",
+        "basis": "quran",
+        "quran_refs": [
+          "10:87"
+        ],
+        "source_id": "quran",
+        "locator": null,
+        "certainty": "medium",
+        "note": {
+          "en": "A region, not a site: the star marks its centre.",
+          "ar": "منطقة لا موضع محدد: النجمة في وسطها.",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1813,11 +2804,54 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -900,
+      "end": -801,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -900,
+          "end": -801,
+          "tradition": "biblical",
+          "source_id": "wikipedia",
+          "locator": "Elijah, English Wikipedia, revision 1389200810 (2026-12-02)",
+          "quote": "lived in the northern kingdom of Israel during the reign of King Ahab (9th century BC), according to the Books of Kings in the Hebrew Bible"
+        }
+      ],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "baalbek",
+        "name": {
+          "en": "Baalbek",
+          "ar": "بعلبك",
+          "ar_reviewed": false
+        },
+        "lon": 36.208611,
+        "lat": 34.006111,
+        "coords": {
+          "wikidata": [
+            "Q178835"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:241",
+        "certainty": "low",
+        "note": null
+      }
     ]
   },
   {
@@ -1855,11 +2889,54 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -892,
+      "end": -832,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -892,
+          "end": -832,
+          "tradition": "biblical",
+          "source_id": "wikipedia",
+          "locator": "Elisha, English Wikipedia, revision 1386563296 (2026-11-19)",
+          "quote": "He served from 892 until 832 BCE as an advisor to the third through the eighth kings of Israel"
+        }
+      ],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "baalbek",
+        "name": {
+          "en": "Baalbek",
+          "ar": "بعلبك",
+          "ar_reviewed": false
+        },
+        "lon": 36.208611,
+        "lat": 34.006111,
+        "coords": {
+          "wikidata": [
+            "Q178835"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:252",
+        "certainty": "low",
+        "note": null
+      }
     ]
   },
   {
@@ -1897,11 +2974,62 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -1100,
+      "end": -801,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -900,
+          "end": -801,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "David, English Wikipedia, revision 1393401423 (2026-12-26)",
+          "quote": "David's reign may have occurred around the 9th century BC, although the timeframe of his reign and geographical boundaries of his kingdom are disputed."
+        },
+        {
+          "start": -1100,
+          "end": -1001,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "David, English Wikipedia, revision 1393401423 (2026-12-26)",
+          "quote": "While Mazar believes that David reigned over Israel during the 11th century BC"
+        }
+      ],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "jerusalem",
+        "name": {
+          "en": "Jerusalem (Bayt al-Maqdis)",
+          "ar": "بيت المقدس",
+          "ar_reviewed": false
+        },
+        "lon": 35.234156,
+        "lat": 31.776679,
+        "coords": {
+          "wikidata": [
+            "Q1218"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:265",
+        "certainty": "low",
+        "note": null
+      }
     ]
   },
   {
@@ -1939,11 +3067,74 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -1000,
+      "end": -801,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -970,
+          "end": -931,
+          "tradition": "biblical",
+          "source_id": "wikipedia",
+          "locator": "Solomon, English Wikipedia, revision 1388312580 (2026-11-27)",
+          "quote": "The conventional dates of Solomon's reign are derived from biblical chronology and are set from about 970 to 931 BCE."
+        },
+        {
+          "start": -900,
+          "end": -801,
+          "tradition": "jewish",
+          "source_id": "wikipedia",
+          "locator": "Solomon, English Wikipedia, revision 1388312580 (2026-11-27)",
+          "quote": "The Seder Olam Rabbah holds that Solomon's reign was not in 1000 BCE, but rather in the ninth century BCE"
+        },
+        {
+          "start": -1000,
+          "end": -901,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "Solomon, English Wikipedia, revision 1388312580 (2026-11-27)",
+          "quote": "Although both Finkelstein and Silberman accept that David and Solomon were real inhabitants of Judah about the 10th century BCE"
+        }
+      ],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "jerusalem",
+        "name": {
+          "en": "Jerusalem (Bayt al-Maqdis)",
+          "ar": "بيت المقدس",
+          "ar_reviewed": false
+        },
+        "lon": 35.234156,
+        "lat": 31.776679,
+        "coords": {
+          "wikidata": [
+            "Q1218"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:301",
+        "certainty": "low",
+        "note": {
+          "en": "He built Bayt al-Maqdis (Ibn Kathīr 2:301).",
+          "ar": "بنى بيت المقدس (ابن كثير ٢:٣٠١).",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {
@@ -1981,11 +3172,49 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -6,
+      "end": 30,
+      "on_earth": false,
+      "via": {
+        "figure_id": "yahya",
+        "relation": "father",
+        "source_id": "quran",
+        "locator": "19:7"
+      },
+      "views": [],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "jerusalem",
+        "name": {
+          "en": "Jerusalem (Bayt al-Maqdis)",
+          "ar": "بيت المقدس",
+          "ar_reviewed": false
+        },
+        "lon": 35.234156,
+        "lat": 31.776679,
+        "coords": {
+          "wikidata": [
+            "Q1218"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:385",
+        "certainty": "low",
+        "note": null
+      }
     ]
   },
   {
@@ -2023,11 +3252,84 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "certainty": "traditional",
     "source_ids": [
       "wikidata",
-      "quran"
+      "quran",
+      "wikipedia",
+      "ibn-kathir-qisas"
+    ],
+    "dating_range": {
+      "start": -6,
+      "end": 30,
+      "on_earth": false,
+      "via": null,
+      "views": [
+        {
+          "start": -6,
+          "end": 30,
+          "tradition": "scholarly",
+          "source_id": "wikipedia",
+          "locator": "John the Baptist, English Wikipedia, revision 1393703805 (2026-12-28)",
+          "quote": "John the Baptist (c. 6 BC – c. AD 30)"
+        }
+      ],
+      "note": null
+    },
+    "traditional_places": [
+      {
+        "id": "jerusalem",
+        "name": {
+          "en": "Jerusalem (Bayt al-Maqdis)",
+          "ar": "بيت المقدس",
+          "ar_reviewed": false
+        },
+        "lon": 35.234156,
+        "lat": 31.776679,
+        "coords": {
+          "wikidata": [
+            "Q1218"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:359",
+        "certainty": "low",
+        "note": {
+          "en": "Two views on where he was killed: at the Rock in Bayt al-Maqdis, or in Damascus (Ibn Kathīr 2:364–365).",
+          "ar": "قولان في موضع مقتله: على الصخرة ببيت المقدس، أو بدمشق (ابن كثير ٢:٣٦٤–٣٦٥).",
+          "ar_reviewed": false
+        }
+      },
+      {
+        "id": "damascus",
+        "name": {
+          "en": "Damascus",
+          "ar": "دمشق",
+          "ar_reviewed": false
+        },
+        "lon": 36.291944,
+        "lat": 33.513056,
+        "coords": {
+          "wikidata": [
+            "Q3766"
+          ]
+        },
+        "scale": "site",
+        "basis": "tradition",
+        "quran_refs": [],
+        "source_id": "ibn-kathir-qisas",
+        "locator": "2:364-365",
+        "certainty": "low",
+        "note": {
+          "en": "One of two views on where he was killed (Ibn Kathīr 2:364–365).",
+          "ar": "أحد قولين في موضع مقتله (ابن كثير ٢:٣٦٤–٣٦٥).",
+          "ar_reviewed": false
+        }
+      }
     ]
   },
   {

@@ -35,7 +35,7 @@ import { useHandleSpring } from './useHandleSpring';
 import { StoryMenu } from '@/components/story/StoryMenu';
 import { setDigitStyle, useDigitStyle } from '@/lib/i18n/digits';
 import { setMotionSetting, useMotion, useMotionSetting } from '@/lib/motion/settings';
-import { FigureLane, useRulerLaneTitle } from './FigureLane';
+import { FigureLane, ProphetLegend, useRulerLaneTitle } from './FigureLane';
 import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
 import { useCountry } from '@/lib/country/context';
 
@@ -51,13 +51,13 @@ export interface TimelineProps {
   islamicEras?: LaneBand[];
 }
 
-// Axis, eras, deep-time markers, Prophets (2 label rows), Rulers (3 label rows): see FigureLane.
-const ROWS = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem]';
+// Axis, eras, deep-time markers, Prophets (3 label rows), Rulers (3 label rows): see FigureLane.
+const ROWS = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem]';
 // Country view: plus the ruling periods (3 label rows).
-const ROWS_COUNTRY = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem_4.5rem]';
+const ROWS_COUNTRY = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem]';
 // Islamic focus: plus the Islamic era bands (4 label rows).
-const ROWS_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem_6rem]';
-const ROWS_COUNTRY_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_3rem_4.5rem_4.5rem_6rem]';
+const ROWS_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_6rem]';
+const ROWS_COUNTRY_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_6rem]';
 const ZOOM_STEP = 2;
 /** Play speed: one timeline step every 120 ms. */
 const PLAY_MS = 120;
@@ -260,87 +260,86 @@ export function Timeline({
   });
   const seamF = toViewFraction(view, SEAM);
 
-  return (
-    <section
-      aria-label={t('label')}
-      className="surface-dark border-t border-(--line) px-4 pt-2 pb-3"
-      data-testid="timeline"
-      data-hydrated={hydrated ? 'true' : 'false'}
+  const controls = (
+    <div
+      className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2"
+      data-testid="timeline-controls"
     >
-      {/* Controls: zoom presets, current moment, zoom buttons */}
-      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-        <div role="group" aria-label={t('zoomLabel')} className="flex flex-wrap gap-1.5">
-          {zoneButtons.map((z) => (
-            <Chip
-              key={z.id}
-              size="sm"
-              pressed={viewsEqual(view, ZONE_VIEWS[z.id])}
-              onClick={() => setView(ZONE_VIEWS[z.id])}
-              data-zone={z.id}
-            >
-              {z.label}
-            </Chip>
-          ))}
-        </div>
-        <TimeLabel className="t-display-md order-first w-full text-center text-(--accent-strong) sm:order-none sm:w-auto" />
-        {/* Wraps (right-aligned) rather than overflowing when a long deep-time label takes the row. */}
-        <div className="flex flex-wrap justify-end gap-1.5">
-          <Button
-            variant="secondary"
-            className="gap-2 px-3"
-            // The label says what the button does (Play / Pause), so no aria-pressed.
-            onClick={() => setPlaying(!playing)}
-            data-testid="play"
-            data-playing={playing ? 'true' : 'false'}
+      <div role="group" aria-label={t('zoomLabel')} className="flex flex-wrap gap-1.5">
+        {zoneButtons.map((z) => (
+          <Chip
+            key={z.id}
+            size="sm"
+            pressed={viewsEqual(view, ZONE_VIEWS[z.id])}
+            onClick={() => setView(ZONE_VIEWS[z.id])}
+            data-zone={z.id}
           >
-            {playing ? <PauseIcon /> : <PlayIcon />}
-            <span className="t-label">{playing ? t('pause') : t('play')}</span>
-          </Button>
-          <Button
-            variant="secondary"
-            className="px-0 aria-pressed:border-(--accent) aria-pressed:text-(--accent-strong)"
-            aria-label={t('animations')}
-            aria-pressed={motionSetting}
-            onClick={() => setMotionSetting(!motionSetting)}
-            data-testid="motion-toggle"
-            title={t('animationsHint')}
-          >
-            <MotionIcon />
-          </Button>
-          {locale === 'ar' ? (
-            <Button
-              variant="secondary"
-              className="px-2 aria-pressed:border-(--accent) aria-pressed:text-(--accent-strong)"
-              aria-pressed={digits === 'latn'}
-              onClick={() => setDigitStyle(digits === 'latn' ? 'arab' : 'latn')}
-              data-testid="digits-toggle"
-              title={t('latinDigitsHint')}
-            >
-              {/* Visible "123" is part of the name (WCAG 2.5.3), the rest is for screen readers. */}
-              <span lang="en">123</span>
-              <span className="sr-only">{t('latinDigitsName')}</span>
-            </Button>
-          ) : null}
-          <StoryMenu />
-          <Button
-            variant="secondary"
-            className="px-0"
-            aria-label={t('zoomOut')}
-            onClick={() => zoomBy(1 / ZOOM_STEP)}
-          >
-            <MinusIcon />
-          </Button>
-          <Button
-            variant="secondary"
-            className="px-0"
-            aria-label={t('zoomIn')}
-            onClick={() => zoomBy(ZOOM_STEP)}
-          >
-            <PlusIcon />
-          </Button>
-        </div>
+            {z.label}
+          </Chip>
+        ))}
       </div>
+      <TimeLabel className="t-display-md order-first w-full text-center text-(--accent-strong) sm:order-none sm:w-auto" />
+      {/* Wraps (right-aligned) rather than overflowing when a long deep-time label takes the row. */}
+      <div className="flex flex-wrap justify-end gap-1.5">
+        <Button
+          variant="secondary"
+          className="gap-2 px-3"
+          // The label says what the button does (Play / Pause), so no aria-pressed.
+          onClick={() => setPlaying(!playing)}
+          data-testid="play"
+          data-playing={playing ? 'true' : 'false'}
+        >
+          {playing ? <PauseIcon /> : <PlayIcon />}
+          <span className="t-label">{playing ? t('pause') : t('play')}</span>
+        </Button>
+        <Button
+          variant="secondary"
+          className="px-0 aria-pressed:border-(--accent) aria-pressed:text-(--accent-strong)"
+          aria-label={t('animations')}
+          aria-pressed={motionSetting}
+          onClick={() => setMotionSetting(!motionSetting)}
+          data-testid="motion-toggle"
+          title={t('animationsHint')}
+        >
+          <MotionIcon />
+        </Button>
+        {locale === 'ar' ? (
+          <Button
+            variant="secondary"
+            className="px-2 aria-pressed:border-(--accent) aria-pressed:text-(--accent-strong)"
+            aria-pressed={digits === 'latn'}
+            onClick={() => setDigitStyle(digits === 'latn' ? 'arab' : 'latn')}
+            data-testid="digits-toggle"
+            title={t('latinDigitsHint')}
+          >
+            {/* Visible "123" is part of the name (WCAG 2.5.3), the rest is for screen readers. */}
+            <span lang="en">123</span>
+            <span className="sr-only">{t('latinDigitsName')}</span>
+          </Button>
+        ) : null}
+        <StoryMenu />
+        <Button
+          variant="secondary"
+          className="px-0"
+          aria-label={t('zoomOut')}
+          onClick={() => zoomBy(1 / ZOOM_STEP)}
+        >
+          <MinusIcon />
+        </Button>
+        <Button
+          variant="secondary"
+          className="px-0"
+          aria-label={t('zoomIn')}
+          onClick={() => zoomBy(ZOOM_STEP)}
+        >
+          <PlusIcon />
+        </Button>
+      </div>
+    </div>
+  );
 
+  const track = (
+    <>
       <div className="mt-2 grid grid-cols-[minmax(0,1fr)] gap-x-3 sm:grid-cols-[6.5rem_minmax(0,1fr)]">
         {/* Overview strip with the zoom lens (mouse shortcut; the zoom buttons are the accessible path) */}
         <div className="hidden sm:block" />
@@ -563,9 +562,24 @@ export function Timeline({
           ) : null}
         </div>
       </div>
+      <div className="sm:ps-[calc(6.5rem+0.75rem)]">
+        <ProphetLegend />
+      </div>
       <p id={keysId} className="sr-only">
         {t('keys')}
       </p>
+    </>
+  );
+
+  return (
+    <section
+      aria-label={t('label')}
+      className="surface-dark border-t border-(--line) px-4 pt-2 pb-3"
+      data-testid="timeline"
+      data-hydrated={hydrated ? 'true' : 'false'}
+    >
+      {controls}
+      {track}
     </section>
   );
 }

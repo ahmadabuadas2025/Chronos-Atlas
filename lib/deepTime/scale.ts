@@ -94,7 +94,7 @@ export function clusterMarkers<M>(
   // merge until every centre is at least `gap` from its neighbours (44px buttons then leave
   // each other a 24px target, WCAG 2.5.8).
   const mid = (g: { lo: number; hi: number }) => (g.lo + g.hi) / 2;
-  for (let k = 0; k + 1 < groups.length; ) {
+  for (let k = 0; k + 1 < groups.length;) {
     const a = groups[k]!;
     const b = groups[k + 1]!;
     if (mid(b) - mid(a) < gap) {

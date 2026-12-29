@@ -97,11 +97,7 @@ export async function textBlock(
     .filter(Boolean)
     .map((w) => {
       const letters = w.replace(NUMBER_G, '');
-      const flow: Dir = RTL_LETTER.test(letters)
-        ? 'rtl'
-        : LTR_LETTER.test(letters)
-          ? 'ltr'
-          : para;
+      const flow: Dir = RTL_LETTER.test(letters) ? 'rtl' : LTR_LETTER.test(letters) ? 'ltr' : para;
       if (flow === 'ltr') return { ...shapeWord(f, w, 'ltr', style.size, spacing), dir: flow };
       // Right-to-left: each number is a left-to-right island and what sits between numbers
       // flows right to left (Unicode bidi N1: an Arabic-Indic "10-11" shows 10 on the right).

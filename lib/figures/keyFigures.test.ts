@@ -11,8 +11,22 @@ import {
   rulerLane,
   stackLabels,
 } from './keyFigures';
+import sacredJson from '@/data/sacred_sequence.json';
+import { prophetStarsAt } from '@/lib/map/prophetStars';
 
-const figures = figuresJson as unknown as Figure[];
+const figures = (figuresJson as unknown as Figure[]).map((f) => ({
+  ...f,
+  dating_range: f.dating_range ?? null,
+  traditional_places: f.traditional_places ?? [],
+}));
+const sacred = (
+  sacredJson as {
+    figure_id: string | null;
+    order: number;
+    basis: 'quran' | 'tradition';
+    quran_refs: string[];
+  }[]
+).flatMap((e) => (e.figure_id ? [{ ...e, figure_id: e.figure_id }] : []));
 const year = (y: number) => ({ kind: 'year' as const, year: y });
 const ids = (xs: { figure: Figure }[]) => xs.map((x) => x.figure.id);
 
@@ -58,19 +72,52 @@ describe('key figures panel', () => {
 });
 
 describe('timeline lanes', () => {
-  it('prophets: only dated ones are placed; only dating = traditional is hollow', () => {
-    const { items, undated } = prophetLane(figures);
-    expect(items.map((i) => i.id)).toEqual(['muhammad']);
-    // Muhammad ﷺ: historical dating (death 632 attested, birth c. 570) → filled.
-    expect(items[0]).toMatchObject({ start: 570, end: 632, attested: true });
-    const traditional = {
-      ...figures.find((f) => f.id === 'muhammad')!,
-      id: 'x',
-      dating: 'traditional' as const,
-    };
-    expect(prophetLane([traditional]).items[0]!.attested).toBe(false);
-    // Every prophet but Muhammad (25: Adam, Shith, Idris, Nuh, … Isa) is undated, never placed.
-    expect(undated).toBe(25);
+  it('prophets: historical filled, traditional ranges hollow at their midpoint', () => {
+    const { items } = prophetLane(figures);
+    const mu = items.find((i) => i.id === 'muhammad')!;
+    expect(mu).toMatchObject({ start: 570, end: 632, attested: true, tier: 'historical' });
+    const musa = items.find((i) => i.id === 'musa')!;
+    expect(musa).toMatchObject({ start: -1592, end: -1201, attested: false, tier: 'traditional' });
+    expect(musa.mid).toBe(Math.round((-1592 + -1201) / 2));
+    // Without the sacred order, undated prophets (Adam, Nuh, Ayyub…) are never placed.
+    expect(items.some((i) => i.tier === 'order')).toBe(false);
+    expect(items.every((i) => i.start !== 0 && i.end !== 0 && i.mid !== 0)).toBe(true);
+  });
+
+  it('prophets: order only, evenly in their band, in Ibn Kathir order', () => {
+    const { items, bands, undated } = prophetLane(figures, sacred);
+    const before = bands.find((b) => b.kind === 'before-first')!;
+    expect(before).toMatchObject({ start: -5000, end: -2000 });
+    expect(before.members).toEqual(['adam', 'idris', 'nuh', 'hud', 'salih']);
+    const ys = before.members.map((id) => items.find((i) => i.id === id)!.start);
+    expect(ys).toEqual([...ys].sort((a, z) => a - z));
+    const gaps = ys.slice(1).map((y, i) => y - ys[i]!);
+    expect(Math.max(...gaps) - Math.min(...gaps)).toBeLessThanOrEqual(1);
+    expect(ys.every((y) => y > before.start && y < before.end)).toBe(true);
+    // Ayyub and Dhul-Kifl: after Yusuf, before Musa (Ibn Kathir puts Yunus between, but later).
+    const between = bands.find((b) => b.kind === 'between')!;
+    expect(between.members).toEqual(['ayyub', 'dhulkifl']);
+    expect(between.start).toBe(items.find((i) => i.id === 'yusuf')!.mid);
+    expect(between.end).toBe(items.find((i) => i.id === 'musa')!.mid);
+    // Shith is not named in the Qur'an (basis: tradition): not placed by order.
+    expect(items.some((i) => i.id === 'shith')).toBe(false);
+    expect(undated).toBe(1);
+  });
+
+  it('prophet stars: inside the band, or all in the Abrahamic prophets focus', () => {
+    const at = (y: number | null, focus: 'all' | 'prophets' = 'all') =>
+      new Set(prophetStarsAt(figures, y, focus).map((s) => s.figureId));
+    expect(at(-750)).toEqual(new Set(['yunus']));
+    expect(at(-850)).toEqual(new Set(['dawud', 'sulayman', 'ilyas', 'alyasa']));
+    expect(at(600)).toEqual(new Set(['muhammad']));
+    expect(at(1000)).toEqual(new Set());
+    // Order-only prophets (Adam, Nuh, Hud…) never show outside the focus: a year would date them.
+    expect(at(-4700).has('adam')).toBe(false);
+    const all = at(null, 'prophets');
+    for (const id of ['adam', 'nuh', 'hud', 'salih', 'ibrahim', 'isa', 'muhammad'])
+      expect(all.has(id)).toBe(true);
+    for (const s of prophetStarsAt(figures, null, 'prophets'))
+      expect(s.place.basis === 'quran' ? 'medium' : 'low').toBe(s.place.certainty);
   });
 
   it('rulers: per selected polity, Muslim rulers in Islamic focus, all otherwise', () => {

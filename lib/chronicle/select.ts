@@ -29,6 +29,16 @@ export interface ChronicleBundle {
   documents: AtlasDocument[];
   images: AtlasImage[];
   sources: SourceRef[];
+  /** Published sacred-sequence entries (Ibn Kathīr's order and Qur'an references). */
+  sacred?: SacredRef[];
+}
+
+/** A sacred-sequence entry as the Prophets lane and profiles need it. */
+export interface SacredRef {
+  figure_id: string;
+  order: number;
+  basis: 'quran' | 'tradition';
+  quran_refs: string[];
 }
 
 export interface ChronicleSelection {

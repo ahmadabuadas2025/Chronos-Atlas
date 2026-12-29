@@ -129,6 +129,46 @@ Last updated 2026-12-18.
   references were checked against the alquran.cloud API for the prophet's name in the cited
   verses (Yunus also as "Dhul-Nun", 21:87). All drafts for review.
 
+## Prophets: dating tiers and traditional locations (2026-12-29, drafts)
+
+All of this is religious content: every record stays a draft, hidden in production, until the
+owner approves it in /review.
+
+- **Order** is Ibn Kathīr's (the sacred sequence above). Only the 25 prophets named in the
+  Qur'an are placed by order; Shith (tradition only) is not on the lane.
+- **Order only, no date (`dating: unknown`)**: Adam, Idris, Nuh, Hud, Salih (in the band "Before
+  Ibrahim — dates unknown", 5000–2000 BCE on the scale, evenly spaced; a position, not a
+  date), Ayyub and Dhul-Kifl (order uncertain, owner's instruction: a dashed band between Yusuf
+  and Musa). No source we could cite gives any of them a date; none is invented.
+- **Traditional ranges (`dating: traditional`)**: from English Wikipedia articles, each quote
+  stored with its revision id (Britannica refuses automated fetches; the quotes cite the
+  scholarship and chronologies they report). Each range is the span covering the views listed
+  in the tooltip and the profile (tradition per view: modern scholarship, biblical chronology,
+  Jewish tradition, Christian chronology):
+  - Ibrahim, Yaqub: 2000–1001 BCE (the patriarchal age placed in the 2nd millennium BCE;
+    Albright's 19th century BCE). Many scholars doubt the patriarchs' historicity (noted).
+  - Yusuf: 2000–1001 BCE. Musa: 1592–1201 BCE (13th century BCE in modern scholarship; Seder
+    Olam 1391–1271; Jerome 1592, Ussher 1571). Dawud: 1100–801 BCE. Sulayman: 1000–801 BCE
+    (biblical 970–931; Seder Olam's 9th century; Finkelstein and Silberman's 10th). Ilyas:
+    9th century BCE. al-Yasaʿ: 892–832 BCE. Yunus: 8th century BCE. Yahya: 6 BCE–30 CE. ʿĪsā:
+    6 BCE–33 CE as his time on earth, with no death date (Qur'an 4:157–158).
+  - Dated through a relative (same range, the relation sourced): Lut (nephew of Ibrahim, Ibn
+    Kathīr 1:168), Ismaʿil and Ishaq (sons of Ibrahim, 14:39), Harun (brother of Musa,
+    20:29–30), Zakariyya (father of Yahya, 19:7).
+  - Shuʿayb: dated through Musa **on one identification** (with Jethro, Moses' father-in-law),
+    which many Muslim scholars reject; the note says so. Remove the range if the owner prefers
+    order only.
+- **Traditional locations (stars)**: 34 places with Wikidata coordinates (a two-item midpoint
+  carries a note). Named in the Qur'an = medium certainty (with the verse); tradition only = low
+  (Ibn Kathīr's Qaṣaṣ, volume:page). Adam has two low-certainty stars, India and Dahnā (between
+  Mecca and Ṭāʾif), both noted "traditions differ"; ʿArafāt (the meeting with Hawwāʾ) was not
+  found in Ibn Kathīr's text, so it is not drawn. **No place** for Idris, Dhul-Kifl or Shith:
+  nothing sourced, no star.
+- Stars show while the time is inside the prophet's range, or all of them in the Abrahamic
+  prophets focus; order-only prophets only in that focus (a year would date them). On a marked
+  Islamic place (Mecca, Medina) the hover belongs to the place; the star stays in the
+  screen-reader list.
+
 ## Needs human review (included as drafts)
 
 - **All religious records** (9 events, 15 figures, 3 documents, 9 sacred-lane entries) are

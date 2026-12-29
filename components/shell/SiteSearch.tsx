@@ -250,7 +250,9 @@ export function SiteSearch({
         {t('hint')}
       </span>
       <span className="sr-only" aria-live="polite" data-testid="site-search-count">
-        {showList && ready ? formatCount(hits.length, countForms('count.searchResults'), locale) : ''}
+        {showList && ready
+          ? formatCount(hits.length, countForms('count.searchResults'), locale)
+          : ''}
       </span>
       {showList ? (
         <ul

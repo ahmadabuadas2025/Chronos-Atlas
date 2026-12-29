@@ -38,6 +38,7 @@ import {
 import type { WorkerRequest, WorkerResponse } from '@/lib/map/geo.worker';
 import { placeLabels, type LabelCandidate } from '@/lib/map/labels';
 import { capitalsAt, type CapitalTuple, type FocusPlaceNow, type MapMeta } from '@/lib/map/meta';
+import type { ProphetStar } from '@/lib/map/prophetStars';
 import type { MapStatus, MapView } from '@/lib/map/view';
 import { OverlayLayers, type PlaceProps, type RouteProps } from './overlayLayers';
 
@@ -59,7 +60,8 @@ export type MapHover =
   | { kind: 'capital'; x: number; y: number; polity: string; capital: CapitalTuple }
   | { kind: 'place'; x: number; y: number; props: PlaceProps }
   | { kind: 'route'; x: number; y: number; props: RouteProps }
-  | { kind: 'focus-place'; x: number; y: number; place: FocusPlaceNow };
+  | { kind: 'focus-place'; x: number; y: number; place: FocusPlaceNow }
+  | { kind: 'prophet-star'; x: number; y: number; star: ProphetStar };
 
 export interface ControllerOptions {
   container: HTMLElement;
@@ -91,6 +93,27 @@ export interface IslamFocus {
 }
 
 const EMPTY: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
+
+/** A five-pointed gold star with a dark outline, 2x (30 px drawn at 15 px). */
+function starImage(): ImageData {
+  const n = 30;
+  const c = document.createElement('canvas');
+  c.width = c.height = n;
+  const g = c.getContext('2d')!;
+  g.beginPath();
+  for (let i = 0; i < 10; i++) {
+    const r = i % 2 ? n * 0.2 : n * 0.46;
+    const a = -Math.PI / 2 + (i * Math.PI) / 5;
+    g.lineTo(n / 2 + r * Math.cos(a), n / 2 + 1 + r * Math.sin(a));
+  }
+  g.closePath();
+  g.fillStyle = colors.goldBright;
+  g.fill();
+  g.lineWidth = 2;
+  g.strokeStyle = colors.obsidian;
+  g.stroke();
+  return g.getImageData(0, 0, n, n);
+}
 const SCRUB_MS = 180;
 const MORPH_POINTS = 160;
 
@@ -398,6 +421,7 @@ export class MapController {
       this.ready = true;
       this.paintPolities();
       if (this.islam !== null) this.setIslamFocus(this.islam);
+      if (this.stars.length) this.setProphetStars(this.stars);
       this.setSelected(this.selected);
       this.applyLayers();
       void this.apply();
@@ -646,6 +670,47 @@ export class MapController {
       });
     }
     this.scheduleLabels();
+  }
+
+  private stars: ProphetStar[] = [];
+
+  /**
+   * Traditional locations of prophets (lib/map/prophetStars.ts): gold stars, an icon-only
+   * symbol layer (no glyphs needed). Called only when the set of stars changes.
+   */
+  setProphetStars(stars: ProphetStar[]) {
+    this.stars = stars;
+    if (!this.ready) return;
+    const data: GeoJSON.FeatureCollection = {
+      type: 'FeatureCollection',
+      features: stars.map((st) => ({
+        type: 'Feature',
+        properties: { key: st.key, c: st.place.certainty },
+        geometry: { type: 'Point', coordinates: [st.place.lon, st.place.lat] },
+      })),
+    };
+    const src = this.map.getSource('prophet-stars') as maplibregl.GeoJSONSource | undefined;
+    if (src) src.setData(data);
+    else {
+      if (!this.map.hasImage('prophet-star'))
+        this.map.addImage('prophet-star', starImage(), { pixelRatio: 2 });
+      this.map.addSource('prophet-stars', { type: 'geojson', data });
+      this.map.addLayer({
+        id: 'prophet-stars',
+        type: 'symbol',
+        source: 'prophet-stars',
+        layout: {
+          'icon-image': 'prophet-star',
+          'icon-allow-overlap': true,
+          'icon-ignore-placement': true,
+          // Several prophets at one place (Mecca, Hebron, Jerusalem): one star drawn.
+          'icon-size': 1,
+        },
+        // Tradition only (low certainty) a little fainter than places named in the Qur'an.
+        paint: { 'icon-opacity': ['case', ['==', ['get', 'c'], 'low'], 0.8, 1] },
+      });
+    }
+    this.o.container.dataset.prophetStars = String(stars.length);
   }
 
   /**
@@ -1244,6 +1309,19 @@ export class MapController {
       )[0];
       const place = f && this.islam.places.find((p) => p.id === f.properties.id);
       if (place) return { kind: 'focus-place', x, y, place };
+    }
+    // A star on a marked Islamic place (Muhammad's at Mecca and Medina) leaves the hover to
+    // the place, whose tooltip has its name then; the star stays in the screen-reader list.
+    if (this.stars.length && this.map.getLayer('prophet-stars')) {
+      const f = this.map.queryRenderedFeatures(
+        [
+          [x - 8, y - 8],
+          [x + 8, y + 8],
+        ],
+        { layers: ['prophet-stars'] },
+      )[0];
+      const star = f && this.stars.find((st) => st.key === f.properties.key);
+      if (star) return { kind: 'prophet-star', x, y, star };
     }
     if (this.layerShown('capitals-dot') && this.year !== null) {
       const c = this.map.queryRenderedFeatures(

@@ -204,10 +204,14 @@ const ChronicleView = memo(function ChronicleView({
   };
 
   // A profile closes when its person is no longer alive (or reigning) at the moment shown.
-  // (Focus does not close it: the panel may open someone outside the focus.)
+  // (Focus does not close it: the panel may open someone outside the focus.) Prophets with no
+  // life dates (traditional range or order only) are never "alive" at a year: theirs stays
+  // open until Back.
   const candidate = profile ? figuresById.get(profile) : undefined;
+  const undatedProphet = candidate?.kind === 'prophet' && !candidate.born && !candidate.died;
   const profileFigure =
-    candidate && (sel?.figures.some((f) => f.id === profile) || aliveAt(candidate, shownTime))
+    candidate &&
+    (undatedProphet || sel?.figures.some((f) => f.id === profile) || aliveAt(candidate, shownTime))
       ? candidate
       : undefined;
   useEffect(() => {
@@ -387,6 +391,10 @@ const ChronicleView = memo(function ChronicleView({
             polityName={polityName}
             sources={sources}
             locale={locale}
+            quranRefs={
+              data?.sacred?.find((e) => e.figure_id === profileFigure.id)?.quran_refs ?? []
+            }
+            figureName={(id) => data?.figures.find((f) => f.id === id)?.name[locale] ?? id}
             onBack={() => {
               setProfile(null);
               const target =

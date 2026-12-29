@@ -3,13 +3,20 @@
 import { useTranslations } from 'next-intl';
 import { memo, useMemo } from 'react';
 import { useLifeRange } from '@/components/chronicle/cards';
+import { useDatingText } from '@/components/figures/dating';
 import { useOpenFigure } from '@/components/figures/useOpenFigure';
 import type { Locale } from '@/i18n/routing';
 import { useChronicleData } from '@/lib/chronicle/useChronicleData';
 import type { Figure } from '@/lib/data/schema';
 import { colors } from '@/lib/design/tokens';
 import { honorificFor } from '@/lib/figures/honorific';
-import { prophetLane, rulerLane, stackLabels, type LaneItem } from '@/lib/figures/keyFigures';
+import {
+  prophetLane,
+  rulerLane,
+  stackLabels,
+  type LaneItem,
+  type OrderBand,
+} from '@/lib/figures/keyFigures';
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { useAtlas } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
@@ -20,9 +27,11 @@ import { LaneGroup } from './LaneGroup';
 
 /** Row height in px: a 17px text line over a mark line. */
 export const LANE_ROW = 24;
-export const LANE_ROWS = { prophets: 2, rulers: 3 } as const;
+export const LANE_ROWS = { prophets: 3, rulers: 3 } as const;
 const MARK_TOP = 18;
 const LABEL_PAD = 4;
+/** Spacing of traditional dots that share a midpoint (px, ≥ the 24px target size). */
+const FAN = 26;
 
 const yearPos = (y: number) => toPosition({ kind: 'year', year: y });
 
@@ -76,43 +85,96 @@ export const FigureLane = memo(function FigureLane({
   const byId = useMemo(() => new Map((data?.figures ?? []).map((f) => [f.id, f])), [data]);
   const lane = useMemo(() => {
     if (!data) return null;
-    if (kind === 'prophets') return prophetLane(data.figures);
-    return { items: rulerLane(data.figures, { polity, focus }), undated: 0 };
+    if (kind === 'prophets') return prophetLane(data.figures, data.sacred ?? []);
+    return { items: rulerLane(data.figures, { polity, focus }), undated: 0, bands: [] };
   }, [data, kind, polity, focus]);
 
   const life = useLifeRange();
-  // Prophets carry their life range in the label ("Muhammad ﷺ · c. 570–632 CE").
-  const label = (f: Figure) => {
+  const dating = useDatingText();
+  const nameOf = (f: Figure) => {
     const h = honorificFor(f);
-    const name = `${f.name[locale]}${h ? ` ${tc(`honorific.${h}`)}` : ''}`;
-    return kind === 'prophets' ? `${name} · ${life(f, locale)}` : name;
+    return `${f.name[locale]}${h ? ` ${tc(`honorific.${h}`)}` : ''}`;
+  };
+  // Prophets carry their dates in the label ("Muhammad ﷺ · c. 570–632 CE", "Mūsā · c. 1592
+  // BCE – 1201 BCE"); order-only prophets their name alone.
+  const label = (f: Figure, it?: LaneItem) => {
+    const name = nameOf(f);
+    if (kind !== 'prophets') return name;
+    if (it?.tier === 'order') return name;
+    if (it?.tier === 'traditional' && f.dating_range)
+      return `${name} · ${dating.range(f.dating_range, locale)}`;
+    return `${name} · ${life(f, locale)}`;
+  };
+  const bandLabel = (b: OrderBand) => {
+    if (b.kind === 'between') return t('orderBandBetween');
+    const first = lane?.items.find((x) => x.tier !== 'order');
+    const f = first ? byId.get(first.figureId) : undefined;
+    // The name alone (no honorific): it names a stretch of time, not the person.
+    return f ? t('orderBandBefore', { name: f.name[locale] }) : t('orderBandBetween');
   };
 
   const placed = useMemo(() => {
     if (!lane || width <= 0) return [];
+    // Traditional ranges are chosen by their midpoint dot (the faint band behind is not a
+    // button, or overlapping ranges would merge into one bar). Prophets sharing a midpoint
+    // (the patriarchs, all "2nd millennium BCE") fan out FAN px apart around it, in order.
+    const fan = new Map<number, string[]>();
+    for (const it of lane.items)
+      if (it.tier === 'traditional' && it.mid !== undefined)
+        fan.set(it.mid, [...(fan.get(it.mid) ?? []), it.id]);
     const xs = lane.items.flatMap((it) => {
       const f = byId.get(it.figureId);
       if (!f) return [];
-      const a = toViewFraction(view, yearPos(it.start)) * width;
-      const z = toViewFraction(view, yearPos(it.end)) * width;
+      const ra = toViewFraction(view, yearPos(it.start)) * width;
+      const rz = toViewFraction(view, yearPos(it.end)) * width;
+      let a = ra;
+      let z = rz;
+      let mid: number | null = null;
+      if (it.tier === 'traditional' && it.mid !== undefined) {
+        const same = fan.get(it.mid)!;
+        const k = same.indexOf(it.id);
+        mid = toViewFraction(view, yearPos(it.mid)) * width + (k - (same.length - 1) / 2) * FAN;
+        a = z = mid;
+      }
       if (z < 0 || a > width) return [];
       const m0 = Math.max(0, a);
       const m1 = Math.min(width, Math.max(z, a + 3));
-      const text = label(f);
+      const text = label(f, it);
       const lw = Math.ceil(measure(text)) + LABEL_PAD;
       // Keep the label inside the track: near the end it moves back towards the start.
       const lx = Math.max(0, Math.min(m0, width - lw));
-      return [{ it, f, text, m0, m1, lx, lw, a, z }];
+      return [{ it, f, text, m0, m1, lx, lw, a, z, mid, ra, rz }];
+    });
+    // Order-only bands: their labels take part in the stacking (a row they label is not
+    // used by a name above them), the dashed band itself is drawn behind the marks.
+    const bs = (lane.bands ?? []).flatMap((b) => {
+      const a = toViewFraction(view, yearPos(b.start)) * width;
+      const z = toViewFraction(view, yearPos(b.end)) * width;
+      if (z < 0 || a > width) return [];
+      const text = bandLabel(b);
+      const lw = Math.ceil(measure(text)) + LABEL_PAD;
+      const m0 = Math.max(0, a);
+      const m1 = Math.min(width, z);
+      return [{ b, text, m0, m1, lx: Math.max(0, Math.min(m0, width - lw)), lw }];
     });
     const stack = stackLabels(
-      xs.map((x) => ({
-        id: x.it.id,
-        x0: Math.min(x.lx, x.m0),
-        x1: x.m1,
-        labelWidth: x.lx + x.lw - Math.min(x.lx, x.m0),
-      })),
+      [
+        ...bs.map((x) => ({
+          id: x.b.id,
+          x0: x.lx,
+          x1: x.lx + x.lw,
+          labelWidth: x.lw,
+        })),
+        ...xs.map((x) => ({
+          id: x.it.id,
+          x0: Math.min(x.lx, x.m0),
+          x1: x.m1,
+          labelWidth: x.lx + x.lw - Math.min(x.lx, x.m0),
+        })),
+      ],
       rows,
     );
+    const bandUnits = bs.map((x) => ({ ...x, ...stack.get(x.b.id)! }));
     const stacked = xs.map((x) => {
       const st = stack.get(x.it.id)!;
       return {
@@ -123,18 +185,28 @@ export const FigureLane = memo(function FigureLane({
       };
     });
     // Every button at least 24px wide; narrow neighbours share a group button.
-    return hitGroups(stacked, width);
+    return { units: hitGroups(stacked, width), bandUnits };
     // label() depends on locale and messages only.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lane, byId, view, width, measure, rows, locale]);
 
   const describe = (it: LaneItem, text: string) => {
-    // Prophets' labels already carry the life range.
-    const span =
-      kind === 'prophets'
-        ? null
-        : `${formatTime({ kind: 'year', year: it.start }, locale)} – ${formatTime({ kind: 'year', year: it.end }, locale)}`;
-    const how = kind === 'prophets' ? (it.attested ? t('attested') : t('traditional')) : null;
+    if (kind === 'prophets') {
+      const f = byId.get(it.figureId);
+      if (it.tier === 'order') return `${text}, ${t('tierOrder')}. ${t('orderOnlyNote')}`;
+      if (it.tier === 'traditional' && f?.dating_range)
+        return `${text}, ${t('tierTraditional')}. ${dating.detail(
+          f.dating_range,
+          locale,
+          (id: string) => {
+            const g = byId.get(id);
+            return g ? nameOf(g) : id;
+          },
+        )}`;
+      return `${text}, ${t('attested')}`;
+    }
+    const span = `${formatTime({ kind: 'year', year: it.start }, locale)} – ${formatTime({ kind: 'year', year: it.end }, locale)}`;
+    const how = null;
     const where =
       kind === 'rulers' && it.polityId
         ? (() => {
@@ -146,7 +218,9 @@ export const FigureLane = memo(function FigureLane({
   };
 
   const title = kind === 'prophets' ? t('prophets') : null;
-  const empty = lane && !placed.length;
+  const units = Array.isArray(placed) ? placed : placed.units;
+  const bandUnits = Array.isArray(placed) ? [] : placed.bandUnits;
+  const empty = lane && !units.length;
 
   return (
     <div className="relative" data-testid={`lane-${kind}`}>
@@ -164,7 +238,35 @@ export const FigureLane = memo(function FigureLane({
         aria-label={title ?? undefined}
         data-undated={lane?.undated ?? 0}
       >
-        {placed.map((unit) => {
+        {bandUnits.map((x) => (
+          <li
+            key={x.b.id}
+            className="pointer-events-none absolute inset-y-0"
+            style={{ insetInlineStart: x.m0, width: Math.max(2, x.m1 - x.m0) }}
+            data-order-band={x.b.kind}
+            data-members={x.b.members.join(' ')}
+            title={`${x.text}. ${t('orderOnlyNote')}`}
+          >
+            <span
+              aria-hidden="true"
+              className="absolute inset-x-0 border-y border-dashed border-gold/60 bg-gold/5"
+              style={{ top: MARK_TOP - 5, bottom: 2 }}
+            />
+            {x.label ? (
+              <span
+                className="t-caption absolute leading-[17px] whitespace-nowrap text-(--fg-muted)"
+                style={{ insetInlineStart: x.lx - x.m0, top: x.row * LANE_ROW }}
+                data-lane-label
+                data-row={x.row}
+              >
+                {x.text}
+              </span>
+            ) : (
+              <span className="sr-only">{x.text}</span>
+            )}
+          </li>
+        ))}
+        {units.map((unit) => {
           if (unit.items.length > 1)
             return (
               <LaneGroup
@@ -179,8 +281,9 @@ export const FigureLane = memo(function FigureLane({
                         ? colors[meta?.polities[x.it.polityId]?.[2] ?? 'gold']
                         : colors.goldBright,
                     name: describe(x.it, x.text),
-                    p0: yearPos(x.it.start),
-                    p1: yearPos(x.it.end),
+                    // Traditional ranges: the midpoint (the band is drawn apart).
+                    p0: yearPos(x.it.mid ?? x.it.start),
+                    p1: yearPos(x.it.mid ?? x.it.end),
                   })),
                 }}
                 rowHeight={LANE_ROW}
@@ -209,8 +312,12 @@ export const FigureLane = memo(function FigureLane({
                 type="button"
                 className="group absolute inset-0"
                 aria-label={name}
-                title={p.label ? undefined : name}
-                onClick={() => open(p.f, p.it.start)}
+                title={p.label && kind !== 'prophets' ? undefined : name}
+                onClick={() =>
+                  // Order only: no date to move to. Traditional: the middle of the range.
+                  p.it.tier === 'order' ? open(p.f) : open(p.f, p.it.mid ?? p.it.start)
+                }
+                data-tier={p.it.tier}
                 data-lane-item={p.it.figureId}
               >
                 {p.label ? (
@@ -233,6 +340,46 @@ export const FigureLane = memo(function FigureLane({
                       width: p.m1 - p.m0,
                       top: MARK_TOP,
                       backgroundColor: color,
+                    }}
+                  />
+                ) : p.it.tier === 'traditional' ? (
+                  <>
+                    {/* Faint band for the range, hollow dot at its midpoint. */}
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute h-1.5 opacity-25"
+                      style={{
+                        insetInlineStart: Math.max(0, p.ra) - x0,
+                        width: Math.max(2, Math.min(width, p.rz) - Math.max(0, p.ra)),
+                        top: MARK_TOP + 0.5,
+                        backgroundColor: color,
+                      }}
+                      data-range-band
+                    />
+                    {p.mid !== null && p.mid >= 0 && p.mid <= width ? (
+                      <span
+                        aria-hidden="true"
+                        data-attested="false"
+                        className="fx-tick absolute size-2 -translate-x-1/2 rounded-full border rtl:translate-x-1/2"
+                        style={{
+                          insetInlineStart: p.mid - x0,
+                          top: MARK_TOP - 0.5,
+                          borderColor: color,
+                          backgroundColor: colors.obsidian,
+                        }}
+                      />
+                    ) : null}
+                  </>
+                ) : p.it.tier === 'order' ? (
+                  <span
+                    aria-hidden="true"
+                    data-attested="false"
+                    className="fx-tick absolute size-2 -translate-x-1/2 rounded-full border border-dashed rtl:translate-x-1/2"
+                    style={{
+                      insetInlineStart: p.a - x0,
+                      top: MARK_TOP - 0.5,
+                      borderColor: color,
+                      backgroundColor: colors.obsidian,
                     }}
                   />
                 ) : (
@@ -273,3 +420,41 @@ export const FigureLane = memo(function FigureLane({
     </div>
   );
 });
+
+/**
+ * Key to the Prophets lane (one wrapping line under the lanes): filled = historical, hollow +
+ * band = traditional range, dashed band = order only. Shown only when the lane has prophets.
+ */
+export function ProphetLegend() {
+  const t = useTranslations('figures.lanes');
+  const data = useChronicleData();
+  if (!data?.figures.some((f) => f.kind === 'prophet')) return null;
+  const dot = 'inline-block size-2 rounded-full border border-gold-bright align-middle';
+  return (
+    <p
+      className="t-caption mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-(--fg-muted)"
+      data-testid="prophet-legend"
+      aria-label={t('legendLabel')}
+    >
+      <span className="font-semibold">{t('prophets')}:</span>
+      <span className="inline-flex items-center gap-1.5">
+        <span aria-hidden="true" className={`${dot} bg-gold-bright`} />
+        {t('legendHistorical')}
+      </span>
+      <span className="inline-flex items-center gap-1.5">
+        <span aria-hidden="true" className="relative inline-block h-2 w-5 align-middle">
+          <span className="absolute inset-y-0.5 inset-x-0 bg-gold-bright opacity-30" />
+          <span className={`${dot} absolute start-1.5 top-0 bg-obsidian`} />
+        </span>
+        {t('legendTraditional')}
+      </span>
+      <span className="inline-flex items-center gap-1.5">
+        <span
+          aria-hidden="true"
+          className="inline-block h-2.5 w-5 border-y border-dashed border-gold/60 bg-gold/5 align-middle"
+        />
+        {t('legendOrder')}
+      </span>
+    </p>
+  );
+}

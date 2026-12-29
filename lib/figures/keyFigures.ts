@@ -3,9 +3,9 @@
  * belongs to then, and the Prophets / Rulers timeline lanes (items and non-overlapping label
  * rows). Pure and client-safe (type imports only).
  */
-import { lifeRange, reigningAt, yearsAgoOf } from '@/lib/chronicle/select';
+import { lifeRange, reigningAt, yearsAgoOf, type SacredRef } from '@/lib/chronicle/select';
 import type { Figure } from '@/lib/data/schema';
-import type { TimePoint } from '@/lib/time/types';
+import { MIN_YEAR, type TimePoint } from '@/lib/time/types';
 import type { FocusMode } from '@/lib/url/state';
 
 export const FIGURE_FILTERS = ['all', 'prophets', 'rulers', 'scholars'] as const;
@@ -90,29 +90,148 @@ export interface LaneItem {
   attested: boolean;
   /** Rulers: the polity of the reign. */
   polityId?: string;
+  /** Prophets: how the item is dated (prophetLane). */
+  tier?: ProphetTier;
+  /** Traditional range: the midpoint, where the hollow dot sits. */
+  mid?: number;
+  /** Order only: the band it is placed in. */
+  band?: string;
 }
 
-/** Prophets with at least one dated year; the undated are counted, never placed by guess. */
-export function prophetLane(figures: readonly Figure[]): { items: LaneItem[]; undated: number } {
+/**
+ * Prophets lane, three tiers, never presented as historical fact:
+ * - historical (`born`/`died`, Muhammad ﷺ): a line with filled dots;
+ * - traditional (`dating_range` from cited sources): a faint band with a hollow dot at its
+ *   midpoint (`mid`);
+ * - order only (`dating: 'unknown'`): no date in any source. Placed evenly, in Ibn Kathīr's
+ *   order (the sacred sequence), inside a labelled band: before the first dated prophet the
+ *   band runs from 5000 BCE to that prophet's range ("Before Ibrāhīm"); later, from the
+ *   midpoint of the dated prophet before to the earliest midpoint of a dated prophet after it
+ *   in the order. The position shows order only.
+ * Only prophets the Qur'an names (sacred entries with basis 'quran') are placed by order.
+ */
+export type ProphetTier = 'historical' | 'traditional' | 'order';
+
+export interface OrderBand {
+  id: string;
+  start: number;
+  end: number;
+  /** 'before-first': before the first dated prophet (Ibrāhīm); 'between': any other run. */
+  kind: 'before-first' | 'between';
+  members: string[];
+}
+
+export function prophetLane(
+  figures: readonly Figure[],
+  sacred: readonly SacredRef[] = [],
+): { items: LaneItem[]; undated: number; bands: OrderBand[] } {
   const prophets = figures.filter((f) => f.kind === 'prophet');
-  const items: LaneItem[] = [];
+  const items = new Map<string, LaneItem>();
   for (const f of prophets) {
     const b = f.born && 'year' in f.born ? f.born.year : null;
     const d = f.died && 'year' in f.died ? f.died.year : null;
-    if (b === null && d === null) continue;
-    items.push({
-      id: f.id,
-      figureId: f.id,
-      start: b ?? d!,
-      end: d ?? b!,
-      attested: f.dating !== 'traditional',
-    });
+    if (b !== null || d !== null) {
+      items.set(f.id, {
+        id: f.id,
+        figureId: f.id,
+        start: b ?? d!,
+        end: d ?? b!,
+        attested: f.dating !== 'traditional',
+        tier: 'historical',
+      });
+    } else if (f.dating === 'traditional' && f.dating_range) {
+      const r = f.dating_range;
+      items.set(f.id, {
+        id: f.id,
+        figureId: f.id,
+        start: r.start,
+        end: r.end,
+        attested: false,
+        tier: 'traditional',
+        mid: nonZero(Math.round((r.start + r.end) / 2)),
+      });
+    }
   }
+
+  // Order only: runs of undated prophets in the sacred order, between dated anchors.
+  const byId = new Map(prophets.map((f) => [f.id, f]));
+  const order = [...sacred]
+    .filter((e) => e.basis === 'quran' && byId.has(e.figure_id))
+    .sort((a, z) => a.order - z.order)
+    .map((e) => e.figure_id);
+  const anchor = (id: string) => {
+    const it = items.get(id);
+    return it ? (it.mid ?? it.start) : null;
+  };
+  const bands: OrderBand[] = [];
+  const placed: LaneItem[] = [];
+  for (let i = 0; i < order.length;) {
+    if (items.has(order[i]!) || byId.get(order[i]!)?.dating !== 'unknown') {
+      i++;
+      continue;
+    }
+    let j = i;
+    while (j < order.length && !items.has(order[j]!) && byId.get(order[j]!)?.dating === 'unknown')
+      j++;
+    const run = order.slice(i, j);
+    const prev =
+      [...order.slice(0, i)]
+        .reverse()
+        .map(anchor)
+        .find((x) => x !== null) ?? null;
+    const nextId = order.slice(j).find((id) => items.has(id));
+    const next = nextId ? items.get(nextId)! : null;
+    const start = prev ?? MIN_YEAR;
+    // Ibn Kathīr's order is not strictly chronological (Yūnus before Mūsā): the band ends at
+    // the earliest later-ordered prophet who comes after its start.
+    const later = order
+      .slice(j)
+      .map(anchor)
+      .filter((x): x is number => x !== null && (prev === null || x > prev));
+    const end = prev === null ? (next?.start ?? null) : later.length ? Math.min(...later) : null;
+    if (end !== null && end - start > run.length + 1) {
+      const id = `order-${run[0]}`;
+      bands.push({
+        id,
+        start,
+        end,
+        kind: prev === null ? 'before-first' : 'between',
+        members: run,
+      });
+      run.forEach((fid, k) => {
+        const y = nonZero(Math.round(start + ((k + 0.5) * (end - start)) / run.length));
+        placed.push({
+          id: fid,
+          figureId: fid,
+          start: y,
+          end: y,
+          attested: false,
+          tier: 'order',
+          band: id,
+        });
+      });
+    }
+    i = j;
+  }
+
+  const all = [...items.values(), ...placed];
   return {
-    items: items.sort((a, z) => a.start - z.start),
-    undated: prophets.length - items.length,
+    // Ties (the same midpoint) keep Ibn Kathīr's order.
+    items: all.sort(
+      (a, z) =>
+        (a.mid ?? a.start) - (z.mid ?? z.start) ||
+        rank(order, a.figureId) - rank(order, z.figureId),
+    ),
+    undated: prophets.length - all.length,
+    bands,
   };
 }
+
+const nonZero = (y: number) => (y === 0 ? 1 : y);
+const rank = (order: string[], id: string) => {
+  const i = order.indexOf(id);
+  return i < 0 ? order.length : i;
+};
 
 /**
  * Reign bars: the selected polity's rulers; with no polity, Muslim rulers in Islamic focus,

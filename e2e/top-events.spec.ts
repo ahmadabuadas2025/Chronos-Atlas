@@ -81,11 +81,34 @@ test('no layout shift: the map keeps its size while the window changes and plays
   expect(label).not.toBe('117 CE'); // time moved
   expect(await page.locator('#map-stage').boundingBox()).toEqual(before);
   expect(await page.getByTestId('timeline').boundingBox()).toEqual(timeline);
-  // The empty window keeps the same height.
-  const height = (await page.getByTestId('top-events').boundingBox())!.height;
+});
+
+test('an empty window collapses to one line; the map never changes size', async ({ page }) => {
+  await page.goto('/en?t=117');
+  await ready(page);
+  await expect(page.getByTestId('top-events')).toHaveAttribute('data-collapsed', 'false');
+  const map = await page.locator('#map-stage').boundingBox();
+  const full = (await page.getByTestId('top-events').boundingBox())!.height;
+  const page0 = await page.evaluate(() => document.querySelector('main')!.scrollHeight);
+  // Same page, a moment without published events: one line, the freed height goes to the
+  // spacer at the end of the column, so nothing above moves.
   await page.goto('/en?t=-4000');
-  await expect(page.getByTestId('top-events-empty')).toBeVisible({ timeout: 30_000 });
-  expect((await page.getByTestId('top-events').boundingBox())!.height).toBe(height);
+  await expect(page.getByTestId('timeline')).toHaveAttribute('data-hydrated', 'true', {
+    timeout: 30_000,
+  });
+  const box = page.getByTestId('top-events');
+  await expect(box).toHaveAttribute('data-collapsed', 'true', { timeout: 30_000 });
+  await expect(page.getByTestId('top-events-empty')).toHaveText(
+    'No published events in this window.',
+  );
+  await expect.poll(async () => (await box.boundingBox())!.height).toBeLessThan(full / 3);
+  expect(await page.locator('#map-stage').boundingBox()).toEqual(map);
+  expect(await page.evaluate(() => document.querySelector('main')!.scrollHeight)).toBe(page0);
+  // One line: the message never wraps.
+  const line = await page
+    .getByTestId('top-events-empty')
+    .evaluate((e) => e.getClientRects().length);
+  expect(line).toBe(1);
 });
 
 test('Islamic focus: the range adds the Hijri years it overlaps', async ({ page }) => {

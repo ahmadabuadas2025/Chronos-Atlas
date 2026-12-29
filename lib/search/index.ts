@@ -35,8 +35,7 @@ export interface SearchFigure {
 }
 
 export type SearchHit =
-  | { kind: 'figure'; id: string; score: number }
-  | { kind: 'place'; key: string; score: number };
+  { kind: 'figure'; id: string; score: number } | { kind: 'place'; key: string; score: number };
 
 interface Entry {
   hit: { kind: 'figure'; id: string } | { kind: 'place'; key: string };

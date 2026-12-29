@@ -229,6 +229,54 @@ export function validateDataset(
         `figures/${f.id}: names carry no honorific; the UI derives it (lib/figures/honorific.ts)`,
       );
   }
+  // Dating tiers and traditional places (lib/data/schema.ts datingRange, traditionalPlace).
+  for (const f of data.figures) {
+    const at = `figures/${f.id}`;
+    const r = f.dating_range;
+    if (f.dating === 'unknown' && (f.born || f.died || r))
+      errors.push(`${at}: dating 'unknown' has no dates and no dating_range`);
+    if (r && f.dating !== 'traditional')
+      errors.push(`${at}: a dating_range is only for dating 'traditional'`);
+    if (r && r.start > r.end) errors.push(`${at}: dating_range start is after its end`);
+    if (r && !r.views.length && !r.via)
+      errors.push(`${at}: a dating_range needs views or a relative (via)`);
+    if (r && r.views.length && r.via)
+      errors.push(`${at}: a dating_range has either its own views or a relative (via), not both`);
+    if (r && r.views.length) {
+      const lo = Math.min(...r.views.map((v) => v.start));
+      const hi = Math.max(...r.views.map((v) => v.end));
+      if (r.start !== lo || r.end !== hi)
+        errors.push(`${at}: dating_range ${r.start}..${r.end} must cover its views (${lo}..${hi})`);
+    }
+    if (r?.via) {
+      const rel = figById.get(r.via.figure_id)?.dating_range;
+      if (!rel) errors.push(`${at}: dated via ${r.via.figure_id}, who has no dating_range`);
+      else if (rel.start !== r.start || rel.end !== r.end)
+        errors.push(
+          `${at}: dated via ${r.via.figure_id}, so its range is ${rel.start}..${rel.end}`,
+        );
+    }
+    const used = [
+      ...(r?.views.map((v) => v.source_id) ?? []),
+      ...(r?.via ? [r.via.source_id] : []),
+      ...f.traditional_places.map((p) => p.source_id),
+    ];
+    for (const id of used)
+      if (!f.source_ids.includes(id)) errors.push(`${at}: cites ${id}, missing from source_ids`);
+    const ids = new Set<string>();
+    for (const p of f.traditional_places) {
+      if (ids.has(p.id)) errors.push(`${at}: place ${p.id} twice`);
+      ids.add(p.id);
+      if (p.basis === 'quran' && (!p.quran_refs.length || p.certainty !== 'medium'))
+        errors.push(
+          `${at}: place ${p.id} named in the Qur'an needs quran_refs and medium certainty`,
+        );
+      if (p.basis === 'tradition' && p.certainty !== 'low')
+        errors.push(`${at}: place ${p.id} from tradition only is low certainty`);
+      if (p.coords.wikidata.length === 2 && !p.note)
+        errors.push(`${at}: place ${p.id} at a midpoint needs a note saying so`);
+    }
+  }
   for (const im of data.images)
     if (im.subject.kind === 'figure' && noImage(figById.get(im.subject.id)))
       errors.push(`images/${im.id}: depicts ${im.subject.id}, a prophet or companion`);

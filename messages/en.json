@@ -111,7 +111,11 @@
     "summaryRuling": "Ruling the country now: {names}.",
     "summarySelected": "Selected: {name}.",
     "effectsReduced": "Effects reduced for smoothness",
-    "effectsRestore": "Turn effects back on"
+    "effectsRestore": "Turn effects back on",
+    "prophetStars": "Traditional locations of prophets",
+    "prophetStar": "Traditional location",
+    "starQuran": "Named in the Qur'an ({refs})",
+    "starTradition": "Tradition only: {source}, {locator}"
   },
   "stats": {
     "label": "Key statistics",
@@ -593,8 +597,46 @@
       "rulersIslam": "Muslim rulers",
       "attested": "historical dates",
       "traditional": "traditional dates",
-      "noProphets": "No prophets with dates in the published data; undated ones are not placed.",
-      "noRulers": "No dated reigns in the published data for this selection."
+      "noProphets": "No prophets in the published data.",
+      "noRulers": "No dated reigns in the published data for this selection.",
+      "tierTraditional": "traditional range, not a historical date",
+      "tierOrder": "order only, dates unknown",
+      "orderOnlyNote": "Position shows order only; scripture gives no date.",
+      "orderBandBefore": "Before {name} — dates unknown",
+      "orderBandBetween": "Order only — dates unknown",
+      "legendHistorical": "historical",
+      "legendTraditional": "traditional range",
+      "legendOrder": "order only",
+      "legendLabel": "Prophets lane key"
+    },
+    "dating": {
+      "circa": "c. {range}",
+      "onEarth": "on earth c. {range}",
+      "traditions": {
+        "scholarly": "modern scholarship",
+        "biblical": "biblical chronology",
+        "jewish": "Jewish tradition",
+        "christian": "Christian chronology"
+      },
+      "via": {
+        "son": "dated through his father {name}",
+        "father": "dated through his son {name}",
+        "brother": "dated through his brother {name}",
+        "nephew": "dated through his uncle {name}",
+        "identified": "dated through {name}, on one identification"
+      },
+      "tier": "Dating",
+      "tiers": {
+        "historical": "historical",
+        "traditional": "traditional range (approximate, from the sources below)",
+        "unknown": "order only: no source gives a date"
+      },
+      "views": "Views",
+      "places": "Traditional locations",
+      "certainty": {
+        "medium": "named in the Qur'an",
+        "low": "tradition only"
+      }
     }
   },
   "topEvents": {
