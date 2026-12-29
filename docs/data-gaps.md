@@ -169,6 +169,13 @@ owner approves it in /review.
   Islamic place (Mecca, Medina) the hover belongs to the place; the star stays in the
   screen-reader list.
 
+## Deep-time scenes: the cosmos (2026-12-29)
+
+- Stage dates come from the quoted sources in `data/deep_time_stages.json`: Big Bang 13.787 ± 0.020 bn years ago (Planck 2018, Table 2); first light 380,000 years after it (ESA, Planck 2013); the dark ages (NASA, Webb "Early Universe"); the first stars; the first galaxies (about 280 million years after the Big Bang, NASA; luminous galaxies by 300 million, Carniani et al. 2024); the Milky Way's old disk from about 13 bn years ago (Xiang & Rix 2022); the Solar System's first solids 4.567 bn years ago (Connelly et al. 2012).
+- **First stars**: the brief suggested ~100–200 million years after the Big Bang; no source we could quote gives that. NASA says the date is not known ("after … Recombination … and before the oldest-known galaxies existed (less than 300 million years after the big bang)") and places Cosmic Dawn from about 50 million years. The stage starts there, ranges from first light to 300 million years, certainty low.
+- The Sun's stage begins with the first solids (4.567 bn years ago); the collapse of the gas cloud before it is drawn but not dated (no sourced date).
+- The pictures are illustrations of each caption, not measurements (particle layouts in `components/deepTime/scenes/cosmosModel.ts`).
+
 ## Needs human review (included as drafts)
 
 - **All religious records** (9 events, 15 figures, 3 documents, 9 sacred-lane entries) are

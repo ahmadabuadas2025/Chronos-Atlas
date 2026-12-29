@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 1 of 565 reviewed
-- Data strings: 1 of 3810 reviewed
+- UI strings: 1 of 583 reviewed
+- Data strings: 1 of 3825 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -445,6 +445,7 @@ sets the entry back to unreviewed.
 | `review.tables.images` | Images | الصور |  |
 | `review.tables.polities` | Polities | الكيانات السياسية |  |
 | `review.tables.country_periods` | Country periods | فترات الدول |  |
+| `review.tables.deep_time_stages` | Deep-time stages | مراحل الزمن السحيق | Needs translation. |
 | `review.statuses.draft` | Draft | مسودة |  |
 | `review.statuses.agent_verified` | AI-verified | تحقّق آلي |  |
 | `review.statuses.verified` | Verified | متحقق منه |  |
@@ -579,6 +580,23 @@ sets the entry back to unreviewed.
 | `seo.ogRuling` | Ruled by | تحت حكم |  |
 | `seo.ogPopulation` | World population | سكان العالم |  |
 | `seo.ogPopulationValue` | about {n} million | نحو {n} مليون | Needs translation. |
+| `deepScenes.label` | Deep-time scene | مشهد الزمن السحيق | Needs translation. |
+| `deepScenes.scenes.cosmos` | The cosmos | الكون | Needs translation. |
+| `deepScenes.scenes.earth-forming` | Earth forming | تشكّل الأرض | Needs translation. |
+| `deepScenes.scenes.changing-earth` | The changing Earth | الأرض المتغيّرة | Needs translation. |
+| `deepScenes.stageLabel` | {scene} · {time} | {scene} · {time} | Needs translation. |
+| `deepScenes.previous` | Previous stage | المرحلة السابقة | Needs translation. |
+| `deepScenes.next` | Next stage | المرحلة التالية | Needs translation. |
+| `deepScenes.stageOf` | Stage {n} of {count} | المرحلة {n} من {count} | Needs translation. |
+| `deepScenes.range` | Range: {range} | المدى: {range} | Needs translation. |
+| `deepScenes.sources` | Sources and quotes | المصادر والاقتباسات | Needs translation. |
+| `deepScenes.loading` | Loading the scene… | جارٍ تحميل المشهد… | Needs translation. |
+| `deepScenes.noWebgl` | This scene needs WebGL, which is not available here. The caption and its sources are below. | يحتاج هذا المشهد إلى WebGL، وهو غير متاح هنا. التعليق ومصادره أدناه. | Needs translation. |
+| `deepScenes.still` | Still image: animations are off. | صورة ثابتة: الحركة متوقفة. | Needs translation. |
+| `deepScenes.inDevelopment` | The Earth scenes (4.6 billion years ago to 10,000 BCE) are not built yet. The cosmos scene ends with the Sun. | مشاهد الأرض (من ٤٫٦ مليار سنة مضت إلى ١٠٬٠٠٠ ق.م) لم تُبنَ بعد. ينتهي مشهد الكون بالشمس. | Needs translation. |
+| `deepScenes.view` | Show | عرض | Needs translation. |
+| `deepScenes.viewScene` | Scene | المشهد | Needs translation. |
+| `deepScenes.viewScale` | Scale | المقياس | Needs translation. |
 
 ## Data strings (data/*.json; key = table/id field)
 
@@ -4394,3 +4412,18 @@ sets the entry back to unreviewed.
 | `stories/rise-of-islam title` | Rise of Islam, 610–750 | صعود الإسلام، ٦١٠–٧٥٠ |  |
 | `stories/age-of-dinosaurs title` | Age of Dinosaurs | عصر الديناصورات |  |
 | `stories/out-of-africa title` | Out of Africa | الخروج من أفريقيا |  |
+| `stories/the-cosmos title` | From the Big Bang to the Sun | من الانفجار العظيم إلى الشمس |  |
+| `deep_time_stages/cosmos-big-bang title` | Big Bang and expansion | الانفجار العظيم والتمدّد |  |
+| `deep_time_stages/cosmos-big-bang caption` | The universe begins 13.787 billion years ago (± 20 million years), as measured from the cosmic microwave background, and expands. | يبدأ الكون قبل ١٣٫٧٨٧ مليار سنة (± ٢٠ مليون سنة)، بحسب قياسات إشعاع الخلفية الكونية الميكروي، ثم يتمدّد. |  |
+| `deep_time_stages/cosmos-first-light title` | First light | الضوء الأول |  |
+| `deep_time_stages/cosmos-first-light caption` | About 380,000 years after the Big Bang, protons and electrons join to form hydrogen atoms and light is set free: the universe becomes transparent. That light is still on the sky as the cosmic microwave background. | بعد نحو ٣٨٠٬٠٠٠ سنة من الانفجار العظيم تتّحد البروتونات والإلكترونات في ذرات هيدروجين فيتحرّر الضوء: يصبح الكون شفافًا. وما زال ذلك الضوء في السماء إشعاعًا كونيًا ميكرويًا. |  |
+| `deep_time_stages/cosmos-dark-ages title` | The dark ages | العصور المظلمة |  |
+| `deep_time_stages/cosmos-dark-ages caption` | After the universe became transparent and before the first stars formed, there were no sources of light: the cosmic dark ages. | بعد أن صار الكون شفافًا وقبل أن تتشكّل النجوم الأولى لم يكن فيه مصدر للضوء: إنها العصور المظلمة الكونية. |  |
+| `deep_time_stages/cosmos-first-stars title` | The first stars | النجوم الأولى |  |
+| `deep_time_stages/cosmos-first-stars caption` | When the first stars began to shine is not known: after the universe became transparent and before the oldest-known galaxies, less than 300 million years after the Big Bang. "Cosmic Dawn" is placed from about 50 million years after it. Their light ended the dark ages. | لا يُعرف متى بدأت النجوم الأولى تتألّق: بعد أن صار الكون شفافًا وقبل أقدم المجرّات المعروفة، أي قبل مرور ٣٠٠ مليون سنة على الانفجار العظيم. ويُؤرَّخ «الفجر الكوني» من نحو ٥٠ مليون سنة بعده. وبضوئها انتهت العصور المظلمة. |  |
+| `deep_time_stages/cosmos-first-galaxies title` | The first galaxies | المجرّات الأولى |  |
+| `deep_time_stages/cosmos-first-galaxies caption` | The most distant galaxy confirmed so far existed about 280 million years after the Big Bang; luminous galaxies were already in place 300 million years after it. | أبعد مجرّة مؤكَّدة حتى الآن كانت قائمة بعد نحو ٢٨٠ مليون سنة من الانفجار العظيم، وكانت مجرّات ساطعة قد تكوّنت بعده بـ٣٠٠ مليون سنة. |  |
+| `deep_time_stages/cosmos-milky-way title` | The Milky Way | درب التبّانة |  |
+| `deep_time_stages/cosmos-milky-way caption` | The old (thick) disk of our galaxy started to form about 13 billion years ago, 0.8 billion years after the Big Bang; most of its stars formed around 11 billion years ago. | بدأ القرص القديم (السميك) لمجرّتنا يتشكّل قبل نحو ١٣ مليار سنة، أي بعد ٠٫٨ مليار سنة من الانفجار العظيم، وتشكّل معظم نجومه قبل نحو ١١ مليار سنة. |  |
+| `deep_time_stages/cosmos-sun title` | The Sun and its disk | الشمس وقرصها |  |
+| `deep_time_stages/cosmos-sun caption` | The first solids of the Solar System formed in the disk around the young Sun 4.567 billion years ago. | تشكّلت أولى المواد الصلبة في المجموعة الشمسية داخل القرص المحيط بالشمس الفتيّة قبل ٤٫٥٦٧ مليار سنة. |  |

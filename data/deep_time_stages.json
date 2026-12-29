@@ -1,0 +1,282 @@
+[
+  {
+    "moment": false,
+    "id": "cosmos-big-bang",
+    "scene": "cosmos",
+    "start": {
+      "ago": 13787000000,
+      "earliest": 13807000000,
+      "latest": 13767000000
+    },
+    "title": {
+      "en": "Big Bang and expansion",
+      "ar": "الانفجار العظيم والتمدّد",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "The universe begins 13.787 billion years ago (± 20 million years), as measured from the cosmic microwave background, and expands.",
+      "ar": "يبدأ الكون قبل ١٣٫٧٨٧ مليار سنة (± ٢٠ مليون سنة)، بحسب قياسات إشعاع الخلفية الكونية الميكروي، ثم يتمدّد.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "planck-2018",
+        "locator": "Table 2, Age [Gyr], TT,TE,EE+lowE+lensing+BAO",
+        "quote": "Age [Gyr] . . . . . . . 13 .787 ±0.020"
+      }
+    ],
+    "certainty": "high",
+    "source_ids": [
+      "planck-2018"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "moment": true,
+    "id": "cosmos-first-light",
+    "scene": "cosmos",
+    "start": {
+      "ago": 13786620000
+    },
+    "title": {
+      "en": "First light",
+      "ar": "الضوء الأول",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "About 380,000 years after the Big Bang, protons and electrons join to form hydrogen atoms and light is set free: the universe becomes transparent. That light is still on the sky as the cosmic microwave background.",
+      "ar": "بعد نحو ٣٨٠٬٠٠٠ سنة من الانفجار العظيم تتّحد البروتونات والإلكترونات في ذرات هيدروجين فيتحرّر الضوء: يصبح الكون شفافًا. وما زال ذلك الضوء في السماء إشعاعًا كونيًا ميكرويًا.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "esa-planck-2013",
+        "locator": null,
+        "quote": "imprinted on the sky when it was just 380 000 years old."
+      },
+      {
+        "source_id": "esa-planck-2013",
+        "locator": null,
+        "quote": "When the protons and electrons joined to form hydrogen atoms, the light was set free."
+      }
+    ],
+    "certainty": "high",
+    "source_ids": [
+      "esa-planck-2013"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "moment": false,
+    "id": "cosmos-dark-ages",
+    "scene": "cosmos",
+    "start": {
+      "ago": 13786620000
+    },
+    "title": {
+      "en": "The dark ages",
+      "ar": "العصور المظلمة",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "After the universe became transparent and before the first stars formed, there were no sources of light: the cosmic dark ages.",
+      "ar": "بعد أن صار الكون شفافًا وقبل أن تتشكّل النجوم الأولى لم يكن فيه مصدر للضوء: إنها العصور المظلمة الكونية.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "nasa-webb-early-universe",
+        "locator": null,
+        "quote": "Following this are the cosmic dark ages - a period of time after the Universe became transparent but before the first stars formed."
+      },
+      {
+        "source_id": "nasa-webb-early-universe",
+        "locator": null,
+        "quote": "a period characterized by the absence of discrete sources of light"
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "nasa-webb-early-universe"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "moment": false,
+    "id": "cosmos-first-stars",
+    "scene": "cosmos",
+    "start": {
+      "ago": 13737000000,
+      "earliest": 13786620000,
+      "latest": 13487000000
+    },
+    "title": {
+      "en": "The first stars",
+      "ar": "النجوم الأولى",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "When the first stars began to shine is not known: after the universe became transparent and before the oldest-known galaxies, less than 300 million years after the Big Bang. \"Cosmic Dawn\" is placed from about 50 million years after it. Their light ended the dark ages.",
+      "ar": "لا يُعرف متى بدأت النجوم الأولى تتألّق: بعد أن صار الكون شفافًا وقبل أقدم المجرّات المعروفة، أي قبل مرور ٣٠٠ مليون سنة على الانفجار العظيم. ويُؤرَّخ «الفجر الكوني» من نحو ٥٠ مليون سنة بعده. وبضوئها انتهت العصور المظلمة.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "nasa-webb-early-universe",
+        "locator": null,
+        "quote": "Although we are not sure exactly when the first stars began to shine, we know that they must have formed sometime after the era of Recombination, when hydrogen and helium atoms formed (380,000 years after the big bang), and before the oldest-known galaxies existed (less than 300 million years after the big bang)."
+      },
+      {
+        "source_id": "nasa-webb-early-universe",
+        "locator": null,
+        "quote": "\"Cosmic Dawn,\" a period from approximately 50 million years to one billion years after the big bang."
+      },
+      {
+        "source_id": "nasa-webb-early-universe",
+        "locator": null,
+        "quote": "When the first stars formed, it ended the dark ages, and started the next epoch in our universe."
+      }
+    ],
+    "certainty": "low",
+    "source_ids": [
+      "nasa-webb-early-universe"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "moment": false,
+    "id": "cosmos-first-galaxies",
+    "scene": "cosmos",
+    "start": {
+      "ago": 13507000000
+    },
+    "title": {
+      "en": "The first galaxies",
+      "ar": "المجرّات الأولى",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "The most distant galaxy confirmed so far existed about 280 million years after the Big Bang; luminous galaxies were already in place 300 million years after it.",
+      "ar": "أبعد مجرّة مؤكَّدة حتى الآن كانت قائمة بعد نحو ٢٨٠ مليون سنة من الانفجار العظيم، وكانت مجرّات ساطعة قد تكوّنت بعده بـ٣٠٠ مليون سنة.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "nasa-webb-early-universe",
+        "locator": null,
+        "quote": "placing the galaxy as existing about 280 million years after the big bang."
+      },
+      {
+        "source_id": "carniani-2024",
+        "locator": "abstract",
+        "quote": "This discovery proves that luminous galaxies were already in place 300 million years after the Big Bang"
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "nasa-webb-early-universe",
+      "carniani-2024"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "moment": false,
+    "id": "cosmos-milky-way",
+    "scene": "cosmos",
+    "start": {
+      "ago": 13000000000
+    },
+    "title": {
+      "en": "The Milky Way",
+      "ar": "درب التبّانة",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "The old (thick) disk of our galaxy started to form about 13 billion years ago, 0.8 billion years after the Big Bang; most of its stars formed around 11 billion years ago.",
+      "ar": "بدأ القرص القديم (السميك) لمجرّتنا يتشكّل قبل نحو ١٣ مليار سنة، أي بعد ٠٫٨ مليار سنة من الانفجار العظيم، وتشكّل معظم نجومه قبل نحو ١١ مليار سنة.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "xiang-2022",
+        "locator": "abstract",
+        "quote": "Our results indicate that the formation of the Galaxy’s old (thick) disk started approximately 13 Gyr ago, only 0.8 Gyr after the Big Bang"
+      },
+      {
+        "source_id": "xiang-2022",
+        "locator": "abstract",
+        "quote": "Most of these stars formed around 11 Gyr ago"
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "xiang-2022"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "moment": false,
+    "id": "cosmos-sun",
+    "scene": "cosmos",
+    "start": {
+      "ago": 4567300000,
+      "earliest": 4567460000,
+      "latest": 4567140000
+    },
+    "title": {
+      "en": "The Sun and its disk",
+      "ar": "الشمس وقرصها",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "The first solids of the Solar System formed in the disk around the young Sun 4.567 billion years ago.",
+      "ar": "تشكّلت أولى المواد الصلبة في المجموعة الشمسية داخل القرص المحيط بالشمس الفتيّة قبل ٤٫٥٦٧ مليار سنة.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "connelly-2012",
+        "locator": "abstract (editor’s summary)",
+        "quote": "chondrules in fact started to form at the same time as the inclusions, 4.567 billion years ago"
+      },
+      {
+        "source_id": "connelly-2012",
+        "locator": "abstract (editor’s summary)",
+        "quote": "a direct record of the dynamics of the solar protoplanetary disk that led to the formation of the solar system"
+      }
+    ],
+    "certainty": "high",
+    "source_ids": [
+      "connelly-2012"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  }
+]

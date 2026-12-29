@@ -8,6 +8,7 @@ import type { StoryView } from '@/lib/story/types';
 import type { FocusMode as Focus } from '@/lib/url/state';
 import type { TimePoint } from '@/lib/time/types';
 import type {
+  DeepTimeStage,
   EraBand,
   FocusPlace,
   MuslimRule,
@@ -101,6 +102,13 @@ export interface DataSource {
   getChronicle(): Promise<ChronicleBundle>;
   /** Stories, each step resolved to its record; steps whose record is hidden are left out. */
   getStories(): Promise<StoryView[]>;
+  /** The deep-time scenes' stages (oldest first) and the sources they cite. */
+  getDeepTimeStages(): Promise<DeepTimeStagesView>;
+}
+
+export interface DeepTimeStagesView {
+  stages: DeepTimeStage[];
+  sources: Source[];
 }
 
 /** Simplified border files, coarse to fine; feature ids match `BorderSnapshot.feature_id`. */

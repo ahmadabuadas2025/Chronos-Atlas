@@ -314,5 +314,106 @@
       "hublin-2020",
       "bennett-2021"
     ]
+  },
+  {
+    "id": "the-cosmos",
+    "title": {
+      "en": "From the Big Bang to the Sun",
+      "ar": "من الانفجار العظيم إلى الشمس",
+      "ar_reviewed": false
+    },
+    "steps": [
+      {
+        "id": "cosmos-big-bang",
+        "ref": {
+          "table": "deep_time_stages",
+          "id": "cosmos-big-bang"
+        },
+        "at": null,
+        "camera": null,
+        "focus": null,
+        "polity_id": null
+      },
+      {
+        "id": "cosmos-first-light",
+        "ref": {
+          "table": "deep_time_stages",
+          "id": "cosmos-first-light"
+        },
+        "at": null,
+        "camera": null,
+        "focus": null,
+        "polity_id": null
+      },
+      {
+        "id": "cosmos-dark-ages",
+        "ref": {
+          "table": "deep_time_stages",
+          "id": "cosmos-dark-ages"
+        },
+        "at": null,
+        "camera": null,
+        "focus": null,
+        "polity_id": null
+      },
+      {
+        "id": "cosmos-first-stars",
+        "ref": {
+          "table": "deep_time_stages",
+          "id": "cosmos-first-stars"
+        },
+        "at": null,
+        "camera": null,
+        "focus": null,
+        "polity_id": null
+      },
+      {
+        "id": "cosmos-first-galaxies",
+        "ref": {
+          "table": "deep_time_stages",
+          "id": "cosmos-first-galaxies"
+        },
+        "at": null,
+        "camera": null,
+        "focus": null,
+        "polity_id": null
+      },
+      {
+        "id": "cosmos-milky-way",
+        "ref": {
+          "table": "deep_time_stages",
+          "id": "cosmos-milky-way"
+        },
+        "at": null,
+        "camera": null,
+        "focus": null,
+        "polity_id": null
+      },
+      {
+        "id": "cosmos-sun",
+        "ref": {
+          "table": "deep_time_stages",
+          "id": "cosmos-sun"
+        },
+        "at": null,
+        "camera": null,
+        "focus": null,
+        "polity_id": null
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29",
+    "certainty": "medium",
+    "source_ids": [
+      "planck-2018",
+      "esa-planck-2013",
+      "nasa-webb-early-universe",
+      "carniani-2024",
+      "xiang-2022",
+      "connelly-2012"
+    ]
   }
 ]

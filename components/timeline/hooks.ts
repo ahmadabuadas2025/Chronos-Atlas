@@ -20,15 +20,19 @@ export function useElementWidth(ref: RefObject<HTMLElement | null>): number {
 
 /**
  * Text width in px for the font of `probe` (a hidden element with the tick label class),
- * measured on a canvas and cached. Re-measures once web fonts have loaded.
+ * measured on a canvas and cached. Re-measures whenever web fonts finish loading.
  */
 export function useTextMeasure(probe: RefObject<HTMLElement | null>, key: string) {
   const [fontsVersion, setFontsVersion] = useState(0);
   useEffect(() => {
     let alive = true;
-    document.fonts?.ready.then(() => alive && setFontsVersion((v) => v + 1));
+    const bump = () => alive && setFontsVersion((v) => v + 1);
+    document.fonts?.ready.then(bump);
+    // The late fonts (LateFonts.tsx) load after `ready` has resolved: measure again then.
+    document.fonts?.addEventListener('loadingdone', bump);
     return () => {
       alive = false;
+      document.fonts?.removeEventListener('loadingdone', bump);
     };
   }, []);
 

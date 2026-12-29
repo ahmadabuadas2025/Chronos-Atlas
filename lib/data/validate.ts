@@ -140,6 +140,20 @@ export function validateDataset(
     ref(subjectTable[im.subject.kind], `images/${im.id}`, 'subject', im.subject.id);
   for (const c of data.country_periods)
     ref('polities', `country_periods/${c.id}`, 'polity_id', c.polity_id);
+  // Deep-time stages: in time order (oldest first), no two starting together.
+  {
+    const starts = data.deep_time_stages.map((d) => timeValueYearsAgo(d.start));
+    const seen = new Set<number>();
+    data.deep_time_stages.forEach((d, i) => {
+      // Only a moment (first light) shares its start with the stage that follows it.
+      const prev = data.deep_time_stages[i - 1];
+      if (seen.has(starts[i]!) && !(prev?.moment && starts[i - 1] === starts[i]))
+        errors.push(`deep_time_stages/${d.id}: two stages start together`);
+      seen.add(starts[i]!);
+      if (i > 0 && starts[i]! > starts[i - 1]!)
+        errors.push(`deep_time_stages/${d.id}: out of time order (oldest first)`);
+    });
+  }
   // Stories: every step refers to a record; a story stays in one zone (world map or deep time).
   for (const st of data.stories) {
     const zones = new Set<string>();
@@ -148,7 +162,13 @@ export function validateDataset(
       ref(step.ref.table, from, `steps.${step.id}.ref`, step.ref.id);
       ref('polities', from, `steps.${step.id}.polity_id`, step.polity_id);
       const ev = step.ref.table === 'events' ? data.events.find((e) => e.id === step.ref.id) : null;
-      const at = step.at ?? (ev ? (ev.when.kind === 'point' ? ev.when.at : ev.when.start) : null);
+      const dt =
+        step.ref.table === 'deep_time_stages'
+          ? data.deep_time_stages.find((d) => d.id === step.ref.id)
+          : null;
+      const at =
+        step.at ??
+        (ev ? (ev.when.kind === 'point' ? ev.when.at : ev.when.start) : (dt?.start ?? null));
       zones.add(at && 'ago' in at ? 'deep' : 'world');
       if (step.camera && at && 'ago' in at)
         errors.push(`${from}: steps.${step.id}: a camera needs the world map (not deep time)`);

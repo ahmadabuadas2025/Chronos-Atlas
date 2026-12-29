@@ -112,8 +112,16 @@ function historyCandidates(view: View, width: number, locale: Locale): Candidate
 }
 
 /**
+ * Space kept free at each end of the track (px): the first and last labels never touch the
+ * lane names at the start or the panel edge at the end.
+ */
+export const EDGE_PAD = 12;
+/** Allowance on a measured width: canvas measuring and the rendered text can differ by a few px. */
+const slack = (w: number) => w * 1.04 + 2;
+
+/**
  * Ticks for a view `width` px wide. `measure` returns a label's rendered width in px;
- * labels are kept `gap` px apart and fully inside the track.
+ * labels are kept `gap` px apart and fully inside the track, `EDGE_PAD` px from either end.
  */
 export function ticksForView(
   view: View,
@@ -129,10 +137,10 @@ export function ticksForView(
   const placed: { l: number; r: number; tick: Tick }[] = [];
   for (const c of candidates) {
     const x = toViewFraction(view, c.p) * width;
-    const w = measure(c.label);
+    const w = slack(measure(c.label));
     const l = x - w / 2;
     const r = x + w / 2;
-    if (l < 0 || r > width) continue;
+    if (l < EDGE_PAD || r > width - EDGE_PAD) continue;
     if (placed.some((o) => l < o.r + gap && r > o.l - gap)) continue;
     placed.push({
       l,

@@ -770,5 +770,83 @@
     "verified_by": null,
     "review_status": "agent_verified",
     "updated_at": "2026-12-28"
+  },
+  {
+    "id": "esa-planck-2013",
+    "kind": "web",
+    "title": "Planck reveals an almost perfect Universe",
+    "authors": [],
+    "year": 2013,
+    "publisher": "European Space Agency",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "nasa-webb-early-universe",
+    "kind": "web",
+    "title": "Early Universe (James Webb Space Telescope science themes)",
+    "authors": [],
+    "year": null,
+    "publisher": "NASA Science",
+    "url": "https://science.nasa.gov/mission/webb/early-universe/",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "carniani-2024",
+    "kind": "article",
+    "title": "Spectroscopic confirmation of two luminous galaxies at a redshift of 14",
+    "authors": [
+      "Carniani, S.",
+      "et al."
+    ],
+    "year": 2024,
+    "publisher": "Nature 633: 318–322",
+    "url": "https://doi.org/10.1038/s41586-024-07860-9",
+    "doi": "10.1038/s41586-024-07860-9",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "xiang-2022",
+    "kind": "article",
+    "title": "A time-resolved picture of our Milky Way’s early formation history",
+    "authors": [
+      "Xiang, M.",
+      "Rix, H.-W."
+    ],
+    "year": 2022,
+    "publisher": "Nature 603: 599–603",
+    "url": "https://doi.org/10.1038/s41586-022-04496-5",
+    "doi": "10.1038/s41586-022-04496-5",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
   }
 ]

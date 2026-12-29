@@ -517,7 +517,8 @@
       "documents": "الوثائق",
       "images": "الصور",
       "polities": "الكيانات السياسية",
-      "country_periods": "فترات الدول"
+      "country_periods": "فترات الدول",
+      "deep_time_stages": "مراحل الزمن السحيق"
     },
     "statuses": {
       "draft": "مسودة",
@@ -689,5 +690,26 @@
     "ogRuling": "تحت حكم",
     "ogPopulation": "سكان العالم",
     "ogPopulationValue": "نحو {n} مليون"
+  },
+  "deepScenes": {
+    "label": "مشهد الزمن السحيق",
+    "scenes": {
+      "cosmos": "الكون",
+      "earth-forming": "تشكّل الأرض",
+      "changing-earth": "الأرض المتغيّرة"
+    },
+    "stageLabel": "{scene} · {time}",
+    "previous": "المرحلة السابقة",
+    "next": "المرحلة التالية",
+    "stageOf": "المرحلة {n} من {count}",
+    "range": "المدى: {range}",
+    "sources": "المصادر والاقتباسات",
+    "loading": "جارٍ تحميل المشهد…",
+    "noWebgl": "يحتاج هذا المشهد إلى WebGL، وهو غير متاح هنا. التعليق ومصادره أدناه.",
+    "still": "صورة ثابتة: الحركة متوقفة.",
+    "inDevelopment": "مشاهد الأرض (من ٤٫٦ مليار سنة مضت إلى ١٠٬٠٠٠ ق.م) لم تُبنَ بعد. ينتهي مشهد الكون بالشمس.",
+    "view": "عرض",
+    "viewScene": "المشهد",
+    "viewScale": "المقياس"
   }
 }

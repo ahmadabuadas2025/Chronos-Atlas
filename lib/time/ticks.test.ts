@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { deepTickLabel, ticksForView, yearTickLabel } from './ticks';
+import { deepTickLabel, EDGE_PAD, ticksForView, yearTickLabel } from './ticks';
 import { ZONE_VIEWS, clampView, revealInView, zoomView } from './view';
 
 // Rough width: 8px per character, like a 13px caption.
@@ -12,8 +12,8 @@ function assertNoOverlap(ticks: { x: number; label: string }[], width: number) {
     r: t.x + measure(t.label) / 2,
   }));
   for (const b of boxes) {
-    expect(b.l).toBeGreaterThanOrEqual(0);
-    expect(b.r).toBeLessThanOrEqual(width);
+    expect(b.l).toBeGreaterThanOrEqual(EDGE_PAD);
+    expect(b.r).toBeLessThanOrEqual(width - EDGE_PAD);
   }
   for (let i = 1; i < boxes.length; i++)
     expect(boxes[i]!.l).toBeGreaterThanOrEqual(boxes[i - 1]!.r + GAP - 1e-9);

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { ogImageUrl, pageMetadata, timeForTitle } from '@/lib/seo/metadata';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { DeepTimeStageSwitch } from '@/components/deepTime/scenes/DeepTimeStageSwitch';
 import { DeepTimeScale } from '@/components/deepTime/DeepTimeScale';
 import { SacredLane } from '@/components/deepTime/SacredLane';
 import { AppShell } from '@/components/shell/AppShell';
@@ -75,7 +76,11 @@ export default async function DeepTimePage({
       title={t('title')}
       subtitle={t('subtitle')}
       timelineZone="deep"
-      stage={<DeepTimeScale eras={lane.eras} markers={lane.markers} />}
+      stage={
+        <DeepTimeStageSwitch allowScale>
+          <DeepTimeScale eras={lane.eras} markers={lane.markers} />
+        </DeepTimeStageSwitch>
+      }
       aside={
         <SacredLane
           steps={steps}

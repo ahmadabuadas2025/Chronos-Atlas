@@ -18,6 +18,9 @@ import sacredSequence from '@/data/sacred_sequence.json';
 import sources from '@/data/sources.json';
 import stats from '@/data/stats.json';
 import stories from '@/data/stories.json';
+import deepTimeStages from '@/data/deep_time_stages.json';
+import { DEEP_TIME_SCENES } from '@/lib/flags';
+import { stageAnchor } from '@/lib/deepTime/stages';
 import { toTimePoint, type StoryStepView, type StoryText, type StoryView } from '@/lib/story/types';
 import { PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
 import type { ChronicleBundle } from '@/lib/chronicle/select';
@@ -35,6 +38,7 @@ import {
 import type {
   CountryAt,
   DataSource,
+  DeepTimeStagesView,
   EventFilters,
   FigureFilters,
   PolityAt,
@@ -108,6 +112,7 @@ export class StaticJsonSource implements DataSource {
       stats: data.stats.filter(visible),
       country_periods: data.country_periods.filter(visible),
       era_bands: data.era_bands.filter(visible),
+      deep_time_stages: data.deep_time_stages.filter(visible),
       sacred_sequence: data.sacred_sequence.filter(
         (s) => visible(s) && (!opts.publishedOnly || s.reviewed_by !== null),
       ),
@@ -264,6 +269,12 @@ export class StaticJsonSource implements DataSource {
     return this.d.figures.filter((f) => f.reigns.length > 0);
   }
 
+  async getDeepTimeStages(): Promise<DeepTimeStagesView> {
+    const stages = this.d.deep_time_stages;
+    const ids = new Set(stages.flatMap((s) => s.source_ids));
+    return { stages, sources: await this.getSources([...ids]) };
+  }
+
   async getStories(): Promise<StoryView[]> {
     const out: StoryView[] = [];
     for (const st of this.d.stories ?? []) {
@@ -285,6 +296,28 @@ export class StaticJsonSource implements DataSource {
           place = e.place ? { lon: e.place.lon, lat: e.place.lat } : null;
           certainty = e.certainty;
           sourceIds = e.source_ids;
+        } else if (s.ref.table === 'deep_time_stages') {
+          // Only with the deep-time scenes on (they are what the step shows).
+          if (!DEEP_TIME_SCENES) continue;
+          const stages = this.d.deep_time_stages;
+          const d = stages.find((x) => x.id === s.ref.id);
+          if (!d || !('ago' in d.start)) continue;
+          title = d.title;
+          summary = d.caption;
+          const like = stages.map((x) => ({
+            id: x.id,
+            scene: x.scene,
+            start: 'ago' in x.start ? x.start.ago : 0,
+            moment: x.moment,
+          }));
+          start = {
+            ago: stageAnchor(
+              like,
+              like.find((x) => x.id === d.id)!,
+            ),
+          };
+          certainty = d.certainty;
+          sourceIds = d.source_ids;
         } else if (s.ref.table === 'era_bands') {
           const b = this.d.era_bands.find((x) => x.id === s.ref.id);
           if (!b) continue;
@@ -376,6 +409,7 @@ export function getDataSource(): DataSource {
       focus_places: focusPlaces,
       sacred_sequence: sacredSequence,
       stories,
+      deep_time_stages: deepTimeStages,
     }),
     {
       publishedOnly: process.env.ATLAS_SHOW_DRAFTS !== '1',

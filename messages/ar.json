@@ -2337,6 +2337,12 @@
         "en": "Country periods",
         "ar": "فترات الدول",
         "reviewed": false
+      },
+      "deep_time_stages": {
+        "en": "Deep-time stages",
+        "ar": "مراحل الزمن السحيق",
+        "reviewed": false,
+        "notes": "Needs translation."
       }
     },
     "statuses": {
@@ -3053,6 +3059,112 @@
     "ogPopulationValue": {
       "en": "about {n} million",
       "ar": "نحو {n} مليون",
+      "reviewed": false,
+      "notes": "Needs translation."
+    }
+  },
+  "deepScenes": {
+    "label": {
+      "en": "Deep-time scene",
+      "ar": "مشهد الزمن السحيق",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "scenes": {
+      "cosmos": {
+        "en": "The cosmos",
+        "ar": "الكون",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "earth-forming": {
+        "en": "Earth forming",
+        "ar": "تشكّل الأرض",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "changing-earth": {
+        "en": "The changing Earth",
+        "ar": "الأرض المتغيّرة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
+    },
+    "stageLabel": {
+      "en": "{scene} · {time}",
+      "ar": "{scene} · {time}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "previous": {
+      "en": "Previous stage",
+      "ar": "المرحلة السابقة",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "next": {
+      "en": "Next stage",
+      "ar": "المرحلة التالية",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "stageOf": {
+      "en": "Stage {n} of {count}",
+      "ar": "المرحلة {n} من {count}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "range": {
+      "en": "Range: {range}",
+      "ar": "المدى: {range}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "sources": {
+      "en": "Sources and quotes",
+      "ar": "المصادر والاقتباسات",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "loading": {
+      "en": "Loading the scene…",
+      "ar": "جارٍ تحميل المشهد…",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "noWebgl": {
+      "en": "This scene needs WebGL, which is not available here. The caption and its sources are below.",
+      "ar": "يحتاج هذا المشهد إلى WebGL، وهو غير متاح هنا. التعليق ومصادره أدناه.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "still": {
+      "en": "Still image: animations are off.",
+      "ar": "صورة ثابتة: الحركة متوقفة.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "inDevelopment": {
+      "en": "The Earth scenes (4.6 billion years ago to 10,000 BCE) are not built yet. The cosmos scene ends with the Sun.",
+      "ar": "مشاهد الأرض (من ٤٫٦ مليار سنة مضت إلى ١٠٬٠٠٠ ق.م) لم تُبنَ بعد. ينتهي مشهد الكون بالشمس.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "view": {
+      "en": "Show",
+      "ar": "عرض",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "viewScene": {
+      "en": "Scene",
+      "ar": "المشهد",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "viewScale": {
+      "en": "Scale",
+      "ar": "المقياس",
       "reviewed": false,
       "notes": "Needs translation."
     }

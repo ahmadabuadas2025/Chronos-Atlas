@@ -16,7 +16,7 @@ export interface StoryStepView {
   title: StoryText;
   summary: StoryText | null;
   /** Which record the caption comes from. */
-  ref: { table: 'events' | 'era_bands' | 'polities'; id: string };
+  ref: { table: 'events' | 'era_bands' | 'polities' | 'deep_time_stages'; id: string };
   camera: { lon: number; lat: number; zoom: number } | null;
   /** The event's sourced place (the camera goes there when no camera is given). */
   place: { lon: number; lat: number } | null;

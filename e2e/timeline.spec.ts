@@ -23,9 +23,11 @@ async function expectNoLabelOverlap(page: Page) {
   });
   expect(boxes.length).toBeGreaterThanOrEqual(3);
   boxes.sort((x, y) => x.l - y.l);
+  // Edge labels keep clear of the track's ends (EDGE_PAD 12 px; 8 px leaves room for the
+  // difference between canvas measuring and the rendered text).
   for (const b of boxes) {
-    expect(b.l, b.text ?? '').toBeGreaterThanOrEqual(axis.l - 0.5);
-    expect(b.r, b.text ?? '').toBeLessThanOrEqual(axis.r + 0.5);
+    expect(b.l, b.text ?? '').toBeGreaterThanOrEqual(axis.l + 8);
+    expect(b.r, b.text ?? '').toBeLessThanOrEqual(axis.r - 8);
   }
   for (let i = 1; i < boxes.length; i++) {
     expect(boxes[i]!.l, `${boxes[i - 1]!.text} / ${boxes[i]!.text}`).toBeGreaterThan(

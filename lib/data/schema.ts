@@ -805,6 +805,7 @@ export const storyStep = z
       z.object({ table: z.literal('events'), id: slug }).strict(),
       z.object({ table: z.literal('era_bands'), id: slug }).strict(),
       z.object({ table: z.literal('polities'), id: slug }).strict(),
+      z.object({ table: z.literal('deep_time_stages'), id: slug }).strict(),
     ]),
     /** When to show; default: the record's start. */
     at: timeValue.nullable().default(null),
@@ -834,6 +835,46 @@ export const story = z
   .strict()
   .superRefine(checkProvenance);
 
+/**
+ * A stage of the deep-time scenes (components/deepTime/scenes): when it begins, its caption
+ * and the exact words of the sources behind it. A stage lasts until the next stage of the
+ * timeline begins; a `moment` stage (first light) is shown only at its exact time.
+ */
+export const deepTimeStage = z
+  .object({
+    id: slug,
+    scene: z.enum(['cosmos', 'earth-forming', 'changing-earth']),
+    /** Years ago, with the published range where the science gives one. */
+    start: timeValue.refine((v) => 'ago' in v, 'deep-time stages are dated in years ago'),
+    moment: z.boolean().default(false),
+    title: localized,
+    caption: localized,
+    /** Exact quotes for the caption's facts: one or more per source cited. */
+    evidence: z
+      .array(
+        z
+          .object({
+            source_id: slug,
+            locator: z.string().min(1).nullable(),
+            quote: z.string().min(1),
+          })
+          .strict(),
+      )
+      .min(1),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine((r, ctx) => {
+    checkProvenance(r, ctx);
+    for (const e of r.evidence)
+      if (!r.source_ids.includes(e.source_id))
+        ctx.addIssue({
+          code: 'custom',
+          path: ['evidence'],
+          message: `evidence cites ${e.source_id}, not in source_ids`,
+        });
+  });
+
 export const tables = {
   sources: z.array(source),
   polities: z.array(polity),
@@ -850,6 +891,7 @@ export const tables = {
   focus_places: z.array(focusPlace),
   sacred_sequence: z.array(sacredEntry),
   stories: z.array(story),
+  deep_time_stages: z.array(deepTimeStage),
 } as const;
 
 export type TableName = keyof typeof tables;
@@ -871,6 +913,7 @@ export type EraBand = z.infer<typeof eraBand>;
 export type MuslimRule = z.infer<typeof muslimRule>;
 export type FocusPlace = z.infer<typeof focusPlace>;
 export type Story = z.infer<typeof story>;
+export type DeepTimeStage = z.infer<typeof deepTimeStage>;
 export type StoryStep = z.infer<typeof storyStep>;
 export type SourceChunk = z.infer<typeof sourceChunk>;
 export type Localized = z.infer<typeof localized>;
@@ -893,4 +936,5 @@ export interface Dataset {
   focus_places: FocusPlace[];
   sacred_sequence: SacredEntry[];
   stories: Story[];
+  deep_time_stages: DeepTimeStage[];
 }

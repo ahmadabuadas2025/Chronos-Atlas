@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
 import { PolityPanel } from '@/components/map/PolityPanel';
 import { WorldMap } from '@/components/map/WorldMap';
+import { DeepTimeStageSwitch } from '@/components/deepTime/scenes/DeepTimeStageSwitch';
 import { AppShell } from '@/components/shell/AppShell';
 import { initialStateFrom, type SearchParamsRecord } from '@/lib/url/server';
 
@@ -42,7 +43,11 @@ export default async function WorldPage({
     <AppShell
       initialState={await initialStateFrom(searchParams)}
       title={t('world')}
-      stage={<WorldMap />}
+      stage={
+        <DeepTimeStageSwitch>
+          <WorldMap />
+        </DeepTimeStageSwitch>
+      }
       sidebar={<PolityPanel />}
     />
   );
