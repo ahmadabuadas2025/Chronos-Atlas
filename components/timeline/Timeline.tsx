@@ -1,7 +1,7 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
-import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Button } from '@/components/ui/Button';
 import { Chip } from '@/components/ui/Chip';
 import { MinusIcon, MotionIcon, PlusIcon } from '@/components/ui/icons';
@@ -31,7 +31,6 @@ import { TimeLabel } from '@/components/shell/TimeLabel';
 import { useElementWidth, useTextMeasure } from './hooks';
 import type { TimelineEra, TimelineMarker } from '@/lib/data/timelineLane';
 import { MarkerLane } from './MarkerLane';
-import { SceneStageLane } from './SceneStageLane';
 import { DEEP_TIME_SCENES } from '@/lib/flags';
 import { useHandleSpring } from './useHandleSpring';
 import { StoryMenu } from '@/components/story/StoryMenu';
@@ -40,6 +39,11 @@ import { setMotionSetting, useMotion, useMotionSetting } from '@/lib/motion/sett
 import { FigureLane, ProphetLegend, useRulerLaneTitle } from './FigureLane';
 import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
 import { useCountry } from '@/lib/country/context';
+
+/** The scene stages' lane: its own chunk, loaded only with DEEP_TIME_SCENES on. */
+const SceneStageLane = DEEP_TIME_SCENES
+  ? lazy(() => import('./SceneStageLane').then((m) => ({ default: m.SceneStageLane })))
+  : null;
 
 export type { TimelineEra };
 
@@ -554,7 +558,11 @@ export function Timeline({
               onZoomTo={zoomTo}
             />
           ) : null}
-          {DEEP_TIME_SCENES ? <SceneStageLane view={view} width={width} locale={locale} /> : null}
+          {SceneStageLane ? (
+            <Suspense fallback={<div />}>
+              <SceneStageLane view={view} width={width} locale={locale} />
+            </Suspense>
+          ) : null}
 
           {/* Handle: the slider */}
           {handleF >= 0 && handleF <= 1 ? (
