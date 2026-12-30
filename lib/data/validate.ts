@@ -154,6 +154,19 @@ export function validateDataset(
         errors.push(`deep_time_stages/${d.id}: out of time order (oldest first)`);
     });
   }
+  // Deep-time effects: links to events, routes between two sites, spans run forwards.
+  {
+    const sites = new Set(data.deep_time_effects.filter((e) => e.kind === 'site').map((e) => e.id));
+    for (const e of data.deep_time_effects) {
+      const from = `deep_time_effects/${e.id}`;
+      ref('events', from, 'event_id', e.event_id);
+      if (e.route)
+        for (const id of [e.route.from, e.route.to])
+          if (!sites.has(id)) errors.push(`${from}: route ${id} is not a site effect`);
+      if (e.end && timeValueYearsAgo(e.end) > timeValueYearsAgo(e.start))
+        errors.push(`${from}: ends before it starts`);
+    }
+  }
   // Stories: every step refers to a record; a story stays in one zone (world map or deep time).
   for (const st of data.stories) {
     const zones = new Set<string>();

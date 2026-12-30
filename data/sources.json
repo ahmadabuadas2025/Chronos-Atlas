@@ -848,5 +848,427 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-29"
+  },
+  {
+    "id": "barboni-2017",
+    "kind": "article",
+    "title": "Early formation of the Moon 4.51 billion years ago",
+    "authors": [
+      "Barboni, M.",
+      "Boehnke, P.",
+      "Keller, B."
+    ],
+    "year": 2017,
+    "publisher": "Science Advances 3: e1602365",
+    "url": "https://doi.org/10.1126/sciadv.1602365",
+    "doi": "10.1126/sciadv.1602365",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "elkins-tanton-2012",
+    "kind": "article",
+    "title": "Magma Oceans in the Inner Solar System",
+    "authors": [
+      "Elkins-Tanton, L. T."
+    ],
+    "year": 2012,
+    "publisher": "Annual Review of Earth and Planetary Sciences 40: 113–139",
+    "url": "https://doi.org/10.1146/annurev-earth-042711-105503",
+    "doi": "10.1146/annurev-earth-042711-105503",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "wilde-2001",
+    "kind": "article",
+    "title": "Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago",
+    "authors": [
+      "Wilde, S. A.",
+      "Valley, J. W.",
+      "Peck, W. H.",
+      "Graham, C. M."
+    ],
+    "year": 2001,
+    "publisher": "Nature 409: 175–178",
+    "url": "https://doi.org/10.1038/35051550",
+    "doi": "10.1038/35051550",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "mojzsis-2001",
+    "kind": "article",
+    "title": "Oxygen-isotope evidence from ancient zircons for liquid water at the Earth's surface 4,300 Myr ago",
+    "authors": [
+      "Mojzsis, S. J.",
+      "Harrison, T. M.",
+      "Pidgeon, R. T."
+    ],
+    "year": 2001,
+    "publisher": "Nature 409: 178–181",
+    "url": "https://doi.org/10.1038/35051557",
+    "doi": "10.1038/35051557",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "zahnle-2010",
+    "kind": "article",
+    "title": "Earth's Earliest Atmospheres",
+    "authors": [
+      "Zahnle, K.",
+      "Schaefer, L.",
+      "Fegley, B."
+    ],
+    "year": 2010,
+    "publisher": "Cold Spring Harbor Perspectives in Biology 2: a004895",
+    "url": "https://doi.org/10.1101/cshperspect.a004895",
+    "doi": "10.1101/cshperspect.a004895",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "macdonald-2010",
+    "kind": "article",
+    "title": "Calibrating the Cryogenian",
+    "authors": [
+      "Macdonald, F. A.",
+      "Schmitz, M. D.",
+      "et al."
+    ],
+    "year": 2010,
+    "publisher": "Science 327: 1241–1243",
+    "url": "https://doi.org/10.1126/science.1183325",
+    "doi": "10.1126/science.1183325",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "condon-2005",
+    "kind": "article",
+    "title": "U-Pb Ages from the Neoproterozoic Doushantuo Formation, China",
+    "authors": [
+      "Condon, D.",
+      "Zhu, M.",
+      "Bowring, S.",
+      "et al."
+    ],
+    "year": 2005,
+    "publisher": "Science 308: 95–98",
+    "url": "https://doi.org/10.1126/science.1107765",
+    "doi": "10.1126/science.1107765",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "burgess-2014",
+    "kind": "article",
+    "title": "High-precision timeline for Earth's most severe extinction",
+    "authors": [
+      "Burgess, S. D.",
+      "Bowring, S.",
+      "Shen, S.-Z."
+    ],
+    "year": 2014,
+    "publisher": "PNAS 111: 3316–3321",
+    "url": "https://doi.org/10.1073/pnas.1317692111",
+    "doi": "10.1073/pnas.1317692111",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "kligman-2025",
+    "kind": "article",
+    "title": "Unusual bone bed reveals a vertebrate community with pterosaurs and turtles in equatorial Pangaea before the end-Triassic extinction",
+    "authors": [
+      "Kligman, B. T.",
+      "et al."
+    ],
+    "year": 2025,
+    "publisher": "PNAS 122: e2505513122",
+    "url": "https://doi.org/10.1073/pnas.2505513122",
+    "doi": "10.1073/pnas.2505513122",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "zhang-2025",
+    "kind": "article",
+    "title": "Tempo of the Late Ordovician mass extinction controlled by the rate of climate change",
+    "authors": [
+      "Zhang, Z.",
+      "et al."
+    ],
+    "year": 2025,
+    "publisher": "Science Advances 11: eadv6788",
+    "url": "https://doi.org/10.1126/sciadv.adv6788",
+    "doi": "10.1126/sciadv.adv6788",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "percival-2018",
+    "kind": "article",
+    "title": "Precisely dating the Frasnian-Famennian boundary: implications for the cause of the Late Devonian mass extinction",
+    "authors": [
+      "Percival, L. M. E.",
+      "et al."
+    ],
+    "year": 2018,
+    "publisher": "Scientific Reports 8: 9578",
+    "url": "https://doi.org/10.1038/s41598-018-27847-7",
+    "doi": "10.1038/s41598-018-27847-7",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "raup-1982",
+    "kind": "article",
+    "title": "Mass Extinctions in the Marine Fossil Record",
+    "authors": [
+      "Raup, D. M.",
+      "Sepkoski, J. J."
+    ],
+    "year": 1982,
+    "publisher": "Science 215: 1501–1503",
+    "url": "https://doi.org/10.1126/science.215.4539.1501",
+    "doi": "10.1126/science.215.4539.1501",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "muller-2022",
+    "kind": "article",
+    "title": "A tectonic-rules-based mantle reference frame since 1 billion years ago – implications for supercontinent cycles and plate–mantle system evolution",
+    "authors": [
+      "Müller, R. D.",
+      "Flament, N.",
+      "et al."
+    ],
+    "year": 2022,
+    "publisher": "Solid Earth 13: 1127–1159",
+    "url": "https://doi.org/10.5194/se-13-1127-2022",
+    "doi": "10.5194/se-13-1127-2022",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "merdith-2021",
+    "kind": "dataset",
+    "title": "Plate model for 'Extending full-plate tectonic models into deep time: Linking the Neoproterozoic and the Phanerozoic' (MERDITH2021)",
+    "authors": [
+      "Merdith, A. S.",
+      "Williams, S. E.",
+      "Collins, A. S.",
+      "et al."
+    ],
+    "year": 2021,
+    "publisher": "Zenodo; Earth-Science Reviews 214: 103477; reconstructed through the GPlates Web Service (The University of Sydney, EarthByte)",
+    "url": "https://doi.org/10.5281/zenodo.10346399",
+    "doi": "10.5281/zenodo.10346399",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "version": "1.2.4",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "clark-2009",
+    "kind": "article",
+    "title": "The Last Glacial Maximum",
+    "authors": [
+      "Clark, P. U.",
+      "Dyke, A. S.",
+      "Shakun, J. D.",
+      "et al."
+    ],
+    "year": 2009,
+    "publisher": "Science 325: 710–714",
+    "url": "https://doi.org/10.1126/science.1172873",
+    "doi": "10.1126/science.1172873",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "haug-2005",
+    "kind": "article",
+    "title": "North Pacific seasonality and the glaciation of North America 2.7 million years ago",
+    "authors": [
+      "Haug, G. H.",
+      "et al."
+    ],
+    "year": 2005,
+    "publisher": "Nature 433: 821–825",
+    "url": "https://doi.org/10.1038/nature03332",
+    "doi": "10.1038/nature03332",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "villmoare-2015",
+    "kind": "article",
+    "title": "Early Homo at 2.8 Ma from Ledi-Geraru, Afar, Ethiopia",
+    "authors": [
+      "Villmoare, B.",
+      "Kimbel, W. H.",
+      "et al."
+    ],
+    "year": 2015,
+    "publisher": "Science 347: 1352–1355",
+    "url": "https://doi.org/10.1126/science.aaa1343",
+    "doi": "10.1126/science.aaa1343",
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "spratt-2016",
+    "kind": "dataset",
+    "title": "A Late Pleistocene sea level stack",
+    "authors": [
+      "Spratt, R. M.",
+      "Lisiecki, L. E."
+    ],
+    "year": 2016,
+    "publisher": "Climate of the Past 12: 1079–1092 (data: NOAA NCEI Paleoclimatology)",
+    "url": "https://doi.org/10.5194/cp-12-1079-2016",
+    "doi": "10.5194/cp-12-1079-2016",
+    "license": {
+      "name": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "version": "0-430 ka stack",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "etopo1",
+    "kind": "dataset",
+    "title": "ETOPO1 1 Arc-Minute Global Relief Model (Ice Surface)",
+    "authors": [
+      "Amante, C.",
+      "Eakins, B. W."
+    ],
+    "year": 2009,
+    "publisher": "NOAA National Geophysical Data Center (NOAA Technical Memorandum NESDIS NGDC-24)",
+    "url": "https://www.ngdc.noaa.gov/mgg/global/global.html",
+    "doi": null,
+    "license": {
+      "name": "Free use and redistribution (NOAA; not for legal use)",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/global.html"
+    },
+    "version": "sampled every 0.25°",
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
   }
 ]

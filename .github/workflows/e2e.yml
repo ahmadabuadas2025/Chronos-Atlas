@@ -3,11 +3,14 @@
 # Playwright suite against that build (--shard=N/4). Traces, videos and screenshots of
 # failures are uploaded as artifacts. The frame-time specs (*-perf.spec.ts) are not run here:
 # runners have no GPU. They run locally with `npm run test:perf` before each phase report.
+# A second build (job deep-scenes) turns DEEP_TIME_SCENES on with drafts shown and runs the
+# deep-time specs against it, so the flag-on scenes and the drafts-only scripture card are
+# tested too (the shards cover the flag-off production build).
 name: e2e
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'feat/**']
   pull_request:
 
 concurrency:
@@ -74,4 +77,39 @@ jobs:
         with:
           name: e2e-failures-shard-${{ matrix.shard }}
           path: test-results/shard-${{ matrix.shard }}/
+          retention-days: 14
+
+  deep-scenes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DEEP_TIME_SCENES: '1'
+      ATLAS_SHOW_DRAFTS: '1'
+      E2E_RUN_ID: deep-scenes
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Cache Cliopatria download
+        uses: actions/cache@v4
+        with:
+          path: data/raw/cliopatria
+          key: cliopatria-${{ hashFiles('scripts/data/cliopatria.mjs') }}
+      - name: Border files
+        run: node --max-old-space-size=12288 scripts/data/build-geo.mjs
+      - name: Build (scenes on, drafts shown)
+        run: npm run build
+      - name: Browser
+        run: npx playwright install --with-deps chromium
+      - name: Playwright (deep-time scenes, deep time, scripture card)
+        run: npx playwright test e2e/deep-scenes.spec.ts e2e/deep-time.spec.ts --project=chromium
+      - name: Upload traces and screenshots of failures
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-failures-deep-scenes
+          path: test-results/deep-scenes/
           retention-days: 14

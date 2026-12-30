@@ -67,9 +67,9 @@ export function LaneGroup({
             {`+${formatNumber(count, locale)}`}
           </span>
         ) : null}
-        {members.map((m) => (
+        {members.map((m, k) => (
           <span
-            key={m.id}
+            key={`${m.id}-${k}`}
             aria-hidden="true"
             className="absolute h-1.5 border-x border-obsidian opacity-80 group-hover:opacity-100"
             style={{

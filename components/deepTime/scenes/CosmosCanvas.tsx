@@ -2,13 +2,8 @@
 
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { useEffect, useMemo, useRef } from 'react';
-import {
-  AdditiveBlending,
-  BufferAttribute,
-  BufferGeometry,
-  CanvasTexture,
-  type Points,
-} from 'three';
+import { AdditiveBlending, BufferAttribute, BufferGeometry, type Points } from 'three';
+import { dotTexture } from './sceneKit';
 import { colors } from '@/lib/design/tokens';
 import { ease } from '@/lib/motion';
 import { FrameGovernor, MAX_LEVEL } from '@/lib/motion/adaptive';
@@ -36,20 +31,6 @@ export interface CosmosCanvasProps {
   motion: boolean;
   /** Reported when adaptive quality steps down (0 … 3). */
   onLevel?: (level: number) => void;
-}
-
-/** A soft round dot for the points (so they are not squares). */
-function dotTexture(): CanvasTexture {
-  const c = document.createElement('canvas');
-  c.width = c.height = 64;
-  const g = c.getContext('2d')!;
-  const grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-  grad.addColorStop(0, 'rgba(255,255,255,1)');
-  grad.addColorStop(0.35, 'rgba(255,255,255,0.65)');
-  grad.addColorStop(1, 'rgba(255,255,255,0)');
-  g.fillStyle = grad;
-  g.fillRect(0, 0, 64, 64);
-  return new CanvasTexture(c);
 }
 
 function Cosmos({ stage, progress, beforeStart, motion, onLevel }: CosmosCanvasProps) {

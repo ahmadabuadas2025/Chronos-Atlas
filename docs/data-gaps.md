@@ -176,6 +176,20 @@ owner approves it in /review.
 - The Sun's stage begins with the first solids (4.567 bn years ago); the collapse of the gas cloud before it is drawn but not dated (no sourced date).
 - The pictures are illustrations of each caption, not measurements (particle layouts in `components/deepTime/scenes/cosmosModel.ts`).
 
+## Deep-time scenes: Earth forming, the changing Earth, the Ice Age (2026-12-29)
+
+- **Licences checked before use.** Continents: plate model **MERDITH2021** (Merdith et al. 2021, _Earth-Science Reviews_ 214, 103477; model files v1.2.4 on Zenodo, doi:10.5281/zenodo.10346399, **CC BY 4.0**), reconstructed through the **GPlates Web Service** (software GPL-2.0; its documentation invites use of its servers; the outputs carry no separate terms). Shores of the last 430,000 years: **ETOPO1** (NOAA NCEI, "may be used and redistributed for free") raised or lowered to the **Spratt & Lisiecki (2016)** sea-level stack (_Climate of the Past_ 12, 1079, **CC BY 3.0**, from NOAA NCEI). All three are credited on the globe, in its sources and on the Methodology page (with the flag on).
+- **Snapshots** (`scripts/data/build-paleo.mjs` → `public/data/paleo/`, 1.3 MB, committed): coastlines every 50 Myr from 1 Ga to 250 Ma, every 10 Myr to 10 Ma, every 1 Myr to today (50 snapshots), rasterised to 1024×512 land masks; the globe cross-fades between the two snapshots around the moment. **Not in R2 yet**: R2 is not configured, so they are served with the site; the build script can upload them with the other data once R2 exists.
+- **Before 1 Ga** the model has no continents: a generic early-Earth globe with the note "Continent shapes before one billion years ago are not known".
+- **Ice-age shores** ignore isostasy and ice loading (today's sea floor at the sea level of the time). **No ice-sheet shapes**: we found no ice-sheet reconstruction with a licence and format we could use quickly; per the brief only the cited sea-level curve is shown (value + 95% range, never interpolated). Land bridges (Beringia, Doggerland, Sahul/Sunda) appear only as far as that simple method shows them.
+- **Human migration lines** are dashed great circles between dated sites (Jebel Irhoud → Misliya → Madjedbebe / Bacho Kiro), certainty low, captioned "the paths people took are not known". **No Americas line**: drawn from the Levant it would cross the Atlantic; White Sands is shown as a site only.
+- **Farming** is not on the globe: it starts after 10,000 BCE, on the map.
+- **Molten Earth** has no published start of its own: the stage sits at the midpoint between the Earth's formation and the Moon-forming impact, certainty low.
+- **Pangaea's breakup** has no stage of its own (no single sourced date); the plate model shows it.
+- **Sites "then"**: Chicxulub (66 Ma) and Ischigualasto (230 Ma) are placed where the plate model puts them (`reconstruct_points`); human-era sites use today's coordinates (Wikidata).
+- **Scripture card** (Qur'an 21:30, deep-time page with the sacred lane, or the prophets focus): a religious draft, hidden until approved in /review; the verse is fetched with credit and never merged into the scientific captions.
+- **Pictures in the Chronicle** (`scripts/data/fetch-deep-time-images.mjs`): HL Tauri disk (ALMA, CC BY 4.0), living stromatolites (Landing & Johnson, CC BY 4.0), banded iron formation (USGS, public domain), Anomalocaris and Herrerasaurus paleoart (CC BY 4.0, CC BY-SA 4.0), White Sands footprints (USGS, public domain). Arabic alt text unreviewed.
+
 ## Needs human review (included as drafts)
 
 - **All religious records** (9 events, 15 figures, 3 documents, 9 sacred-lane entries) are

@@ -9,6 +9,8 @@ import type { FocusMode as Focus } from '@/lib/url/state';
 import type { TimePoint } from '@/lib/time/types';
 import type {
   DeepTimeStage,
+  DeepTimeEffect,
+  ScriptureCard,
   EraBand,
   FocusPlace,
   MuslimRule,
@@ -108,6 +110,10 @@ export interface DataSource {
 
 export interface DeepTimeStagesView {
   stages: DeepTimeStage[];
+  /** What the globe shows besides the continents (scene C). */
+  effects: DeepTimeEffect[];
+  /** "In sacred texts" cards (religious: only once approved, unless drafts are shown). */
+  cards: ScriptureCard[];
   sources: Source[];
 }
 

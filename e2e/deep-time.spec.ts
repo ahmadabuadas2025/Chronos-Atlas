@@ -25,6 +25,9 @@ async function ready(page: Page) {
   await expect(page.getByTestId('deep-scale')).toBeVisible();
   await expect(page.locator('[data-hydrated="true"]')).toHaveCount(1, { timeout: 30_000 });
   await page.evaluate(() => document.fonts.ready);
+  // With DEEP_TIME_SCENES the page opens on the scene; these tests work on the log scale.
+  const scale = page.getByTestId('scene-view').getByRole('button', { name: /Scale|المقياس/ });
+  if (await scale.count()) await scale.click();
 }
 
 for (const locale of ['en', 'ar'] as const) {

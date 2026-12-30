@@ -1,0 +1,869 @@
+[
+  {
+    "id": "great-oxidation",
+    "kind": "oxygen",
+    "event_id": "great-oxidation",
+    "start": {
+      "ago": 2430000000
+    },
+    "end": {
+      "ago": 2320000000
+    },
+    "title": {
+      "en": "Great Oxidation Event",
+      "ar": "حدث الأكسدة العظيم",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "Oxygen rises in the air: the sky and sea shift colour.",
+      "ar": "يرتفع الأكسجين في الهواء: تتغيّر ألوان السماء والبحر.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "poulton-2021",
+        "locator": null,
+        "quote": "the initial rise of oxygen concentration to above 10-5 of the present atmospheric level constrained to about 2.43 billion years ago"
+      },
+      {
+        "source_id": "poulton-2021",
+        "locator": null,
+        "quote": "Subsequent fluctuations in atmospheric oxygen levels have, however, been reported to have occurred until about 2.32 billion years ago"
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "poulton-2021"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "cryogenian-snowball",
+    "kind": "snowball",
+    "event_id": null,
+    "start": {
+      "ago": 716500000
+    },
+    "end": {
+      "ago": 635000000
+    },
+    "title": {
+      "en": "Snowball Earth glaciations",
+      "ar": "تجلّدات الأرض الكرة الثلجية",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "Global glaciations (Sturtian, Marinoan): the globe turns white.",
+      "ar": "تجلّدات عالمية (الستيرتي والمارينوي): تبيضّ الكرة.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "macdonald-2010",
+        "locator": null,
+        "quote": "A volcanic tuff interbedded with Sturtian glacial deposits, dated at 716.5 million years ago, is synchronous with the age of the Franklin large igneous province"
+      },
+      {
+        "source_id": "macdonald-2010",
+        "locator": null,
+        "quote": "Ice was therefore grounded below sea level at very low paleolatitudes, which implies that the Sturtian glaciation was global in extent."
+      },
+      {
+        "source_id": "condon-2005",
+        "locator": null,
+        "quote": "The base records termination of the global-scale Marinoan glaciation"
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "macdonald-2010",
+      "condon-2005"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "end-ordovician",
+    "kind": "extinction",
+    "event_id": null,
+    "start": {
+      "ago": 442760000,
+      "earliest": 443110000,
+      "latest": 442540000
+    },
+    "end": null,
+    "title": {
+      "en": "End-Ordovician mass extinction",
+      "ar": "انقراض نهاية الأوردوفيشي الجماعي",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "One of the five great mass extinctions.",
+      "ar": "أحد الانقراضات الجماعية الخمسة الكبرى.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "zhang-2025",
+        "locator": null,
+        "quote": "reveal the LOME began at 442.76 + 0.35/-0.22 million years ago"
+      },
+      {
+        "source_id": "raup-1982",
+        "locator": null,
+        "quote": "four mass extinctions in the marine realm are statistically distinct from background extinction levels. These four occurred late in the Ordovician, Permian, Triassic, and Cretaceous periods. A fifth extinction event in the Devonian stands out from the background but is not statistically significant in these data."
+      }
+    ],
+    "certainty": "high",
+    "source_ids": [
+      "zhang-2025",
+      "raup-1982"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "late-devonian",
+    "kind": "extinction",
+    "event_id": null,
+    "start": {
+      "ago": 372360000
+    },
+    "end": null,
+    "title": {
+      "en": "Late Devonian mass extinction",
+      "ar": "انقراض أواخر الديفوني الجماعي",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "One of the five great mass extinctions, at the Frasnian–Famennian boundary.",
+      "ar": "أحد الانقراضات الجماعية الخمسة الكبرى، عند الحدّ الفراسني-الفامني.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "percival-2018",
+        "locator": null,
+        "quote": "The Frasnian-Famennian boundary records one of the most catastrophic mass extinctions of the Phanerozoic Eon."
+      },
+      {
+        "source_id": "percival-2018",
+        "locator": null,
+        "quote": "A new age of 372.36 ± 0.053 Ma is determined for this bentonite, confirming a date no older than 372.4 Ma for the Frasnian-Famennian boundary"
+      },
+      {
+        "source_id": "raup-1982",
+        "locator": null,
+        "quote": "four mass extinctions in the marine realm are statistically distinct from background extinction levels. These four occurred late in the Ordovician, Permian, Triassic, and Cretaceous periods. A fifth extinction event in the Devonian stands out from the background but is not statistically significant in these data."
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "percival-2018",
+      "raup-1982"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "end-permian",
+    "kind": "extinction",
+    "event_id": null,
+    "start": {
+      "ago": 251941000
+    },
+    "end": {
+      "ago": 251880000
+    },
+    "title": {
+      "en": "End-Permian mass extinction",
+      "ar": "انقراض نهاية البرمي الجماعي",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "The most severe loss of life in the fossil record, over about 60,000 years.",
+      "ar": "أشدّ فقدٍ للحياة في السجل الأحفوري، على مدى نحو ٦٠٬٠٠٠ سنة.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "burgess-2014",
+        "locator": null,
+        "quote": "The extinction occurred between 251.941 ± 0.037 and 251.880 ± 0.031 Mya, an interval of 60 ± 48 ka."
+      },
+      {
+        "source_id": "burgess-2014",
+        "locator": null,
+        "quote": "The end-Permian mass extinction was the most severe loss of marine and terrestrial biota in the last 542 My."
+      },
+      {
+        "source_id": "raup-1982",
+        "locator": null,
+        "quote": "four mass extinctions in the marine realm are statistically distinct from background extinction levels. These four occurred late in the Ordovician, Permian, Triassic, and Cretaceous periods. A fifth extinction event in the Devonian stands out from the background but is not statistically significant in these data."
+      }
+    ],
+    "certainty": "high",
+    "source_ids": [
+      "burgess-2014",
+      "raup-1982"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "end-triassic",
+    "kind": "extinction",
+    "event_id": null,
+    "start": {
+      "ago": 201500000
+    },
+    "end": null,
+    "title": {
+      "en": "End-Triassic mass extinction",
+      "ar": "انقراض نهاية الترياسي الجماعي",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "One of the five great mass extinctions.",
+      "ar": "أحد الانقراضات الجماعية الخمسة الكبرى.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "kligman-2025",
+        "locator": null,
+        "quote": "the end-Triassic extinction (ETE; ~201.5 Ma)"
+      },
+      {
+        "source_id": "raup-1982",
+        "locator": null,
+        "quote": "four mass extinctions in the marine realm are statistically distinct from background extinction levels. These four occurred late in the Ordovician, Permian, Triassic, and Cretaceous periods. A fifth extinction event in the Devonian stands out from the background but is not statistically significant in these data."
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "kligman-2025",
+      "raup-1982"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "k-pg-extinction",
+    "kind": "extinction",
+    "event_id": "k-pg",
+    "start": {
+      "ago": 66000000
+    },
+    "end": null,
+    "title": {
+      "en": "End-Cretaceous mass extinction",
+      "ar": "انقراض نهاية الطباشيري الجماعي",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "The non-avian dinosaurs die out.",
+      "ar": "تنقرض الديناصورات غير الطائرة.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "renne-2013",
+        "locator": "Science editor's summary",
+        "quote": "The large mass extinction of terrestrial and marine life—most notably, non-avian dinosaurs—occurred around 66 million years ago, at the boundary between the Cretaceous and Paleogene periods."
+      },
+      {
+        "source_id": "raup-1982",
+        "locator": null,
+        "quote": "four mass extinctions in the marine realm are statistically distinct from background extinction levels. These four occurred late in the Ordovician, Permian, Triassic, and Cretaceous periods. A fifth extinction event in the Devonian stands out from the background but is not statistically significant in these data."
+      }
+    ],
+    "certainty": "high",
+    "source_ids": [
+      "renne-2013",
+      "raup-1982"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "chicxulub-impact",
+    "kind": "impact",
+    "event_id": "k-pg",
+    "start": {
+      "ago": 66000000
+    },
+    "end": null,
+    "title": {
+      "en": "Chicxulub impact",
+      "ar": "اصطدام تشيكشولوب",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "The asteroid strikes; the site is shown where the plate model puts it 66 million years ago.",
+      "ar": "يضرب الكويكب؛ ويظهر الموقع حيث يضعه نموذج الصفائح قبل ٦٦ مليون سنة.",
+      "ar_reviewed": false
+    },
+    "place": {
+      "today": {
+        "lon": -89.5167,
+        "lat": 21.4
+      },
+      "then": {
+        "lon": -62.1192,
+        "lat": 25.0481
+      },
+      "wikidata": "Q55816"
+    },
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "renne-2013",
+        "locator": null,
+        "quote": "We present (40)Ar/(39)Ar data that establish synchrony between the Cretaceous-Paleogene boundary and associated mass extinctions with the Chicxulub bolide impact to within 32,000 years."
+      },
+      {
+        "source_id": "merdith-2021",
+        "locator": "Zenodo record description",
+        "quote": "Plate model for the last 1 Ga accompanying Merdith et al. (2021), Earth Science Reviews."
+      }
+    ],
+    "certainty": "high",
+    "source_ids": [
+      "renne-2013",
+      "merdith-2021"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "first-dinosaurs-site",
+    "kind": "site",
+    "event_id": "dinosaurs-dawn",
+    "start": {
+      "ago": 230000000
+    },
+    "end": {
+      "ago": 200000000
+    },
+    "title": {
+      "en": "Ischigualasto: early dinosaurs",
+      "ar": "إيسشيغوالاستو: ديناصورات مبكرة",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "Shown where the plate model puts it 230 million years ago.",
+      "ar": "يظهر حيث يضعه نموذج الصفائح قبل ٢٣٠ مليون سنة.",
+      "ar_reviewed": false
+    },
+    "place": {
+      "today": {
+        "lon": -67.9118,
+        "lat": -30.1168
+      },
+      "then": {
+        "lon": -30.8658,
+        "lat": -42.9441
+      },
+      "wikidata": "Q639503"
+    },
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "martinez-2011",
+        "locator": null,
+        "quote": "Some 230 million years ago in the Late Triassic (mid Carnian), the earliest dinosaurs were the dominant terrestrial carnivores and small herbivores in southwestern Pangaea."
+      },
+      {
+        "source_id": "merdith-2021",
+        "locator": "Zenodo record description",
+        "quote": "Plate model for the last 1 Ga accompanying Merdith et al. (2021), Earth Science Reviews."
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "martinez-2011",
+      "merdith-2021"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "lomekwi",
+    "kind": "site",
+    "event_id": "stone-tools",
+    "start": {
+      "ago": 3300000
+    },
+    "end": null,
+    "title": {
+      "en": "Lomekwi 3: oldest stone tools",
+      "ar": "لوميكوي ٣: أقدم الأدوات الحجرية",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "3.3 million years ago, West Turkana, Kenya.",
+      "ar": "قبل ٣٫٣ مليون سنة، غرب توركانا، كينيا.",
+      "ar_reviewed": false
+    },
+    "place": {
+      "today": {
+        "lon": 35.8503,
+        "lat": 3.9108
+      },
+      "then": null,
+      "wikidata": "Q19833854"
+    },
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "harmand-2015",
+        "locator": null,
+        "quote": "We report the discovery of Lomekwi 3, a 3.3-million-year-old archaeological site where in situ stone artefacts occur in spatiotemporal association with Pliocene hominin fossils in a wooded palaeoenvironment."
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "harmand-2015"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "ledi-geraru",
+    "kind": "site",
+    "event_id": null,
+    "start": {
+      "ago": 2800000,
+      "earliest": 2800000,
+      "latest": 2750000
+    },
+    "end": null,
+    "title": {
+      "en": "Ledi-Geraru: early Homo",
+      "ar": "ليدي-جيرارو: الإنسان المبكر",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "The oldest fossil of the genus Homo, 2.80 to 2.75 million years ago, Afar, Ethiopia.",
+      "ar": "أقدم أحفورة من جنس الإنسان، قبل ٢٫٨٠ إلى ٢٫٧٥ مليون سنة، عفر، إثيوبيا.",
+      "ar_reviewed": false
+    },
+    "place": {
+      "today": {
+        "lon": 40.8667,
+        "lat": 11.35
+      },
+      "then": null,
+      "wikidata": "Q20982430"
+    },
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "villmoare-2015",
+        "locator": null,
+        "quote": "Here we report the discovery of a partial hominin mandible with teeth from the Ledi-Geraru research area, Afar Regional State, Ethiopia, that establishes the presence of Homo at 2.80 to 2.75 Ma."
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "villmoare-2015"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "jebel-irhoud",
+    "kind": "site",
+    "event_id": "homo-sapiens",
+    "start": {
+      "ago": 315000,
+      "earliest": 349000,
+      "latest": 281000
+    },
+    "end": null,
+    "title": {
+      "en": "Jebel Irhoud: earliest Homo sapiens",
+      "ar": "جبل إيغود: أقدم الإنسان العاقل",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "315,000 ± 34,000 years ago, Morocco.",
+      "ar": "قبل ٣١٥٬٠٠٠ ± ٣٤٬٠٠٠ سنة، المغرب.",
+      "ar_reviewed": false
+    },
+    "place": {
+      "today": {
+        "lon": -8.8725,
+        "lat": 31.855
+      },
+      "then": null,
+      "wikidata": "Q846913"
+    },
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "richter-2017",
+        "locator": null,
+        "quote": "A weighted average age places these Middle Stone Age artefacts and fossils at 315 ± 34 thousand years ago."
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "richter-2017"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "misliya",
+    "kind": "site",
+    "event_id": "misliya-maxilla",
+    "start": {
+      "ago": 185500,
+      "earliest": 194000,
+      "latest": 177000
+    },
+    "end": null,
+    "title": {
+      "en": "Misliya Cave: out of Africa",
+      "ar": "كهف ميسلية: الخروج من أفريقيا",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "Homo sapiens outside Africa 177,000 to 194,000 years ago, Mount Carmel.",
+      "ar": "الإنسان العاقل خارج أفريقيا قبل ١٧٧٬٠٠٠ إلى ١٩٤٬٠٠٠ سنة، جبل الكرمل.",
+      "ar_reviewed": false
+    },
+    "place": {
+      "today": {
+        "lon": 34.9724,
+        "lat": 32.7413
+      },
+      "then": null,
+      "wikidata": "Q12409386"
+    },
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "hershkovitz-2018",
+        "locator": null,
+        "quote": "A maxilla and associated dentition recently discovered at Misliya Cave, Israel, was dated to 177,000 to 194,000 years ago, suggesting that members of the Homo sapiens clade left Africa earlier than previously thought."
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "hershkovitz-2018"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "madjedbebe",
+    "kind": "site",
+    "event_id": "madjedbebe",
+    "start": {
+      "ago": 65000
+    },
+    "end": null,
+    "title": {
+      "en": "Madjedbebe: people in Australia",
+      "ar": "ماجدبيبي: البشر في أستراليا",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "Human occupation from around 65,000 years ago.",
+      "ar": "استيطان بشري منذ نحو ٦٥٬٠٠٠ سنة.",
+      "ar_reviewed": false
+    },
+    "place": {
+      "today": {
+        "lon": 132.8833,
+        "lat": -12.5
+      },
+      "then": null,
+      "wikidata": "Q8563176"
+    },
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "clarkson-2017",
+        "locator": null,
+        "quote": "Human occupation began around 65,000 years ago"
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "clarkson-2017"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "bacho-kiro",
+    "kind": "site",
+    "event_id": "bacho-kiro",
+    "start": {
+      "ago": 45000
+    },
+    "end": null,
+    "title": {
+      "en": "Bacho Kiro: Homo sapiens in Europe",
+      "ar": "باتشو كيرو: الإنسان العاقل في أوروبا",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "Before 45,000 years ago, Bulgaria.",
+      "ar": "قبل ٤٥٬٠٠٠ سنة، بلغاريا.",
+      "ar_reviewed": false
+    },
+    "place": {
+      "today": {
+        "lon": 25.4303,
+        "lat": 42.9467
+      },
+      "then": null,
+      "wikidata": "Q4838907"
+    },
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "hublin-2020",
+        "locator": null,
+        "quote": "link the expansion of Initial Upper Palaeolithic technologies with the spread of H. sapiens into the mid-latitudes of Eurasia before 45 thousand years ago"
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "hublin-2020"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "white-sands",
+    "kind": "site",
+    "event_id": "white-sands-footprints",
+    "start": {
+      "ago": 22000,
+      "earliest": 23000,
+      "latest": 21000
+    },
+    "end": null,
+    "title": {
+      "en": "White Sands: people in the Americas",
+      "ar": "الرمال البيضاء: البشر في الأمريكتين",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "Footprints 23,000 to 21,000 years ago, New Mexico (the park's location).",
+      "ar": "آثار أقدام قبل ٢٣٬٠٠٠ إلى ٢١٬٠٠٠ سنة، نيو مكسيكو (موقع المتنزه).",
+      "ar_reviewed": false
+    },
+    "place": {
+      "today": {
+        "lon": -106.1717,
+        "lat": 32.7797
+      },
+      "then": null,
+      "wikidata": "Q1200164"
+    },
+    "route": null,
+    "evidence": [
+      {
+        "source_id": "bennett-2021",
+        "locator": null,
+        "quote": "multiple in situ human footprints are stratigraphically constrained and bracketed by seed layers that yield calibrated radiocarbon ages between ~23 and 21 thousand years ago."
+      }
+    ],
+    "certainty": "medium",
+    "source_ids": [
+      "bennett-2021"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "route-africa-levant",
+    "kind": "route",
+    "event_id": null,
+    "start": {
+      "ago": 185500
+    },
+    "end": null,
+    "title": {
+      "en": "Africa to the Levant",
+      "ar": "من أفريقيا إلى المشرق",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "A dashed line joins dated sites; the paths people took are not known.",
+      "ar": "خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": {
+      "from": "jebel-irhoud",
+      "to": "misliya"
+    },
+    "evidence": [
+      {
+        "source_id": "hershkovitz-2018",
+        "locator": null,
+        "quote": "A maxilla and associated dentition recently discovered at Misliya Cave, Israel, was dated to 177,000 to 194,000 years ago, suggesting that members of the Homo sapiens clade left Africa earlier than previously thought."
+      }
+    ],
+    "certainty": "low",
+    "source_ids": [
+      "hershkovitz-2018"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "route-levant-australia",
+    "kind": "route",
+    "event_id": null,
+    "start": {
+      "ago": 65000
+    },
+    "end": null,
+    "title": {
+      "en": "To Australia",
+      "ar": "إلى أستراليا",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "A dashed line joins dated sites; the paths people took are not known.",
+      "ar": "خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": {
+      "from": "misliya",
+      "to": "madjedbebe"
+    },
+    "evidence": [
+      {
+        "source_id": "clarkson-2017",
+        "locator": null,
+        "quote": "Human occupation began around 65,000 years ago"
+      }
+    ],
+    "certainty": "low",
+    "source_ids": [
+      "clarkson-2017"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "route-levant-europe",
+    "kind": "route",
+    "event_id": null,
+    "start": {
+      "ago": 45000
+    },
+    "end": null,
+    "title": {
+      "en": "To Europe",
+      "ar": "إلى أوروبا",
+      "ar_reviewed": false
+    },
+    "caption": {
+      "en": "A dashed line joins dated sites; the paths people took are not known.",
+      "ar": "خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس.",
+      "ar_reviewed": false
+    },
+    "place": null,
+    "route": {
+      "from": "misliya",
+      "to": "bacho-kiro"
+    },
+    "evidence": [
+      {
+        "source_id": "hublin-2020",
+        "locator": null,
+        "quote": "link the expansion of Initial Upper Palaeolithic technologies with the spread of H. sapiens into the mid-latitudes of Eurasia before 45 thousand years ago"
+      }
+    ],
+    "certainty": "low",
+    "source_ids": [
+      "hublin-2020"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  }
+]

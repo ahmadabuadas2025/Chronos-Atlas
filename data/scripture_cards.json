@@ -1,0 +1,30 @@
+[
+  {
+    "id": "quran-21-30",
+    "scene": "earth-forming",
+    "title": {
+      "en": "In sacred texts",
+      "ar": "في النصوص المقدسة",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Scripture, shown as scripture: it is not a scientific source, and the captions do not rest on it.",
+      "ar": "نصّ مقدّس يُعرض بوصفه نصًّا مقدّسًا: ليس مصدرًا علميًّا، ولا تستند إليه التعليقات.",
+      "ar_reviewed": false
+    },
+    "quran_refs": [
+      "21:30"
+    ],
+    "religious": true,
+    "reviewed_by": null,
+    "certainty": "traditional",
+    "source_ids": [
+      "quran"
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29"
+  }
+]

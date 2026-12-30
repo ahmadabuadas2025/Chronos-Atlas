@@ -39,6 +39,13 @@ stored). Phase 10 (Deep time): `/en/deep-time` shows a log scale from 13.82 bill
 ago to 5000 BCE (eons, spans, sourced markers that cluster and split as you zoom, cards with
 ranges and licensed pictures), the sacred-history lane (ordered, undated, reviewed records only)
 and a zoom into recorded history at 5000 BCE; an opt-in intro, "Watch the origin of everything" (react-three-fiber).
+Deep-time scenes (behind `DEEP_TIME_SCENES`, on in `next dev`, off in production until approved):
+before 10,000 BCE the map panel shows the cosmos (Big Bang to the Sun), Earth forming (disk,
+molten Earth, the Moon-forming impact, crust, oceans) and a globe of the changing Earth
+(continents from the MERDITH2021 plate model, CC BY 4.0; ice-age shores from ETOPO1 at the
+Spratt & Lisiecki sea level; sourced effects, sites and dashed migration lines) that unrolls
+into the map's projection and hands over to MapLibre at 10,000 BCE. Every caption is a sourced,
+certainty-tagged record; `node scripts/data/build-paleo.mjs --build` rebuilds the globe's data.
 Phase 9 (Country view): `/en/country/egy` (and nine more) zooms to the country,
 draws its modern border, rivers and the ruling polity in gold, with stat cards (ruler, capital,
 ruling polity, population, language), a dynasty band on the timeline (Egypt: 49 periods), and the

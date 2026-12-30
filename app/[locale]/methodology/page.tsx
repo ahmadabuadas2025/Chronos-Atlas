@@ -1,3 +1,4 @@
+import { DEEP_TIME_SCENES } from '@/lib/flags';
 import { DISABLED_SOURCES } from '@/lib/flags';
 import type { Metadata } from 'next';
 import { ogImageUrl, pageMetadata } from '@/lib/seo/metadata';
@@ -35,6 +36,8 @@ const DATASETS = [
   'althurayya',
   'pazout-levant-roads',
   'pleiades',
+  // The deep-time globe (DEEP_TIME_SCENES only).
+  ...(DEEP_TIME_SCENES ? (['merdith-2021', 'spratt-2016', 'etopo1'] as const) : []),
 ].filter((id) => !DISABLED_SOURCES.has(id));
 const ATTRIBUTIONS = (
   [
