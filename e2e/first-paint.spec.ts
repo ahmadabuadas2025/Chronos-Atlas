@@ -108,3 +108,41 @@ test.describe('first paint uses the URL state', () => {
     for (const value of labels) expect(value).toBe(EXPECTED);
   });
 });
+
+test('extension attributes on <html> (Grammarly) cause no hydration error; server attributes stay', async ({
+  page,
+  context,
+  baseURL,
+}) => {
+  await context.addCookies([
+    { name: 'chronos-digits', value: 'latn', url: baseURL ?? 'http://localhost:3100' },
+  ]);
+  // The server HTML itself carries lang, dir and data-digits.
+  const html = await (await page.request.get('/ar?t=632')).text();
+  expect(html).toMatch(/<html[^>]*\blang="ar"/);
+  expect(html).toMatch(/<html[^>]*\bdir="rtl"/);
+  expect(html).toMatch(/<html[^>]*\bdata-digits="latn"/);
+
+  // What Grammarly does: attributes on <html> before React hydrates.
+  await page.addInitScript(() => {
+    const mark = () => {
+      document.documentElement.setAttribute('data-grammarly-shadow-root', 'true');
+      document.documentElement.setAttribute('data-new-gr-c-s-check-loaded', '14.1');
+    };
+    if (document.documentElement) mark();
+    else document.addEventListener('readystatechange', mark, { once: true });
+  });
+  const errors: string[] = [];
+  page.on('console', (m) => {
+    if (m.type() === 'error' && /hydrat|did not match|server rendered/i.test(m.text()))
+      errors.push(m.text());
+  });
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/ar?t=632');
+  await expect(page.locator('[data-hydrated="true"]').first()).toBeAttached();
+  await expect(page.locator('html')).toHaveAttribute('data-grammarly-shadow-root', 'true');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'ar');
+  await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+  await expect(page.locator('html')).toHaveAttribute('data-digits', 'latn');
+  expect(errors).toEqual([]);
+});
