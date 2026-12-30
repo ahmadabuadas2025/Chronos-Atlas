@@ -1,0 +1,569 @@
+{
+  "app": {
+    "name": "Chronos Atlas",
+    "tagline": "An atlas of world history, from the Big Bang to today",
+    "skipToMap": "Skip to map",
+    "notFound": "This page or country is not in the atlas."
+  },
+  "nav": {
+    "label": "Main",
+    "world": "World",
+    "country": "Country",
+    "civilizations": "Civilizations",
+    "compare": "Compare",
+    "deepTime": "Deep time",
+    "comingSoon": "Coming soon",
+    "chooseCountry": "Choose a country",
+    "menu": "Menu"
+  },
+  "focus": {
+    "label": "Focus",
+    "all": "All world",
+    "islam": "Islamic history",
+    "prophets": "Abrahamic prophets"
+  },
+  "search": {
+    "label": "Search",
+    "placeholder": "Search people and places",
+    "results": "Search results",
+    "none": "No matching person or place",
+    "loading": "Loading the search…",
+    "hint": "Arabic or Latin spelling; hamza, ta marbuta and vowel marks do not matter",
+    "kind": {
+      "figure": "Person",
+      "capital": "Capital",
+      "place": "Place"
+    },
+    "today": "Today: {name}"
+  },
+  "locale": {
+    "label": "Language",
+    "short": "EN",
+    "endonym": "English"
+  },
+  "map": {
+    "label": "World map",
+    "placeholder": "The map arrives in phase 5.",
+    "loading": "Loading borders…",
+    "empty": "No polity borders are recorded for this moment.",
+    "error": "The border files could not be loaded.",
+    "layers": "Layers",
+    "empires": "Empires and states",
+    "cities": "Cities",
+    "routes": "Roads and routes",
+    "routesNoData": "No sourced roads for this moment.",
+    "zoomIn": "Zoom map in",
+    "zoomOut": "Zoom map out",
+    "ruler": "Ruler",
+    "capital": "Capital",
+    "borders": "Borders drawn for",
+    "certainty": "Certainty",
+    "credit": "Borders: Cliopatria (Seshat), CC BY 4.0 · Land: Natural Earth · Population: OWID, CC BY 4.0",
+    "methodology": "Methodology",
+    "selected": "Selected polity",
+    "clear": "Clear selection",
+    "notInForce": "Not on the map at this moment.",
+    "area": "Area",
+    "areaValue": "{n} km²",
+    "source": "Sources",
+    "sourceBorders": "Borders and area: Cliopatria v0.2.2 (Seshat Global History Databank), CC BY 4.0",
+    "sourceWikidata": "Rulers and capitals: Wikidata (CC0)",
+    "polityList": "Polities on the map",
+    "englishName": "Arabic name not yet available",
+    "routesMissing": "Silk Road and Indian Ocean routes: no sourced dataset yet.",
+    "creditOverlays": "Roads and places: {list}",
+    "place": "Place",
+    "mainRoad": "Main road",
+    "secondaryRoad": "Secondary road",
+    "route": "Route",
+    "shownFor": "Shown for",
+    "dataset": "Source",
+    "population": "Population",
+    "populationIn": "{n} in {year}",
+    "datasets": {
+      "it": "Itiner-e (CC BY 4.0)",
+      "th": "al-Ṯurayyā Gazetteer (CC BY 4.0)",
+      "pz": "Pažout, Medieval roads of Bilād al-Šām (CC BY 4.0)",
+      "pl": "Pleiades (CC BY 3.0)",
+      "rs": "Reba, Reitsma & Seto, NASA SEDAC"
+    },
+    "placeTypes": {
+      "m": "Metropolis",
+      "k": "Provincial capital",
+      "w": "Town",
+      "v": "Village",
+      "y": "Way station",
+      "c": "City",
+      "s": "Settlement",
+      "f": "Fort",
+      "u": "City"
+    },
+    "arFromWikidata": "Arabic name from Wikidata, not yet reviewed",
+    "today": "Today: {name}",
+    "focusPlaces": "Places marked in the Islamic focus",
+    "placeShownFrom": "Shown from {year} (earliest sourced date)",
+    "summaryLabel": "What the map shows",
+    "summaryNone": "The map shows recorded history only (from 5000 BCE); choose a year to see its borders.",
+    "summaryHead": "Map at {time}: {count} drawn.",
+    "summaryLargest": "Largest by area: {names}.",
+    "summaryWithCapital": "{name} (capital {capital})",
+    "summaryMuslim": "Muslim-ruled, highlighted in green: {count}, among them {names}.",
+    "summaryRuling": "Ruling the country now: {names}.",
+    "summarySelected": "Selected: {name}.",
+    "effectsReduced": "Effects reduced for smoothness",
+    "effectsRestore": "Turn effects back on",
+    "prophetStars": "Traditional locations of prophets",
+    "prophetStar": "Traditional location",
+    "starQuran": "Named in the Qur'an ({refs})",
+    "starTradition": "Tradition only: {source}, {locator}"
+  },
+  "stats": {
+    "label": "Key statistics",
+    "population": "World population",
+    "millions": "≈ {n} million",
+    "billions": "≈ {n} billion",
+    "estimateFor": "Estimate for {year} · {source}",
+    "largest": "Largest polity",
+    "count": "Polities shown"
+  },
+  "chronicle": {
+    "title": "Chronicle",
+    "selectedYear": "Selected moment",
+    "tabsLabel": "Chronicle sections",
+    "tabs": {
+      "overview": "Overview",
+      "documents": "Documents",
+      "images": "Images",
+      "people": "People"
+    },
+    "window": "Window: {from} – {to}",
+    "eventsTitle": "Events in this window",
+    "rulersTitle": "Ruling at this moment",
+    "noEvents": "No sourced events in this window.",
+    "noDocuments": "No sourced documents for this moment.",
+    "noImages": "No licensed images for this moment.",
+    "noPeople": "No sourced people for this moment.",
+    "loading": "Loading the Chronicle…",
+    "updating": "Updating for the new moment…",
+    "error": "The Chronicle could not be loaded.",
+    "sources": "Sources",
+    "life": "Life",
+    "reigned": "Reigned",
+    "unknown": "unknown",
+    "openProfile": "Open profile",
+    "back": "Back to people",
+    "readMore": "Read more",
+    "author": "Author",
+    "language": "Original language",
+    "quranRefs": "Qur’an references",
+    "undated": "Undated",
+    "honorific": {
+      "pbuh": "ﷺ",
+      "as": "peace be upon him"
+    },
+    "kinds": {
+      "prophet": "Prophet",
+      "ruler": "Ruler",
+      "scholar": "Scholar",
+      "military": "Military leader",
+      "other": "Figure"
+    },
+    "categories": {
+      "cosmic": "Cosmic",
+      "geologic-era": "Geological era",
+      "life": "Life",
+      "human-origins": "Human origins",
+      "political": "Political",
+      "military": "Military",
+      "religious": "Religious",
+      "treaty": "Treaty",
+      "cultural": "Cultural",
+      "migration": "Migration"
+    },
+    "documentKinds": {
+      "treaty": "Treaty",
+      "letter": "Letter",
+      "chronicle": "Chronicle",
+      "biography": "Biography",
+      "inscription": "Inscription",
+      "charter": "Charter",
+      "scripture-reference": "Scripture reference",
+      "other": "Document"
+    },
+    "circa": "c. {date}",
+    "place": "Place",
+    "placeSource": "Coordinates: Wikidata {property}",
+    "backToOverview": "Back to overview",
+    "placeSourceCited": "Location: {source}",
+    "placeCertainty": "(location certainty: {level})",
+    "placeCertaintyLevel": {
+      "high": "high",
+      "medium": "medium",
+      "low": "low",
+      "traditional": "traditional"
+    },
+    "regionOutline": "Region outline: {source}",
+    "regionHull": "Approximate outline: the places {source} assigns to this province",
+    "range": "Range",
+    "aiVerified": "AI-verified",
+    "aiVerifiedHint": "Researched and checked against its sources by AI agents; not yet reviewed by a person.",
+    "report": {
+      "button": "Report an error",
+      "title": "Report an error",
+      "about": "Record:",
+      "message": "What is wrong, and what should it say?",
+      "source": "A source that shows it (link, optional)",
+      "privacy": "This files a public issue on the project’s GitHub page. Nothing about you is collected; please do not include personal details.",
+      "close": "Close",
+      "send": "Send report",
+      "states": {
+        "sending": "Sending…",
+        "sent": "Thank you. Your report was filed and will be checked against the sources.",
+        "limited": "Too many reports from here for now. Please try again later.",
+        "failed": "The report could not be sent. Please try again later."
+      }
+    }
+  },
+  "timeline": {
+    "label": "Timeline",
+    "earlier": "Earlier",
+    "later": "Later",
+    "slider": "Moment in time",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "zoomAll": "All time",
+    "zoomDeep": "Deep time",
+    "zoomHistory": "Recorded history",
+    "zoomLabel": "Timeline zoom",
+    "zoneDeep": "Deep time · logarithmic",
+    "zoneHistory": "Recorded history · by era",
+    "laneEras": "Eras",
+    "laneMarkers": "Deep-time markers",
+    "overview": "Whole timeline; the frame shows the zoomed view",
+    "keys": "Arrow keys step, Page Up and Page Down jump ten steps, Home and End go to the ends.",
+    "play": "Play",
+    "pause": "Pause",
+    "laneIslamicEras": "Islamic eras",
+    "noIslamicEras": "No era bands published yet.",
+    "animations": "Animations",
+    "animationsHint": "Decorative animation on or off (always off when your system asks for reduced motion)",
+    "latinDigits": "Latin digits (123)",
+    "latinDigitsHint": "Show numbers with Latin digits instead of Arabic-Indic digits",
+    "markerCluster": "{count} markers: {names}. Zoom in to separate them",
+    "latinDigitsName": "Latin digits"
+  },
+  "country": {
+    "title": "Country view",
+    "notFound": "This country is not in the atlas yet.",
+    "backToWorld": "Back to world",
+    "now": "Moment",
+    "periods": "Ruling periods",
+    "noPeriods": "No ruling periods in this range.",
+    "stats": {
+      "ruler": "Ruler",
+      "capital": "Capital",
+      "polity": "Ruling polity",
+      "population": "Population (modern borders)",
+      "populationNote": "Estimate for {year} · {source}",
+      "language": "Official language",
+      "languageNote": "Wikidata P37 of the ruling polity",
+      "share": "{pct}% of today's area",
+      "others": "+{count} more"
+    },
+    "more": "+{count}",
+    "moreLabel": "{count} more periods here: {names}"
+  },
+  "deepTime": {
+    "title": "Deep time",
+    "subtitle": "From the Big Bang to the dawn of recorded history",
+    "scaleLabel": "Deep time on a logarithmic scale, from 13.82 billion years ago to 5000 BCE",
+    "eons": "Eons and eras",
+    "markers": "Sourced markers",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "whole": "Whole span",
+    "cluster": "{count} markers: {names}. Zoom in to separate them.",
+    "toHistory": "Into recorded history (5000 BCE)",
+    "inHistory": "This moment is in recorded history.",
+    "openWorld": "Open the world map",
+    "sacredTitle": "Sacred history",
+    "sacredNote": "Ordered, not dated: scripture gives no calendar date for these events, so they are not placed on the scientific scale.",
+    "sacredEmpty": "No entry has passed scholarly review yet.",
+    "sacredDraft": "Draft, awaiting scholarly review",
+    "quranRefs": "Qur'an",
+    "tradition": "From tradition, not named in the Qur'an",
+    "step": "Step {n}",
+    "orderSource": "Order",
+    "orderUncertain": "Order uncertain",
+    "orderBasis": "The order after Adam follows Ibn Kathīr's Qaṣaṣ al-Anbiyāʾ (ed. Muṣṭafā ʿAbd al-Wāḥid, Cairo, 1968), the chapter in which each prophet is told."
+  },
+  "noData": "[NO DATA]",
+  "countries": {
+    "egy": "Egypt",
+    "irq": "Iraq",
+    "irn": "Iran",
+    "sau": "Saudi Arabia",
+    "syr": "Syria",
+    "tur": "Turkey",
+    "chn": "China",
+    "ind": "India",
+    "ita": "Italy",
+    "mex": "Mexico"
+  },
+  "certainty": {
+    "high": {
+      "label": "High certainty",
+      "hint": "Well attested by independent sources"
+    },
+    "medium": {
+      "label": "Medium certainty",
+      "hint": "Attested, with scholarly debate"
+    },
+    "low": {
+      "label": "Low certainty",
+      "hint": "Reconstructed or estimated"
+    },
+    "traditional": {
+      "label": "Traditional dating",
+      "hint": "From religious or traditional accounts"
+    }
+  },
+  "ui": {
+    "range": "Range",
+    "credit": "Credit",
+    "license": "License",
+    "source": "Source",
+    "accessed": "accessed {year}",
+    "rangeStart": "Start range",
+    "rangeEnd": "End range"
+  },
+  "count": {
+    "sources": {
+      "zero": "{n} sources",
+      "one": "{n} source",
+      "two": "{n} sources",
+      "few": "{n} sources",
+      "many": "{n} sources",
+      "other": "{n} sources"
+    },
+    "storySteps": {
+      "zero": "{n} steps",
+      "one": "{n} step",
+      "two": "{n} steps",
+      "few": "{n} steps",
+      "many": "{n} steps",
+      "other": "{n} steps"
+    },
+    "searchResults": {
+      "zero": "No results",
+      "one": "{n} result",
+      "two": "{n} results",
+      "few": "{n} results",
+      "many": "{n} results",
+      "other": "{n} results"
+    },
+    "polities": {
+      "zero": "no polities",
+      "one": "{n} polity",
+      "two": "{n} polities",
+      "few": "{n} polities",
+      "many": "{n} polities",
+      "other": "{n} polities"
+    }
+  },
+  "time": {
+    "ce": "{n} CE",
+    "bce": "{n} BCE",
+    "ah": "{n} AH",
+    "separator": " · ",
+    "yearsAgo": "{n} years ago",
+    "millionYearsAgo": {
+      "zero": "{n} million years ago",
+      "one": "{n} million years ago",
+      "two": "{n} million years ago",
+      "few": "{n} million years ago",
+      "many": "{n} million years ago",
+      "other": "{n} million years ago"
+    },
+    "billionYearsAgo": {
+      "zero": "{n} billion years ago",
+      "one": "{n} billion years ago",
+      "two": "{n} billion years ago",
+      "few": "{n} billion years ago",
+      "many": "{n} billion years ago",
+      "other": "{n} billion years ago"
+    },
+    "tickCe": "{n}",
+    "tickBce": "{n} BCE",
+    "tickKa": {
+      "zero": "{n} ka",
+      "one": "{n} ka",
+      "two": "{n} ka",
+      "few": "{n} ka",
+      "many": "{n} ka",
+      "other": "{n} ka"
+    },
+    "tickMa": {
+      "zero": "{n} Ma",
+      "one": "{n} Ma",
+      "two": "{n} Ma",
+      "few": "{n} Ma",
+      "many": "{n} Ma",
+      "other": "{n} Ma"
+    },
+    "tickGa": {
+      "zero": "{n} Ga",
+      "one": "{n} Ga",
+      "two": "{n} Ga",
+      "few": "{n} Ga",
+      "many": "{n} Ga",
+      "other": "{n} Ga"
+    },
+    "ahRange": "{from}–{to} AH",
+    "beforeHijra": "before Hijra",
+    "ahFromBeforeHijra": "before Hijra – {to} AH"
+  },
+  "eras": {
+    "neolithic": "Neolithic & Copper Age",
+    "bronze": "Bronze Age",
+    "iron": "Iron Age",
+    "classical": "Classical antiquity",
+    "postClassical": "Post-classical era",
+    "earlyModern": "Early modern era",
+    "modern": "Modern era"
+  },
+  "figures": {
+    "title": "Key figures",
+    "filtersLabel": "Show",
+    "filters": {
+      "all": "All",
+      "prophets": "Prophets",
+      "rulers": "Caliphs & kings",
+      "scholars": "Scholars"
+    },
+    "order": "Reigning first, then by Wikipedia coverage (Wikidata sitelinks).",
+    "orderIslam": "Caliphs and Muslim rulers first.",
+    "orderProphets": "Prophets first.",
+    "none": "No one in the published data for this moment and filter.",
+    "loading": "Loading figures…",
+    "reigning": "reigning",
+    "open": "open profile, show on map",
+    "roles": {
+      "prophet": "Prophet",
+      "merchant": "Merchant",
+      "caliph": "Caliph",
+      "scholar": "Scholar",
+      "general": "General",
+      "emperor": "Emperor",
+      "shahanshah": "Shahanshah",
+      "king": "King"
+    },
+    "lanes": {
+      "prophets": "Prophets",
+      "rulers": "Rulers",
+      "rulersOf": "Rulers: {polity}",
+      "rulersIslam": "Muslim rulers",
+      "attested": "historical dates",
+      "traditional": "traditional dates",
+      "noProphets": "No prophets in the published data.",
+      "noRulers": "No dated reigns in the published data for this selection.",
+      "tierTraditional": "traditional range, not a historical date",
+      "tierOrder": "order only, dates unknown",
+      "orderOnlyNote": "Position shows order only; scripture gives no date.",
+      "orderBandBefore": "Before {name} — dates unknown",
+      "orderBandBetween": "Order only — dates unknown",
+      "legendHistorical": "historical",
+      "legendTraditional": "traditional range",
+      "legendOrder": "order only",
+      "legendLabel": "Prophets lane key"
+    },
+    "dating": {
+      "circa": "c. {range}",
+      "onEarth": "on earth c. {range}",
+      "traditions": {
+        "scholarly": "modern scholarship",
+        "biblical": "biblical chronology",
+        "jewish": "Jewish tradition",
+        "christian": "Christian chronology"
+      },
+      "via": {
+        "son": "dated through his father {name}",
+        "father": "dated through his son {name}",
+        "brother": "dated through his brother {name}",
+        "nephew": "dated through his uncle {name}",
+        "identified": "dated through {name}, on one identification"
+      },
+      "tier": "Dating",
+      "tiers": {
+        "historical": "historical",
+        "traditional": "traditional range (approximate, from the sources below)",
+        "unknown": "order only: no source gives a date"
+      },
+      "views": "Views",
+      "places": "Traditional locations",
+      "certainty": {
+        "medium": "named in the Qur'an",
+        "low": "tradition only"
+      }
+    }
+  },
+  "topEvents": {
+    "title": "Top events",
+    "none": "No published events in this window.",
+    "position": "Where the selected moment sits in the window"
+  },
+  "intro": {
+    "label": "Opening: from the Big Bang to the Earth",
+    "skip": "Skip intro",
+    "watch": "Watch the origin of everything"
+  },
+  "quran": {
+    "refs": "Qur'an",
+    "show": "Show verses",
+    "hide": "Hide verses",
+    "loading": "Loading the verses…",
+    "error": "[NO DATA] The verses could not be loaded. The link opens them on quran.com.",
+    "more": "Continue on quran.com",
+    "credit": "Qur'an text: <tanzil>Tanzil Project</tanzil> (Uthmani script). English translation: Saheeh International. Fetched from <api>api.alquran.cloud</api> when you ask; not stored by the atlas."
+  },
+  "story": {
+    "stories": "Stories",
+    "loading": "Loading…",
+    "none": "[NO DATA]",
+    "step": "Step {n} of {total}",
+    "prev": "Previous",
+    "next": "Next",
+    "play": "Play story",
+    "pause": "Pause story",
+    "close": "Close story",
+    "note": "Each caption is the title and summary of the sourced record the step shows."
+  },
+  "deepScenes": {
+    "label": "Deep-time scene",
+    "scenes": {
+      "cosmos": "The cosmos",
+      "earth-forming": "Earth forming",
+      "changing-earth": "The changing Earth"
+    },
+    "stageLabel": "{scene} · {time}",
+    "previous": "Previous stage",
+    "next": "Next stage",
+    "stageOf": "Stage {n} of {count}",
+    "range": "Range: {range}",
+    "sources": "Sources and quotes",
+    "loading": "Loading the scene…",
+    "noWebgl": "This scene needs WebGL, which is not available here. The caption and its sources are below.",
+    "still": "Still image: animations are off.",
+    "view": "Show",
+    "viewScene": "Scene",
+    "viewScale": "Scale",
+    "creditPlates": "Continents: plate model MERDITH2021 (Merdith et al. 2021, CC BY 4.0), GPlates Web Service",
+    "creditShelf": "Shores: today's sea floor (ETOPO1, NOAA) at the sea level of the time (Spratt & Lisiecki 2016, CC BY 3.0)",
+    "noContinents": "Continent shapes before one billion years ago are not known",
+    "seaLevel": "Sea level: {m} m (95% range {low} to {high} m)",
+    "routesNote": "Dashed lines join dated sites; the paths people took are not known.",
+    "scripture": "Scripture, not a scientific source",
+    "markers": "Scene stages",
+    "markersGroup": "{count} stages: {names}"
+  }
+}

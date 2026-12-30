@@ -23,7 +23,18 @@ const PATHS = {
   // The Arabic strings only (key -> Arabic), what the app ships: no English copy, review flags
   // or notes in the browser bundle (phase 14 budget).
   arStrings: join(ROOT, 'messages', 'ar.strings.json'),
+  // What the browser gets: both catalogs without the namespaces only server pages use
+  // (SERVER_NAMESPACES); the server reads en.json and ar.strings.json whole.
+  clientEn: join(ROOT, 'messages', 'client.en.json'),
+  clientAr: join(ROOT, 'messages', 'client.ar.json'),
 };
+
+/** Namespaces used only by server pages and routes (never by a client component). */
+export const SERVER_NAMESPACES = ['methodology', 'styleguide', 'review', 'seo'];
+
+/** @param {Record<string, unknown>} tree */
+export const clientPart = (tree) =>
+  Object.fromEntries(Object.entries(tree).filter(([k]) => !SERVER_NAMESPACES.includes(k)));
 
 /** The Arabic catalog's strings, in the same tree shape. */
 export function arabicStrings(node) {
@@ -213,24 +224,35 @@ export function run({ check = false } = {}) {
   );
   const sheet = renderReviewSheet(next, dataTexts(tables));
   const arText = json(next);
-  const stringsText = json(arabicStrings(next));
+  const strings = arabicStrings(next);
+  const stringsText = json(strings);
+  const clientEnText = json(clientPart(en));
+  const clientArText = json(clientPart(strings));
 
-  let current = { ar: '', review: '', strings: '' };
+  let current = { ar: '', review: '', strings: '', clientEn: '', clientAr: '' };
   try {
     current = {
       ar: readText(PATHS.ar),
       review: readText(PATHS.review),
       strings: readText(PATHS.arStrings),
+      clientEn: readText(PATHS.clientEn),
+      clientAr: readText(PATHS.clientAr),
     };
   } catch {
     // review sheet or strings not generated yet
   }
   const outdated =
-    current.ar !== arText || current.review !== sheet || current.strings !== stringsText;
+    current.ar !== arText ||
+    current.review !== sheet ||
+    current.strings !== stringsText ||
+    current.clientEn !== clientEnText ||
+    current.clientAr !== clientArText;
   if (check) return { outdated, changes };
   writeFileSync(PATHS.ar, arText);
   writeFileSync(PATHS.review, sheet);
   writeFileSync(PATHS.arStrings, stringsText);
+  writeFileSync(PATHS.clientEn, clientEnText);
+  writeFileSync(PATHS.clientAr, clientArText);
   return { outdated, changes };
 }
 
@@ -240,7 +262,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const summary = `added ${changes.added.length}, English changed ${changes.stale.length}, removed ${changes.removed.length}`;
   if (check && outdated) {
     console.error(
-      `messages/ar.json, messages/ar.strings.json or docs/arabic-review.md is out of date (${summary}). Run: npm run i18n`,
+      `messages/ar.json, messages/ar.strings.json, messages/client.*.json or docs/arabic-review.md is out of date (${summary}). Run: npm run i18n`,
     );
     process.exit(1);
   }

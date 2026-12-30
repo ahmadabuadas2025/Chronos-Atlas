@@ -4,8 +4,9 @@ import { describe, expect, it } from 'vitest';
 import arCatalog from '@/messages/ar.json';
 import enMessages from '@/messages/en.json';
 // @ts-expect-error: plain JS module (checked with // @ts-check)
-import { flatten, isArLeaf, run, syncArabic } from '../../scripts/i18n.mjs';
-import { arMessages, countForms, ui, uiText } from './catalog';
+import { flatten, isArLeaf, run, SERVER_NAMESPACES, syncArabic } from '../../scripts/i18n.mjs';
+import { arMessages, countForms, enMessagesTree, ui, uiText } from './catalog';
+import { serverMessages } from './catalog.server';
 
 const isString = (v: unknown): v is string => typeof v === 'string';
 const ROOT = join(__dirname, '..', '..');
@@ -89,5 +90,19 @@ describe('no Arabic UI copy outside messages/ar.json', () => {
       .filter((f) => !allowed.has(f))
       .filter((f) => ARABIC.test(stripComments(readFileSync(join(ROOT, f), 'utf8'))));
     expect(offenders).toEqual([]);
+  });
+});
+
+describe('client and server catalogs', () => {
+  it('the browser gets every namespace but the server-only ones; the server gets all', () => {
+    const all = Object.keys(enMessages);
+    const client = all.filter((k) => !SERVER_NAMESPACES.includes(k));
+    expect(Object.keys(enMessagesTree)).toEqual(client);
+    expect(Object.keys(arMessages)).toEqual(client);
+    expect(Object.keys(serverMessages('en'))).toEqual(all);
+    expect(Object.keys(serverMessages('ar'))).toEqual(all);
+    for (const ns of SERVER_NAMESPACES) expect(all).toContain(ns);
+    // A server-only key read through the client catalog fails loudly.
+    expect(() => ui('methodology.title')).toThrow(/Unknown UI string/);
   });
 });
