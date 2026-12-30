@@ -294,7 +294,7 @@ export function Timeline({
   });
   const seamF = toViewFraction(view, SEAM);
 
-  /** A collapsible lane's name, as its disclosure button (24 px tall: WCAG 2.5.8). */
+  /** A collapsible lane's name, as its disclosure button (at least 24 px tall: WCAG 2.5.8). */
   const laneToggle = (id: LaneId, testId?: string) => {
     const open = openLanes.has(id);
     return (
@@ -314,11 +314,9 @@ export function Timeline({
   };
   /** A collapsed lane keeps a thin row with a dashed rule. */
   const collapsedLane = (id: LaneId) => (
-    <div
-      aria-hidden="true"
-      className="self-center border-t border-dashed border-(--line)"
-      data-lane-collapsed={id}
-    />
+    <div aria-hidden="true" className="relative" data-lane-collapsed={id}>
+      <span className="absolute inset-x-0 top-1/2 border-t border-dashed border-(--line)" />
+    </div>
   );
 
   const controls = (

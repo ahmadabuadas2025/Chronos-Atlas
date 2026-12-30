@@ -63,7 +63,7 @@ for (const locale of ['en', 'ar'] as const) {
     await expect(page.getByTestId('lane-prophets')).toBeVisible();
     await expect(page.getByTestId('lane-rulers')).toHaveCount(0);
     await expect(page.locator('[data-lane-collapsed="markers"]')).toHaveCount(1);
-    expect(await rowHeight(page, 'rulers')).toBeCloseTo(24, 0);
+    expect(await rowHeight(page, 'rulers')).toBeCloseTo(28, 0);
     await expectNoOverlap(page);
 
     // Open Rulers, close Eras.
@@ -72,7 +72,7 @@ for (const locale of ['en', 'ar'] as const) {
     await expect(page.getByTestId('lane-rulers')).toBeVisible();
     await toggle(page, 'eras').click();
     await expect(page.locator('[data-lane-collapsed="eras"]')).toHaveCount(1);
-    expect(await rowHeight(page, 'eras')).toBeCloseTo(24, 0);
+    expect(await rowHeight(page, 'eras')).toBeCloseTo(28, 0);
     await expectNoOverlap(page);
 
     const cookie = (await context.cookies()).find((c) => c.name === 'chronos-lanes');

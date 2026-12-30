@@ -41,7 +41,7 @@ describe('timeline lanes', () => {
       '6rem',
       '2.25rem',
     ]);
-    expect(COLLAPSED_ROW).toBe('1.5rem');
+    expect(COLLAPSED_ROW).toBe('1.75rem');
     const all = timelineRows(
       new Set<LaneId>(['eras', 'civilizations', 'markers', 'prophets', 'rulers']),
       {

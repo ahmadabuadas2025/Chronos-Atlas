@@ -52,8 +52,8 @@ export const ROW_HEIGHTS = {
   islamicEras: '6rem',
   scenes: '2.25rem',
 } as const;
-/** A collapsed lane keeps one 24 px row: its toggle stays a full-size target (WCAG 2.5.8). */
-export const COLLAPSED_ROW = '1.5rem';
+/** A collapsed lane keeps one 28 px row: room for its name in Arabic (15 px Amiri at line-height 1.8 = 27 px), and a full-size target (WCAG 2.5.8). */
+export const COLLAPSED_ROW = '1.75rem';
 
 /**
  * `grid-template-rows` for the timeline. Order: axis, eras, civilizations, deep-time markers,

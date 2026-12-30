@@ -354,7 +354,7 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 
 ## Collapsible lanes (2026-12-30)
 
-- Eras, Civilizations, deep-time markers, Prophets and Rulers collapse to a 24 px row with a dashed rule. Default open: Eras, Civilizations, Prophets (`lib/timeline/lanes.ts`: `DEFAULT_OPEN_LANES`, `timelineRows` = `grid-template-rows` for the label column and the plot; the country periods, Islamic eras and scene stages are not collapsible).
+- Eras, Civilizations, deep-time markers, Prophets and Rulers collapse to a 28 px row with a dashed rule (room for the Arabic name: 15 px Amiri at line-height 1.8). Default open: Eras, Civilizations, Prophets (`lib/timeline/lanes.ts`: `DEFAULT_OPEN_LANES`, `timelineRows` = `grid-template-rows` for the label column and the plot; the country periods, Islamic eras and scene stages are not collapsible).
 - Remembered per viewer in the cookie `chronos-lanes` (open lanes, or `none`; one year). `AppShell` reads it on the server (not the root layout, so methodology/styleguide stay static) and passes it to `LanePrefsProvider` (`components/timeline/LanePrefs.tsx`), so the server HTML already has the viewer's layout (no shift).
 - Toggles: each lane name in the label column is a disclosure button (`data-lane-toggle`, `aria-expanded`); phones (no label column) get a "Lanes" menu in the toolbar (`lanes-menu`, chips with `aria-pressed`, `data-lane-chip`). The prophet legend shows only with the Prophets lane open.
 - e2e: `e2e/lanes.spec.ts` (defaults, toggle, cookie, server HTML after reload, no overlapping text, phone menu; screenshots `lanes-collapsible-{en,ar}`). Specs that need Markers or Rulers open every lane with `openAllLanes` (`e2e/lanes.ts`).

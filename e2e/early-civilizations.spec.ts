@@ -45,13 +45,13 @@ test('Arabic: names and the lane in Arabic', async ({ page }) => {
   await page.screenshot({ path: 'docs/screenshots/early-civilizations-ar.png', fullPage: true });
 });
 
-test('a band moves time to its start, deep time included (Yangshao, 5050 BCE = 7,075 years ago)', async ({
+test('a band moves time to its start, deep time included (Ubaid, 6200 BCE = 8,225 years ago)', async ({
   page,
 }) => {
-  // 6000 BCE = 8,025 years ago: the Yangshao band starts later, inside deep time.
-  await ready(page, '/en?t=-8.025ka');
-  const band = page.locator('[data-testid="lane-civilizations"] [data-period="yangshao"]');
+  // 7000 BCE = 9,025 years ago: the Ubaid band starts later, inside deep time.
+  await ready(page, '/en?t=-9.025ka');
+  const band = page.locator('[data-testid="lane-civilizations"] [data-period="ubaid"]');
   await expect(band).toBeVisible();
   await band.click();
-  await expect(page).toHaveURL(/t=-7\.075ka/);
+  await expect(page).toHaveURL(/t=-8\.225ka/);
 });
