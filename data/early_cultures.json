@@ -9,7 +9,8 @@
       "ar_reviewed": false
     },
     "valid": {
-      "start": -6200,
+      "start": -6500,
+      "start_latest": -6200,
       "end": -3800
     },
     "site": {
@@ -25,8 +26,8 @@
     "wikidata_qid": "Q245156",
     "color": "terracotta",
     "note": {
-      "en": "The source gives two starts, c. 6200 BCE (its date line) and about 6500 BCE (its overview); the later one is shown. Five phases, Ubaid 0–4, not split here: the source dates only Ubaid 1 (about 5500 BCE). Named after Tell al-Ubaid, west of Ur.",
-      "ar": "يذكر المصدر بدايتين: نحو ٦٢٠٠ ق.م (سطر التاريخ) ونحو ٦٥٠٠ ق.م (النظرة العامة)؛ والمعروضة هي الأحدث. خمس مراحل (العبيد ٠–٤) لم تُفصل هنا: لا يؤرخ المصدر إلا العبيد ١ (نحو ٥٥٠٠ ق.م). سُميت باسم تل العبيد غربي أور.",
+      "en": "Start shown as a range, 6500–6200 BCE: the source gives about 6500 BCE in its overview and c. 6200 BCE in its date line. Five phases, Ubaid 0–4, not split here: the source dates only Ubaid 1 (about 5500 BCE). Named after Tell al-Ubaid, west of Ur.",
+      "ar": "تظهر البداية نطاقًا، ٦٥٠٠–٦٢٠٠ ق.م: يذكر المصدر نحو ٦٥٠٠ ق.م في النظرة العامة ونحو ٦٢٠٠ ق.م في سطر التاريخ. خمس مراحل (العبيد ٠–٤) لم تُفصل هنا: لا يؤرخ المصدر إلا العبيد ١ (نحو ٥٥٠٠ ق.م). سُميت باسم تل العبيد غربي أور.",
       "ar_reviewed": false
     },
     "evidence": [
@@ -74,8 +75,8 @@
     "wikidata_qid": "Q20399406",
     "color": "gold",
     "note": {
-      "en": "Horse-domestication claim unproven; announced by the Saudi antiquities authority. Stone objects found in southwest Saudi Arabia and given to the Saudi Commission for Tourism and Antiquities; one radiocarbon result (6590–7250 BCE) on organic traces found with some objects, provisionally about 7000 BCE. No map point: the source names no exact place.",
-      "ar": "ادعاء استئناس الخيل غير مثبت؛ أعلنت عنه هيئة الآثار السعودية. قطع حجرية عُثر عليها في جنوب غرب السعودية وسُلّمت إلى الهيئة العامة للسياحة والآثار؛ نتيجة كربون مشع واحدة (٦٥٩٠–٧٢٥٠ ق.م) لبقايا عضوية وُجدت مع بعض القطع، أي نحو ٧٠٠٠ ق.م مبدئيًا. لا نقطة على الخريطة: لا يحدد المصدر مكانًا دقيقًا.",
+      "en": "Horse-domestication claim unproven; announced by the Saudi antiquities authority. Announced in 2011 by Ali Al Ghabban, Vice-President of Antiquities and Museums at the Saudi Commission for Tourism and Antiquities (SCTA), at a news conference in Jeddah. Stone objects found in southwest Saudi Arabia and given to the Saudi Commission for Tourism and Antiquities; one radiocarbon result (6590–7250 BCE) on organic traces found with some objects, provisionally about 7000 BCE. No map point: the source names no exact place.",
+      "ar": "ادعاء استئناس الخيل غير مثبت؛ أعلنت عنه هيئة الآثار السعودية. أعلنه عام ٢٠١١ علي الغبان، نائب رئيس الهيئة العامة للسياحة والآثار لقطاع الآثار والمتاحف، في مؤتمر صحفي في جدة. قطع حجرية عُثر عليها في جنوب غرب السعودية وسُلّمت إلى الهيئة العامة للسياحة والآثار؛ نتيجة كربون مشع واحدة (٦٥٩٠–٧٢٥٠ ق.م) لبقايا عضوية وُجدت مع بعض القطع، أي نحو ٧٠٠٠ ق.م مبدئيًا. لا نقطة على الخريطة: لا يحدد المصدر مكانًا دقيقًا.",
       "ar_reviewed": false
     },
     "evidence": [
@@ -98,6 +99,16 @@
         "source_id": "harrigan-2012-magar",
         "locator": null,
         "quote": "when the discovery was announced and the finds were first displayed to dignitaries and high government officials."
+      },
+      {
+        "source_id": "gulfnews-2011-maqar",
+        "locator": null,
+        "quote": "Saudi Arabia is excavating a new archeological site that will show horses were domesticated 9,000 years ago in the Arabian peninsula, the country's antiquities expert said on Wednesday."
+      },
+      {
+        "source_id": "gulfnews-2011-maqar",
+        "locator": null,
+        "quote": "said Ali Al Ghabban, Vice-President of Antiquities and Museums at the Saudi Commission for Tourism and Antiquities."
       }
     ],
     "created_by": "agent",
@@ -107,7 +118,8 @@
     "updated_at": "2026-12-30",
     "certainty": "low",
     "source_ids": [
-      "harrigan-2012-magar"
+      "harrigan-2012-magar",
+      "gulfnews-2011-maqar"
     ]
   },
   {

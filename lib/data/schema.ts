@@ -1013,10 +1013,19 @@ export const earlyCulture = z
       'arabia',
     ]),
     name: localized,
+    /**
+     * Calendar years. When the source gives the start as a range, `start` is its earliest year
+     * and `start_latest` its latest (Ubaid: 6500–6200 BCE); the band is drawn from `start`.
+     */
     valid: z
-      .object({ start: earlyYear, end: earlyYear })
+      .object({ start: earlyYear, start_latest: earlyYear.optional(), end: earlyYear })
       .strict()
-      .refine((s) => s.start <= s.end, 'start must not be after end'),
+      .refine((s) => s.start <= s.end, 'start must not be after end')
+      .refine(
+        (s) =>
+          s.start_latest === undefined || (s.start < s.start_latest && s.start_latest <= s.end),
+        'start_latest must fall after start and not after end',
+      ),
     /** The site that names it or its main site; null when no position is sourced. */
     site: z
       .object({

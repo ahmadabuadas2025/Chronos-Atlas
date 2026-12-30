@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 1 of 600 reviewed
+- UI strings: 2 of 601 reviewed
 - Data strings: 1 of 3994 reviewed
 
 ## UI strings (messages/ar.json)
@@ -232,7 +232,7 @@ sets the entry back to unreviewed.
 | `timeline.markerCluster` | {count} markers: {names}. Zoom in to separate them | {count} علامات: {names}. قرّب العرض لفصلها | Needs translation. |
 | `timeline.latinDigitsName` | Latin digits | أرقام لاتينية | Needs translation. |
 | `timeline.laneCivilizations` | Civilizations | الحضارات | Needs translation. |
-| `timeline.lanes` | Lanes | المسارات |  |
+| `timeline.lanes` | Lanes | المسارات | Reviewed. |
 | `timeline.noCivilizations` | No early civilization in this stretch. | لا حضارة مبكرة في هذه الحقبة. | Needs translation. |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
@@ -251,6 +251,7 @@ sets the entry back to unreviewed.
 | `country.stats.others` | +{count} more | +{count} أخرى | Needs translation. |
 | `country.more` | +{count} | +{count} | Needs translation. |
 | `country.moreLabel` | {count} more periods here: {names} | {count} فترات أخرى هنا: {names} | Needs translation. |
+| `country.startRange` | began between {early} and {late}, ended {end} | بدأت بين {early} و{late}، وانتهت {end} |  |
 | `deepTime.title` | Deep time | الزمن السحيق |  |
 | `deepTime.subtitle` | From the Big Bang to the dawn of recorded history | من الانفجار العظيم إلى فجر التاريخ المدوَّن |  |
 | `deepTime.scaleLabel` | Deep time on a logarithmic scale, from 13.82 billion years ago to 5000 BCE | الزمن السحيق على مقياس لوغاريتمي، من ١٣٫٨٢ مليار سنة مضت إلى ٥٠٠٠ ق.م | Needs translation. |
@@ -4522,9 +4523,9 @@ sets the entry back to unreviewed.
 | `deep_time_effects/route-levant-europe caption` | A dashed line joins dated sites; the paths people took are not known. | خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس. |  |
 | `early_cultures/ubaid name` | Ubaid | العبيد |  |
 | `early_cultures/ubaid site.name` | Tell al-'Ubaid | تل العبيد |  |
-| `early_cultures/ubaid note` | The source gives two starts, c. 6200 BCE (its date line) and about 6500 BCE (its overview); the later one is shown. Five phases, Ubaid 0–4, not split here: the source dates only Ubaid 1 (about 5500 BCE). Named after Tell al-Ubaid, west of Ur. | يذكر المصدر بدايتين: نحو ٦٢٠٠ ق.م (سطر التاريخ) ونحو ٦٥٠٠ ق.م (النظرة العامة)؛ والمعروضة هي الأحدث. خمس مراحل (العبيد ٠–٤) لم تُفصل هنا: لا يؤرخ المصدر إلا العبيد ١ (نحو ٥٥٠٠ ق.م). سُميت باسم تل العبيد غربي أور. |  |
+| `early_cultures/ubaid note` | Start shown as a range, 6500–6200 BCE: the source gives about 6500 BCE in its overview and c. 6200 BCE in its date line. Five phases, Ubaid 0–4, not split here: the source dates only Ubaid 1 (about 5500 BCE). Named after Tell al-Ubaid, west of Ur. | تظهر البداية نطاقًا، ٦٥٠٠–٦٢٠٠ ق.م: يذكر المصدر نحو ٦٥٠٠ ق.م في النظرة العامة ونحو ٦٢٠٠ ق.م في سطر التاريخ. خمس مراحل (العبيد ٠–٤) لم تُفصل هنا: لا يؤرخ المصدر إلا العبيد ١ (نحو ٥٥٠٠ ق.م). سُميت باسم تل العبيد غربي أور. |  |
 | `early_cultures/al-magar name` | al-Magar (al-Maqar) | المقر |  |
-| `early_cultures/al-magar note` | Horse-domestication claim unproven; announced by the Saudi antiquities authority. Stone objects found in southwest Saudi Arabia and given to the Saudi Commission for Tourism and Antiquities; one radiocarbon result (6590–7250 BCE) on organic traces found with some objects, provisionally about 7000 BCE. No map point: the source names no exact place. | ادعاء استئناس الخيل غير مثبت؛ أعلنت عنه هيئة الآثار السعودية. قطع حجرية عُثر عليها في جنوب غرب السعودية وسُلّمت إلى الهيئة العامة للسياحة والآثار؛ نتيجة كربون مشع واحدة (٦٥٩٠–٧٢٥٠ ق.م) لبقايا عضوية وُجدت مع بعض القطع، أي نحو ٧٠٠٠ ق.م مبدئيًا. لا نقطة على الخريطة: لا يحدد المصدر مكانًا دقيقًا. |  |
+| `early_cultures/al-magar note` | Horse-domestication claim unproven; announced by the Saudi antiquities authority. Announced in 2011 by Ali Al Ghabban, Vice-President of Antiquities and Museums at the Saudi Commission for Tourism and Antiquities (SCTA), at a news conference in Jeddah. Stone objects found in southwest Saudi Arabia and given to the Saudi Commission for Tourism and Antiquities; one radiocarbon result (6590–7250 BCE) on organic traces found with some objects, provisionally about 7000 BCE. No map point: the source names no exact place. | ادعاء استئناس الخيل غير مثبت؛ أعلنت عنه هيئة الآثار السعودية. أعلنه عام ٢٠١١ علي الغبان، نائب رئيس الهيئة العامة للسياحة والآثار لقطاع الآثار والمتاحف، في مؤتمر صحفي في جدة. قطع حجرية عُثر عليها في جنوب غرب السعودية وسُلّمت إلى الهيئة العامة للسياحة والآثار؛ نتيجة كربون مشع واحدة (٦٥٩٠–٧٢٥٠ ق.م) لبقايا عضوية وُجدت مع بعض القطع، أي نحو ٧٠٠٠ ق.م مبدئيًا. لا نقطة على الخريطة: لا يحدد المصدر مكانًا دقيقًا. |  |
 | `early_cultures/late-uruk name` | Late Uruk (Uruk V–IV) | أوروك المتأخرة (أوروك الخامس–الرابع) |  |
 | `early_cultures/late-uruk site.name` | Uruk | الوركاء |  |
 | `early_cultures/late-uruk note` | The earlier Uruk phases (from about 4000 BCE) and the Ubaid period are not shown yet: no source checked gives their dates. | لا تظهر بعد مراحل أوروك الأقدم (منذ نحو ٤٠٠٠ ق.م) ولا فترة العبيد: لم يذكر أي مصدر رُوجع تواريخها. |  |

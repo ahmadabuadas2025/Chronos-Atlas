@@ -1156,7 +1156,7 @@
     "lanes": {
       "en": "Lanes",
       "ar": "المسارات",
-      "reviewed": false
+      "reviewed": true
     },
     "noCivilizations": {
       "en": "No early civilization in this stretch.",
@@ -1267,6 +1267,11 @@
       "ar": "{count} فترات أخرى هنا: {names}",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "startRange": {
+      "en": "began between {early} and {late}, ended {end}",
+      "ar": "بدأت بين {early} و{late}، وانتهت {end}",
+      "reviewed": false
     }
   },
   "deepTime": {

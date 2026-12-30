@@ -45,13 +45,20 @@ test('Arabic: names and the lane in Arabic', async ({ page }) => {
   await page.screenshot({ path: 'docs/screenshots/early-civilizations-ar.png', fullPage: true });
 });
 
-test('a band moves time to its start, deep time included (Ubaid, 6200 BCE = 8,225 years ago)', async ({
+test('a band moves time to its start, deep time included (Ubaid, 6500 BCE = 8,525 years ago)', async ({
   page,
 }) => {
   // 7000 BCE = 9,025 years ago: the Ubaid band starts later, inside deep time.
   await ready(page, '/en?t=-9.025ka');
   const band = page.locator('[data-testid="lane-civilizations"] [data-period="ubaid"]');
   await expect(band).toBeVisible();
+  // The source gives the start as a range (6500–6200 BCE): striped, and said in the name.
+  await expect(band).toHaveAttribute('data-start-range', '');
+  await expect(band.locator('[data-start-range-mark]')).toBeAttached();
+  await expect(band).toHaveAttribute(
+    'aria-label',
+    /began between .+ years ago and .+ years ago, ended 3800 BCE/,
+  );
   await band.click();
-  await expect(page).toHaveURL(/t=-8\.225ka/);
+  await expect(page).toHaveURL(/t=-8\.525ka/);
 });

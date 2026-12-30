@@ -75,6 +75,7 @@ export async function AppShell({
     .map((c) => ({
       id: c.id,
       start: c.valid.start,
+      startLatest: c.valid.start_latest,
       end: c.valid.end,
       name: { en: c.name.en, ar: c.name.ar },
       color: colors[c.color],

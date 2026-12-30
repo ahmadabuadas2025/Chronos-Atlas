@@ -280,7 +280,8 @@
       "others": "+{count} more"
     },
     "more": "+{count}",
-    "moreLabel": "{count} more periods here: {names}"
+    "moreLabel": "{count} more periods here: {names}",
+    "startRange": "began between {early} and {late}, ended {end}"
   },
   "deepTime": {
     "title": "Deep time",

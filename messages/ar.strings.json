@@ -280,7 +280,8 @@
       "others": "+{count} أخرى"
     },
     "more": "+{count}",
-    "moreLabel": "{count} فترات أخرى هنا: {names}"
+    "moreLabel": "{count} فترات أخرى هنا: {names}",
+    "startRange": "بدأت بين {early} و{late}، وانتهت {end}"
   },
   "deepTime": {
     "title": "الزمن السحيق",

@@ -1671,5 +1671,25 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-30"
+  },
+  {
+    "id": "gulfnews-2011-maqar",
+    "kind": "article",
+    "title": "Saudi Arabia discovers 9,000-year-old civilisation",
+    "authors": [
+      "Reuters"
+    ],
+    "year": 2011,
+    "publisher": "Gulf News",
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-discovers-9000-year-old-civilisation-1.856907",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30"
   }
 ]
