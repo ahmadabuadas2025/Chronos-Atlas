@@ -55,20 +55,25 @@ export interface TimelineProps {
   initialZone?: ZoneView;
   /** Era bands of the Islamic focus (DataSource.getEraBands), shown as a lane in that focus. */
   islamicEras?: LaneBand[];
+  /** Earliest civilizations (DataSource.getEarlyCultures: cultures and states), in every view. */
+  civilizations?: LaneBand[];
 }
 
 // Axis, eras, deep-time markers, Prophets (3 label rows), Rulers (3 label rows): see FigureLane.
-const ROWS = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem]';
+/** Rows of the civilizations lane (its grid row is 4.5rem = 3 × LANE_ROW). */
+const CIV_ROWS = 3;
+const ROWS = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem]';
 // Country view: plus the ruling periods (3 label rows).
-const ROWS_COUNTRY = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem]';
+const ROWS_COUNTRY = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_4.5rem]';
 // Islamic focus: plus the Islamic era bands (4 label rows).
-const ROWS_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_6rem]';
-const ROWS_COUNTRY_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_6rem]';
+const ROWS_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_6rem]';
+const ROWS_COUNTRY_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_4.5rem_6rem]';
 // Deep-time scenes (DEEP_TIME_SCENES): plus the scene stages, last.
-const ROWS_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_2.25rem]';
-const ROWS_COUNTRY_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_2.25rem]';
-const ROWS_ISLAM_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_6rem_2.25rem]';
-const ROWS_COUNTRY_ISLAM_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_6rem_2.25rem]';
+const ROWS_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_2.25rem]';
+const ROWS_COUNTRY_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_4.5rem_2.25rem]';
+const ROWS_ISLAM_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_6rem_2.25rem]';
+const ROWS_COUNTRY_ISLAM_S =
+  'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_4.5rem_6rem_2.25rem]';
 const ZOOM_STEP = 2;
 /** Play speed: one timeline step every 120 ms. */
 const PLAY_MS = 120;
@@ -100,6 +105,7 @@ export function Timeline({
   markers,
   initialZone = 'all',
   islamicEras = [],
+  civilizations = [],
 }: TimelineProps) {
   const locale = useLocale() as Locale;
   const dir = dirFor(locale);
@@ -412,6 +418,7 @@ export function Timeline({
         <div className={`t-caption hidden text-(--fg-muted) sm:grid ${rows}`}>
           <span />
           <span className="self-center">{t('laneEras')}</span>
+          <span className="self-start pt-0.5">{t('laneCivilizations')}</span>
           <span className="self-center">{t('laneMarkers')}</span>
           <span className="self-start pt-0.5">{tf('prophets')}</span>
           <span className="self-start pt-0.5" data-testid="lane-rulers-title">
@@ -506,6 +513,22 @@ export function Timeline({
               );
             })}
           </ul>
+
+          {/* Earliest civilizations: cultures and states, sequences per region (BandLane packs
+          them on 3 rows; a handover year shares a row; the rest of a crowded stretch is a "+N"). */}
+          <BandLane
+            view={view}
+            width={width}
+            locale={locale}
+            measure={measure}
+            bands={civilizations}
+            maxRows={CIV_ROWS}
+            handover
+            testId="lane-civilizations"
+            label={t('laneCivilizations')}
+            empty={t('noCivilizations')}
+            onZoomTo={zoomTo}
+          />
 
           {/* Deep-time markers lane */}
           <MarkerLane

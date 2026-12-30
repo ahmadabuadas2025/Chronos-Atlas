@@ -944,9 +944,17 @@ export const deepTimeEffect = z
     checkEvidence(r, ctx);
     const needsPlace = r.kind === 'site' || r.kind === 'impact' || r.kind === 'region';
     if (needsPlace !== (r.place !== null))
-      ctx.addIssue({ code: 'custom', path: ['place'], message: `${r.kind}: place ${needsPlace ? 'required' : 'not used'}` });
+      ctx.addIssue({
+        code: 'custom',
+        path: ['place'],
+        message: `${r.kind}: place ${needsPlace ? 'required' : 'not used'}`,
+      });
     if ((r.kind === 'route') !== (r.route !== null))
-      ctx.addIssue({ code: 'custom', path: ['route'], message: 'route required for (only) kind route' });
+      ctx.addIssue({
+        code: 'custom',
+        path: ['route'],
+        message: 'route required for (only) kind route',
+      });
   });
 
 /**
@@ -973,6 +981,66 @@ export const scriptureCard = z
       ctx.addIssue({ code: 'custom', path: ['source_ids'], message: "cites the Qur'an (quran)" });
   });
 
+/** A year before 5000 BCE is allowed here (early cultures and settlements): no year 0. */
+const earlyYear = z
+  .number()
+  .int()
+  .refine((y) => y !== 0, 'there is no year 0')
+  .refine((y) => y >= -12000 && y <= PRESENT_YEAR, 'year must be within 12000 BCE … 2026');
+
+/**
+ * Earliest civilizations (data/early_cultures.json): cultures and states as sequences per
+ * region (Ubaid → Uruk → …), and early settlements. Each record carries the exact quote of
+ * every source that dates it. Shown as bands in the timeline's civilizations lane (cultures and
+ * states) and as points at their type site on the map, where the site's position is sourced.
+ */
+export const earlyCulture = z
+  .object({
+    id: slug,
+    kind: z.enum(['culture', 'state', 'settlement']),
+    region: z.enum([
+      'mesopotamia',
+      'egypt',
+      'indus',
+      'elam',
+      'andes',
+      'aegean',
+      'nubia',
+      'levant',
+      'anatolia',
+      'maya',
+      'china',
+    ]),
+    name: localized,
+    valid: z
+      .object({ start: earlyYear, end: earlyYear })
+      .strict()
+      .refine((s) => s.start <= s.end, 'start must not be after end'),
+    /** The site that names it or its main site; null when no position is sourced. */
+    site: z
+      .object({
+        name: localized,
+        lon: z.number().min(-180).max(180),
+        lat: z.number().min(-90).max(90),
+        /** Where the coordinates come from (a Wikidata item's P625, or a cited source). */
+        wikidata_qid: wikidataQid.nullable(),
+      })
+      .strict()
+      .nullable(),
+    wikidata_qid: wikidataQid.nullable(),
+    color: colorToken,
+    note: localized.nullable(),
+    evidence: evidenceList,
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine((r, ctx) => {
+    checkProvenance(r, ctx);
+    checkEvidence(r, ctx);
+    if (r.kind === 'settlement' && !r.site)
+      ctx.addIssue({ code: 'custom', path: ['site'], message: 'a settlement needs a site' });
+  });
+
 export const tables = {
   sources: z.array(source),
   polities: z.array(polity),
@@ -992,6 +1060,7 @@ export const tables = {
   deep_time_stages: z.array(deepTimeStage),
   deep_time_effects: z.array(deepTimeEffect),
   scripture_cards: z.array(scriptureCard),
+  early_cultures: z.array(earlyCulture),
 } as const;
 
 export type TableName = keyof typeof tables;
@@ -1010,6 +1079,7 @@ export type CountryPeriod = z.infer<typeof countryPeriod>;
 export type SacredEntry = z.infer<typeof sacredEntry>;
 export type HistoricalCapital = z.infer<typeof historicalCapital>;
 export type EraBand = z.infer<typeof eraBand>;
+export type EarlyCulture = z.infer<typeof earlyCulture>;
 export type MuslimRule = z.infer<typeof muslimRule>;
 export type FocusPlace = z.infer<typeof focusPlace>;
 export type Story = z.infer<typeof story>;
@@ -1041,4 +1111,5 @@ export interface Dataset {
   deep_time_stages: DeepTimeStage[];
   deep_time_effects: DeepTimeEffect[];
   scripture_cards: ScriptureCard[];
+  early_cultures: EarlyCulture[];
 }

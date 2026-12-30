@@ -131,6 +131,7 @@ export const DATA_TABLES = [
   'stories',
   'deep_time_stages',
   'deep_time_effects',
+  'early_cultures',
   'scripture_cards',
 ];
 

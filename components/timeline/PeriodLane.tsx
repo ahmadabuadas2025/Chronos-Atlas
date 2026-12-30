@@ -1,5 +1,6 @@
 'use client';
 
+import { MIN_YEAR, PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
 import { useTranslations } from 'next-intl';
 import { memo, useMemo } from 'react';
 import type { Locale } from '@/i18n/routing';
@@ -32,7 +33,10 @@ export interface LaneBand {
 }
 const MARK_TOP = 17;
 const LABEL_PAD = 4;
-const yearPos = (y: number) => toPosition({ kind: 'year', year: y });
+/** A calendar year as a moment; before 5000 BCE as years ago (early cultures reach 10,500 BCE). */
+const timeOf = (y: number): TimePoint =>
+  y < MIN_YEAR ? { kind: 'ago', yearsAgo: PRESENT_YEAR - y - 1 } : { kind: 'year', year: y };
+const yearPos = (y: number) => toPosition(timeOf(y));
 
 interface LaneProps {
   view: View;
@@ -152,7 +156,7 @@ export const BandLane = memo(function BandLane({
                     ...x,
                     id: x.it.kind === 'more' ? `more-${x.it.start}` : x.it.period.id,
                     color: x.it.kind === 'more' ? colors.bronze : x.it.period.color,
-                    name: `${x.text} (${formatTime({ kind: 'year', year: x.it.start }, locale)} – ${formatTime({ kind: 'year', year: x.it.end }, locale)})`,
+                    name: `${x.text} (${formatTime(timeOf(x.it.start), locale)} – ${formatTime(timeOf(x.it.end), locale)})`,
                     p0: yearPos(x.it.start),
                     p1: yearPos(x.it.end),
                     count: x.it.kind === 'more' ? x.it.periods.length : 1,
@@ -167,7 +171,7 @@ export const BandLane = memo(function BandLane({
           const x = unit.items[0]!;
           const { it } = x;
           const range = (a: number, b: number) =>
-            `${formatTime({ kind: 'year', year: a }, locale)} – ${formatTime({ kind: 'year', year: b }, locale)}`;
+            `${formatTime(timeOf(a), locale)} – ${formatTime(timeOf(b), locale)}`;
           const span = range(it.start, it.end);
           const more = it.kind === 'more';
           const name = more
@@ -208,7 +212,7 @@ export const BandLane = memo(function BandLane({
                 onClick={() => {
                   const s = store.getState();
                   s.setPlaying(false);
-                  s.setTime({ kind: 'year', year: it.start });
+                  s.setTime(timeOf(it.start));
                 }}
                 data-period={more ? undefined : it.period.id}
                 data-note={!more && it.period.note ? '' : undefined}

@@ -289,3 +289,43 @@ Licences were checked at the source before import (2026-12-18):
 **al-Ṯurayyā is behind a data flag.** `ENABLE_ALTHURAYYA` is on in development and off in production builds until the maintainers confirm, in writing, that public reuse is allowed (`docs/launch-checklist.md`). While it is off, the app neither loads nor credits the dataset.
 
 **SEDAC:** as of 2026-12-18, `data/raw/sedac/` does not exist yet. City markers stay unsized until the file and its documentation arrive. The next steps are to map the reliability codes, import, and size markers by population.
+
+## Earliest civilizations (2026-12-30, `data/early_cultures.json`)
+
+Cultures and states as sequences per region, plus early settlements. Every date is quoted from the
+source in the record's `evidence` (exact text). Coordinates are Wikidata P625 of the site's item
+(UNESCO's for Caral). Arabic names are unreviewed (Wikidata labels where they exist, otherwise
+written by Claude).
+
+Sources used: CDLI periods (Mesopotamia, Elam), Encyclopaedia Iranica "Elam i" (Elam), UCL Digital
+Egypt (Egypt chronology table; Kerma), UNESCO World Heritage pages (Mehrgarh tentative list, Caral,
+Minoan Palatial Centres, Ebla tentative list, Yin Xu, Göbekli Tepe, Jericho, Çatalhöyük, Ahwar for
+Eridu), Harappa.com, Shady Solis et al. 2001 (Science), Inomata et al. 2020 (Nature), Zhang et al.
+2021 (PLOS ONE, Yangshao 7000–5000 BP), Zhang & Zhang 2025 (Frontiers in Microbiology, Longshan
+2500–1900 BC), Columbia's Asia for Educators (Shang start).
+
+Not added, because no source that could be read gave a date (never guessed):
+
+- **Ubaid** and the **early Uruk** phases (c. 5500–3500 BCE): CDLI starts at Uruk V (3500 BCE). The
+  Met's timeline essays answer 429 to scripts (not worked around). Candidates: Carter & Philip
+  (eds.), _Beyond the Ubaid_ (ISAC, SAOC 63).
+- **Erlitou** (c. 1900–1500 BCE, link to the Xia disputed): the Radiocarbon 2021 and Antiquity 2007
+  abstracts discuss the dating but give no range; Wikidata's 2000–1500 BCE is unreferenced.
+- **al-Maqar**: no published scholarly dating found (the 2011 announcement's horse-domestication
+  claim is unproven); add only with a citable source, certainty low.
+- **Mature / Late Harappan** split (c. 2600–1900 / 1900–1300 BCE): the source read gives one range
+  for Harappa (2600–1700 BCE); shown as one band.
+- **Minoan sub-phases** (Protopalatial, Neopalatial, Knossos c. 1450 BCE) and a start c. 3100 BCE:
+  UNESCO gives 2800–1100 BCE for the civilization and 1900–1100 BCE for the palaces; shown as two bands.
+- **Badarian from c. 5500 BCE**: UCL gives 4400–4000 BCE; that is what is shown.
+- **Maya from c. 2000/1500 BCE**: Inomata et al. 2020 start villages and pottery with the Middle
+  Preclassic (1000 BCE); the lane starts there.
+- **Ebla**: the UNESCO tentative list gives only millennia (mid-3rd to first half of the 2nd), so the
+  band (2500–1500 BCE) is certainty low.
+- **Early Kerma**: UCL says only "about 2100 BC"; the band fills 2200–2000 BCE between Pre-Kerma and
+  Middle Kerma (low).
+- **Eridu**: UNESCO dates Uruk, Ur and Eridu together (4th–3rd millennium BCE); Eridu's older levels
+  are not dated in a source read (low).
+- **Areas**: no sourced outlines for these cultures, so the map shows points at their sites; Akkad,
+  the Early Dynastic periods, Badari, Maadi, Yangshao and Longshan have no point (no sourced site
+  position, or the capital is unlocated).

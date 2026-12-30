@@ -9,6 +9,7 @@ import type { Locale } from '@/i18n/routing';
 import { Link } from '@/i18n/navigation';
 import { CertaintyBadge } from '@/components/ui/CertaintyBadge';
 import { formatList, formatNumber } from '@/lib/i18n/text';
+import { calendarYearOf, earlyAt, earlyKey } from '@/lib/map/early';
 import { capitalsAt, placesAt, populationAt, rulersAt, type MapMeta } from '@/lib/map/meta';
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { isDatasetKey, isPlaceType } from '@/lib/map/overlays';
@@ -18,7 +19,7 @@ import { motionEnabled, useMotion } from '@/lib/motion/settings';
 import { useAllChronicleData, useChronicleData } from '@/lib/chronicle/useChronicleData';
 import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
-import type { TimePoint } from '@/lib/time/types';
+import { MIN_YEAR, PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
 import type { MapController, MapHover } from './controller';
 import { MapPoster } from './MapPoster';
 import { ProphetStarTooltip } from './ProphetStarTooltip';
@@ -32,7 +33,10 @@ export { PlaceName };
 
 type LayerKey = 'empires' | 'cities' | 'routes';
 const yearOf = (t: TimePoint) => (t.kind === 'year' ? t.year : null);
-const yearText = (y: number, locale: Locale) => formatTime({ kind: 'year', year: y }, locale);
+const yearText = (y: number, locale: Locale) => formatTime(earlyTime(y), locale);
+/** A calendar year as a moment, before 5000 BCE as years ago (the timeline's deep zone). */
+const earlyTime = (y: number): TimePoint =>
+  y < MIN_YEAR ? { kind: 'ago', yearsAgo: PRESENT_YEAR - y - 1 } : { kind: 'year', year: y };
 
 export function formatPopulation(
   n: number,
@@ -154,6 +158,41 @@ function Tooltip({
     return <OverlayTooltip hover={hover} locale={locale} style={style} />;
   if (hover.kind === 'prophet-star')
     return <ProphetStarTooltip star={hover.star} locale={locale} style={style} />;
+  if (hover.kind === 'early-place') {
+    const e = hover.place;
+    const ar = locale === 'ar';
+    return (
+      <div
+        role="tooltip"
+        dir={ar ? 'rtl' : 'ltr'}
+        style={style}
+        className="surface-dark pointer-events-none absolute start-0 top-0 z-20 w-72 border border-(--line) p-3 shadow-lg"
+        data-testid="map-tooltip"
+        data-kind="early-place"
+        data-place={e.key}
+      >
+        <p className="t-body font-semibold text-(--accent-strong)" lang={locale}>
+          {ar ? e.site[1] : e.site[0]}
+        </p>
+        <ul className="mt-1 space-y-2">
+          {e.items.map((i) => (
+            <li key={i.id} data-early={i.id}>
+              <p className="t-body-sm" lang={locale}>
+                {ar ? i.ar : i.en}
+              </p>
+              <p className="t-caption text-(--fg-muted)">
+                {yearText(i.start, locale)} – {yearText(i.end, locale)} ·{' '}
+                {t(`earlyKinds.${i.kind}`)}
+              </p>
+              <div className="mt-1">
+                <CertaintyBadge level={i.certainty} locale={locale} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    );
+  }
   if (hover.kind === 'focus-place') {
     const f = hover.place;
     return (
@@ -491,6 +530,22 @@ export function WorldMap() {
     [focus, meta, year],
   );
   const placesKey = placesNow.map((p) => `${p.id}:${p.en}`).join('|');
+
+  // Early cultures, states and settlements (lib/map/early.ts): the selector returns a key that
+  // changes only when the drawn set changes, so a scrub does not re-render the map. Deep time
+  // included (Göbekli Tepe, Jericho), where the map shows no borders.
+  const earlyList = meta?.early;
+  const earlyNowKey = useAtlas((s) =>
+    earlyList ? earlyKey(earlyAt(earlyList, calendarYearOf(s.time))) : '',
+  );
+  const earlyNow = useMemo(
+    () => (earlyList ? earlyAt(earlyList, calendarYearOf(store.getState().time)) : []),
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- earlyNowKey stands for the time
+    [earlyList, earlyNowKey, store],
+  );
+  useEffect(() => {
+    ctl.current?.setEarlyPlaces(earlyNow);
+  }, [earlyNow, controllerMod, meta, locale, country]);
   useEffect(() => {
     if (!meta) return;
     ctl.current?.setIslamFocus(
@@ -609,6 +664,16 @@ export function WorldMap() {
               </li>
             );
           })}
+        </ul>
+      ) : null}
+      {earlyNow.length ? (
+        <ul className="sr-only" aria-label={t('earlyPlaces')} data-testid="early-places">
+          {earlyNow.map((p) => (
+            <li key={p.key} data-place={p.key} lang={locale === 'ar' ? 'ar' : 'en'}>
+              {locale === 'ar' ? p.site[1] : p.site[0]}:{' '}
+              {p.items.map((i) => (locale === 'ar' ? i.ar : i.en)).join(', ')}
+            </li>
+          ))}
         </ul>
       ) : null}
       {focus === 'islam' && placesNow.length ? (

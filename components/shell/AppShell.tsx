@@ -65,6 +65,18 @@ export async function AppShell({
     note: b.note ? { en: b.note.en, ar: b.note.ar } : undefined,
   }));
 
+  // Earliest civilizations: cultures and states as bands; settlements are map points only.
+  const civilizations = (await data.getEarlyCultures())
+    .filter((c) => c.kind !== 'settlement')
+    .map((c) => ({
+      id: c.id,
+      start: c.valid.start,
+      end: c.valid.end,
+      name: { en: c.name.en, ar: c.name.ar },
+      color: colors[c.color],
+      note: c.note ? { en: c.note.en, ar: c.note.ar } : undefined,
+    }));
+
   return (
     <AtlasStoreProvider initialState={initialState}>
       <MotionProvider>
@@ -121,6 +133,7 @@ export async function AppShell({
                   markers={lane.markers}
                   initialZone={timelineZone}
                   islamicEras={islamicEras}
+                  civilizations={civilizations}
                 />
                 <TopEvents />
                 {/* Takes the height Top events gives up when it collapses (TopEvents.tsx), so

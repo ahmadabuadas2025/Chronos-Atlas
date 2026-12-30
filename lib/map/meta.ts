@@ -3,6 +3,7 @@
  * DataSource): polity names and colours, capitals, reigns, world population. Compact tuples
  * keep it small; geometry is loaded separately (public/data/geo).
  */
+import type { EarlyTuple } from './early';
 import type { ColorToken } from '@/lib/design/tokens';
 import type { Certainty } from '@/lib/design/labels';
 import type { DataSource } from '@/lib/data/source';
@@ -42,6 +43,8 @@ export interface MapMeta {
   muslim: string[];
   /** Places marked in the Islamic focus (data/focus_places.json). */
   places: FocusPlaceTuple[];
+  /** Early cultures, states and settlements with a sourced site (data/early_cultures.json). */
+  early: EarlyTuple[];
 }
 
 export async function buildMapMeta(ds: DataSource): Promise<MapMeta> {
@@ -81,7 +84,26 @@ export async function buildMapMeta(ds: DataSource): Promise<MapMeta> {
     p.note ? [p.note.text.en, p.note.text.ar] : null,
     p.start_label ? [p.start_label.en, p.start_label.ar] : null,
   ]);
-  return { polities, reigns, population, muslim, places };
+  const early = (await ds.getEarlyCultures()).flatMap((c): EarlyTuple[] =>
+    c.site
+      ? [
+          [
+            c.id,
+            c.name.en,
+            c.name.ar ?? c.name.en,
+            c.site.name.en,
+            c.site.name.ar ?? c.site.name.en,
+            c.site.lon,
+            c.site.lat,
+            c.valid.start,
+            c.valid.end,
+            c.certainty,
+            c.kind,
+          ],
+        ]
+      : [],
+  );
+  return { polities, reigns, population, muslim, places, early };
 }
 
 /**

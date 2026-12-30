@@ -131,7 +131,8 @@ for (const locale of ['en', 'ar'] as const) {
         .click();
       await expectPeriodLabelsApart(page);
     }
-    const band = page.locator('[data-period]').first();
+    // The dynasty lane's own bands (the civilizations lane has [data-period] bands too).
+    const band = page.getByTestId('lane-periods').locator('[data-period]').first();
     const id = (await band.getAttribute('data-period'))!;
     const start = id.match(/-(\d+)(bce)?$/)!;
     const year = start[2] ? -Number(start[1]) : Number(start[1]);

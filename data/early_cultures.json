@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "late-uruk",
+    "kind": "culture",
+    "region": "mesopotamia",
+    "name": {
+      "en": "Late Uruk (Uruk V–IV)",
+      "ar": "أوروك المتأخرة (أوروك الخامس–الرابع)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -3500,
+      "end": -3200
+    },
+    "site": {
+      "name": {
+        "en": "Uruk",
+        "ar": "الوركاء",
+        "ar_reviewed": false
+      },
+      "lon": 45.6374,
+      "lat": 31.3259,
+      "wikidata_qid": "Q168518"
+    },
+    "wikidata_qid": "Q731494",
+    "color": "terracotta",
+    "note": {
+      "en": "The earlier Uruk phases (from about 4000 BCE) and the Ubaid period are not shown yet: no source checked gives their dates.",
+      "ar": "لا تظهر بعد مراحل أوروك الأقدم (منذ نحو ٤٠٠٠ ق.م) ولا فترة العبيد: لم يذكر أي مصدر رُوجع تواريخها.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "cdli-periods",
+        "locator": "Uruk V",
+        "quote": "Uruk V (ca. 3500-3350 BC)"
+      },
+      {
+        "source_id": "cdli-periods",
+        "locator": "Uruk IV",
+        "quote": "Uruk IV (ca. 3350-3200 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "cdli-periods",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "jemdet-nasr",
+    "kind": "culture",
+    "region": "mesopotamia",
+    "name": {
+      "en": "Jemdet Nasr (Uruk III)",
+      "ar": "عصر جمدة نصر (أوروك الثالث)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -3200,
+      "end": -3000
+    },
+    "site": {
+      "name": {
+        "en": "Jemdet Nasr",
+        "ar": "جمدة نصر",
+        "ar_reviewed": false
+      },
+      "lon": 44.779444,
+      "lat": 32.717778,
+      "wikidata_qid": "Q342799"
+    },
+    "wikidata_qid": "Q428101",
+    "color": "terracotta",
+    "note": {
+      "en": "CDLI dates the period by its tablets (Uruk III); Jemdet Nasr is the site that names it.",
+      "ar": "يؤرخ CDLI الفترة بألواحها (أوروك الثالث)؛ وجمدة نصر هو الموقع الذي سُميت به.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "cdli-periods",
+        "locator": "Uruk III",
+        "quote": "Uruk III (ca. 3200-3000 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "cdli-periods",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "early-dynastic-1-2",
+    "kind": "state",
+    "region": "mesopotamia",
+    "name": {
+      "en": "Early Dynastic I–II",
+      "ar": "عصر فجر السلالات الأول–الثاني",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2900,
+      "end": -2700
+    },
+    "site": null,
+    "wikidata_qid": null,
+    "color": "terracotta",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "cdli-periods",
+        "locator": "ED I-II",
+        "quote": "ED I-II (ca. 2900-2700 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "cdli-periods"
+    ]
+  },
+  {
+    "id": "early-dynastic-3",
+    "kind": "state",
+    "region": "mesopotamia",
+    "name": {
+      "en": "Early Dynastic III",
+      "ar": "عصر فجر السلالات الثالث",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2600,
+      "end": -2340
+    },
+    "site": null,
+    "wikidata_qid": null,
+    "color": "terracotta",
+    "note": {
+      "en": "CDLI leaves about 2700–2600 BCE, between ED II and ED IIIa, undated.",
+      "ar": "يترك CDLI الفترة بين نحو ٢٧٠٠ و٢٦٠٠ ق.م، بين فجر السلالات الثاني والثالث (أ)، بلا تأريخ.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "cdli-periods",
+        "locator": "ED IIIa",
+        "quote": "ED IIIa (ca. 2600-2500 BC)"
+      },
+      {
+        "source_id": "cdli-periods",
+        "locator": "ED IIIb",
+        "quote": "ED IIIb (ca. 2500-2340 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "cdli-periods"
+    ]
+  },
+  {
+    "id": "akkadian-empire",
+    "kind": "state",
+    "region": "mesopotamia",
+    "name": {
+      "en": "Akkadian Empire",
+      "ar": "الإمبراطورية الأكدية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2340,
+      "end": -2200
+    },
+    "site": null,
+    "wikidata_qid": "Q4461035",
+    "color": "terracotta",
+    "note": {
+      "en": "No point on the map: the capital, Akkad, has not been located.",
+      "ar": "لا نقطة على الخريطة: لم يُعثر على موقع العاصمة أكد.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "cdli-periods",
+        "locator": "Old Akkadian",
+        "quote": "Old Akkadian (ca. 2340-2200 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "cdli-periods"
+    ]
+  },
+  {
+    "id": "badarian",
+    "kind": "culture",
+    "region": "egypt",
+    "name": {
+      "en": "Badarian",
+      "ar": "الثقافة البدارية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -4400,
+      "end": -4000
+    },
+    "site": null,
+    "wikidata_qid": null,
+    "color": "gold",
+    "note": {
+      "en": "UCL Digital Egypt dates it 4400–4000 BCE; an earlier start sometimes given (c. 5500 BCE) was not found in the sources checked.",
+      "ar": "يؤرخها موقع UCL Digital Egypt بين ٤٤٠٠ و٤٠٠٠ ق.م؛ ولم يُعثر في المصادر المراجَعة على البداية الأقدم التي تُذكر أحيانًا (نحو ٥٥٠٠ ق.م).",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "ucl-egypt-chronology",
+        "locator": "table row: Badarian",
+        "quote": "4400-4000 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "ucl-egypt-chronology"
+    ]
+  },
+  {
+    "id": "maadi",
+    "kind": "culture",
+    "region": "egypt",
+    "name": {
+      "en": "Maadi (Lower Egypt)",
+      "ar": "ثقافة المعادي (مصر السفلى)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -4000,
+      "end": -3300
+    },
+    "site": null,
+    "wikidata_qid": null,
+    "color": "gold",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "ucl-egypt-chronology",
+        "locator": "table row: Maadi",
+        "quote": "4000-3300 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "ucl-egypt-chronology"
+    ]
+  },
+  {
+    "id": "naqada-1",
+    "kind": "culture",
+    "region": "egypt",
+    "name": {
+      "en": "Naqada I (Upper Egypt)",
+      "ar": "نقادة الأولى (مصر العليا)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -4000,
+      "end": -3500
+    },
+    "site": {
+      "name": {
+        "en": "Naqada",
+        "ar": "نقادة",
+        "ar_reviewed": false
+      },
+      "lon": 32.724166666,
+      "lat": 25.901666666,
+      "wikidata_qid": "Q959859"
+    },
+    "wikidata_qid": "Q753391",
+    "color": "gold",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "ucl-egypt-chronology",
+        "locator": "table row: Naqada I",
+        "quote": "4000-3500 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "ucl-egypt-chronology",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "naqada-2",
+    "kind": "culture",
+    "region": "egypt",
+    "name": {
+      "en": "Naqada II",
+      "ar": "نقادة الثانية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -3500,
+      "end": -3200
+    },
+    "site": {
+      "name": {
+        "en": "Naqada",
+        "ar": "نقادة",
+        "ar_reviewed": false
+      },
+      "lon": 32.724166666,
+      "lat": 25.901666666,
+      "wikidata_qid": "Q959859"
+    },
+    "wikidata_qid": "Q753391",
+    "color": "gold",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "ucl-egypt-chronology",
+        "locator": "table row: Naqada II",
+        "quote": "3500-3200 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "ucl-egypt-chronology",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "naqada-3",
+    "kind": "culture",
+    "region": "egypt",
+    "name": {
+      "en": "Naqada III",
+      "ar": "نقادة الثالثة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -3200,
+      "end": -3100
+    },
+    "site": {
+      "name": {
+        "en": "Naqada",
+        "ar": "نقادة",
+        "ar_reviewed": false
+      },
+      "lon": 32.724166666,
+      "lat": 25.901666666,
+      "wikidata_qid": "Q959859"
+    },
+    "wikidata_qid": "Q753391",
+    "color": "gold",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "ucl-egypt-chronology",
+        "locator": "table row: Naqada III",
+        "quote": "3200-3100 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "ucl-egypt-chronology",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "egypt-early-dynastic",
+    "kind": "state",
+    "region": "egypt",
+    "name": {
+      "en": "Early Dynastic Egypt",
+      "ar": "مصر في العصر العتيق",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -3100,
+      "end": -2686
+    },
+    "site": null,
+    "wikidata_qid": null,
+    "color": "gold",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "ucl-egypt-chronology",
+        "locator": "table row: Early Dynastic",
+        "quote": "3100-2686 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "high",
+    "source_ids": [
+      "ucl-egypt-chronology"
+    ]
+  },
+  {
+    "id": "mehrgarh",
+    "kind": "culture",
+    "region": "indus",
+    "name": {
+      "en": "Mehrgarh (Neolithic to Chalcolithic)",
+      "ar": "مهرغاره (من العصر الحجري الحديث إلى النحاسي)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -6500,
+      "end": -2500
+    },
+    "site": {
+      "name": {
+        "en": "Mehrgarh",
+        "ar": "مهرغاره",
+        "ar_reviewed": false
+      },
+      "lon": 67.670833,
+      "lat": 29.2125,
+      "wikidata_qid": "Q242148"
+    },
+    "wikidata_qid": "Q242148",
+    "color": "jade",
+    "note": {
+      "en": "The excavators' periods: aceramic Neolithic from about 6500 BCE to Chalcolithic, to about 2500 BCE. The UNESCO text spells it 'Neolithlic'.",
+      "ar": "فترات المنقّبين: من العصر الحجري الحديث ما قبل الفخار منذ نحو ٦٥٠٠ ق.م إلى العصر النحاسي حتى نحو ٢٥٠٠ ق.م.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "unesco-mehrgarh",
+        "locator": "Description",
+        "quote": "IA Aceramic Neolithlic c.6500-6000 BC"
+      },
+      {
+        "source_id": "unesco-mehrgarh",
+        "locator": "Description",
+        "quote": "IV-VII Chalcolithic c.3500-2500 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "unesco-mehrgarh",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "early-harappan",
+    "kind": "culture",
+    "region": "indus",
+    "name": {
+      "en": "Early Harappan (Ravi phase)",
+      "ar": "هارابا المبكرة (مرحلة رافي)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -3300,
+      "end": -2600
+    },
+    "site": {
+      "name": {
+        "en": "Harappa",
+        "ar": "هارابا",
+        "ar_reviewed": false
+      },
+      "lon": 72.866666666,
+      "lat": 30.633333333,
+      "wikidata_qid": "Q185562"
+    },
+    "wikidata_qid": null,
+    "color": "jade",
+    "note": {
+      "en": "Ends where the city of Harappa begins to flourish (2600 BCE); the source gives no end date for the phase itself.",
+      "ar": "تنتهي حيث تبدأ مدينة هارابا بالازدهار (٢٦٠٠ ق.م)؛ ولا يذكر المصدر نهاية للمرحلة نفسها.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "harappa-com",
+        "locator": null,
+        "quote": "Early Harappan Ravi Phase dating to 3300 B.C.E."
+      },
+      {
+        "source_id": "harappa-com",
+        "locator": null,
+        "quote": "flourished around 2600 to 1700 B.C.E."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "low",
+    "source_ids": [
+      "harappa-com",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "harappan",
+    "kind": "state",
+    "region": "indus",
+    "name": {
+      "en": "Harappan (Indus cities)",
+      "ar": "حضارة هارابا (مدن السند)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2600,
+      "end": -1700
+    },
+    "site": {
+      "name": {
+        "en": "Harappa",
+        "ar": "هارابا",
+        "ar_reviewed": false
+      },
+      "lon": 72.866666666,
+      "lat": 30.633333333,
+      "wikidata_qid": "Q185562"
+    },
+    "wikidata_qid": "Q185562",
+    "color": "jade",
+    "note": {
+      "en": "Mature (c. 2600–1900 BCE) and Late (c. 1900–1300 BCE) Harappan are not split: the source checked gives one range, for the city of Harappa.",
+      "ar": "لم تُقسَّم إلى هارابا الناضجة والمتأخرة: المصدر المراجَع يذكر مدى واحدًا لمدينة هارابا.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "harappa-com",
+        "locator": null,
+        "quote": "flourished around 2600 to 1700 B.C.E."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "harappa-com",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "proto-elamite",
+    "kind": "culture",
+    "region": "elam",
+    "name": {
+      "en": "Proto-Elamite (Susa III)",
+      "ar": "العيلامية الأولى (سوسة الثالثة)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -3100,
+      "end": -2700
+    },
+    "site": {
+      "name": {
+        "en": "Susa",
+        "ar": "شوشان",
+        "ar_reviewed": false
+      },
+      "lon": 48.256111111,
+      "lat": 32.189444444,
+      "wikidata_qid": "Q180773"
+    },
+    "wikidata_qid": "Q1196237",
+    "color": "porphyry",
+    "note": {
+      "en": "CDLI dates the proto-Elamite tablets about 3100–2900 BCE; Encyclopaedia Iranica has the script in use until about 2700 BCE.",
+      "ar": "يؤرخ CDLI الألواح العيلامية الأولى بنحو ٣١٠٠–٢٩٠٠ ق.م، وتذكر الموسوعة الإيرانية أن الكتابة بقيت مستعملة حتى نحو ٢٧٠٠ ق.م.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "cdli-periods",
+        "locator": "Proto-Elamite",
+        "quote": "Proto-Elamite (ca. 3100-2900 BC)"
+      },
+      {
+        "source_id": "iranica-elam",
+        "locator": null,
+        "quote": "remained in use until about 2700 B.C.E."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "cdli-periods",
+      "iranica-elam",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "old-elamite",
+    "kind": "state",
+    "region": "elam",
+    "name": {
+      "en": "Old Elamite",
+      "ar": "العيلامية القديمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2400,
+      "end": -1600
+    },
+    "site": {
+      "name": {
+        "en": "Susa",
+        "ar": "شوشان",
+        "ar_reviewed": false
+      },
+      "lon": 48.256111111,
+      "lat": 32.189444444,
+      "wikidata_qid": "Q180773"
+    },
+    "wikidata_qid": null,
+    "color": "porphyry",
+    "note": {
+      "en": "Iranica: about 2400–1600 BCE; CDLI: about 2600–1500 BCE.",
+      "ar": "الموسوعة الإيرانية: نحو ٢٤٠٠–١٦٠٠ ق.م؛ CDLI: نحو ٢٦٠٠–١٥٠٠ ق.م.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "iranica-elam",
+        "locator": null,
+        "quote": "The Old Elamite period (ca. 2400-1600 B.C.E.)"
+      },
+      {
+        "source_id": "cdli-periods",
+        "locator": "Old Elamite",
+        "quote": "Old Elamite (c. 2600-1500 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "iranica-elam",
+      "cdli-periods",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "middle-elamite",
+    "kind": "state",
+    "region": "elam",
+    "name": {
+      "en": "Middle Elamite",
+      "ar": "العيلامية الوسطى",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1500,
+      "end": -1100
+    },
+    "site": {
+      "name": {
+        "en": "Susa",
+        "ar": "شوشان",
+        "ar_reviewed": false
+      },
+      "lon": 48.256111111,
+      "lat": 32.189444444,
+      "wikidata_qid": "Q180773"
+    },
+    "wikidata_qid": null,
+    "color": "porphyry",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "iranica-elam",
+        "locator": null,
+        "quote": "The Middle Elamite period (ca. 1500-1100 B.C.E.)"
+      },
+      {
+        "source_id": "cdli-periods",
+        "locator": "Middle Elamite",
+        "quote": "Middle Elamite (ca. 1500-1100 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "high",
+    "source_ids": [
+      "iranica-elam",
+      "cdli-periods",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "neo-elamite",
+    "kind": "state",
+    "region": "elam",
+    "name": {
+      "en": "Neo-Elamite",
+      "ar": "العيلامية الحديثة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1100,
+      "end": -539
+    },
+    "site": {
+      "name": {
+        "en": "Susa",
+        "ar": "شوشان",
+        "ar_reviewed": false
+      },
+      "lon": 48.256111111,
+      "lat": 32.189444444,
+      "wikidata_qid": "Q180773"
+    },
+    "wikidata_qid": null,
+    "color": "porphyry",
+    "note": {
+      "en": "Ends in 539 BCE; CDLI starts its Neo-Elamite text period only about 770 BCE.",
+      "ar": "تنتهي سنة ٥٣٩ ق.م؛ ويبدأ CDLI فترته العيلامية الحديثة للنصوص نحو ٧٧٠ ق.م فقط.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "iranica-elam",
+        "locator": null,
+        "quote": "The Neo-Elamite Period (1100-539 B.C.E.)"
+      },
+      {
+        "source_id": "cdli-periods",
+        "locator": "Neo-Elamite",
+        "quote": "Neo-Elamite (ca. 770-539 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "iranica-elam",
+      "cdli-periods",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "caral-supe",
+    "kind": "culture",
+    "region": "andes",
+    "name": {
+      "en": "Caral–Supe (Norte Chico)",
+      "ar": "كارال–سوبي (نورتي تشيكو)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -3000,
+      "end": -1800
+    },
+    "site": {
+      "name": {
+        "en": "Caral",
+        "ar": "كارال",
+        "ar_reviewed": false
+      },
+      "lon": -77.521389,
+      "lat": -10.891667,
+      "wikidata_qid": null
+    },
+    "wikidata_qid": null,
+    "color": "parchmentMuted",
+    "note": {
+      "en": "UNESCO gives 3000–1800 BCE for the site; the first radiocarbon dates (Shady Solis et al. 2001) span 2627–1977 cal BCE. Coordinates from UNESCO (S10 53 30 W77 31 17).",
+      "ar": "تذكر اليونسكو ٣٠٠٠–١٨٠٠ ق.م للموقع، وتمتد أولى تواريخ الكربون المشع (شادي سوليس وآخرون ٢٠٠١) بين ٢٦٢٧ و١٩٧٧ ق.م.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "unesco-caral",
+        "locator": "Description",
+        "quote": "between the years 3000 to 1800 B.C."
+      },
+      {
+        "source_id": "shady-solis-2001",
+        "locator": "Abstract",
+        "quote": "(2627 calibrated years B.C.) to 3640 years before the present (1977 calibrated years B.C.)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "unesco-caral",
+      "shady-solis-2001"
+    ]
+  },
+  {
+    "id": "minoan-prepalatial",
+    "kind": "culture",
+    "region": "aegean",
+    "name": {
+      "en": "Minoan, before the palaces",
+      "ar": "الحضارة المينوية قبل القصور",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2800,
+      "end": -1900
+    },
+    "site": {
+      "name": {
+        "en": "Knossos",
+        "ar": "كنوسوس",
+        "ar_reviewed": false
+      },
+      "lon": 25.163155555,
+      "lat": 35.297961111,
+      "wikidata_qid": "Q173527"
+    },
+    "wikidata_qid": "Q134178",
+    "color": "lapis",
+    "note": {
+      "en": "Start from UNESCO (2800 BCE); an earlier start (c. 3100 BCE) was not found in the sources checked.",
+      "ar": "البداية من اليونسكو (٢٨٠٠ ق.م)؛ ولم يُعثر في المصادر المراجَعة على البداية الأقدم (نحو ٣١٠٠ ق.م).",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "unesco-minoan",
+        "locator": "Brief synthesis",
+        "quote": "flourished in the Eastern Mediterranean over the course of two millennia (2800-1100 BCE)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "unesco-minoan",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "minoan-palatial",
+    "kind": "state",
+    "region": "aegean",
+    "name": {
+      "en": "Minoan palatial centres",
+      "ar": "المراكز القصرية المينوية",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1900,
+      "end": -1100
+    },
+    "site": {
+      "name": {
+        "en": "Knossos",
+        "ar": "كنوسوس",
+        "ar_reviewed": false
+      },
+      "lon": 25.163155555,
+      "lat": 35.297961111,
+      "wikidata_qid": "Q173527"
+    },
+    "wikidata_qid": null,
+    "color": "lapis",
+    "note": {
+      "en": "Not yet split into Protopalatial and Neopalatial, and Knossos's end (c. 1450 BCE) is not shown: the source checked gives only 1900–1100 BCE.",
+      "ar": "لم تُقسَّم بعد إلى فترتي القصور الأولى والجديدة، ولا تظهر نهاية كنوسوس (نحو ١٤٥٠ ق.م): المصدر المراجَع يذكر ١٩٠٠–١١٠٠ ق.م فقط.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "unesco-minoan",
+        "locator": "Description",
+        "quote": "dating from 1900 to 1100 BCE"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "unesco-minoan",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "pre-kerma",
+    "kind": "culture",
+    "region": "nubia",
+    "name": {
+      "en": "Pre-Kerma",
+      "ar": "ما قبل كرمة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -3500,
+      "end": -2200
+    },
+    "site": {
+      "name": {
+        "en": "Kerma",
+        "ar": "كرمة",
+        "ar_reviewed": false
+      },
+      "lon": 30.409731,
+      "lat": 19.600802,
+      "wikidata_qid": "Q1107569"
+    },
+    "wikidata_qid": null,
+    "color": "parchmentMuted",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "ucl-kerma",
+        "locator": "Pre-Kerma",
+        "quote": "closely related to the A-Group about 3500 - 2200 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "ucl-kerma",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "early-kerma",
+    "kind": "culture",
+    "region": "nubia",
+    "name": {
+      "en": "Early Kerma",
+      "ar": "كرمة المبكرة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2200,
+      "end": -2000
+    },
+    "site": {
+      "name": {
+        "en": "Kerma",
+        "ar": "كرمة",
+        "ar_reviewed": false
+      },
+      "lon": 30.409731,
+      "lat": 19.600802,
+      "wikidata_qid": "Q1107569"
+    },
+    "wikidata_qid": null,
+    "color": "parchmentMuted",
+    "note": {
+      "en": "UCL gives only \"about 2100 BC\"; the band fills the gap between Pre-Kerma and Middle Kerma.",
+      "ar": "يذكر UCL «نحو ٢١٠٠ ق.م» فقط؛ والشريط يملأ الفجوة بين ما قبل كرمة وكرمة الوسطى.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "ucl-kerma",
+        "locator": "Early Kerma",
+        "quote": "Early Kerma about 2100 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "low",
+    "source_ids": [
+      "ucl-kerma",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "middle-kerma",
+    "kind": "culture",
+    "region": "nubia",
+    "name": {
+      "en": "Middle Kerma",
+      "ar": "كرمة الوسطى",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2000,
+      "end": -1700
+    },
+    "site": {
+      "name": {
+        "en": "Kerma",
+        "ar": "كرمة",
+        "ar_reviewed": false
+      },
+      "lon": 30.409731,
+      "lat": 19.600802,
+      "wikidata_qid": "Q1107569"
+    },
+    "wikidata_qid": null,
+    "color": "parchmentMuted",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "ucl-kerma",
+        "locator": "Middle Kerma",
+        "quote": "about 2000 -1700 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "ucl-kerma",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "classic-kerma",
+    "kind": "state",
+    "region": "nubia",
+    "name": {
+      "en": "Classic Kerma (Kingdom of Kush)",
+      "ar": "كرمة الكلاسيكية (مملكة كوش)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1700,
+      "end": -1550
+    },
+    "site": {
+      "name": {
+        "en": "Kerma",
+        "ar": "كرمة",
+        "ar_reviewed": false
+      },
+      "lon": 30.409731,
+      "lat": 19.600802,
+      "wikidata_qid": "Q1107569"
+    },
+    "wikidata_qid": "Q1107569",
+    "color": "parchmentMuted",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "ucl-kerma",
+        "locator": "Classical Kerma",
+        "quote": "state formation; main centre: Kerma 1700 - 1550 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "ucl-kerma",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "late-kerma",
+    "kind": "state",
+    "region": "nubia",
+    "name": {
+      "en": "Late Kerma",
+      "ar": "كرمة المتأخرة",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1550,
+      "end": -1450
+    },
+    "site": {
+      "name": {
+        "en": "Kerma",
+        "ar": "كرمة",
+        "ar_reviewed": false
+      },
+      "lon": 30.409731,
+      "lat": 19.600802,
+      "wikidata_qid": "Q1107569"
+    },
+    "wikidata_qid": null,
+    "color": "parchmentMuted",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "ucl-kerma",
+        "locator": "Kerma late",
+        "quote": "the culture disappears after the conquest of Nubia by the Egyptians 1550 - 1450 BC"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "ucl-kerma",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "ebla",
+    "kind": "state",
+    "region": "levant",
+    "name": {
+      "en": "Ebla",
+      "ar": "إبلا",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2500,
+      "end": -1500
+    },
+    "site": {
+      "name": {
+        "en": "Ebla",
+        "ar": "إبلا",
+        "ar_reviewed": false
+      },
+      "lon": 36.798611,
+      "lat": 35.798056,
+      "wikidata_qid": "Q5743"
+    },
+    "wikidata_qid": "Q5743",
+    "color": "gold",
+    "note": {
+      "en": "The source gives only millennia: from the mid-3rd millennium BCE to the Amorite kingdoms of the first half of the 2nd.",
+      "ar": "لا يذكر المصدر إلا الألفيات: من منتصف الألف الثالث ق.م إلى الممالك الأمورية في النصف الأول من الألف الثاني.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "unesco-ebla",
+        "locator": "Description",
+        "quote": "depuis le milieu du llle millénaire av. J.C."
+      },
+      {
+        "source_id": "unesco-ebla",
+        "locator": "Description",
+        "quote": "l'époque des royaumes amorites de la première moitié du IIe millénaire"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "low",
+    "source_ids": [
+      "unesco-ebla",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "maya-middle-preclassic",
+    "kind": "culture",
+    "region": "maya",
+    "name": {
+      "en": "Maya Middle Preclassic",
+      "ar": "المايا: ما قبل الكلاسيكي الأوسط",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1000,
+      "end": -350
+    },
+    "site": {
+      "name": {
+        "en": "Aguada Fénix",
+        "ar": "أغوادا فينيكس",
+        "ar_reviewed": false
+      },
+      "lon": -91.15,
+      "lat": 17.8,
+      "wikidata_qid": "Q96059496"
+    },
+    "wikidata_qid": null,
+    "color": "jade",
+    "note": {
+      "en": "Starts with villages and pottery in the Maya lowlands (Inomata et al. 2020); an earlier Preclassic start (c. 2000/1500 BCE) is a period name, not settlements, in that source.",
+      "ar": "تبدأ بالقرى والفخار في أراضي المايا المنخفضة (إينوماتا وآخرون ٢٠٢٠).",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "inomata-2020",
+        "locator": "Introduction",
+        "quote": "Middle Preclassic period (1000–350 bc ; dates are calibrated throughout)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "inomata-2020",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "maya-late-preclassic",
+    "kind": "culture",
+    "region": "maya",
+    "name": {
+      "en": "Maya Late and Terminal Preclassic",
+      "ar": "المايا: ما قبل الكلاسيكي المتأخر والختامي",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -350,
+      "end": 250
+    },
+    "site": null,
+    "wikidata_qid": null,
+    "color": "jade",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "inomata-2020",
+        "locator": "Introduction",
+        "quote": "Late–Terminal Preclassic) (350 bc–ad 250)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "inomata-2020"
+    ]
+  },
+  {
+    "id": "yangshao",
+    "kind": "culture",
+    "region": "china",
+    "name": {
+      "en": "Yangshao",
+      "ar": "ثقافة يانغشاو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -5050,
+      "end": -3050
+    },
+    "site": null,
+    "wikidata_qid": "Q854631",
+    "color": "terracotta",
+    "note": {
+      "en": "7000–5000 years before 1950 (BP), about 5050–3050 BCE, in the middle Yellow River region.",
+      "ar": "٧٠٠٠–٥٠٠٠ سنة قبل ١٩٥٠، أي نحو ٥٠٥٠–٣٠٥٠ ق.م، في منطقة النهر الأصفر الأوسط.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "zhang-2021-yangshao",
+        "locator": "Title",
+        "quote": "Yangshao period (7000–5000 BP)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "zhang-2021-yangshao"
+    ]
+  },
+  {
+    "id": "longshan",
+    "kind": "culture",
+    "region": "china",
+    "name": {
+      "en": "Longshan",
+      "ar": "ثقافة لونغشان",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -2500,
+      "end": -1900
+    },
+    "site": null,
+    "wikidata_qid": "Q1057935",
+    "color": "terracotta",
+    "note": {
+      "en": "Central China; Erlitou (with its disputed link to the Xia) is not shown yet: no source checked gives its dates.",
+      "ar": "وسط الصين؛ ولا تظهر إرليتو بعد (وصلتها بسلالة شيا موضع خلاف): لم يذكر أي مصدر رُوجع تواريخها.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "zhang-2025-longshan",
+        "locator": "Abstract",
+        "quote": "The Longshan period (2500-1900 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "zhang-2025-longshan"
+    ]
+  },
+  {
+    "id": "shang",
+    "kind": "state",
+    "region": "china",
+    "name": {
+      "en": "Shang",
+      "ar": "سلالة شانغ",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -1600,
+      "end": -1046
+    },
+    "site": {
+      "name": {
+        "en": "Yinxu (Anyang)",
+        "ar": "ين شيو (آنيانغ)",
+        "ar_reviewed": false
+      },
+      "lon": 114.318611111,
+      "lat": 36.1225,
+      "wikidata_qid": "Q464904"
+    },
+    "wikidata_qid": null,
+    "color": "terracotta",
+    "note": {
+      "en": "Start from Columbia's Asia for Educators (c. 1600 BCE); end 1046 BCE from UNESCO (Yin Xu, the late Shang capital from about 1300 BCE).",
+      "ar": "البداية من موقع جامعة كولومبيا (نحو ١٦٠٠ ق.م)، والنهاية ١٠٤٦ ق.م من اليونسكو (ين شيو، عاصمة شانغ المتأخرة منذ نحو ١٣٠٠ ق.م).",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "afe-china-timeline",
+        "locator": null,
+        "quote": "ca. 1600-1050 BCE Shang Dynasty"
+      },
+      {
+        "source_id": "unesco-yinxu",
+        "locator": "Description",
+        "quote": "late Shang Dynasty (1300 - 1046 BC)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "afe-china-timeline",
+      "unesco-yinxu",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "gobekli-tepe",
+    "kind": "settlement",
+    "region": "anatolia",
+    "name": {
+      "en": "Göbekli Tepe",
+      "ar": "غوبيكلي تيبي",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -9600,
+      "end": -8200
+    },
+    "site": {
+      "name": {
+        "en": "Göbekli Tepe",
+        "ar": "غوبيكلي تيبي",
+        "ar_reviewed": false
+      },
+      "lon": 38.9225,
+      "lat": 37.223055555,
+      "wikidata_qid": "Q214944"
+    },
+    "wikidata_qid": "Q214944",
+    "color": "gold",
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "unesco-gobekli",
+        "locator": "Brief synthesis",
+        "quote": "between 9,600 and 8,200 BCE"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "high",
+    "source_ids": [
+      "unesco-gobekli",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "jericho-tell-es-sultan",
+    "kind": "settlement",
+    "region": "levant",
+    "name": {
+      "en": "Jericho (Tell es-Sultan)",
+      "ar": "أريحا (تل السلطان)",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -10500,
+      "end": -7001
+    },
+    "site": {
+      "name": {
+        "en": "Tell es-Sultan (Jericho)",
+        "ar": "تل السلطان (أريحا)",
+        "ar_reviewed": false
+      },
+      "lon": 35.44456389,
+      "lat": 31.87171944,
+      "wikidata_qid": "Q2402267"
+    },
+    "wikidata_qid": "Q2402267",
+    "color": "gold",
+    "note": {
+      "en": "Shown through the Pre-Pottery Neolithic town (to the end of the 8th millennium BCE); the site was lived in long after.",
+      "ar": "تظهر حتى نهاية بلدة العصر الحجري الحديث ما قبل الفخار (نهاية الألف الثامن ق.م)؛ وقد سُكن الموقع بعدها طويلًا.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "unesco-jericho",
+        "locator": "Description",
+        "quote": "archaeological deposits of human activity dating back to about 10,500 BC"
+      },
+      {
+        "source_id": "unesco-jericho",
+        "locator": "Brief synthesis",
+        "quote": "By the 9th to 8th millennium BC, Neolithic Ancient Jericho/Tell es-Sultan was already a sizeable permanent settlement"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "medium",
+    "source_ids": [
+      "unesco-jericho",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "catalhoyuk",
+    "kind": "settlement",
+    "region": "anatolia",
+    "name": {
+      "en": "Çatalhöyük",
+      "ar": "كاتال هويوك",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -7400,
+      "end": -5200
+    },
+    "site": {
+      "name": {
+        "en": "Çatalhöyük",
+        "ar": "كاتال هويوك",
+        "ar_reviewed": false
+      },
+      "lon": 32.828333333,
+      "lat": 37.6675,
+      "wikidata_qid": "Q192522"
+    },
+    "wikidata_qid": "Q192522",
+    "color": "gold",
+    "note": {
+      "en": "East mound 7400–6200 BCE (Neolithic), west mound 6200–5200 BCE (Chalcolithic).",
+      "ar": "التل الشرقي ٧٤٠٠–٦٢٠٠ ق.م (العصر الحجري الحديث)، والتل الغربي ٦٢٠٠–٥٢٠٠ ق.م (العصر النحاسي).",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "unesco-catalhoyuk",
+        "locator": "Brief synthesis",
+        "quote": "eighteen levels of Neolithic occupation between 7400 bc and 6200 bc"
+      },
+      {
+        "source_id": "unesco-catalhoyuk",
+        "locator": "Brief synthesis",
+        "quote": "from 6200 bc to 5200 bc"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "high",
+    "source_ids": [
+      "unesco-catalhoyuk",
+      "wikidata"
+    ]
+  },
+  {
+    "id": "eridu",
+    "kind": "settlement",
+    "region": "mesopotamia",
+    "name": {
+      "en": "Eridu",
+      "ar": "إريدو",
+      "ar_reviewed": false
+    },
+    "valid": {
+      "start": -4000,
+      "end": -2001
+    },
+    "site": {
+      "name": {
+        "en": "Eridu",
+        "ar": "إريدو",
+        "ar_reviewed": false
+      },
+      "lon": 45.994627,
+      "lat": 30.82604,
+      "wikidata_qid": "Q210065"
+    },
+    "wikidata_qid": "Q210065",
+    "color": "terracotta",
+    "note": {
+      "en": "The source dates Uruk, Ur and Eridu together by millennium; Eridu's earliest levels are older, but no source checked dates them.",
+      "ar": "يؤرخ المصدر أوروك وأور وإريدو معًا بالألفيات؛ وطبقات إريدو الأولى أقدم، لكن لم يؤرخها أي مصدر رُوجع.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "unesco-ahwar",
+        "locator": "Brief synthesis",
+        "quote": "developed in southern Mesopotamia between the 4th and the 3rd millennium BCE"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30",
+    "certainty": "low",
+    "source_ids": [
+      "unesco-ahwar",
+      "wikidata"
+    ]
+  }
+]
