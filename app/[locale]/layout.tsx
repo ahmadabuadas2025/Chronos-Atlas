@@ -62,6 +62,10 @@ export default async function LocaleLayout({
       data-digits={digits}
       // "Report an error" buttons show when the server can file reports (lib/report/handler.ts).
       data-error-reports={reportsEnabled() ? '1' : undefined}
+      // Browser extensions (Grammarly: data-grammarly-*) add attributes to <html> before React
+      // hydrates. This ignores attribute differences on <html> itself only (one level deep);
+      // lang, dir and data-digits still come from the server HTML (e2e/first-paint.spec.ts).
+      suppressHydrationWarning
     >
       <head>
         {/* Generated at build from our own font list (no user input). */}

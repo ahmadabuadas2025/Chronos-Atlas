@@ -375,6 +375,8 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 - **Lockfile and npm versions**: CI and Netlify run Node 22 (`.nvmrc`), so npm 10; this machine has npm 11, whose lockfile npm 10's `npm ci` rejected ("Missing: lerc, geotiff, zstddec, @swc/helpers from lock file": every CI run failed at `npm ci` from 0c6df17 to 010aadc). After any `npm install` here, run `npx npm@10 install --package-lock-only` and check with `npx npm@10 ci --ignore-scripts --dry-run` in a scratch copy.
 
 - Search covers people and the 200 priority places; events and polities are not indexed yet.
+- **Next.js version** (2026-12-30): 15.5.31 is the newest 15.x (npm tag `backport`; it carries the December 2026 security fixes). The dev overlay calls it outdated because `latest` is 16.x, a new major: the owner decides on that. `npm audit --omit=dev`: 5 moderate, all `glob` inside Sentry's build plugins (npm's only fix is a Sentry downgrade).
+- **Extension attributes**: `<html>` and `<body>` both carry `suppressHydrationWarning` (Grammarly adds `data-grammarly-*` / `data-gr-ext-installed` before hydration); it covers those elements' own attributes only. `e2e/first-paint.spec.ts` simulates it (React reports attribute mismatches only in dev: run that test with `next dev` and `E2E_PORT` to see the warning).
 
 ## Definition of done (summary)
 
