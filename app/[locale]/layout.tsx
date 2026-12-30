@@ -1,6 +1,7 @@
 import { reportsEnabled } from '@/lib/report/handler';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { clientMessages } from '@/lib/i18n/catalog.server';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { DigitShaper } from '@/components/shell/DigitShaper';
 import { LateFonts } from '@/components/shell/LateFonts';
@@ -98,7 +99,8 @@ export default async function LocaleLayout({
           before React hydrates. This ignores attribute differences on this one element only;
           mismatches inside the page are still reported. */}
       <body className="min-h-dvh antialiased" suppressHydrationWarning>
-        <NextIntlClientProvider>
+        {/* The browser gets the client namespaces only (lib/i18n/catalog.server.ts). */}
+        <NextIntlClientProvider messages={clientMessages(locale)}>
           {children}
           <DigitShaper />
           <LateFonts />
