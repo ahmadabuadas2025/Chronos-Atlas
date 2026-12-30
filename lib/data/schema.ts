@@ -875,6 +875,104 @@ export const deepTimeStage = z
         });
   });
 
+const evidenceList = z
+  .array(
+    z
+      .object({
+        source_id: slug,
+        locator: z.string().min(1).nullable(),
+        quote: z.string().min(1),
+      })
+      .strict(),
+  )
+  .min(1);
+
+function checkEvidence(
+  r: { evidence: { source_id: string }[]; source_ids: string[] },
+  ctx: z.RefinementCtx,
+) {
+  for (const e of r.evidence)
+    if (!r.source_ids.includes(e.source_id))
+      ctx.addIssue({
+        code: 'custom',
+        path: ['evidence'],
+        message: `evidence cites ${e.source_id}, not in source_ids`,
+      });
+}
+
+const agoValue = timeValue.refine((v) => 'ago' in v, 'dated in years ago');
+const lonLat = z
+  .object({ lon: z.number().min(-180).max(180), lat: z.number().min(-90).max(90) })
+  .strict();
+
+/**
+ * What the deep-time globe (scene C) shows besides the continents: colour shifts, white
+ * glaciations, extinctions (a brief dimming), an impact, and markers at dated sites. Each is
+ * its own sourced record; `event_id` links one to its Chronicle event where there is one.
+ */
+export const deepTimeEffect = z
+  .object({
+    id: slug,
+    kind: z.enum(['oxygen', 'snowball', 'extinction', 'impact', 'site', 'route', 'region']),
+    event_id: slug.nullable().default(null),
+    /** When it shows: a point, or a span (start older than end). */
+    start: agoValue,
+    end: agoValue.nullable().default(null),
+    title: localized,
+    caption: localized,
+    /**
+     * Where (sites, impact, regions): today's coordinates from Wikidata (P625), and where the
+     * place has moved with its plate, the position at the time from the plate model.
+     */
+    place: z
+      .object({
+        today: lonLat,
+        then: lonLat.nullable().default(null),
+        wikidata: wikidataQid,
+      })
+      .strict()
+      .nullable()
+      .default(null),
+    /** A dashed line from one site to another (both `site` effects). */
+    route: z.object({ from: slug, to: slug }).strict().nullable().default(null),
+    evidence: evidenceList,
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine((r, ctx) => {
+    checkProvenance(r, ctx);
+    checkEvidence(r, ctx);
+    const needsPlace = r.kind === 'site' || r.kind === 'impact' || r.kind === 'region';
+    if (needsPlace !== (r.place !== null))
+      ctx.addIssue({ code: 'custom', path: ['place'], message: `${r.kind}: place ${needsPlace ? 'required' : 'not used'}` });
+    if ((r.kind === 'route') !== (r.route !== null))
+      ctx.addIssue({ code: 'custom', path: ['route'], message: 'route required for (only) kind route' });
+  });
+
+/**
+ * "In sacred texts" beside a deep-time scene: Qur'an references only (the text is fetched
+ * when shown, with credit), never merged into the scientific captions. Religious: hidden
+ * until approved (reviewed_by).
+ */
+export const scriptureCard = z
+  .object({
+    id: slug,
+    scene: z.enum(['cosmos', 'earth-forming', 'changing-earth']),
+    title: localized,
+    /** What the card says about itself (scripture, not scientific evidence). */
+    note: localized,
+    quran_refs: z.array(quranRef).min(1),
+    religious: z.literal(true),
+    reviewed_by: z.string().min(1).nullable(),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine((r, ctx) => {
+    checkProvenance(r, ctx);
+    if (!r.source_ids.includes('quran'))
+      ctx.addIssue({ code: 'custom', path: ['source_ids'], message: "cites the Qur'an (quran)" });
+  });
+
 export const tables = {
   sources: z.array(source),
   polities: z.array(polity),
@@ -892,6 +990,8 @@ export const tables = {
   sacred_sequence: z.array(sacredEntry),
   stories: z.array(story),
   deep_time_stages: z.array(deepTimeStage),
+  deep_time_effects: z.array(deepTimeEffect),
+  scripture_cards: z.array(scriptureCard),
 } as const;
 
 export type TableName = keyof typeof tables;
@@ -914,6 +1014,8 @@ export type MuslimRule = z.infer<typeof muslimRule>;
 export type FocusPlace = z.infer<typeof focusPlace>;
 export type Story = z.infer<typeof story>;
 export type DeepTimeStage = z.infer<typeof deepTimeStage>;
+export type DeepTimeEffect = z.infer<typeof deepTimeEffect>;
+export type ScriptureCard = z.infer<typeof scriptureCard>;
 export type StoryStep = z.infer<typeof storyStep>;
 export type SourceChunk = z.infer<typeof sourceChunk>;
 export type Localized = z.infer<typeof localized>;
@@ -937,4 +1039,6 @@ export interface Dataset {
   sacred_sequence: SacredEntry[];
   stories: Story[];
   deep_time_stages: DeepTimeStage[];
+  deep_time_effects: DeepTimeEffect[];
+  scripture_cards: ScriptureCard[];
 }

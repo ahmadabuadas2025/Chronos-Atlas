@@ -51,6 +51,60 @@ const PICKS = {
 
 const OK = /^(public domain|pd\b|cc0|cc by(-sa)? \d)/i;
 
+/**
+ * Pictures chosen on Commons by file (no fitting P18): NASA / USGS public domain, ESO/ALMA
+ * CC BY 4.0, and paleoart under CC BY / CC BY-SA. Licences are checked here like the P18 ones.
+ */
+const FILES = {
+  'solar-system': {
+    file: 'HL Tau protoplanetary disk.jpg',
+    alt: {
+      en: 'ALMA image of the dust disk around the young star HL Tauri, a solar system in the making',
+      ar: 'صورة من مرصد ألما لقرص الغبار حول النجم الفتي إتش إل الثور، نظام شمسي في طور التكوّن',
+    },
+  },
+  'first-life': {
+    file: 'Living stromatolites, Shark Bay, Western Australia.png',
+    alt: {
+      en: 'Living stromatolites in Shark Bay, Australia: microbial mounds like those of early life',
+      ar: 'ستروماتوليت حيّة في خليج القرش بأستراليا: أكوام ميكروبية تشبه آثار الحياة المبكرة',
+    },
+  },
+  'great-oxidation': {
+    file: 'Banded Iron Formation of Hamersley Range DSCN2938.jpg',
+    alt: {
+      en: 'Banded iron formation in the Hamersley Range, Australia: rock laid down as oxygen rose',
+      ar: 'تكوين حديدي مخطّط في سلسلة هامرسلي بأستراليا: صخور ترسّبت مع ارتفاع الأكسجين',
+    },
+  },
+  cambrian: {
+    file: 'Anomalocaris canadensis.png',
+    alt: {
+      en: 'Reconstruction of Anomalocaris canadensis, a Cambrian predator (paleoart)',
+      ar: 'إعادة تصوّر لأنومالوكاريس كندنسيس، مفترس من العصر الكمبري (رسم فني للحياة القديمة)',
+    },
+  },
+  'dinosaurs-dawn': {
+    file: 'Herrerasaurus ischigualastensis Illustration.jpg',
+    alt: {
+      en: 'Reconstruction of Herrerasaurus, an early dinosaur from Ischigualasto, Argentina (paleoart)',
+      ar: 'إعادة تصوّر للهيريراصور، ديناصور مبكر من إيشيغوالاستو في الأرجنتين (رسم فني للحياة القديمة)',
+    },
+  },
+  'white-sands-footprints': {
+    file: 'Human fossil tracks at White Sands New Mexico.jpg',
+    alt: {
+      en: 'Fossil human footprints at White Sands, New Mexico (USGS photo)',
+      ar: 'آثار أقدام بشرية متحجرة في وايت ساندز بنيومكسيكو (صورة هيئة المساحة الجيولوجية الأمريكية)',
+    },
+  },
+};
+const decode = (/** @type {string} */ s) =>
+  s
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;/g, "'");
+
 const res = await fetch(
   `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${Object.values(
     PICKS,
@@ -67,12 +121,15 @@ const events = JSON.parse(readFileSync(eventsPath, 'utf8'));
 const images = JSON.parse(readFileSync(imagesPath, 'utf8'));
 const byId = new Map(images.map((/** @type {any} */ i) => [i.id, i]));
 
-for (const [eventId, pick] of Object.entries(PICKS)) {
-  const file = entities[pick.qid]?.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
+/** @type {[string, { qid?: string, file?: string, alt: { en: string, ar: string } }][]} */
+const all = [...Object.entries(PICKS), ...Object.entries(FILES)];
+for (const [eventId, pick] of all) {
+  const file = pick.file ?? entities[pick.qid ?? '']?.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
   if (!file) {
     console.warn(`${eventId}: ${pick.qid} has no P18`);
     continue;
   }
+  await new Promise((ok) => setTimeout(ok, 3000)); // Commons rate limit
   const [c] = await commons([file]);
   if (!c?.page || !c.thumb || !OK.test(c.license)) {
     console.warn(`${eventId}: ${file} skipped (licence "${c?.license}")`);
@@ -85,7 +142,7 @@ for (const [eventId, pick] of Object.entries(PICKS)) {
     page_url: c.page,
     thumb_url: c.thumb,
     alt: { ...pick.alt, ar_reviewed: false },
-    credit: c.artist || c.credit || 'Unknown author',
+    credit: decode(c.artist || c.credit || 'Unknown author'),
     license: { name: c.license, url: c.licenseUrl },
     subject: { kind: 'event', id: eventId },
     created_by: 'agent',
@@ -102,7 +159,7 @@ for (const [eventId, pick] of Object.entries(PICKS)) {
     JSON.stringify({ ...prev, updated_at: 0 }) === JSON.stringify({ ...next, updated_at: 0 });
   byId.set(id, same ? prev : next);
   const ev = events.find((/** @type {any} */ e) => e.id === eventId);
-  if (ev && !ev.wikidata_qid) {
+  if (ev && pick.qid && !ev.wikidata_qid) {
     ev.wikidata_qid = pick.qid;
     ev.updated_at = TODAY;
   }

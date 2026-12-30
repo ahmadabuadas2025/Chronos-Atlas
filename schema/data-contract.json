@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/ahmadabuadas2025/Chronos-Atlas/main/schema/data-contract.json",
   "title": "Chronos Atlas data contract",
-  "version": "1.2",
-  "hash": "535b6456353d67a8ca0e4dd842eddf4af2e710c21996742028cb11860b32fbb6",
+  "version": "1.3",
+  "hash": "2b23cc8e65f6baab1b7778245c00015673dba50a6c376b4da5dedd246a7eeba8",
   "generated_from": [
     "lib/data/schema.ts",
     "lib/agents/evidence.ts",
@@ -4984,6 +4984,566 @@
           "title",
           "caption",
           "evidence",
+          "created_by",
+          "agent_model",
+          "verified_by",
+          "review_status",
+          "updated_at",
+          "certainty",
+          "source_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "deep_time_effects": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "oxygen",
+              "snowball",
+              "extinction",
+              "impact",
+              "site",
+              "route",
+              "region"
+            ]
+          },
+          "event_id": {
+            "default": null,
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "year": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "earliest": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "latest": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "year"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "ago": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "earliest": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "latest": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  }
+                },
+                "required": [
+                  "ago"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "end": {
+            "default": null,
+            "anyOf": [
+              {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "year": {
+                        "type": "integer",
+                        "minimum": -9007199254740991,
+                        "maximum": 9007199254740991
+                      },
+                      "earliest": {
+                        "type": "integer",
+                        "minimum": -9007199254740991,
+                        "maximum": 9007199254740991
+                      },
+                      "latest": {
+                        "type": "integer",
+                        "minimum": -9007199254740991,
+                        "maximum": 9007199254740991
+                      }
+                    },
+                    "required": [
+                      "year"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "ago": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      },
+                      "earliest": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      },
+                      "latest": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      }
+                    },
+                    "required": [
+                      "ago"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar_reviewed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "en",
+              "ar",
+              "ar_reviewed"
+            ],
+            "additionalProperties": false
+          },
+          "caption": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar_reviewed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "en",
+              "ar",
+              "ar_reviewed"
+            ],
+            "additionalProperties": false
+          },
+          "place": {
+            "default": null,
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "today": {
+                    "type": "object",
+                    "properties": {
+                      "lon": {
+                        "type": "number",
+                        "minimum": -180,
+                        "maximum": 180
+                      },
+                      "lat": {
+                        "type": "number",
+                        "minimum": -90,
+                        "maximum": 90
+                      }
+                    },
+                    "required": [
+                      "lon",
+                      "lat"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "then": {
+                    "default": null,
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "lon": {
+                            "type": "number",
+                            "minimum": -180,
+                            "maximum": 180
+                          },
+                          "lat": {
+                            "type": "number",
+                            "minimum": -90,
+                            "maximum": 90
+                          }
+                        },
+                        "required": [
+                          "lon",
+                          "lat"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "wikidata": {
+                    "type": "string",
+                    "pattern": "^Q[1-9]\\d*$"
+                  }
+                },
+                "required": [
+                  "today",
+                  "wikidata"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "route": {
+            "default": null,
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "from": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "to": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  }
+                },
+                "required": [
+                  "from",
+                  "to"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "evidence": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "locator": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "locator",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "created_by": {
+            "type": "string",
+            "enum": [
+              "human",
+              "agent"
+            ]
+          },
+          "agent_model": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "verified_by": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "review_status": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "agent_verified",
+              "verified",
+              "approved",
+              "rejected"
+            ]
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "traditional"
+            ]
+          },
+          "source_ids": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "start",
+          "title",
+          "caption",
+          "evidence",
+          "created_by",
+          "agent_model",
+          "verified_by",
+          "review_status",
+          "updated_at",
+          "certainty",
+          "source_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "scripture_cards": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "scene": {
+            "type": "string",
+            "enum": [
+              "cosmos",
+              "earth-forming",
+              "changing-earth"
+            ]
+          },
+          "title": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar_reviewed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "en",
+              "ar",
+              "ar_reviewed"
+            ],
+            "additionalProperties": false
+          },
+          "note": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar_reviewed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "en",
+              "ar",
+              "ar_reviewed"
+            ],
+            "additionalProperties": false
+          },
+          "quran_refs": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(?:[1-9]\\d?|10\\d|11[0-4]):[1-9]\\d{0,2}(?:-[1-9]\\d{0,2})?$"
+            }
+          },
+          "religious": {
+            "type": "boolean",
+            "const": true
+          },
+          "reviewed_by": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_by": {
+            "type": "string",
+            "enum": [
+              "human",
+              "agent"
+            ]
+          },
+          "agent_model": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "verified_by": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "review_status": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "agent_verified",
+              "verified",
+              "approved",
+              "rejected"
+            ]
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "traditional"
+            ]
+          },
+          "source_ids": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "scene",
+          "title",
+          "note",
+          "quran_refs",
+          "religious",
+          "reviewed_by",
           "created_by",
           "agent_model",
           "verified_by",

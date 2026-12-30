@@ -1,7 +1,7 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
-import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Button } from '@/components/ui/Button';
 import { Chip } from '@/components/ui/Chip';
 import { MinusIcon, MotionIcon, PlusIcon } from '@/components/ui/icons';
@@ -31,6 +31,7 @@ import { TimeLabel } from '@/components/shell/TimeLabel';
 import { useElementWidth, useTextMeasure } from './hooks';
 import type { TimelineEra, TimelineMarker } from '@/lib/data/timelineLane';
 import { MarkerLane } from './MarkerLane';
+import { DEEP_TIME_SCENES } from '@/lib/flags';
 import { useHandleSpring } from './useHandleSpring';
 import { StoryMenu } from '@/components/story/StoryMenu';
 import { setDigitStyle, useDigitStyle } from '@/lib/i18n/digits';
@@ -38,6 +39,11 @@ import { setMotionSetting, useMotion, useMotionSetting } from '@/lib/motion/sett
 import { FigureLane, ProphetLegend, useRulerLaneTitle } from './FigureLane';
 import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
 import { useCountry } from '@/lib/country/context';
+
+/** The scene stages' lane: its own chunk, loaded only with DEEP_TIME_SCENES on. */
+const SceneStageLane = DEEP_TIME_SCENES
+  ? lazy(() => import('./SceneStageLane').then((m) => ({ default: m.SceneStageLane })))
+  : null;
 
 export type { TimelineEra };
 
@@ -58,6 +64,11 @@ const ROWS_COUNTRY = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem]';
 // Islamic focus: plus the Islamic era bands (4 label rows).
 const ROWS_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_6rem]';
 const ROWS_COUNTRY_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_6rem]';
+// Deep-time scenes (DEEP_TIME_SCENES): plus the scene stages, last.
+const ROWS_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_2.25rem]';
+const ROWS_COUNTRY_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_2.25rem]';
+const ROWS_ISLAM_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_6rem_2.25rem]';
+const ROWS_COUNTRY_ISLAM_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_6rem_2.25rem]';
 const ZOOM_STEP = 2;
 /** Play speed: one timeline step every 120 ms. */
 const PLAY_MS = 120;
@@ -96,11 +107,26 @@ export function Timeline({
   const tf = useTranslations('figures.lanes');
   const rulersTitle = useRulerLaneTitle(locale);
   const tc = useTranslations('country');
+  const ts = useTranslations('deepScenes');
   const country = useCountry();
   const time = useAtlas((s) => s.time);
   const focus = useAtlas((s) => s.focus);
   const islam = focus === 'islam';
-  const rows = country ? (islam ? ROWS_COUNTRY_ISLAM : ROWS_COUNTRY) : islam ? ROWS_ISLAM : ROWS;
+  const rows = DEEP_TIME_SCENES
+    ? country
+      ? islam
+        ? ROWS_COUNTRY_ISLAM_S
+        : ROWS_COUNTRY_S
+      : islam
+        ? ROWS_ISLAM_S
+        : ROWS_S
+    : country
+      ? islam
+        ? ROWS_COUNTRY_ISLAM
+        : ROWS_COUNTRY
+      : islam
+        ? ROWS_ISLAM
+        : ROWS;
   const setTime = useAtlas((s) => s.setTime);
   const playing = useAtlas((s) => s.playing);
   const setPlaying = useAtlas((s) => s.setPlaying);
@@ -396,6 +422,8 @@ export function Timeline({
               {tc('periods')}
             </span>
           ) : null}
+          {islam ? <span /> : null}
+          {DEEP_TIME_SCENES ? <span className="self-center">{ts('markers')}</span> : null}
         </div>
 
         {/* Plot: axis + lanes + handle */}
@@ -529,6 +557,11 @@ export function Timeline({
               empty={t('noIslamicEras')}
               onZoomTo={zoomTo}
             />
+          ) : null}
+          {SceneStageLane ? (
+            <Suspense fallback={<div />}>
+              <SceneStageLane view={view} width={width} locale={locale} />
+            </Suspense>
           ) : null}
 
           {/* Handle: the slider */}

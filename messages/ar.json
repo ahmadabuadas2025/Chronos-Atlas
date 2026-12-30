@@ -2464,6 +2464,24 @@
         "en": "Ancient settlements, each shown for the years its locations are attested.",
         "ar": "المستوطنات القديمة، يظهر كل منها في السنوات التي تُثبت فيها مواقعه.",
         "reviewed": false
+      },
+      "merdith-2021": {
+        "en": "Continents on the deep-time globe from one billion years ago (a full-plate model, reconstructed with the GPlates Web Service and cached at build time).",
+        "ar": "القارات على كرة الزمن السحيق منذ مليار سنة (نموذج صفائح كامل، أُعيد بناؤه بخدمة GPlates وحُفظ عند البناء).",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "spratt-2016": {
+        "en": "Sea level on the deep-time globe for the last 430,000 years (one value per 1,000 years, with its 95% range; never interpolated).",
+        "ar": "مستوى البحر على كرة الزمن السحيق لآخر ٤٣٠ ألف سنة (قيمة لكل ألف سنة مع مداها بنسبة ٩٥٪؛ بلا استيفاء).",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "etopo1": {
+        "en": "Today's land and sea floor, raised or lowered to the sea level of the time to draw the ice-age shores (ice-sheet weight not modelled).",
+        "ar": "اليابسة وقاع البحر اليوم، مرفوعين أو منخفضين إلى مستوى البحر في ذلك الزمن لرسم سواحل العصر الجليدي (دون حساب ثقل الصفائح الجليدية).",
+        "reviewed": false,
+        "notes": "Needs translation."
       }
     },
     "attributionTitle": {
@@ -3144,12 +3162,6 @@
       "reviewed": false,
       "notes": "Needs translation."
     },
-    "inDevelopment": {
-      "en": "The Earth scenes (4.6 billion years ago to 10,000 BCE) are not built yet. The cosmos scene ends with the Sun.",
-      "ar": "مشاهد الأرض (من ٤٫٦ مليار سنة مضت إلى ١٠٬٠٠٠ ق.م) لم تُبنَ بعد. ينتهي مشهد الكون بالشمس.",
-      "reviewed": false,
-      "notes": "Needs translation."
-    },
     "view": {
       "en": "Show",
       "ar": "عرض",
@@ -3165,6 +3177,54 @@
     "viewScale": {
       "en": "Scale",
       "ar": "المقياس",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "creditPlates": {
+      "en": "Continents: plate model MERDITH2021 (Merdith et al. 2021, CC BY 4.0), GPlates Web Service",
+      "ar": "القارات: نموذج الصفائح MERDITH2021 (ميرديث وزملاؤه ٢٠٢١، CC BY 4.0)، خدمة GPlates",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "creditShelf": {
+      "en": "Shores: today's sea floor (ETOPO1, NOAA) at the sea level of the time (Spratt & Lisiecki 2016, CC BY 3.0)",
+      "ar": "السواحل: قاع البحر اليوم (ETOPO1، NOAA) عند مستوى البحر في ذلك الزمن (سبرات وليسيكي ٢٠١٦، CC BY 3.0)",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "noContinents": {
+      "en": "Continent shapes before one billion years ago are not known",
+      "ar": "لا يُعرف شكل القارات قبل مليار سنة",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "seaLevel": {
+      "en": "Sea level: {m} m (95% range {low} to {high} m)",
+      "ar": "مستوى البحر: {m} م (مدى ٩٥٪ من {low} إلى {high} م)",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "routesNote": {
+      "en": "Dashed lines join dated sites; the paths people took are not known.",
+      "ar": "الخطوط المتقطعة تصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "scripture": {
+      "en": "Scripture, not a scientific source",
+      "ar": "نصّ مقدّس، لا مصدر علمي",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "markers": {
+      "en": "Scene stages",
+      "ar": "مراحل المشهد",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "markersGroup": {
+      "en": "{count} stages: {names}",
+      "ar": "{count} مراحل: {names}",
       "reviewed": false,
       "notes": "Needs translation."
     }

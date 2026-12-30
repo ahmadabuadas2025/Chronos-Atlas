@@ -317,5 +317,179 @@
     "source_ids": [
       "wikimedia-commons"
     ]
+  },
+  {
+    "id": "img-solar-system",
+    "file": "HL Tau protoplanetary disk.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:HL_Tau_protoplanetary_disk.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/HL_Tau_protoplanetary_disk.jpg/960px-HL_Tau_protoplanetary_disk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "ALMA image of the dust disk around the young star HL Tauri, a solar system in the making",
+      "ar": "صورة من مرصد ألما لقرص الغبار حول النجم الفتي إتش إل الثور، نظام شمسي في طور التكوّن",
+      "ar_reviewed": false
+    },
+    "credit": "ALMA (ESO/NAOJ/NRAO)",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "subject": {
+      "kind": "event",
+      "id": "solar-system"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-first-life",
+    "file": "Living stromatolites, Shark Bay, Western Australia.png",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Living_stromatolites,_Shark_Bay,_Western_Australia.png",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Living_stromatolites%2C_Shark_Bay%2C_Western_Australia.png/960px-Living_stromatolites%2C_Shark_Bay%2C_Western_Australia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Living stromatolites in Shark Bay, Australia: microbial mounds like those of early life",
+      "ar": "ستروماتوليت حيّة في خليج القرش بأستراليا: أكوام ميكروبية تشبه آثار الحياة المبكرة",
+      "ar_reviewed": false
+    },
+    "credit": "Ed Landing & Markes E. Johnson (in: Journal of Marine Science and Engineering, 2024)",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "subject": {
+      "kind": "event",
+      "id": "first-life"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-great-oxidation",
+    "file": "Banded Iron Formation of Hamersley Range DSCN2938.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Banded_Iron_Formation_of_Hamersley_Range_DSCN2938.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Banded_Iron_Formation_of_Hamersley_Range_DSCN2938.jpg/960px-Banded_Iron_Formation_of_Hamersley_Range_DSCN2938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Banded iron formation in the Hamersley Range, Australia: rock laid down as oxygen rose",
+      "ar": "تكوين حديدي مخطّط في سلسلة هامرسلي بأستراليا: صخور ترسّبت مع ارتفاع الأكسجين",
+      "ar_reviewed": false
+    },
+    "credit": "USGS",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "event",
+      "id": "great-oxidation"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-cambrian",
+    "file": "Anomalocaris canadensis.png",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis.png",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anomalocaris_canadensis.png/960px-Anomalocaris_canadensis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Reconstruction of Anomalocaris canadensis, a Cambrian predator (paleoart)",
+      "ar": "إعادة تصوّر لأنومالوكاريس كندنسيس، مفترس من العصر الكمبري (رسم فني للحياة القديمة)",
+      "ar_reviewed": false
+    },
+    "credit": "Wawrow",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "subject": {
+      "kind": "event",
+      "id": "cambrian"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-dinosaurs-dawn",
+    "file": "Herrerasaurus ischigualastensis Illustration.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_ischigualastensis_Illustration.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Herrerasaurus_ischigualastensis_Illustration.jpg/960px-Herrerasaurus_ischigualastensis_Illustration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Reconstruction of Herrerasaurus, an early dinosaur from Ischigualasto, Argentina (paleoart)",
+      "ar": "إعادة تصوّر للهيريراصور، ديناصور مبكر من إيشيغوالاستو في الأرجنتين (رسم فني للحياة القديمة)",
+      "ar_reviewed": false
+    },
+    "credit": "Fred Wierum",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "subject": {
+      "kind": "event",
+      "id": "dinosaurs-dawn"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
+  },
+  {
+    "id": "img-white-sands-footprints",
+    "file": "Human fossil tracks at White Sands New Mexico.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Human_fossil_tracks_at_White_Sands_New_Mexico.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Human_fossil_tracks_at_White_Sands_New_Mexico.jpg/960px-Human_fossil_tracks_at_White_Sands_New_Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": {
+      "en": "Fossil human footprints at White Sands, New Mexico (USGS photo)",
+      "ar": "آثار أقدام بشرية متحجرة في وايت ساندز بنيومكسيكو (صورة هيئة المساحة الجيولوجية الأمريكية)",
+      "ar_reviewed": false
+    },
+    "credit": "US Geological Service",
+    "license": {
+      "name": "Public domain",
+      "url": null
+    },
+    "subject": {
+      "kind": "event",
+      "id": "white-sands-footprints"
+    },
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-29",
+    "certainty": "high",
+    "source_ids": [
+      "wikimedia-commons"
+    ]
   }
 ]

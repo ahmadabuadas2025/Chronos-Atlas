@@ -119,6 +119,8 @@ export const DATA_TABLES = [
   'images',
   'stories',
   'deep_time_stages',
+  'deep_time_effects',
+  'scripture_cards',
 ];
 
 /** @typedef {{ en: string; ar: string | null; ar_reviewed: boolean }} DataText */

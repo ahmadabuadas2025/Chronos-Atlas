@@ -19,6 +19,8 @@ import sources from '@/data/sources.json';
 import stats from '@/data/stats.json';
 import stories from '@/data/stories.json';
 import deepTimeStages from '@/data/deep_time_stages.json';
+import deepTimeEffects from '@/data/deep_time_effects.json';
+import scriptureCards from '@/data/scripture_cards.json';
 import { DEEP_TIME_SCENES } from '@/lib/flags';
 import { stageAnchor } from '@/lib/deepTime/stages';
 import { toTimePoint, type StoryStepView, type StoryText, type StoryView } from '@/lib/story/types';
@@ -113,6 +115,10 @@ export class StaticJsonSource implements DataSource {
       country_periods: data.country_periods.filter(visible),
       era_bands: data.era_bands.filter(visible),
       deep_time_stages: data.deep_time_stages.filter(visible),
+      deep_time_effects: data.deep_time_effects.filter(visible),
+      scripture_cards: data.scripture_cards.filter(
+        (s) => visible(s) && (!opts.publishedOnly || s.reviewed_by !== null),
+      ),
       sacred_sequence: data.sacred_sequence.filter(
         (s) => visible(s) && (!opts.publishedOnly || s.reviewed_by !== null),
       ),
@@ -271,8 +277,12 @@ export class StaticJsonSource implements DataSource {
 
   async getDeepTimeStages(): Promise<DeepTimeStagesView> {
     const stages = this.d.deep_time_stages;
-    const ids = new Set(stages.flatMap((s) => s.source_ids));
-    return { stages, sources: await this.getSources([...ids]) };
+    const effects = this.d.deep_time_effects;
+    const cards = this.d.scripture_cards;
+    const ids = new Set([...stages, ...effects, ...cards].flatMap((s) => s.source_ids));
+    // The globe's datasets, credited whenever it shows.
+    for (const id of ['merdith-2021', 'spratt-2016', 'etopo1']) ids.add(id);
+    return { stages, effects, cards, sources: await this.getSources([...ids]) };
   }
 
   async getStories(): Promise<StoryView[]> {
@@ -410,6 +420,8 @@ export function getDataSource(): DataSource {
       sacred_sequence: sacredSequence,
       stories,
       deep_time_stages: deepTimeStages,
+      deep_time_effects: deepTimeEffects,
+      scripture_cards: scriptureCards,
     }),
     {
       publishedOnly: process.env.ATLAS_SHOW_DRAFTS !== '1',

@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 1 of 583 reviewed
-- Data strings: 1 of 3825 reviewed
+- UI strings: 1 of 593 reviewed
+- Data strings: 1 of 3903 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -469,6 +469,9 @@ sets the entry back to unreviewed.
 | `methodology.use.althurayya` | Routes and places of the 9th–10th-century Islamic world, shown from 800 to 1000 CE, with Arabic place names. | مسالك العالم الإسلامي وأماكنه في القرنين التاسع والعاشر الميلاديين، تظهر من ٨٠٠ إلى ١٠٠٠ م، مع أسماء الأماكن بالعربية. |  |
 | `methodology.use.pazout-levant-roads` | Roads and sites of Bilād al-Šām for four periods between 650 and 1517 CE. | طرق بلاد الشام ومواقعها في أربع فترات بين ٦٥٠ و١٥١٧ م. |  |
 | `methodology.use.pleiades` | Ancient settlements, each shown for the years its locations are attested. | المستوطنات القديمة، يظهر كل منها في السنوات التي تُثبت فيها مواقعه. |  |
+| `methodology.use.merdith-2021` | Continents on the deep-time globe from one billion years ago (a full-plate model, reconstructed with the GPlates Web Service and cached at build time). | القارات على كرة الزمن السحيق منذ مليار سنة (نموذج صفائح كامل، أُعيد بناؤه بخدمة GPlates وحُفظ عند البناء). | Needs translation. |
+| `methodology.use.spratt-2016` | Sea level on the deep-time globe for the last 430,000 years (one value per 1,000 years, with its 95% range; never interpolated). | مستوى البحر على كرة الزمن السحيق لآخر ٤٣٠ ألف سنة (قيمة لكل ألف سنة مع مداها بنسبة ٩٥٪؛ بلا استيفاء). | Needs translation. |
+| `methodology.use.etopo1` | Today's land and sea floor, raised or lowered to the sea level of the time to draw the ice-age shores (ice-sheet weight not modelled). | اليابسة وقاع البحر اليوم، مرفوعين أو منخفضين إلى مستوى البحر في ذلك الزمن لرسم سواحل العصر الجليدي (دون حساب ثقل الصفائح الجليدية). | Needs translation. |
 | `methodology.attributionTitle` | Attribution | الإسناد |  |
 | `methodology.cliopatria` | Borders: Cliopatria v0.2.2, Seshat Global History Databank, licensed under CC BY 4.0. Changes: shapes simplified for three zoom levels; rows starting or ending in "year 0" moved to 1 CE / 1 BCE, as our calendar has no year 0. | الحدود: كليوباتريا الإصدار 0.2.2، قاعدة بيانات سِشات للتاريخ العالمي، بترخيص CC BY 4.0. التعديلات: تبسيط الأشكال لثلاثة مستويات تكبير؛ ونقل الصفوف التي تبدأ أو تنتهي في «السنة صفر» إلى سنة ١ م / ١ ق.م، إذ لا سنة صفر في تقويمنا. |  |
 | `methodology.certaintyTitle` | How certainty is drawn | كيف تُرسم درجة اليقين |  |
@@ -593,10 +596,17 @@ sets the entry back to unreviewed.
 | `deepScenes.loading` | Loading the scene… | جارٍ تحميل المشهد… | Needs translation. |
 | `deepScenes.noWebgl` | This scene needs WebGL, which is not available here. The caption and its sources are below. | يحتاج هذا المشهد إلى WebGL، وهو غير متاح هنا. التعليق ومصادره أدناه. | Needs translation. |
 | `deepScenes.still` | Still image: animations are off. | صورة ثابتة: الحركة متوقفة. | Needs translation. |
-| `deepScenes.inDevelopment` | The Earth scenes (4.6 billion years ago to 10,000 BCE) are not built yet. The cosmos scene ends with the Sun. | مشاهد الأرض (من ٤٫٦ مليار سنة مضت إلى ١٠٬٠٠٠ ق.م) لم تُبنَ بعد. ينتهي مشهد الكون بالشمس. | Needs translation. |
 | `deepScenes.view` | Show | عرض | Needs translation. |
 | `deepScenes.viewScene` | Scene | المشهد | Needs translation. |
 | `deepScenes.viewScale` | Scale | المقياس | Needs translation. |
+| `deepScenes.creditPlates` | Continents: plate model MERDITH2021 (Merdith et al. 2021, CC BY 4.0), GPlates Web Service | القارات: نموذج الصفائح MERDITH2021 (ميرديث وزملاؤه ٢٠٢١، CC BY 4.0)، خدمة GPlates | Needs translation. |
+| `deepScenes.creditShelf` | Shores: today's sea floor (ETOPO1, NOAA) at the sea level of the time (Spratt & Lisiecki 2016, CC BY 3.0) | السواحل: قاع البحر اليوم (ETOPO1، NOAA) عند مستوى البحر في ذلك الزمن (سبرات وليسيكي ٢٠١٦، CC BY 3.0) | Needs translation. |
+| `deepScenes.noContinents` | Continent shapes before one billion years ago are not known | لا يُعرف شكل القارات قبل مليار سنة | Needs translation. |
+| `deepScenes.seaLevel` | Sea level: {m} m (95% range {low} to {high} m) | مستوى البحر: {m} م (مدى ٩٥٪ من {low} إلى {high} م) | Needs translation. |
+| `deepScenes.routesNote` | Dashed lines join dated sites; the paths people took are not known. | الخطوط المتقطعة تصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس. | Needs translation. |
+| `deepScenes.scripture` | Scripture, not a scientific source | نصّ مقدّس، لا مصدر علمي | Needs translation. |
+| `deepScenes.markers` | Scene stages | مراحل المشهد | Needs translation. |
+| `deepScenes.markersGroup` | {count} stages: {names} | {count} مراحل: {names} | Needs translation. |
 
 ## Data strings (data/*.json; key = table/id field)
 
@@ -4409,6 +4419,12 @@ sets the entry back to unreviewed.
 | `images/img-k-pg alt` | Artist's impression of an asteroid striking the Earth | تصور فني لاصطدام كويكب بالأرض |  |
 | `images/img-stone-tools alt` | Satellite photo of Lake Turkana, Kenya; the Lomekwi site lies on its western shore | صورة فضائية لبحيرة توركانا في كينيا؛ يقع موقع لوميكوي على شاطئها الغربي |  |
 | `images/img-homo-sapiens alt` | Map showing the location of Jebel Irhoud in Morocco | خريطة تبين موقع جبل إيغود في المغرب |  |
+| `images/img-solar-system alt` | ALMA image of the dust disk around the young star HL Tauri, a solar system in the making | صورة من مرصد ألما لقرص الغبار حول النجم الفتي إتش إل الثور، نظام شمسي في طور التكوّن |  |
+| `images/img-first-life alt` | Living stromatolites in Shark Bay, Australia: microbial mounds like those of early life | ستروماتوليت حيّة في خليج القرش بأستراليا: أكوام ميكروبية تشبه آثار الحياة المبكرة |  |
+| `images/img-great-oxidation alt` | Banded iron formation in the Hamersley Range, Australia: rock laid down as oxygen rose | تكوين حديدي مخطّط في سلسلة هامرسلي بأستراليا: صخور ترسّبت مع ارتفاع الأكسجين |  |
+| `images/img-cambrian alt` | Reconstruction of Anomalocaris canadensis, a Cambrian predator (paleoart) | إعادة تصوّر لأنومالوكاريس كندنسيس، مفترس من العصر الكمبري (رسم فني للحياة القديمة) |  |
+| `images/img-dinosaurs-dawn alt` | Reconstruction of Herrerasaurus, an early dinosaur from Ischigualasto, Argentina (paleoart) | إعادة تصوّر للهيريراصور، ديناصور مبكر من إيشيغوالاستو في الأرجنتين (رسم فني للحياة القديمة) |  |
+| `images/img-white-sands-footprints alt` | Fossil human footprints at White Sands, New Mexico (USGS photo) | آثار أقدام بشرية متحجرة في وايت ساندز بنيومكسيكو (صورة هيئة المساحة الجيولوجية الأمريكية) |  |
 | `stories/rise-of-islam title` | Rise of Islam, 610–750 | صعود الإسلام، ٦١٠–٧٥٠ |  |
 | `stories/age-of-dinosaurs title` | Age of Dinosaurs | عصر الديناصورات |  |
 | `stories/out-of-africa title` | Out of Africa | الخروج من أفريقيا |  |
@@ -4427,3 +4443,75 @@ sets the entry back to unreviewed.
 | `deep_time_stages/cosmos-milky-way caption` | The old (thick) disk of our galaxy started to form about 13 billion years ago, 0.8 billion years after the Big Bang; most of its stars formed around 11 billion years ago. | بدأ القرص القديم (السميك) لمجرّتنا يتشكّل قبل نحو ١٣ مليار سنة، أي بعد ٠٫٨ مليار سنة من الانفجار العظيم، وتشكّل معظم نجومه قبل نحو ١١ مليار سنة. |  |
 | `deep_time_stages/cosmos-sun title` | The Sun and its disk | الشمس وقرصها |  |
 | `deep_time_stages/cosmos-sun caption` | The first solids of the Solar System formed in the disk around the young Sun 4.567 billion years ago. | تشكّلت أولى المواد الصلبة في المجموعة الشمسية داخل القرص المحيط بالشمس الفتيّة قبل ٤٫٥٦٧ مليار سنة. |  |
+| `deep_time_stages/earth-forms title` | Earth forms from the disk | تشكّل الأرض من القرص |  |
+| `deep_time_stages/earth-forms caption` | Earth grew from dust and rock in the disk around the young Sun and swept its path clear. The age in wide use today is 4.54 billion years; whether it dates Earth's accretion, its core or the material it formed from is not yet known. | نمت الأرض من الغبار والصخور في القرص المحيط بالشمس الفتية ونظّفت مدارها. والعمر الشائع اليوم ٤٫٥٤ مليار سنة، ولا يُعرف بعدُ أهو عمر تراكمها أم عمر لبّها أم عمر المادة التي تكوّنت منها. |  |
+| `deep_time_stages/molten-earth title` | A molten Earth | أرض منصهرة |  |
+| `deep_time_stages/molten-earth caption` | Giant impacts while Earth grew melted it into oceans of magma. No date is measured for them; the scene places this stage between Earth's age (4.54 billion years) and the Moon's (formed by 4.51 billion). | صهرت الاصطدامات العملاقة الأرضَ أثناء نموّها فصارت محيطات من الصهارة. لا تاريخ مقيسًا لذلك، ويضع المشهد هذه المرحلة بين عمر الأرض (٤٫٥٤ مليار سنة) وعمر القمر (تكوّن قبل ٤٫٥١ مليار سنة على الأقل). |  |
+| `deep_time_stages/moon-impact title` | A giant impact forms the Moon | اصطدام عملاق يكوّن القمر |  |
+| `deep_time_stages/moon-impact caption` | A giant impact on the young Earth formed the Moon and left Earth for a short time uninhabitable. Zircons from the Moon show it had formed by 4.51 billion years ago, within the first 60 million years of the Solar System. | كوّن اصطدامٌ عملاق بالأرض الفتية القمرَ، وجعل الأرض غير صالحة للحياة مدةً قصيرة. وتدل بلّورات الزركون القمرية على أن القمر تكوّن قبل ٤٫٥١ مليار سنة على الأقل، أي في أول ٦٠ مليون سنة من عمر المجموعة الشمسية. |  |
+| `deep_time_stages/crust-cools title` | The crust cools | القشرة تبرد |  |
+| `deep_time_stages/crust-cools caption` | The surface cooled and a crust formed. The oldest known piece of Earth, a zircon crystal from the Jack Hills in Western Australia, is 4.404 billion years old and is the earliest evidence of continental crust. | بردت السطح وتكوّنت قشرة. وأقدم قطعة معروفة من الأرض بلّورة زركون من تلال جاك في غرب أستراليا عمرها ٤٫٤٠٤ مليار سنة، وهي أقدم دليل على القشرة القارية. |  |
+| `deep_time_stages/first-oceans title` | The first oceans and atmosphere | المحيطات الأولى والغلاف الجوي |  |
+| `deep_time_stages/first-oceans caption` | Water gathered at the surface into the first oceans, likely salty from the start, under an air given off by the bodies that struck Earth. Zircons show water near the surface by 4.3 billion years ago, perhaps by 4.4. | تجمّع الماء على السطح في المحيطات الأولى، وكانت مالحة على الأرجح منذ البداية، تحت هواءٍ انبعث من الأجسام التي اصطدمت بالأرض. وتدل بلّورات الزركون على وجود الماء قرب السطح قبل ٤٫٣ مليار سنة، وربما قبل ٤٫٤. |  |
+| `deep_time_stages/oldest-rocks title` | The oldest surviving rocks | أقدم الصخور الباقية |  |
+| `deep_time_stages/oldest-rocks caption` | The oldest known rocks, in the Acasta Gneiss of northwestern Canada, are 4.03 billion years old. How the continents were shaped this early is not known, so the globe shows none. | أقدم الصخور المعروفة في نيس أكاستا شمال غرب كندا، وعمرها ٤٫٠٣ مليار سنة. ولا يُعرف شكل القارات في هذا الزمن المبكر، لذلك لا تظهر على الكرة. |  |
+| `deep_time_stages/oxygen title` | Oxygen fills the air | الأكسجين يملأ الهواء |  |
+| `deep_time_stages/oxygen caption` | Oxygen first rose in the air about 2.43 billion years ago and stayed for good from about 2.32 billion years ago: the Great Oxidation Event. The globe's sky and sea change colour across that span. | ارتفع الأكسجين في الهواء أول مرة قبل نحو ٢٫٤٣ مليار سنة، واستقرّ نهائيًّا منذ نحو ٢٫٣٢ مليار سنة: حدث الأكسدة العظيم. ويتغيّر لون سماء الكرة وبحرها خلال هذه المدة. |  |
+| `deep_time_stages/plates title` | Continents on the move | القارات تتحرك |  |
+| `deep_time_stages/plates caption` | From one billion years ago the globe shows the continents as a plate-tectonic model reconstructs them (Merdith et al. 2021, through the GPlates Web Service). Before that their shapes are not known. | منذ مليار سنة تظهر القارات على الكرة كما يعيد بناءَها نموذجٌ لتكتونية الصفائح (ميرديث وزملاؤه ٢٠٢١، عبر خدمة GPlates). وقبل ذلك لا يُعرف شكلها. |  |
+| `deep_time_stages/snowball title` | Snowball Earth | الأرض الكرة الثلجية |  |
+| `deep_time_stages/snowball caption` | Ice reached the tropics. The Sturtian glaciation, from 716.5 million years ago, was global, and the global Marinoan glaciation ended 635 million years ago. The globe is drawn white for that whole span, which held both. | بلغ الجليد المناطق الاستوائية. كان التجلّد الستيرتي، منذ ٧١٦٫٥ مليون سنة، عالميًّا، وانتهى التجلّد المارينوي العالمي قبل ٦٣٥ مليون سنة. وتُرسم الكرة بيضاء طوال هذه المدة التي ضمّت التجلّدين. |  |
+| `deep_time_stages/cambrian title` | Animals diversify | تنوّع الحيوانات |  |
+| `deep_time_stages/cambrian caption` | The Cambrian period begins 538.8 million years ago, when animals with shells and skeletons appear in quick succession in the fossil record: the Cambrian explosion. | يبدأ العصر الكمبري قبل ٥٣٨٫٨ مليون سنة، حين تظهر في السجل الأحفوري حيوانات ذات أصداف وهياكل في تتابع سريع: الانفجار الكمبري. |  |
+| `deep_time_stages/pangea title` | Pangea | بانجيا |  |
+| `deep_time_stages/pangea caption` | The continents gathered into one supercontinent, Pangea. The plate model holds it together from about 320 million years ago, then shows it breaking apart. | تجمّعت القارات في قارة عظمى واحدة هي بانجيا. ويُبقيها نموذج الصفائح متماسكة منذ نحو ٣٢٠ مليون سنة، ثم يُظهر تفكّكها. |  |
+| `deep_time_stages/dinosaurs title` | The first dinosaurs | الديناصورات الأولى |  |
+| `deep_time_stages/dinosaurs caption` | About 230 million years ago the earliest dinosaurs were the main land hunters and small plant-eaters of southwestern Pangaea, in today's Argentina. | قبل نحو ٢٣٠ مليون سنة كانت أقدم الديناصورات أبرز الصيادين البرّيين وآكلات النبات الصغيرة في جنوب غرب بانجيا، في الأرجنتين اليوم. |  |
+| `deep_time_stages/k-pg title` | An asteroid ends the age of dinosaurs | كويكب يُنهي عصر الديناصورات |  |
+| `deep_time_stages/k-pg caption` | About 66 million years ago an asteroid struck Chicxulub, on the Yucatán coast. The impact and the mass extinction that ended the non-avian dinosaurs fall within 32,000 years of each other. | قبل نحو ٦٦ مليون سنة ضرب كويكبٌ تشيكشولوب على ساحل يوكاتان. ويقع الاصطدام والانقراض الجماعي الذي أنهى الديناصورات غير الطائرة في حدود ٣٢٬٠٠٠ سنة أحدهما من الآخر. |  |
+| `deep_time_stages/ice-ages title` | The ice ages | العصور الجليدية |  |
+| `deep_time_stages/ice-ages caption` | Large ice sheets began to grow in the Northern Hemisphere about 2.7 million years ago. People's ancestors appear: the oldest stone tools and the first Homo are marked on the globe. | بدأت صفائح جليدية كبيرة تنمو في نصف الكرة الشمالي قبل نحو ٢٫٧ مليون سنة. ويظهر أسلاف البشر: أقدم الأدوات الحجرية وأول أفراد جنس الإنسان مُعلَّمة على الكرة. |  |
+| `deep_time_stages/glacial-maximum title` | The last glacial maximum | ذروة العصر الجليدي الأخير |  |
+| `deep_time_stages/glacial-maximum caption` | From 26,500 years ago nearly all ice sheets were at their largest. The sea fell, and the shallow sea floor became land; the sea level shown is a published sea-level reconstruction, with its range. | منذ ٢٦٬٥٠٠ سنة بلغت معظم الصفائح الجليدية أقصى امتدادها. وانخفض البحر فصار قاعه الضحل يابسة؛ ومستوى البحر المعروض مأخوذ من إعادة بناء منشورة لمستوى البحر، مع مداه. |  |
+| `deep_time_stages/deglaciation title` | The ice retreats | الجليد يتراجع |  |
+| `deep_time_stages/deglaciation caption` | From 19,000 to 20,000 years ago the northern ice sheets began to melt and the sea rose fast, covering the shelves that had joined lands together. At 10,000 BCE the globe hands over to the map. | منذ ١٩٬٠٠٠ إلى ٢٠٬٠٠٠ سنة بدأت الصفائح الجليدية الشمالية تذوب وارتفع البحر سريعًا فغمر الرفوف التي كانت تصل الأراضي بعضها ببعض. وعند ١٠٬٠٠٠ ق.م تسلّم الكرة المكان للخريطة. |  |
+| `deep_time_effects/great-oxidation title` | Great Oxidation Event | حدث الأكسدة العظيم |  |
+| `deep_time_effects/great-oxidation caption` | Oxygen rises in the air: the sky and sea shift colour. | يرتفع الأكسجين في الهواء: تتغيّر ألوان السماء والبحر. |  |
+| `deep_time_effects/cryogenian-snowball title` | Snowball Earth glaciations | تجلّدات الأرض الكرة الثلجية |  |
+| `deep_time_effects/cryogenian-snowball caption` | Global glaciations (Sturtian, Marinoan): the globe turns white. | تجلّدات عالمية (الستيرتي والمارينوي): تبيضّ الكرة. |  |
+| `deep_time_effects/end-ordovician title` | End-Ordovician mass extinction | انقراض نهاية الأوردوفيشي الجماعي |  |
+| `deep_time_effects/end-ordovician caption` | One of the five great mass extinctions. | أحد الانقراضات الجماعية الخمسة الكبرى. |  |
+| `deep_time_effects/late-devonian title` | Late Devonian mass extinction | انقراض أواخر الديفوني الجماعي |  |
+| `deep_time_effects/late-devonian caption` | One of the five great mass extinctions, at the Frasnian–Famennian boundary. | أحد الانقراضات الجماعية الخمسة الكبرى، عند الحدّ الفراسني-الفامني. |  |
+| `deep_time_effects/end-permian title` | End-Permian mass extinction | انقراض نهاية البرمي الجماعي |  |
+| `deep_time_effects/end-permian caption` | The most severe loss of life in the fossil record, over about 60,000 years. | أشدّ فقدٍ للحياة في السجل الأحفوري، على مدى نحو ٦٠٬٠٠٠ سنة. |  |
+| `deep_time_effects/end-triassic title` | End-Triassic mass extinction | انقراض نهاية الترياسي الجماعي |  |
+| `deep_time_effects/end-triassic caption` | One of the five great mass extinctions. | أحد الانقراضات الجماعية الخمسة الكبرى. |  |
+| `deep_time_effects/k-pg-extinction title` | End-Cretaceous mass extinction | انقراض نهاية الطباشيري الجماعي |  |
+| `deep_time_effects/k-pg-extinction caption` | The non-avian dinosaurs die out. | تنقرض الديناصورات غير الطائرة. |  |
+| `deep_time_effects/chicxulub-impact title` | Chicxulub impact | اصطدام تشيكشولوب |  |
+| `deep_time_effects/chicxulub-impact caption` | The asteroid strikes; the site is shown where the plate model puts it 66 million years ago. | يضرب الكويكب؛ ويظهر الموقع حيث يضعه نموذج الصفائح قبل ٦٦ مليون سنة. |  |
+| `deep_time_effects/first-dinosaurs-site title` | Ischigualasto: early dinosaurs | إيسشيغوالاستو: ديناصورات مبكرة |  |
+| `deep_time_effects/first-dinosaurs-site caption` | Shown where the plate model puts it 230 million years ago. | يظهر حيث يضعه نموذج الصفائح قبل ٢٣٠ مليون سنة. |  |
+| `deep_time_effects/lomekwi title` | Lomekwi 3: oldest stone tools | لوميكوي ٣: أقدم الأدوات الحجرية |  |
+| `deep_time_effects/lomekwi caption` | 3.3 million years ago, West Turkana, Kenya. | قبل ٣٫٣ مليون سنة، غرب توركانا، كينيا. |  |
+| `deep_time_effects/ledi-geraru title` | Ledi-Geraru: early Homo | ليدي-جيرارو: الإنسان المبكر |  |
+| `deep_time_effects/ledi-geraru caption` | The oldest fossil of the genus Homo, 2.80 to 2.75 million years ago, Afar, Ethiopia. | أقدم أحفورة من جنس الإنسان، قبل ٢٫٨٠ إلى ٢٫٧٥ مليون سنة، عفر، إثيوبيا. |  |
+| `deep_time_effects/jebel-irhoud title` | Jebel Irhoud: earliest Homo sapiens | جبل إيغود: أقدم الإنسان العاقل |  |
+| `deep_time_effects/jebel-irhoud caption` | 315,000 ± 34,000 years ago, Morocco. | قبل ٣١٥٬٠٠٠ ± ٣٤٬٠٠٠ سنة، المغرب. |  |
+| `deep_time_effects/misliya title` | Misliya Cave: out of Africa | كهف ميسلية: الخروج من أفريقيا |  |
+| `deep_time_effects/misliya caption` | Homo sapiens outside Africa 177,000 to 194,000 years ago, Mount Carmel. | الإنسان العاقل خارج أفريقيا قبل ١٧٧٬٠٠٠ إلى ١٩٤٬٠٠٠ سنة، جبل الكرمل. |  |
+| `deep_time_effects/madjedbebe title` | Madjedbebe: people in Australia | ماجدبيبي: البشر في أستراليا |  |
+| `deep_time_effects/madjedbebe caption` | Human occupation from around 65,000 years ago. | استيطان بشري منذ نحو ٦٥٬٠٠٠ سنة. |  |
+| `deep_time_effects/bacho-kiro title` | Bacho Kiro: Homo sapiens in Europe | باتشو كيرو: الإنسان العاقل في أوروبا |  |
+| `deep_time_effects/bacho-kiro caption` | Before 45,000 years ago, Bulgaria. | قبل ٤٥٬٠٠٠ سنة، بلغاريا. |  |
+| `deep_time_effects/white-sands title` | White Sands: people in the Americas | الرمال البيضاء: البشر في الأمريكتين |  |
+| `deep_time_effects/white-sands caption` | Footprints 23,000 to 21,000 years ago, New Mexico (the park's location). | آثار أقدام قبل ٢٣٬٠٠٠ إلى ٢١٬٠٠٠ سنة، نيو مكسيكو (موقع المتنزه). |  |
+| `deep_time_effects/route-africa-levant title` | Africa to the Levant | من أفريقيا إلى المشرق |  |
+| `deep_time_effects/route-africa-levant caption` | A dashed line joins dated sites; the paths people took are not known. | خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس. |  |
+| `deep_time_effects/route-levant-australia title` | To Australia | إلى أستراليا |  |
+| `deep_time_effects/route-levant-australia caption` | A dashed line joins dated sites; the paths people took are not known. | خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس. |  |
+| `deep_time_effects/route-levant-europe title` | To Europe | إلى أوروبا |  |
+| `deep_time_effects/route-levant-europe caption` | A dashed line joins dated sites; the paths people took are not known. | خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس. |  |
+| `scripture_cards/quran-21-30 title` | In sacred texts | في النصوص المقدسة |  |
+| `scripture_cards/quran-21-30 note` | Scripture, shown as scripture: it is not a scientific source, and the captions do not rest on it. | نصّ مقدّس يُعرض بوصفه نصًّا مقدّسًا: ليس مصدرًا علميًّا، ولا تستند إليه التعليقات. |  |

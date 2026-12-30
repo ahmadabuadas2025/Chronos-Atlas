@@ -415,3 +415,63 @@ body:lang(ar) {
     --k: 1;
   }
 }
+
+/* Deep-time scenes: the scene fades in over the map, and out of it at 10,000 BCE. */
+[data-motion='on'] .deep-scene-fade {
+  animation: deep-scene-in 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: opacity 700ms ease;
+}
+.deep-scene-leaving {
+  opacity: 0;
+  pointer-events: none;
+}
+@keyframes deep-scene-in {
+  from {
+    opacity: 0;
+  }
+}
+/* Markers on the deep-time globe (positioned from the canvas, laid out left to right). */
+.globe-marker {
+  will-change: transform;
+  transition: opacity 200ms;
+}
+.globe-marker-dot {
+  position: absolute;
+  inset-inline-start: -5px;
+  top: -5px;
+  width: 10px;
+  height: 10px;
+  rotate: 45deg;
+  background: var(--color-gold-bright, #f0d48a);
+  box-shadow: 0 0 0 2px #14110d;
+}
+.globe-marker-label {
+  position: absolute;
+  inset-inline-start: 10px;
+  top: -11px;
+  white-space: nowrap;
+  color: #e9dcc0;
+  text-shadow:
+    0 0 3px #14110d,
+    0 0 6px #14110d,
+    0 0 2px #14110d;
+}
+.globe-impact .globe-marker-dot {
+  background: #9c3d26;
+  border-radius: 50%;
+  rotate: 0deg;
+}
+.globe-impact::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: -60px;
+  top: -60px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff3d6 0%, #f0d48a55 35%, transparent 70%);
+  opacity: var(--flash, 0);
+}
+.globe-marker[data-label='off'] .globe-marker-label {
+  opacity: 0;
+}

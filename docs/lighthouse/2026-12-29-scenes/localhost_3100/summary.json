@@ -1,0 +1,66 @@
+[
+ {
+  "page": "world-en",
+  "form": "mobile",
+  "performance": 69,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 92
+ },
+ {
+  "page": "world-en",
+  "form": "desktop",
+  "performance": 98,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 92
+ },
+ {
+  "page": "world-ar",
+  "form": "mobile",
+  "performance": 74,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 92
+ },
+ {
+  "page": "world-ar",
+  "form": "desktop",
+  "performance": 98,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 92
+ },
+ {
+  "page": "country-egy",
+  "form": "mobile",
+  "performance": 66,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 100
+ },
+ {
+  "page": "country-egy",
+  "form": "desktop",
+  "performance": 98,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 100
+ },
+ {
+  "page": "deep-time",
+  "form": "mobile",
+  "performance": 84,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 100
+ },
+ {
+  "page": "deep-time",
+  "form": "desktop",
+  "performance": 99,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 100
+ }
+]

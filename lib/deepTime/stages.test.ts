@@ -22,8 +22,16 @@ describe('deep-time scenes: when they show', () => {
 });
 
 describe('deep-time scenes: picking the stage', () => {
-  it('the cosmos stages in order, from the records', () => {
-    expect(stages.map((s) => s.id)).toEqual([
+  it('the stages of the three scenes in order, from the records', () => {
+    expect(stages.filter((s) => s.scene === 'earth-forming').map((s) => s.id)).toEqual([
+      'earth-forms',
+      'molten-earth',
+      'moon-impact',
+      'crust-cools',
+      'first-oceans',
+    ]);
+    expect(stages.filter((s) => s.scene === 'changing-earth')).toHaveLength(11);
+    expect(stages.filter((s) => s.scene === 'cosmos').map((s) => s.id)).toEqual([
       'cosmos-big-bang',
       'cosmos-first-light',
       'cosmos-dark-ages',
