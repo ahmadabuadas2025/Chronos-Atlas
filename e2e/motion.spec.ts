@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { openAllLanes } from './lanes';
 
 /** Phase 12: animation pass (all behind the motion setting) and story mode. */
 
@@ -106,7 +107,11 @@ for (const locale of ['en', 'ar'] as const) {
 
 test('timeline: event ticks pop in and bands grow on hover only with motion on', async ({
   page,
+  context,
+  baseURL,
 }) => {
+  // The ticks are in the deep-time markers lane, which is collapsed by default.
+  await openAllLanes(context, baseURL);
   await page.goto('/en/deep-time');
   await expect(page.locator('[data-hydrated="true"]').first()).toBeAttached();
   const tick = page.locator('.fx-tick').first();
