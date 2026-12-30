@@ -115,7 +115,13 @@
     "prophetStars": "Traditional locations of prophets",
     "prophetStar": "Traditional location",
     "starQuran": "Named in the Qur'an ({refs})",
-    "starTradition": "Tradition only: {source}, {locator}"
+    "starTradition": "Tradition only: {source}, {locator}",
+    "earlyPlaces": "Early civilizations and settlements on the map",
+    "earlyKinds": {
+      "culture": "culture",
+      "state": "state",
+      "settlement": "settlement"
+    }
   },
   "stats": {
     "label": "Key statistics",
@@ -250,7 +256,10 @@
     "latinDigits": "Latin digits (123)",
     "latinDigitsHint": "Show numbers with Latin digits instead of Arabic-Indic digits",
     "markerCluster": "{count} markers: {names}. Zoom in to separate them",
-    "latinDigitsName": "Latin digits"
+    "latinDigitsName": "Latin digits",
+    "laneCivilizations": "Civilizations",
+    "lanes": "Lanes",
+    "noCivilizations": "No early civilization in this stretch."
   },
   "country": {
     "title": "Country view",
@@ -271,7 +280,8 @@
       "others": "+{count} more"
     },
     "more": "+{count}",
-    "moreLabel": "{count} more periods here: {names}"
+    "moreLabel": "{count} more periods here: {names}",
+    "startRange": "began between {early} and {late}, ended {end}"
   },
   "deepTime": {
     "title": "Deep time",

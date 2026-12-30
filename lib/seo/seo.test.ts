@@ -26,6 +26,7 @@ const meta: MapMeta = {
   population: [],
   muslim: ['rashidun'],
   places: [],
+  early: [],
 };
 const view = {
   year: 632,

@@ -21,6 +21,7 @@ export const REVIEW_TABLES = [
   'country_periods',
   'deep_time_stages',
   'deep_time_effects',
+  'early_cultures',
   'scripture_cards',
 ] as const satisfies readonly TableName[];
 export type ReviewTable = (typeof REVIEW_TABLES)[number];

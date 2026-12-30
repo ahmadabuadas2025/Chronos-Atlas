@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 1 of 593 reviewed
-- Data strings: 1 of 3903 reviewed
+- UI strings: 2 of 601 reviewed
+- Data strings: 1 of 3994 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -114,6 +114,10 @@ sets the entry back to unreviewed.
 | `map.prophetStar` | Traditional location | موضع مأثور |  |
 | `map.starQuran` | Named in the Qur'an ({refs}) | مذكور في القرآن ({refs}) |  |
 | `map.starTradition` | Tradition only: {source}, {locator} | من الروايات فقط: {source}، {locator} |  |
+| `map.earlyPlaces` | Early civilizations and settlements on the map | الحضارات والمستوطنات المبكرة على الخريطة | Needs translation. |
+| `map.earlyKinds.culture` | culture | ثقافة | Needs translation. |
+| `map.earlyKinds.state` | state | دولة | Needs translation. |
+| `map.earlyKinds.settlement` | settlement | مستوطنة | Needs translation. |
 | `stats.label` | Key statistics | إحصاءات رئيسية |  |
 | `stats.population` | World population | سكان العالم |  |
 | `stats.millions` | ≈ {n} million | ≈ {n} مليون |  |
@@ -227,6 +231,9 @@ sets the entry back to unreviewed.
 | `timeline.latinDigitsHint` | Show numbers with Latin digits instead of Arabic-Indic digits | عرض الأعداد بالأرقام اللاتينية بدل الأرقام العربية الهندية |  |
 | `timeline.markerCluster` | {count} markers: {names}. Zoom in to separate them | {count} علامات: {names}. قرّب العرض لفصلها | Needs translation. |
 | `timeline.latinDigitsName` | Latin digits | أرقام لاتينية | Needs translation. |
+| `timeline.laneCivilizations` | Civilizations | الحضارات | Needs translation. |
+| `timeline.lanes` | Lanes | المسارات | Reviewed. |
+| `timeline.noCivilizations` | No early civilization in this stretch. | لا حضارة مبكرة في هذه الحقبة. | Needs translation. |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
 | `country.backToWorld` | Back to world | العودة إلى العالم | Needs translation. |
@@ -244,6 +251,7 @@ sets the entry back to unreviewed.
 | `country.stats.others` | +{count} more | +{count} أخرى | Needs translation. |
 | `country.more` | +{count} | +{count} | Needs translation. |
 | `country.moreLabel` | {count} more periods here: {names} | {count} فترات أخرى هنا: {names} | Needs translation. |
+| `country.startRange` | began between {early} and {late}, ended {end} | بدأت بين {early} و{late}، وانتهت {end} |  |
 | `deepTime.title` | Deep time | الزمن السحيق |  |
 | `deepTime.subtitle` | From the Big Bang to the dawn of recorded history | من الانفجار العظيم إلى فجر التاريخ المدوَّن |  |
 | `deepTime.scaleLabel` | Deep time on a logarithmic scale, from 13.82 billion years ago to 5000 BCE | الزمن السحيق على مقياس لوغاريتمي، من ١٣٫٨٢ مليار سنة مضت إلى ٥٠٠٠ ق.م | Needs translation. |
@@ -4513,5 +4521,96 @@ sets the entry back to unreviewed.
 | `deep_time_effects/route-levant-australia caption` | A dashed line joins dated sites; the paths people took are not known. | خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس. |  |
 | `deep_time_effects/route-levant-europe title` | To Europe | إلى أوروبا |  |
 | `deep_time_effects/route-levant-europe caption` | A dashed line joins dated sites; the paths people took are not known. | خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس. |  |
+| `early_cultures/ubaid name` | Ubaid | العبيد |  |
+| `early_cultures/ubaid site.name` | Tell al-'Ubaid | تل العبيد |  |
+| `early_cultures/ubaid note` | Start shown as a range, 6500–6200 BCE: the source gives about 6500 BCE in its overview and c. 6200 BCE in its date line. Five phases, Ubaid 0–4, not split here: the source dates only Ubaid 1 (about 5500 BCE). Named after Tell al-Ubaid, west of Ur. | تظهر البداية نطاقًا، ٦٥٠٠–٦٢٠٠ ق.م: يذكر المصدر نحو ٦٥٠٠ ق.م في النظرة العامة ونحو ٦٢٠٠ ق.م في سطر التاريخ. خمس مراحل (العبيد ٠–٤) لم تُفصل هنا: لا يؤرخ المصدر إلا العبيد ١ (نحو ٥٥٠٠ ق.م). سُميت باسم تل العبيد غربي أور. |  |
+| `early_cultures/al-magar name` | al-Magar (al-Maqar) | المقر |  |
+| `early_cultures/al-magar note` | Horse-domestication claim unproven; announced by the Saudi antiquities authority. Announced in 2011 by Ali Al Ghabban, Vice-President of Antiquities and Museums at the Saudi Commission for Tourism and Antiquities (SCTA), at a news conference in Jeddah. Stone objects found in southwest Saudi Arabia and given to the Saudi Commission for Tourism and Antiquities; one radiocarbon result (6590–7250 BCE) on organic traces found with some objects, provisionally about 7000 BCE. No map point: the source names no exact place. | ادعاء استئناس الخيل غير مثبت؛ أعلنت عنه هيئة الآثار السعودية. أعلنه عام ٢٠١١ علي الغبان، نائب رئيس الهيئة العامة للسياحة والآثار لقطاع الآثار والمتاحف، في مؤتمر صحفي في جدة. قطع حجرية عُثر عليها في جنوب غرب السعودية وسُلّمت إلى الهيئة العامة للسياحة والآثار؛ نتيجة كربون مشع واحدة (٦٥٩٠–٧٢٥٠ ق.م) لبقايا عضوية وُجدت مع بعض القطع، أي نحو ٧٠٠٠ ق.م مبدئيًا. لا نقطة على الخريطة: لا يحدد المصدر مكانًا دقيقًا. |  |
+| `early_cultures/late-uruk name` | Late Uruk (Uruk V–IV) | أوروك المتأخرة (أوروك الخامس–الرابع) |  |
+| `early_cultures/late-uruk site.name` | Uruk | الوركاء |  |
+| `early_cultures/late-uruk note` | The earlier Uruk phases (from about 4000 BCE) and the Ubaid period are not shown yet: no source checked gives their dates. | لا تظهر بعد مراحل أوروك الأقدم (منذ نحو ٤٠٠٠ ق.م) ولا فترة العبيد: لم يذكر أي مصدر رُوجع تواريخها. |  |
+| `early_cultures/jemdet-nasr name` | Jemdet Nasr (Uruk III) | عصر جمدة نصر (أوروك الثالث) |  |
+| `early_cultures/jemdet-nasr site.name` | Jemdet Nasr | جمدة نصر |  |
+| `early_cultures/jemdet-nasr note` | CDLI dates the period by its tablets (Uruk III); Jemdet Nasr is the site that names it. | يؤرخ CDLI الفترة بألواحها (أوروك الثالث)؛ وجمدة نصر هو الموقع الذي سُميت به. |  |
+| `early_cultures/early-dynastic-1-2 name` | Early Dynastic I–II | عصر فجر السلالات الأول–الثاني |  |
+| `early_cultures/early-dynastic-3 name` | Early Dynastic III | عصر فجر السلالات الثالث |  |
+| `early_cultures/early-dynastic-3 note` | CDLI leaves about 2700–2600 BCE, between ED II and ED IIIa, undated. | يترك CDLI الفترة بين نحو ٢٧٠٠ و٢٦٠٠ ق.م، بين فجر السلالات الثاني والثالث (أ)، بلا تأريخ. |  |
+| `early_cultures/akkadian-empire name` | Akkadian Empire | الإمبراطورية الأكدية |  |
+| `early_cultures/akkadian-empire note` | No point on the map: the capital, Akkad, has not been located. | لا نقطة على الخريطة: لم يُعثر على موقع العاصمة أكد. |  |
+| `early_cultures/badarian name` | Badarian | الثقافة البدارية |  |
+| `early_cultures/badarian note` | UCL Digital Egypt dates it 4400–4000 BCE; an earlier start sometimes given (c. 5500 BCE) was not found in the sources checked. | يؤرخها موقع UCL Digital Egypt بين ٤٤٠٠ و٤٠٠٠ ق.م؛ ولم يُعثر في المصادر المراجَعة على البداية الأقدم التي تُذكر أحيانًا (نحو ٥٥٠٠ ق.م). |  |
+| `early_cultures/maadi name` | Maadi (Lower Egypt) | ثقافة المعادي (مصر السفلى) |  |
+| `early_cultures/naqada-1 name` | Naqada I (Upper Egypt) | نقادة الأولى (مصر العليا) |  |
+| `early_cultures/naqada-1 site.name` | Naqada | نقادة |  |
+| `early_cultures/naqada-2 name` | Naqada II | نقادة الثانية |  |
+| `early_cultures/naqada-2 site.name` | Naqada | نقادة |  |
+| `early_cultures/naqada-3 name` | Naqada III | نقادة الثالثة |  |
+| `early_cultures/naqada-3 site.name` | Naqada | نقادة |  |
+| `early_cultures/egypt-early-dynastic name` | Early Dynastic Egypt | مصر في العصر العتيق |  |
+| `early_cultures/mehrgarh name` | Mehrgarh (Neolithic to Chalcolithic) | مهرغاره (من العصر الحجري الحديث إلى النحاسي) |  |
+| `early_cultures/mehrgarh site.name` | Mehrgarh | مهرغاره |  |
+| `early_cultures/mehrgarh note` | The excavators' periods: aceramic Neolithic from about 6500 BCE to Chalcolithic, to about 2500 BCE. The UNESCO text spells it 'Neolithlic'. | فترات المنقّبين: من العصر الحجري الحديث ما قبل الفخار منذ نحو ٦٥٠٠ ق.م إلى العصر النحاسي حتى نحو ٢٥٠٠ ق.م. |  |
+| `early_cultures/early-harappan name` | Early Harappan (Ravi phase) | هارابا المبكرة (مرحلة رافي) |  |
+| `early_cultures/early-harappan site.name` | Harappa | هارابا |  |
+| `early_cultures/early-harappan note` | Ends where the city of Harappa begins to flourish (2600 BCE); the source gives no end date for the phase itself. | تنتهي حيث تبدأ مدينة هارابا بالازدهار (٢٦٠٠ ق.م)؛ ولا يذكر المصدر نهاية للمرحلة نفسها. |  |
+| `early_cultures/harappan name` | Harappan (Indus cities) | حضارة هارابا (مدن السند) |  |
+| `early_cultures/harappan site.name` | Harappa | هارابا |  |
+| `early_cultures/harappan note` | Mature (c. 2600–1900 BCE) and Late (c. 1900–1300 BCE) Harappan are not split: the source checked gives one range, for the city of Harappa. | لم تُقسَّم إلى هارابا الناضجة والمتأخرة: المصدر المراجَع يذكر مدى واحدًا لمدينة هارابا. |  |
+| `early_cultures/proto-elamite name` | Proto-Elamite (Susa III) | العيلامية الأولى (سوسة الثالثة) |  |
+| `early_cultures/proto-elamite site.name` | Susa | شوشان |  |
+| `early_cultures/proto-elamite note` | CDLI dates the proto-Elamite tablets about 3100–2900 BCE; Encyclopaedia Iranica has the script in use until about 2700 BCE. | يؤرخ CDLI الألواح العيلامية الأولى بنحو ٣١٠٠–٢٩٠٠ ق.م، وتذكر الموسوعة الإيرانية أن الكتابة بقيت مستعملة حتى نحو ٢٧٠٠ ق.م. |  |
+| `early_cultures/old-elamite name` | Old Elamite | العيلامية القديمة |  |
+| `early_cultures/old-elamite site.name` | Susa | شوشان |  |
+| `early_cultures/old-elamite note` | Iranica: about 2400–1600 BCE; CDLI: about 2600–1500 BCE. | الموسوعة الإيرانية: نحو ٢٤٠٠–١٦٠٠ ق.م؛ CDLI: نحو ٢٦٠٠–١٥٠٠ ق.م. |  |
+| `early_cultures/middle-elamite name` | Middle Elamite | العيلامية الوسطى |  |
+| `early_cultures/middle-elamite site.name` | Susa | شوشان |  |
+| `early_cultures/neo-elamite name` | Neo-Elamite | العيلامية الحديثة |  |
+| `early_cultures/neo-elamite site.name` | Susa | شوشان |  |
+| `early_cultures/neo-elamite note` | Ends in 539 BCE; CDLI starts its Neo-Elamite text period only about 770 BCE. | تنتهي سنة ٥٣٩ ق.م؛ ويبدأ CDLI فترته العيلامية الحديثة للنصوص نحو ٧٧٠ ق.م فقط. |  |
+| `early_cultures/caral-supe name` | Caral–Supe (Norte Chico) | كارال–سوبي (نورتي تشيكو) |  |
+| `early_cultures/caral-supe site.name` | Caral | كارال |  |
+| `early_cultures/caral-supe note` | UNESCO gives 3000–1800 BCE for the site; the first radiocarbon dates (Shady Solis et al. 2001) span 2627–1977 cal BCE. Coordinates from UNESCO (S10 53 30 W77 31 17). | تذكر اليونسكو ٣٠٠٠–١٨٠٠ ق.م للموقع، وتمتد أولى تواريخ الكربون المشع (شادي سوليس وآخرون ٢٠٠١) بين ٢٦٢٧ و١٩٧٧ ق.م. |  |
+| `early_cultures/minoan-prepalatial name` | Minoan, before the palaces | الحضارة المينوية قبل القصور |  |
+| `early_cultures/minoan-prepalatial site.name` | Knossos | كنوسوس |  |
+| `early_cultures/minoan-prepalatial note` | Start from UNESCO (2800 BCE); an earlier start (c. 3100 BCE) was not found in the sources checked. | البداية من اليونسكو (٢٨٠٠ ق.م)؛ ولم يُعثر في المصادر المراجَعة على البداية الأقدم (نحو ٣١٠٠ ق.م). |  |
+| `early_cultures/minoan-palatial name` | Minoan palatial centres | المراكز القصرية المينوية |  |
+| `early_cultures/minoan-palatial site.name` | Knossos | كنوسوس |  |
+| `early_cultures/minoan-palatial note` | Not yet split into Protopalatial and Neopalatial, and Knossos's end (c. 1450 BCE) is not shown: the source checked gives only 1900–1100 BCE. | لم تُقسَّم بعد إلى فترتي القصور الأولى والجديدة، ولا تظهر نهاية كنوسوس (نحو ١٤٥٠ ق.م): المصدر المراجَع يذكر ١٩٠٠–١١٠٠ ق.م فقط. |  |
+| `early_cultures/pre-kerma name` | Pre-Kerma | ما قبل كرمة |  |
+| `early_cultures/pre-kerma site.name` | Kerma | كرمة |  |
+| `early_cultures/early-kerma name` | Early Kerma | كرمة المبكرة |  |
+| `early_cultures/early-kerma site.name` | Kerma | كرمة |  |
+| `early_cultures/early-kerma note` | UCL gives only "about 2100 BC"; the band fills the gap between Pre-Kerma and Middle Kerma. | يذكر UCL «نحو ٢١٠٠ ق.م» فقط؛ والشريط يملأ الفجوة بين ما قبل كرمة وكرمة الوسطى. |  |
+| `early_cultures/middle-kerma name` | Middle Kerma | كرمة الوسطى |  |
+| `early_cultures/middle-kerma site.name` | Kerma | كرمة |  |
+| `early_cultures/classic-kerma name` | Classic Kerma (Kingdom of Kush) | كرمة الكلاسيكية (مملكة كوش) |  |
+| `early_cultures/classic-kerma site.name` | Kerma | كرمة |  |
+| `early_cultures/late-kerma name` | Late Kerma | كرمة المتأخرة |  |
+| `early_cultures/late-kerma site.name` | Kerma | كرمة |  |
+| `early_cultures/ebla name` | Ebla | إبلا |  |
+| `early_cultures/ebla site.name` | Ebla | إبلا |  |
+| `early_cultures/ebla note` | The source gives only millennia: from the mid-3rd millennium BCE to the Amorite kingdoms of the first half of the 2nd. | لا يذكر المصدر إلا الألفيات: من منتصف الألف الثالث ق.م إلى الممالك الأمورية في النصف الأول من الألف الثاني. |  |
+| `early_cultures/maya-middle-preclassic name` | Maya Middle Preclassic | المايا: ما قبل الكلاسيكي الأوسط |  |
+| `early_cultures/maya-middle-preclassic site.name` | Aguada Fénix | أغوادا فينيكس |  |
+| `early_cultures/maya-middle-preclassic note` | Starts with villages and pottery in the Maya lowlands (Inomata et al. 2020); an earlier Preclassic start (c. 2000/1500 BCE) is a period name, not settlements, in that source. | تبدأ بالقرى والفخار في أراضي المايا المنخفضة (إينوماتا وآخرون ٢٠٢٠). |  |
+| `early_cultures/maya-late-preclassic name` | Maya Late and Terminal Preclassic | المايا: ما قبل الكلاسيكي المتأخر والختامي |  |
+| `early_cultures/yangshao name` | Yangshao | ثقافة يانغشاو |  |
+| `early_cultures/yangshao note` | 7000–5000 years before 1950 (BP), about 5050–3050 BCE, in the middle Yellow River region. | ٧٠٠٠–٥٠٠٠ سنة قبل ١٩٥٠، أي نحو ٥٠٥٠–٣٠٥٠ ق.م، في منطقة النهر الأصفر الأوسط. |  |
+| `early_cultures/longshan name` | Longshan | ثقافة لونغشان |  |
+| `early_cultures/longshan note` | Central China; Erlitou (with its disputed link to the Xia) is not shown yet: the Radiocarbon review of its dating (Zhang et al. 2021) gives no dates in its abstract, and the full text is paywalled. | وسط الصين؛ ولا تظهر إرليتو بعد (وصلتها بسلالة شيا موضع خلاف): لا يذكر ملخص مراجعة تأريخها في مجلة Radiocarbon (تشانغ وآخرون ٢٠٢١) أي تواريخ، ونصها الكامل غير متاح مجانًا. |  |
+| `early_cultures/shang name` | Shang | سلالة شانغ |  |
+| `early_cultures/shang site.name` | Yinxu (Anyang) | ين شيو (آنيانغ) |  |
+| `early_cultures/shang note` | Start from Columbia's Asia for Educators (c. 1600 BCE); end 1046 BCE from UNESCO (Yin Xu, the late Shang capital from about 1300 BCE). | البداية من موقع جامعة كولومبيا (نحو ١٦٠٠ ق.م)، والنهاية ١٠٤٦ ق.م من اليونسكو (ين شيو، عاصمة شانغ المتأخرة منذ نحو ١٣٠٠ ق.م). |  |
+| `early_cultures/gobekli-tepe name` | Göbekli Tepe | غوبيكلي تيبي |  |
+| `early_cultures/gobekli-tepe site.name` | Göbekli Tepe | غوبيكلي تيبي |  |
+| `early_cultures/jericho-tell-es-sultan name` | Jericho (Tell es-Sultan) | أريحا (تل السلطان) |  |
+| `early_cultures/jericho-tell-es-sultan site.name` | Tell es-Sultan (Jericho) | تل السلطان (أريحا) |  |
+| `early_cultures/jericho-tell-es-sultan note` | Shown through the Pre-Pottery Neolithic town (to the end of the 8th millennium BCE); the site was lived in long after. | تظهر حتى نهاية بلدة العصر الحجري الحديث ما قبل الفخار (نهاية الألف الثامن ق.م)؛ وقد سُكن الموقع بعدها طويلًا. |  |
+| `early_cultures/catalhoyuk name` | Çatalhöyük | كاتال هويوك |  |
+| `early_cultures/catalhoyuk site.name` | Çatalhöyük | كاتال هويوك |  |
+| `early_cultures/catalhoyuk note` | East mound 7400–6200 BCE (Neolithic), west mound 6200–5200 BCE (Chalcolithic). | التل الشرقي ٧٤٠٠–٦٢٠٠ ق.م (العصر الحجري الحديث)، والتل الغربي ٦٢٠٠–٥٢٠٠ ق.م (العصر النحاسي). |  |
+| `early_cultures/eridu name` | Eridu | إريدو |  |
+| `early_cultures/eridu site.name` | Eridu | إريدو |  |
+| `early_cultures/eridu note` | The source dates Uruk, Ur and Eridu together by millennium; Eridu's earliest levels are older, but no source checked dates them. | يؤرخ المصدر أوروك وأور وإريدو معًا بالألفيات؛ وطبقات إريدو الأولى أقدم، لكن لم يؤرخها أي مصدر رُوجع. |  |
 | `scripture_cards/quran-21-30 title` | In sacred texts | في النصوص المقدسة |  |
 | `scripture_cards/quran-21-30 note` | Scripture, shown as scripture: it is not a scientific source, and the captions do not rest on it. | نصّ مقدّس يُعرض بوصفه نصًّا مقدّسًا: ليس مصدرًا علميًّا، ولا تستند إليه التعليقات. |  |

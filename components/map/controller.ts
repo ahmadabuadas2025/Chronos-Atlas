@@ -37,6 +37,7 @@ import {
 } from '@/lib/map/geoIndex';
 import type { WorkerRequest, WorkerResponse } from '@/lib/map/geo.worker';
 import { placeLabels, type LabelCandidate } from '@/lib/map/labels';
+import type { EarlyPlace } from '@/lib/map/early';
 import { capitalsAt, type CapitalTuple, type FocusPlaceNow, type MapMeta } from '@/lib/map/meta';
 import type { ProphetStar } from '@/lib/map/prophetStars';
 import type { MapStatus, MapView } from '@/lib/map/view';
@@ -61,7 +62,8 @@ export type MapHover =
   | { kind: 'place'; x: number; y: number; props: PlaceProps }
   | { kind: 'route'; x: number; y: number; props: RouteProps }
   | { kind: 'focus-place'; x: number; y: number; place: FocusPlaceNow }
-  | { kind: 'prophet-star'; x: number; y: number; star: ProphetStar };
+  | { kind: 'prophet-star'; x: number; y: number; star: ProphetStar }
+  | { kind: 'early-place'; x: number; y: number; place: EarlyPlace };
 
 export interface ControllerOptions {
   container: HTMLElement;
@@ -422,6 +424,7 @@ export class MapController {
       this.paintPolities();
       if (this.islam !== null) this.setIslamFocus(this.islam);
       if (this.stars.length) this.setProphetStars(this.stars);
+      if (this.early.length) this.setEarlyPlaces(this.early);
       this.setSelected(this.selected);
       this.applyLayers();
       void this.apply();
@@ -670,6 +673,44 @@ export class MapController {
       });
     }
     this.scheduleLabels();
+  }
+
+  private early: EarlyPlace[] = [];
+
+  /**
+   * Early cultures, states and settlements in force now (lib/map/early.ts), a dot at each
+   * sourced site: filled when the most certain record there is high, faint when medium, a ring
+   * when low. Called only when the set changes.
+   */
+  setEarlyPlaces(places: EarlyPlace[]) {
+    this.early = places;
+    if (!this.ready) return;
+    const data: GeoJSON.FeatureCollection = {
+      type: 'FeatureCollection',
+      features: places.map((p) => ({
+        type: 'Feature',
+        properties: { key: p.key, c: p.certainty },
+        geometry: { type: 'Point', coordinates: [p.lon, p.lat] },
+      })),
+    };
+    const src = this.map.getSource('early-places') as maplibregl.GeoJSONSource | undefined;
+    if (src) src.setData(data);
+    else {
+      this.map.addSource('early-places', { type: 'geojson', data });
+      this.map.addLayer({
+        id: 'early-places',
+        type: 'circle',
+        source: 'early-places',
+        paint: {
+          'circle-radius': 5,
+          'circle-color': colors.terracotta,
+          'circle-opacity': ['match', ['get', 'c'], 'high', 1, 'medium', 0.55, 0],
+          'circle-stroke-color': colors.parchment,
+          'circle-stroke-width': 1.5,
+        },
+      });
+    }
+    this.o.container.dataset.earlyPlaces = String(places.length);
   }
 
   private stars: ProphetStar[] = [];
@@ -1309,6 +1350,17 @@ export class MapController {
       )[0];
       const place = f && this.islam.places.find((p) => p.id === f.properties.id);
       if (place) return { kind: 'focus-place', x, y, place };
+    }
+    if (this.early.length && this.map.getLayer('early-places')) {
+      const f = this.map.queryRenderedFeatures(
+        [
+          [x - 7, y - 7],
+          [x + 7, y + 7],
+        ],
+        { layers: ['early-places'] },
+      )[0];
+      const place = f && this.early.find((p) => p.key === f.properties.key);
+      if (place) return { kind: 'early-place', x, y, place };
     }
     // A star on a marked Islamic place (Muhammad's at Mecca and Medina) leaves the hover to
     // the place, whose tooltip has its name then; the star stays in the screen-reader list.

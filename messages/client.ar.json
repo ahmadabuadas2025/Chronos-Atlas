@@ -115,7 +115,13 @@
     "prophetStars": "المواضع المأثورة للأنبياء",
     "prophetStar": "موضع مأثور",
     "starQuran": "مذكور في القرآن ({refs})",
-    "starTradition": "من الروايات فقط: {source}، {locator}"
+    "starTradition": "من الروايات فقط: {source}، {locator}",
+    "earlyPlaces": "الحضارات والمستوطنات المبكرة على الخريطة",
+    "earlyKinds": {
+      "culture": "ثقافة",
+      "state": "دولة",
+      "settlement": "مستوطنة"
+    }
   },
   "stats": {
     "label": "إحصاءات رئيسية",
@@ -250,7 +256,10 @@
     "latinDigits": "أرقام لاتينية (123)",
     "latinDigitsHint": "عرض الأعداد بالأرقام اللاتينية بدل الأرقام العربية الهندية",
     "markerCluster": "{count} علامات: {names}. قرّب العرض لفصلها",
-    "latinDigitsName": "أرقام لاتينية"
+    "latinDigitsName": "أرقام لاتينية",
+    "laneCivilizations": "الحضارات",
+    "lanes": "المسارات",
+    "noCivilizations": "لا حضارة مبكرة في هذه الحقبة."
   },
   "country": {
     "title": "عرض الدولة",
@@ -271,7 +280,8 @@
       "others": "+{count} أخرى"
     },
     "more": "+{count}",
-    "moreLabel": "{count} فترات أخرى هنا: {names}"
+    "moreLabel": "{count} فترات أخرى هنا: {names}",
+    "startRange": "بدأت بين {early} و{late}، وانتهت {end}"
   },
   "deepTime": {
     "title": "الزمن السحيق",

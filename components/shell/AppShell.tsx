@@ -1,3 +1,4 @@
+import { cookies } from 'next/headers';
 import { getTranslations } from 'next-intl/server';
 import { Suspense, type ReactNode } from 'react';
 import { Chronicle } from '@/components/chronicle/Chronicle';
@@ -5,6 +6,8 @@ import { TopEvents } from '@/components/events/TopEvents';
 import { StoryPlayer } from '@/components/story/StoryPlayer';
 import { KeyFigures } from '@/components/figures/KeyFigures';
 import { Timeline } from '@/components/timeline/Timeline';
+import { LanePrefsProvider } from '@/components/timeline/LanePrefs';
+import { LANES_COOKIE, openLanesFrom } from '@/lib/timeline/lanes';
 import { getDataSource } from '@/lib/data/static';
 import { deepTimeLane } from '@/lib/data/timelineLane';
 import { colors } from '@/lib/design/tokens';
@@ -50,6 +53,7 @@ export async function AppShell({
   timelineZone,
 }: AppShellProps) {
   const t = await getTranslations();
+  const openLanes = openLanesFrom((await cookies()).get(LANES_COOKIE)?.value);
   const data = getDataSource();
   const deepEvents = await data.getDeepTimeEvents();
   const lane = deepTimeLane(
@@ -64,6 +68,19 @@ export async function AppShell({
     color: colors[b.color],
     note: b.note ? { en: b.note.en, ar: b.note.ar } : undefined,
   }));
+
+  // Earliest civilizations: cultures and states as bands; settlements are map points only.
+  const civilizations = (await data.getEarlyCultures())
+    .filter((c) => c.kind !== 'settlement')
+    .map((c) => ({
+      id: c.id,
+      start: c.valid.start,
+      startLatest: c.valid.start_latest,
+      end: c.valid.end,
+      name: { en: c.name.en, ar: c.name.ar },
+      color: colors[c.color],
+      note: c.note ? { en: c.note.en, ar: c.note.ar } : undefined,
+    }));
 
   return (
     <AtlasStoreProvider initialState={initialState}>
@@ -116,12 +133,17 @@ export async function AppShell({
 
                 {/* The timeline directly under the map (its controls next to the track they
                 drive), then Top events. Chosen over splitting the controls above Top events (2026-12-29). */}
-                <Timeline
-                  deepEras={lane.eras}
-                  markers={lane.markers}
-                  initialZone={timelineZone}
-                  islamicEras={islamicEras}
-                />
+                {/* The viewer's open lanes come from a cookie, so the server HTML already has
+                the timeline's height (lib/timeline/lanes.ts). */}
+                <LanePrefsProvider initial={openLanes}>
+                  <Timeline
+                    deepEras={lane.eras}
+                    markers={lane.markers}
+                    initialZone={timelineZone}
+                    islamicEras={islamicEras}
+                    civilizations={civilizations}
+                  />
+                </LanePrefsProvider>
                 <TopEvents />
                 {/* Takes the height Top events gives up when it collapses (TopEvents.tsx), so
                 the map above never resizes. */}

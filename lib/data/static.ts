@@ -20,6 +20,7 @@ import stats from '@/data/stats.json';
 import stories from '@/data/stories.json';
 import deepTimeStages from '@/data/deep_time_stages.json';
 import deepTimeEffects from '@/data/deep_time_effects.json';
+import earlyCultures from '@/data/early_cultures.json';
 import scriptureCards from '@/data/scripture_cards.json';
 import { DEEP_TIME_SCENES } from '@/lib/flags';
 import { stageAnchor } from '@/lib/deepTime/stages';
@@ -116,6 +117,7 @@ export class StaticJsonSource implements DataSource {
       era_bands: data.era_bands.filter(visible),
       deep_time_stages: data.deep_time_stages.filter(visible),
       deep_time_effects: data.deep_time_effects.filter(visible),
+      early_cultures: data.early_cultures.filter(visible),
       scripture_cards: data.scripture_cards.filter(
         (s) => visible(s) && (!opts.publishedOnly || s.reviewed_by !== null),
       ),
@@ -242,6 +244,12 @@ export class StaticJsonSource implements DataSource {
     return this.d.era_bands
       .filter((b) => b.focus === focus)
       .sort((a, b) => a.valid.start - b.valid.start || b.valid.end - a.valid.end);
+  }
+
+  async getEarlyCultures() {
+    return [...this.d.early_cultures].sort(
+      (a, b) => a.valid.start - b.valid.start || b.valid.end - a.valid.end,
+    );
   }
 
   async getDeepTimeEvents() {
@@ -421,6 +429,7 @@ export function getDataSource(): DataSource {
       stories,
       deep_time_stages: deepTimeStages,
       deep_time_effects: deepTimeEffects,
+      early_cultures: earlyCultures,
       scripture_cards: scriptureCards,
     }),
     {

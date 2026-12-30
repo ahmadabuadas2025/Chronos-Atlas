@@ -1,5 +1,6 @@
 'use client';
 
+import { MIN_YEAR, PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
 import { useTranslations } from 'next-intl';
 import { memo, useMemo } from 'react';
 import type { Locale } from '@/i18n/routing';
@@ -24,6 +25,8 @@ export const ERA_ROWS = 4;
 export interface LaneBand {
   id: string;
   start: number;
+  /** When the source gives the start as a range: its latest year (`start` is the earliest). */
+  startLatest?: number;
   end: number;
   name: { en: string; ar: string | null };
   color: string;
@@ -32,7 +35,10 @@ export interface LaneBand {
 }
 const MARK_TOP = 17;
 const LABEL_PAD = 4;
-const yearPos = (y: number) => toPosition({ kind: 'year', year: y });
+/** A calendar year as a moment; before 5000 BCE as years ago (early cultures reach 10,500 BCE). */
+const timeOf = (y: number): TimePoint =>
+  y < MIN_YEAR ? { kind: 'ago', yearsAgo: PRESENT_YEAR - y - 1 } : { kind: 'year', year: y };
+const yearPos = (y: number) => toPosition(timeOf(y));
 
 interface LaneProps {
   view: View;
@@ -120,7 +126,13 @@ export const BandLane = memo(function BandLane({
         it.kind === 'more'
           ? t('more', { count: formatNumber(it.periods.length, locale) })
           : ((locale === 'ar' ? it.period.name.ar : null) ?? it.period.name.en);
-      return [{ it, text, m0, m1, lw: Math.ceil(measure(text)) + LABEL_PAD }];
+      // The uncertain start (a published range) ends at u; drawn striped from m0 to u.
+      const late = it.kind === 'more' ? undefined : it.period.startLatest;
+      const u =
+        late === undefined
+          ? m0
+          : Math.min(m1, Math.max(m0, toViewFraction(view, yearPos(late)) * width));
+      return [{ it, text, m0, m1, u, lw: Math.ceil(measure(text)) + LABEL_PAD }];
     });
     // A label starts at its band and shows only if it ends before the next band on its row.
     const labelled = xs.map((x, k) => {
@@ -152,7 +164,7 @@ export const BandLane = memo(function BandLane({
                     ...x,
                     id: x.it.kind === 'more' ? `more-${x.it.start}` : x.it.period.id,
                     color: x.it.kind === 'more' ? colors.bronze : x.it.period.color,
-                    name: `${x.text} (${formatTime({ kind: 'year', year: x.it.start }, locale)} – ${formatTime({ kind: 'year', year: x.it.end }, locale)})`,
+                    name: `${x.text} (${formatTime(timeOf(x.it.start), locale)} – ${formatTime(timeOf(x.it.end), locale)})`,
                     p0: yearPos(x.it.start),
                     p1: yearPos(x.it.end),
                     count: x.it.kind === 'more' ? x.it.periods.length : 1,
@@ -167,8 +179,16 @@ export const BandLane = memo(function BandLane({
           const x = unit.items[0]!;
           const { it } = x;
           const range = (a: number, b: number) =>
-            `${formatTime({ kind: 'year', year: a }, locale)} – ${formatTime({ kind: 'year', year: b }, locale)}`;
-          const span = range(it.start, it.end);
+            `${formatTime(timeOf(a), locale)} – ${formatTime(timeOf(b), locale)}`;
+          const late = it.kind === 'more' ? undefined : it.period.startLatest;
+          const span =
+            late === undefined
+              ? range(it.start, it.end)
+              : t('startRange', {
+                  early: formatTime(timeOf(it.start), locale),
+                  late: formatTime(timeOf(late), locale),
+                  end: formatTime(timeOf(it.end), locale),
+                });
           const more = it.kind === 'more';
           const name = more
             ? t('moreLabel', {
@@ -208,11 +228,12 @@ export const BandLane = memo(function BandLane({
                 onClick={() => {
                   const s = store.getState();
                   s.setPlaying(false);
-                  s.setTime({ kind: 'year', year: it.start });
+                  s.setTime(timeOf(it.start));
                 }}
                 data-period={more ? undefined : it.period.id}
                 data-note={!more && it.period.note ? '' : undefined}
                 data-period-more={more ? it.periods.length : undefined}
+                data-start-range={late === undefined ? undefined : ''}
                 data-row={it.row}
               >
                 {x.label ? (
@@ -237,6 +258,18 @@ export const BandLane = memo(function BandLane({
                     ...(more ? { color } : { backgroundColor: color }),
                   }}
                 />
+                {x.u > x.m0 ? (
+                  // The start range: the band's colour striped over the dark, so it reads as
+                  // "began somewhere in here" rather than a firm start.
+                  <span
+                    aria-hidden="true"
+                    data-start-range-mark
+                    className="absolute h-1.5 border-s border-obsidian bg-obsidian"
+                    style={{ insetInlineStart: off, width: x.u - x.m0, top: MARK_TOP, color }}
+                  >
+                    <span className="absolute inset-0 bg-[repeating-linear-gradient(90deg,currentColor_0_2px,transparent_2px_5px)]" />
+                  </span>
+                ) : null}
               </button>
             </li>
           );

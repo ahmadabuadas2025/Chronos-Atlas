@@ -1,4 +1,8 @@
 import { expect, test, type Page } from '@playwright/test';
+import { openAllLanes } from './lanes';
+
+// The markers and rulers lanes are closed by default (lib/timeline/lanes.ts): open them all.
+test.beforeEach(({ context, baseURL }) => openAllLanes(context, baseURL));
 
 /** Phase 7: Key figures panel and the Prophets / Rulers timeline lanes. */
 

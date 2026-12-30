@@ -520,6 +520,32 @@
       "en": "Tradition only: {source}, {locator}",
       "ar": "من الروايات فقط: {source}، {locator}",
       "reviewed": false
+    },
+    "earlyPlaces": {
+      "en": "Early civilizations and settlements on the map",
+      "ar": "الحضارات والمستوطنات المبكرة على الخريطة",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "earlyKinds": {
+      "culture": {
+        "en": "culture",
+        "ar": "ثقافة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "state": {
+        "en": "state",
+        "ar": "دولة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "settlement": {
+        "en": "settlement",
+        "ar": "مستوطنة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
     }
   },
   "stats": {
@@ -1120,6 +1146,23 @@
       "ar": "أرقام لاتينية",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "laneCivilizations": {
+      "en": "Civilizations",
+      "ar": "الحضارات",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "lanes": {
+      "en": "Lanes",
+      "ar": "المسارات",
+      "reviewed": true
+    },
+    "noCivilizations": {
+      "en": "No early civilization in this stretch.",
+      "ar": "لا حضارة مبكرة في هذه الحقبة.",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "country": {
@@ -1224,6 +1267,11 @@
       "ar": "{count} فترات أخرى هنا: {names}",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "startRange": {
+      "en": "began between {early} and {late}, ended {end}",
+      "ar": "بدأت بين {early} و{late}، وانتهت {end}",
+      "reviewed": false
     }
   },
   "deepTime": {

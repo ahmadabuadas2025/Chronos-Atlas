@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/ahmadabuadas2025/Chronos-Atlas/main/schema/data-contract.json",
   "title": "Chronos Atlas data contract",
-  "version": "1.3",
-  "hash": "2b23cc8e65f6baab1b7778245c00015673dba50a6c376b4da5dedd246a7eeba8",
+  "version": "1.6",
+  "hash": "59b7929a13cfa94c1cc1554b4de9fc9a8134be19cf2c87e94321c0a251af8c1d",
   "generated_from": [
     "lib/data/schema.ts",
     "lib/agents/evidence.ts",
@@ -5544,6 +5544,330 @@
           "quran_refs",
           "religious",
           "reviewed_by",
+          "created_by",
+          "agent_model",
+          "verified_by",
+          "review_status",
+          "updated_at",
+          "certainty",
+          "source_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "early_cultures": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "culture",
+              "state",
+              "settlement"
+            ]
+          },
+          "region": {
+            "type": "string",
+            "enum": [
+              "mesopotamia",
+              "egypt",
+              "indus",
+              "elam",
+              "andes",
+              "aegean",
+              "nubia",
+              "levant",
+              "anatolia",
+              "maya",
+              "china",
+              "arabia"
+            ]
+          },
+          "name": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar_reviewed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "en",
+              "ar",
+              "ar_reviewed"
+            ],
+            "additionalProperties": false
+          },
+          "valid": {
+            "type": "object",
+            "properties": {
+              "start": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "start_latest": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "end": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "start",
+              "end"
+            ],
+            "additionalProperties": false
+          },
+          "site": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "object",
+                    "properties": {
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "ar": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "ar_reviewed": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "en",
+                      "ar",
+                      "ar_reviewed"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "lon": {
+                    "type": "number",
+                    "minimum": -180,
+                    "maximum": 180
+                  },
+                  "lat": {
+                    "type": "number",
+                    "minimum": -90,
+                    "maximum": 90
+                  },
+                  "wikidata_qid": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^Q[1-9]\\d*$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "name",
+                  "lon",
+                  "lat",
+                  "wikidata_qid"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "wikidata_qid": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^Q[1-9]\\d*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "color": {
+            "type": "string",
+            "enum": [
+              "obsidian",
+              "panel",
+              "bronze",
+              "gold",
+              "goldBright",
+              "parchment",
+              "parchmentMuted",
+              "ink",
+              "inkMuted",
+              "terracotta",
+              "lapis",
+              "jade",
+              "porphyry",
+              "islamicGreen",
+              "islamicGreenInk",
+              "ocean",
+              "land"
+            ]
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ar": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ar_reviewed": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "en",
+                  "ar",
+                  "ar_reviewed"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "evidence": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "locator": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "locator",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "created_by": {
+            "type": "string",
+            "enum": [
+              "human",
+              "agent"
+            ]
+          },
+          "agent_model": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "verified_by": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "review_status": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "agent_verified",
+              "verified",
+              "approved",
+              "rejected"
+            ]
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "traditional"
+            ]
+          },
+          "source_ids": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "region",
+          "name",
+          "valid",
+          "site",
+          "wikidata_qid",
+          "color",
+          "note",
+          "evidence",
           "created_by",
           "agent_model",
           "verified_by",
