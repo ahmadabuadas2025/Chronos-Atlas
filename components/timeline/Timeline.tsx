@@ -39,6 +39,8 @@ import { setMotionSetting, useMotion, useMotionSetting } from '@/lib/motion/sett
 import { FigureLane, ProphetLegend, useRulerLaneTitle } from './FigureLane';
 import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
 import { useCountry } from '@/lib/country/context';
+import { useLanePrefs } from './LanePrefs';
+import { COLLAPSIBLE_LANES, timelineRows, type LaneId } from '@/lib/timeline/lanes';
 
 /** The scene stages' lane: its own chunk, loaded only with DEEP_TIME_SCENES on. */
 const SceneStageLane = DEEP_TIME_SCENES
@@ -59,21 +61,9 @@ export interface TimelineProps {
   civilizations?: LaneBand[];
 }
 
-// Axis, eras, deep-time markers, Prophets (3 label rows), Rulers (3 label rows): see FigureLane.
 /** Rows of the civilizations lane (its grid row is 4.5rem = 3 × LANE_ROW). */
 const CIV_ROWS = 3;
-const ROWS = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem]';
-// Country view: plus the ruling periods (3 label rows).
-const ROWS_COUNTRY = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_4.5rem]';
-// Islamic focus: plus the Islamic era bands (4 label rows).
-const ROWS_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_6rem]';
-const ROWS_COUNTRY_ISLAM = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_4.5rem_6rem]';
-// Deep-time scenes (DEEP_TIME_SCENES): plus the scene stages, last.
-const ROWS_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_2.25rem]';
-const ROWS_COUNTRY_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_4.5rem_2.25rem]';
-const ROWS_ISLAM_S = 'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_6rem_2.25rem]';
-const ROWS_COUNTRY_ISLAM_S =
-  'grid-rows-[3rem_2rem_2.75rem_4.5rem_4.5rem_4.5rem_4.5rem_6rem_2.25rem]';
+// Row heights and their order: lib/timeline/lanes.ts (`timelineRows`).
 const ZOOM_STEP = 2;
 /** Play speed: one timeline step every 120 ms. */
 const PLAY_MS = 120;
@@ -91,6 +81,16 @@ const PlayIcon = () => (
 const PauseIcon = () => (
   <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true">
     <path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor" />
+  </svg>
+);
+/** Disclosure caret: points down when open, towards the end (mirrored in RTL) when closed. */
+const LaneCaret = ({ open }: { open: boolean }) => (
+  <svg
+    viewBox="0 0 10 10"
+    className={`size-2.5 shrink-0 transition-transform ${open ? '' : '-rotate-90 rtl:rotate-90'}`}
+    aria-hidden="true"
+  >
+    <path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" />
   </svg>
 );
 const pct = (f: number) => `${f * 100}%`;
@@ -118,21 +118,23 @@ export function Timeline({
   const time = useAtlas((s) => s.time);
   const focus = useAtlas((s) => s.focus);
   const islam = focus === 'islam';
-  const rows = DEEP_TIME_SCENES
-    ? country
-      ? islam
-        ? ROWS_COUNTRY_ISLAM_S
-        : ROWS_COUNTRY_S
-      : islam
-        ? ROWS_ISLAM_S
-        : ROWS_S
-    : country
-      ? islam
-        ? ROWS_COUNTRY_ISLAM
-        : ROWS_COUNTRY
-      : islam
-        ? ROWS_ISLAM
-        : ROWS;
+  const { open: openLanes, toggle: toggleLane } = useLanePrefs();
+  const [lanesMenu, setLanesMenu] = useState(false);
+  const lanesMenuId = useId();
+  const gridRows = {
+    gridTemplateRows: timelineRows(openLanes, {
+      country: !!country,
+      islam,
+      scenes: DEEP_TIME_SCENES,
+    }),
+  };
+  const laneNames: Record<LaneId, string> = {
+    eras: t('laneEras'),
+    civilizations: t('laneCivilizations'),
+    markers: t('laneMarkers'),
+    prophets: tf('prophets'),
+    rulers: rulersTitle,
+  };
   const setTime = useAtlas((s) => s.setTime);
   const playing = useAtlas((s) => s.playing);
   const setPlaying = useAtlas((s) => s.setPlaying);
@@ -292,6 +294,33 @@ export function Timeline({
   });
   const seamF = toViewFraction(view, SEAM);
 
+  /** A collapsible lane's name, as its disclosure button (24 px tall: WCAG 2.5.8). */
+  const laneToggle = (id: LaneId, testId?: string) => {
+    const open = openLanes.has(id);
+    return (
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => toggleLane(id)}
+        data-lane-toggle={id}
+        className="flex min-h-6 min-w-0 items-center gap-1 self-start text-start hover:text-(--fg)"
+      >
+        <LaneCaret open={open} />
+        <span className="truncate" data-testid={testId}>
+          {laneNames[id]}
+        </span>
+      </button>
+    );
+  };
+  /** A collapsed lane keeps a thin row with a dashed rule. */
+  const collapsedLane = (id: LaneId) => (
+    <div
+      aria-hidden="true"
+      className="self-center border-t border-dashed border-(--line)"
+      data-lane-collapsed={id}
+    />
+  );
+
   const controls = (
     <div
       className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2"
@@ -349,6 +378,17 @@ export function Timeline({
             <span className="sr-only">{t('latinDigitsName')}</span>
           </Button>
         ) : null}
+        {/* Phones have no lane-label column: the lanes are toggled from this menu instead. */}
+        <Button
+          variant="secondary"
+          className="px-3 sm:hidden"
+          aria-expanded={lanesMenu}
+          aria-controls={lanesMenuId}
+          onClick={() => setLanesMenu((v) => !v)}
+          data-testid="lanes-menu"
+        >
+          <span className="t-label">{t('lanes')}</span>
+        </Button>
         <StoryMenu />
         <Button
           variant="secondary"
@@ -367,6 +407,26 @@ export function Timeline({
           <PlusIcon />
         </Button>
       </div>
+      {lanesMenu ? (
+        <div
+          id={lanesMenuId}
+          role="group"
+          aria-label={t('lanes')}
+          className="flex w-full flex-wrap gap-1.5 sm:hidden"
+        >
+          {COLLAPSIBLE_LANES.map((id) => (
+            <Chip
+              key={id}
+              size="sm"
+              pressed={openLanes.has(id)}
+              onClick={() => toggleLane(id)}
+              data-lane-chip={id}
+            >
+              {laneNames[id]}
+            </Chip>
+          ))}
+        </div>
+      ) : null}
     </div>
   );
 
@@ -414,16 +474,14 @@ export function Timeline({
           </div>
         </div>
 
-        {/* Lane labels */}
-        <div className={`t-caption hidden text-(--fg-muted) sm:grid ${rows}`}>
+        {/* Lane labels: each collapsible lane's name is its toggle (open lanes: cookie, LanePrefs). */}
+        <div className="t-caption hidden text-(--fg-muted) sm:grid" style={gridRows}>
           <span />
-          <span className="self-center">{t('laneEras')}</span>
-          <span className="self-start pt-0.5">{t('laneCivilizations')}</span>
-          <span className="self-center">{t('laneMarkers')}</span>
-          <span className="self-start pt-0.5">{tf('prophets')}</span>
-          <span className="self-start pt-0.5" data-testid="lane-rulers-title">
-            {rulersTitle}
-          </span>
+          {laneToggle('eras')}
+          {laneToggle('civilizations')}
+          {laneToggle('markers')}
+          {laneToggle('prophets')}
+          {laneToggle('rulers', 'lane-rulers-title')}
           {country ? (
             <span className="self-start pt-0.5" data-testid="lane-periods-title">
               {tc('periods')}
@@ -436,7 +494,8 @@ export function Timeline({
         {/* Plot: axis + lanes + handle */}
         <div
           ref={plotRef}
-          className={`relative grid touch-none select-none ${rows} cursor-ew-resize overflow-visible`}
+          className="relative grid cursor-ew-resize touch-none overflow-visible select-none"
+          style={gridRows}
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
           onPointerUp={endDrag}
@@ -489,74 +548,94 @@ export function Timeline({
           </div>
 
           {/* Eras lane */}
-          <ul className="relative overflow-hidden" aria-label={t('laneEras')}>
-            {bands.map((b) => {
-              const f0 = Math.max(0, toViewFraction(view, b.p0));
-              const f1 = Math.min(1, toViewFraction(view, b.p1));
-              if (f1 <= 0 || f0 >= 1 || f1 - f0 <= 0) return null;
-              return (
-                <li
-                  key={b.id}
-                  className={`fx-era t-caption absolute inset-y-0.5 overflow-hidden border-t-2 bg-(--bg) leading-6 whitespace-nowrap text-(--fg) [&:lang(ar)]:text-[0.8125rem] ${(f1 - f0) * width >= 16 ? 'px-1' : ''}`}
-                  style={{
-                    insetInlineStart: pct(f0),
-                    width: `calc(${pct(f1 - f0)} - 1px)`,
-                    borderTopColor: colors[b.color],
-                  }}
-                  title={b.label}
-                >
-                  {/* Too narrow for a label: the name stays in the title. */}
-                  {(f1 - f0) * width >= 16 ? (
-                    <span className="block truncate">{b.label}</span>
-                  ) : null}
-                </li>
-              );
-            })}
-          </ul>
+          {openLanes.has('eras') ? (
+            <ul className="relative overflow-hidden" aria-label={t('laneEras')}>
+              {bands.map((b) => {
+                const f0 = Math.max(0, toViewFraction(view, b.p0));
+                const f1 = Math.min(1, toViewFraction(view, b.p1));
+                if (f1 <= 0 || f0 >= 1 || f1 - f0 <= 0) return null;
+                return (
+                  <li
+                    key={b.id}
+                    className={`fx-era t-caption absolute inset-y-0.5 overflow-hidden border-t-2 bg-(--bg) leading-6 whitespace-nowrap text-(--fg) [&:lang(ar)]:text-[0.8125rem] ${(f1 - f0) * width >= 16 ? 'px-1' : ''}`}
+                    style={{
+                      insetInlineStart: pct(f0),
+                      width: `calc(${pct(f1 - f0)} - 1px)`,
+                      borderTopColor: colors[b.color],
+                    }}
+                    title={b.label}
+                  >
+                    {/* Too narrow for a label: the name stays in the title. */}
+                    {(f1 - f0) * width >= 16 ? (
+                      <span className="block truncate">{b.label}</span>
+                    ) : null}
+                  </li>
+                );
+              })}
+            </ul>
+          ) : (
+            collapsedLane('eras')
+          )}
 
           {/* Earliest civilizations: cultures and states, sequences per region (BandLane packs
           them on 3 rows; a handover year shares a row; the rest of a crowded stretch is a "+N"). */}
-          <BandLane
-            view={view}
-            width={width}
-            locale={locale}
-            measure={measure}
-            bands={civilizations}
-            maxRows={CIV_ROWS}
-            handover
-            testId="lane-civilizations"
-            label={t('laneCivilizations')}
-            empty={t('noCivilizations')}
-            onZoomTo={zoomTo}
-          />
+          {openLanes.has('civilizations') ? (
+            <BandLane
+              view={view}
+              width={width}
+              locale={locale}
+              measure={measure}
+              bands={civilizations}
+              maxRows={CIV_ROWS}
+              handover
+              testId="lane-civilizations"
+              label={t('laneCivilizations')}
+              empty={t('noCivilizations')}
+              onZoomTo={zoomTo}
+            />
+          ) : (
+            collapsedLane('civilizations')
+          )}
 
           {/* Deep-time markers lane */}
-          <MarkerLane
-            markers={markers}
-            view={view}
-            width={width}
-            locale={locale}
-            onSelect={setTime}
-            onZoomTo={zoomTo}
-          />
+          {openLanes.has('markers') ? (
+            <MarkerLane
+              markers={markers}
+              view={view}
+              width={width}
+              locale={locale}
+              onSelect={setTime}
+              onZoomTo={zoomTo}
+            />
+          ) : (
+            collapsedLane('markers')
+          )}
 
           {/* People: Prophets and Rulers */}
-          <FigureLane
-            kind="prophets"
-            view={view}
-            width={width}
-            locale={locale}
-            measure={measure}
-            onZoomTo={zoomTo}
-          />
-          <FigureLane
-            kind="rulers"
-            view={view}
-            width={width}
-            locale={locale}
-            measure={measure}
-            onZoomTo={zoomTo}
-          />
+          {openLanes.has('prophets') ? (
+            <FigureLane
+              kind="prophets"
+              view={view}
+              width={width}
+              locale={locale}
+              measure={measure}
+              onZoomTo={zoomTo}
+            />
+          ) : (
+            collapsedLane('prophets')
+          )}
+          {openLanes.has('rulers') ? (
+            <FigureLane
+              kind="rulers"
+              view={view}
+              width={width}
+              locale={locale}
+              measure={measure}
+              onZoomTo={zoomTo}
+            />
+          ) : (
+            collapsedLane('rulers')
+          )}
           {country ? (
             <PeriodLane
               view={view}
@@ -619,7 +698,7 @@ export function Timeline({
         </div>
       </div>
       <div className="sm:ps-[calc(6.5rem+0.75rem)]">
-        <ProphetLegend />
+        {openLanes.has('prophets') ? <ProphetLegend /> : null}
       </div>
       <p id={keysId} className="sr-only">
         {t('keys')}

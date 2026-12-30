@@ -1153,6 +1153,11 @@
       "reviewed": false,
       "notes": "Needs translation."
     },
+    "lanes": {
+      "en": "Lanes",
+      "ar": "المسارات",
+      "reviewed": false
+    },
     "noCivilizations": {
       "en": "No early civilization in this stretch.",
       "ar": "لا حضارة مبكرة في هذه الحقبة.",

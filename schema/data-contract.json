@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/ahmadabuadas2025/Chronos-Atlas/main/schema/data-contract.json",
   "title": "Chronos Atlas data contract",
-  "version": "1.4",
-  "hash": "f90622e08be416fe5572107ddabf64b2ee61f623464da021765792222894cc0c",
+  "version": "1.5",
+  "hash": "aebc34402f788dae7102a18c22a6656075a7e528101d9dd4e9903fcb321077a3",
   "generated_from": [
     "lib/data/schema.ts",
     "lib/agents/evidence.ts",
@@ -5586,7 +5586,8 @@
               "levant",
               "anatolia",
               "maya",
-              "china"
+              "china",
+              "arabia"
             ]
           },
           "name": {

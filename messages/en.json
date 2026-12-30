@@ -258,6 +258,7 @@
     "markerCluster": "{count} markers: {names}. Zoom in to separate them",
     "latinDigitsName": "Latin digits",
     "laneCivilizations": "Civilizations",
+    "lanes": "Lanes",
     "noCivilizations": "No early civilization in this stretch."
   },
   "country": {

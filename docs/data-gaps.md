@@ -302,17 +302,32 @@ Egypt (Egypt chronology table; Kerma), UNESCO World Heritage pages (Mehrgarh ten
 Minoan Palatial Centres, Ebla tentative list, Yin Xu, Göbekli Tepe, Jericho, Çatalhöyük, Ahwar for
 Eridu), Harappa.com, Shady Solis et al. 2001 (Science), Inomata et al. 2020 (Nature), Zhang et al.
 2021 (PLOS ONE, Yangshao 7000–5000 BP), Zhang & Zhang 2025 (Frontiers in Microbiology, Longshan
-2500–1900 BC), Columbia's Asia for Educators (Shang start).
+2500–1900 BC), Columbia's Asia for Educators (Shang start), EBSCO Research Starters "Ubaid Culture in
+Mesopotamia" (Descartes 2022; Ubaid), Harrigan 2012 (AramcoWorld, "Discovery at al-Magar").
+
+Owner-chosen sources (2026-12-30): EBSCO read; Encyclopaedia Iranica (403) and Britannica (refuses
+automated fetches) skipped for Ubaid; Radiocarbon "14C Dating of the Erlitou Site" (Zhang et al.
+2021, doi:10.1017/rdc.2021.72) read, but its abstract gives no dates and the full text is paywalled;
+AramcoWorld read.
 
 Not added, because no source that could be read gave a date (never guessed):
 
-- **Ubaid** and the **early Uruk** phases (c. 5500–3500 BCE): CDLI starts at Uruk V (3500 BCE). The
-  Met's timeline essays answer 429 to scripts (not worked around). Candidates: Carter & Philip
+- **Ubaid** is shown 6200–3800 BCE (certainty low): EBSCO gives c. 6200 BCE in its date line and
+  about 6500 BCE in its overview; the later start is shown and the other is in the note. Its five
+  phases (Ubaid 0–4) are one band: the source dates only Ubaid 1 (about 5500 BCE).
+- **Early Uruk** phases (c. 3800–3500 BCE): CDLI starts at Uruk V (3500 BCE); the gap stays. The
+  Met's timeline essays answer 429 to scripts (not worked around). Candidate: Carter & Philip
   (eds.), _Beyond the Ubaid_ (ISAC, SAOC 63).
-- **Erlitou** (c. 1900–1500 BCE, link to the Xia disputed): the Radiocarbon 2021 and Antiquity 2007
-  abstracts discuss the dating but give no range; Wikidata's 2000–1500 BCE is unreferenced.
-- **al-Maqar**: no published scholarly dating found (the 2011 announcement's horse-domestication
-  claim is unproven); add only with a citable source, certainty low.
+- **Erlitou** (link to the Xia disputed): the Radiocarbon review the owner chose discusses the
+  dating (and the Xia/Shang debate) but gives no range in its abstract; the full text is paywalled.
+  Antiquity 2007's abstract gives none either; Wikidata's 2000–1500 BCE is unreferenced. Add it
+  (certainty medium, note "link to Xia disputed") once the article's dates can be quoted.
+- **al-Magar** is shown 7250–6590 BCE (certainty low) from AramcoWorld (Harrigan 2012): one
+  radiocarbon result on organic traces found with some objects, "provisionally dated to about 7000
+  bce"; the horse-domestication claim "remains to be proven". The note says it was announced by the
+  Saudi antiquities authority (the owner's wording); the article says the finds were given to the
+  SCTA and that the discovery "was announced", without naming who announced it. No map point: the
+  article names no exact place and Wikidata has no coordinates (Q20399406). Region `arabia`.
 - **Mature / Late Harappan** split (c. 2600–1900 / 1900–1300 BCE): the source read gives one range
   for Harappa (2600–1700 BCE); shown as one band.
 - **Minoan sub-phases** (Protopalatial, Neopalatial, Knossos c. 1450 BCE) and a start c. 3100 BCE:

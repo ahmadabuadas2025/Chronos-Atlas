@@ -1,4 +1,8 @@
 import { expect, test, type Page } from '@playwright/test';
+import { openAllLanes } from './lanes';
+
+// The markers and rulers lanes are closed by default (lib/timeline/lanes.ts): open them all.
+test.beforeEach(({ context, baseURL }) => openAllLanes(context, baseURL));
 
 /** React has attached the timeline's handlers (pressing earlier does nothing). */
 async function hydrated(page: Page) {

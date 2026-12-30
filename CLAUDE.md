@@ -347,10 +347,17 @@ Defaults (`t=1000`, `focus=all`) are omitted. Invalid values fall back to the de
 
 ## Earliest civilizations (2026-12-30)
 
-- **Data** `data/early_cultures.json` (table `early_cultures`, schema `earlyCulture`): `kind` culture | state | settlement, `region`, `valid` in calendar years (may go back to 12000 BCE; no year 0), `site` (name + Wikidata P625 coordinates, or null), `evidence[]` (exact quotes), certainty, sources. Not religious, so they show in production. Sources and what is missing (Ubaid, early Uruk, Erlitou, al-Maqar, Harappan and Minoan sub-phases): `docs/data-gaps.md` → "Earliest civilizations".
-- **Timeline**: a Civilizations lane under Eras in every view (`BandLane`, 3 rows, handovers share a row, `data-testid="lane-civilizations"`; years before 5000 BCE placed in deep time via years ago, `timeOf` in `components/timeline/PeriodLane.tsx`); cultures and states only.
+- **Data** `data/early_cultures.json` (table `early_cultures`, schema `earlyCulture`): `kind` culture | state | settlement, `region`, `valid` in calendar years (may go back to 12000 BCE; no year 0), `site` (name + Wikidata P625 coordinates, or null), `evidence[]` (exact quotes), certainty, sources. Not religious, so they show in production. Ubaid and al-Magar added from the owner's sources (low); still missing: early Uruk, Erlitou (its Radiocarbon abstract gives no dates), Harappan and Minoan sub-phases. Sources and gaps: `docs/data-gaps.md` → "Earliest civilizations".
+- **Timeline**: a Civilizations lane under Eras in every view (its row was 2.75rem by mistake in the first version; the grid rows now come from `timelineRows`) (`BandLane`, 3 rows, handovers share a row, `data-testid="lane-civilizations"`; years before 5000 BCE placed in deep time via years ago, `timeOf` in `components/timeline/PeriodLane.tsx`); cultures and states only.
 - **Map**: `lib/map/early.ts` (`earlyAt` groups records in force by site; `calendarYearOf` includes deep time, so Göbekli Tepe and Jericho show at 9000 BCE), `/api/map-meta` field `early`, controller `setEarlyPlaces` (circle layer `early-places`: filled high, faint medium, ring low; `data-early-places`), tooltip kind `early-place`, sr-only list `data-testid="early-places"`. WorldMap re-renders only when the drawn set changes (string key from a store selector).
 - **Tests**: `lib/map/early.test.ts` (deep-time years, grouping, handover years, quotes per source, sequences without overlap); `e2e/early-civilizations.spec.ts` (lane + points at 3000 BCE EN/AR, 9000 BCE sites, a band click into deep time; screenshots `early-civilizations-{en,ar}`).
+
+## Collapsible lanes (2026-12-30)
+
+- Eras, Civilizations, deep-time markers, Prophets and Rulers collapse to a 24 px row with a dashed rule. Default open: Eras, Civilizations, Prophets (`lib/timeline/lanes.ts`: `DEFAULT_OPEN_LANES`, `timelineRows` = `grid-template-rows` for the label column and the plot; the country periods, Islamic eras and scene stages are not collapsible).
+- Remembered per viewer in the cookie `chronos-lanes` (open lanes, or `none`; one year). `AppShell` reads it on the server (not the root layout, so methodology/styleguide stay static) and passes it to `LanePrefsProvider` (`components/timeline/LanePrefs.tsx`), so the server HTML already has the viewer's layout (no shift).
+- Toggles: each lane name in the label column is a disclosure button (`data-lane-toggle`, `aria-expanded`); phones (no label column) get a "Lanes" menu in the toolbar (`lanes-menu`, chips with `aria-pressed`, `data-lane-chip`). The prophet legend shows only with the Prophets lane open.
+- e2e: `e2e/lanes.spec.ts` (defaults, toggle, cookie, server HTML after reload, no overlapping text, phone menu; screenshots `lanes-collapsible-{en,ar}`). Specs that need Markers or Rulers open every lane with `openAllLanes` (`e2e/lanes.ts`).
 
 ## Known follow-ups
 

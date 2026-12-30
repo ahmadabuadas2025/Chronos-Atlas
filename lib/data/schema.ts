@@ -1010,6 +1010,7 @@ export const earlyCulture = z
       'anatolia',
       'maya',
       'china',
+      'arabia',
     ]),
     name: localized,
     valid: z

@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 1 of 599 reviewed
-- Data strings: 1 of 3989 reviewed
+- UI strings: 1 of 600 reviewed
+- Data strings: 1 of 3994 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -232,6 +232,7 @@ sets the entry back to unreviewed.
 | `timeline.markerCluster` | {count} markers: {names}. Zoom in to separate them | {count} علامات: {names}. قرّب العرض لفصلها | Needs translation. |
 | `timeline.latinDigitsName` | Latin digits | أرقام لاتينية | Needs translation. |
 | `timeline.laneCivilizations` | Civilizations | الحضارات | Needs translation. |
+| `timeline.lanes` | Lanes | المسارات |  |
 | `timeline.noCivilizations` | No early civilization in this stretch. | لا حضارة مبكرة في هذه الحقبة. | Needs translation. |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
@@ -4519,6 +4520,11 @@ sets the entry back to unreviewed.
 | `deep_time_effects/route-levant-australia caption` | A dashed line joins dated sites; the paths people took are not known. | خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس. |  |
 | `deep_time_effects/route-levant-europe title` | To Europe | إلى أوروبا |  |
 | `deep_time_effects/route-levant-europe caption` | A dashed line joins dated sites; the paths people took are not known. | خطّ متقطّع يصل بين مواقع مؤرَّخة؛ ولا تُعرف الطرق التي سلكها الناس. |  |
+| `early_cultures/ubaid name` | Ubaid | العبيد |  |
+| `early_cultures/ubaid site.name` | Tell al-'Ubaid | تل العبيد |  |
+| `early_cultures/ubaid note` | The source gives two starts, c. 6200 BCE (its date line) and about 6500 BCE (its overview); the later one is shown. Five phases, Ubaid 0–4, not split here: the source dates only Ubaid 1 (about 5500 BCE). Named after Tell al-Ubaid, west of Ur. | يذكر المصدر بدايتين: نحو ٦٢٠٠ ق.م (سطر التاريخ) ونحو ٦٥٠٠ ق.م (النظرة العامة)؛ والمعروضة هي الأحدث. خمس مراحل (العبيد ٠–٤) لم تُفصل هنا: لا يؤرخ المصدر إلا العبيد ١ (نحو ٥٥٠٠ ق.م). سُميت باسم تل العبيد غربي أور. |  |
+| `early_cultures/al-magar name` | al-Magar (al-Maqar) | المقر |  |
+| `early_cultures/al-magar note` | Horse-domestication claim unproven; announced by the Saudi antiquities authority. Stone objects found in southwest Saudi Arabia and given to the Saudi Commission for Tourism and Antiquities; one radiocarbon result (6590–7250 BCE) on organic traces found with some objects, provisionally about 7000 BCE. No map point: the source names no exact place. | ادعاء استئناس الخيل غير مثبت؛ أعلنت عنه هيئة الآثار السعودية. قطع حجرية عُثر عليها في جنوب غرب السعودية وسُلّمت إلى الهيئة العامة للسياحة والآثار؛ نتيجة كربون مشع واحدة (٦٥٩٠–٧٢٥٠ ق.م) لبقايا عضوية وُجدت مع بعض القطع، أي نحو ٧٠٠٠ ق.م مبدئيًا. لا نقطة على الخريطة: لا يحدد المصدر مكانًا دقيقًا. |  |
 | `early_cultures/late-uruk name` | Late Uruk (Uruk V–IV) | أوروك المتأخرة (أوروك الخامس–الرابع) |  |
 | `early_cultures/late-uruk site.name` | Uruk | الوركاء |  |
 | `early_cultures/late-uruk note` | The earlier Uruk phases (from about 4000 BCE) and the Ubaid period are not shown yet: no source checked gives their dates. | لا تظهر بعد مراحل أوروك الأقدم (منذ نحو ٤٠٠٠ ق.م) ولا فترة العبيد: لم يذكر أي مصدر رُوجع تواريخها. |  |
@@ -4590,7 +4596,7 @@ sets the entry back to unreviewed.
 | `early_cultures/yangshao name` | Yangshao | ثقافة يانغشاو |  |
 | `early_cultures/yangshao note` | 7000–5000 years before 1950 (BP), about 5050–3050 BCE, in the middle Yellow River region. | ٧٠٠٠–٥٠٠٠ سنة قبل ١٩٥٠، أي نحو ٥٠٥٠–٣٠٥٠ ق.م، في منطقة النهر الأصفر الأوسط. |  |
 | `early_cultures/longshan name` | Longshan | ثقافة لونغشان |  |
-| `early_cultures/longshan note` | Central China; Erlitou (with its disputed link to the Xia) is not shown yet: no source checked gives its dates. | وسط الصين؛ ولا تظهر إرليتو بعد (وصلتها بسلالة شيا موضع خلاف): لم يذكر أي مصدر رُوجع تواريخها. |  |
+| `early_cultures/longshan note` | Central China; Erlitou (with its disputed link to the Xia) is not shown yet: the Radiocarbon review of its dating (Zhang et al. 2021) gives no dates in its abstract, and the full text is paywalled. | وسط الصين؛ ولا تظهر إرليتو بعد (وصلتها بسلالة شيا موضع خلاف): لا يذكر ملخص مراجعة تأريخها في مجلة Radiocarbon (تشانغ وآخرون ٢٠٢١) أي تواريخ، ونصها الكامل غير متاح مجانًا. |  |
 | `early_cultures/shang name` | Shang | سلالة شانغ |  |
 | `early_cultures/shang site.name` | Yinxu (Anyang) | ين شيو (آنيانغ) |  |
 | `early_cultures/shang note` | Start from Columbia's Asia for Educators (c. 1600 BCE); end 1046 BCE from UNESCO (Yin Xu, the late Shang capital from about 1300 BCE). | البداية من موقع جامعة كولومبيا (نحو ١٦٠٠ ق.م)، والنهاية ١٠٤٦ ق.م من اليونسكو (ين شيو، عاصمة شانغ المتأخرة منذ نحو ١٣٠٠ ق.م). |  |

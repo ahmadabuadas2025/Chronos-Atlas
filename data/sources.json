@@ -1631,5 +1631,45 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-30"
+  },
+  {
+    "id": "ebsco-ubaid",
+    "kind": "reference",
+    "title": "Ubaid Culture in Mesopotamia",
+    "authors": [
+      "Descartes, R. M."
+    ],
+    "year": 2022,
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/ubaid-culture-mesopotamia",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30"
+  },
+  {
+    "id": "harrigan-2012-magar",
+    "kind": "article",
+    "title": "Discovery at al-Magar",
+    "authors": [
+      "Harrigan, P."
+    ],
+    "year": 2012,
+    "publisher": "AramcoWorld 63(3): 2–9",
+    "url": "https://archive.aramcoworld.com/issue/201203/discovery.at.al-magar.htm",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-30"
   }
 ]
