@@ -10,6 +10,8 @@ import { colors } from '@/lib/design/tokens';
 import { packPeriods } from '@/lib/country/periodRows';
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { useAtlasStoreApi } from '@/lib/store/provider';
+import type { SelectionKind } from '@/lib/store/selection';
+import type { Certainty } from '@/lib/design/labels';
 import { formatTime } from '@/lib/time/format';
 import { toPosition } from '@/lib/time/scale';
 import { toViewFraction, type View } from '@/lib/time/view';
@@ -32,6 +34,8 @@ export interface LaneBand {
   color: string;
   /** Shown in the tooltip and read with the name (e.g. the Ayyubids' Hama branch). */
   note?: { en: string; ar: string | null };
+  /** Choosing the band also selects this (lib/store/selection.ts); else it only moves time. */
+  select?: { kind: SelectionKind; id: string; polity?: string | null; certainty?: Certainty };
 }
 const MARK_TOP = 17;
 const LABEL_PAD = 4;
@@ -64,6 +68,7 @@ export const PeriodLane = memo(function PeriodLane(props: LaneProps) {
         start: p.start,
         end: p.end,
         name: p.name,
+        ...(p.polity ? { select: { kind: 'polity' as const, id: p.polity } } : {}),
         color: p.polity ? colors[meta?.polities[p.polity]?.[2] ?? 'bronze'] : colors.bronze,
       })),
     [country, meta],
@@ -229,6 +234,25 @@ export const BandLane = memo(function BandLane({
                   const s = store.getState();
                   s.setPlaying(false);
                   s.setTime(timeOf(it.start));
+                  if (it.kind === 'more') return;
+                  const sel = it.period.select;
+                  if (sel)
+                    s.select(sel.kind, sel.id, {
+                      from: 'lane',
+                      ...(sel.polity !== undefined ? { polity: sel.polity } : {}),
+                      ...(sel.kind === 'polity'
+                        ? {}
+                        : {
+                            detail: {
+                              name: it.period.name,
+                              kind: sel.kind,
+                              start: it.period.start,
+                              end: it.period.end,
+                              ...(sel.certainty ? { certainty: sel.certainty } : {}),
+                              note: it.period.note ?? null,
+                            },
+                          }),
+                    });
                 }}
                 data-period={more ? undefined : it.period.id}
                 data-note={!more && it.period.note ? '' : undefined}

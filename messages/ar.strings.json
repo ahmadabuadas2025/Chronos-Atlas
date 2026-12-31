@@ -228,7 +228,18 @@
         "limited": "وصلت بلاغات كثيرة من هنا الآن. يُرجى المحاولة لاحقًا.",
         "failed": "تعذّر إرسال البلاغ. يُرجى المحاولة لاحقًا."
       }
-    }
+    },
+    "selectionKinds": {
+      "city": "مكان",
+      "culture": "ثقافة",
+      "settlement": "مستوطنة",
+      "civilization": "حضارة",
+      "polity": "دولة",
+      "event": "حدث"
+    },
+    "selectionRange": "{from} – {to}",
+    "selectionFrom": "منذ {from}",
+    "backPrevious": "رجوع"
   },
   "timeline": {
     "label": "الخط الزمني",

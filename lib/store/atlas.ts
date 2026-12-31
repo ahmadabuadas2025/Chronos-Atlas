@@ -2,6 +2,14 @@ import { createStore } from 'zustand/vanilla';
 import { timePointsEqual, type TimePoint } from '@/lib/time/types';
 import type { MapView } from '@/lib/map/view';
 import type { FocusMode, UrlState } from '@/lib/url/state';
+import {
+  HISTORY_LIMIT,
+  isEventLike,
+  isPerson,
+  type SelectOptions,
+  type Selection,
+  type SelectionKind,
+} from './selection';
 
 export interface AtlasState extends Omit<UrlState, 'polity'> {
   /** Selected polity id, or null. */
@@ -12,15 +20,23 @@ export interface AtlasState extends Omit<UrlState, 'polity'> {
   /** What the world map shows (not in the URL). */
   mapView: MapView | null;
   setMapView: (view: MapView) => void;
-  /** A figure to open in the Chronicle (seq changes on every request, even for the same id). */
-  figureRequest: { id: string; seq: number } | null;
-  openFigure: (id: string) => void;
-  /** An event to open in the Chronicle (seq changes on every request). */
-  /** `focus: false` (story mode): show the event without moving keyboard focus there. */
-  eventRequest: { id: string; seq: number; focus?: boolean } | null;
-  /** The event open in the Chronicle (the map outlines its region), until closed. */
+  /** The one selection (lib/store/selection.ts); null = the year overview. */
+  selected: Selection | null;
+  /** Bumped on every change of `selected` (null included), so views reset their tab. */
+  selSeq: number;
+  /** Earlier selections, newest last (Back). */
+  history: Selection[];
+  select: (kind: SelectionKind, id: string, opts?: SelectOptions) => void;
+  /** Back to the previous selection, or to the overview when there is none. */
+  back: () => void;
+  /** Click on empty map: no selection, the year overview (Back returns to what it was). */
+  clearSelection: () => void;
+  /** Open a person (a figure, or a prophet) in the Chronicle. */
+  openFigure: (id: string, opts?: SelectOptions & { prophet?: boolean }) => void;
+  /** The event open in the Chronicle (the map outlines its region): derived from `selected`. */
   selectedEvent: string | null;
-  openEvent: (id: string, opts?: { focus?: boolean }) => void;
+  /** `focus: false` (story mode): show the event without moving keyboard focus there. */
+  openEvent: (id: string, opts?: SelectOptions & { deep?: boolean }) => void;
   closeEvent: () => void;
   /** The timeline is playing (Play button): time advances one step at a time. */
   playing: boolean;
@@ -49,54 +65,115 @@ export type AtlasStore = ReturnType<typeof createAtlasStore>;
  * on the server so the first paint already shows the right moment.
  */
 export function createAtlasStore(initial: UrlState) {
-  return createStore<AtlasState>()((set, get) => ({
-    time: initial.time,
-    focus: initial.focus,
-    polity: initial.polity ?? null,
-    mapView: null,
-    setMapView: (mapView) => set({ mapView }),
-    figureRequest: null,
-    openFigure: (id) => set({ figureRequest: { id, seq: (get().figureRequest?.seq ?? 0) + 1 } }),
-    eventRequest: null,
-    selectedEvent: null,
-    openEvent: (id, opts) =>
+  return createStore<AtlasState>()((set, get) => {
+    const apply = (next: Selection | null, history: Selection[]) =>
       set({
-        eventRequest: { id, seq: (get().eventRequest?.seq ?? 0) + 1, focus: opts?.focus ?? true },
-        selectedEvent: id,
-      }),
-    closeEvent: () => {
-      if (get().selectedEvent !== null) set({ selectedEvent: null });
-    },
-    playing: false,
-    setPlaying: (playing) => {
-      if (get().playing !== playing) set({ playing });
-    },
-    story: null,
-    setStory: (story) => {
-      const s = get().story;
-      if (s?.id !== story?.id || s?.step !== story?.step) set({ story });
-    },
-    camera: null,
-    flyTo: (lon, lat) =>
-      set({ camera: { kind: 'point', lon, lat, seq: (get().camera?.seq ?? 0) + 1 } }),
-    fitBounds: (bbox) =>
-      set({ camera: { kind: 'bounds', bbox, seq: (get().camera?.seq ?? 0) + 1 } }),
-    setTime: (time) => {
-      if (!timePointsEqual(get().time, time)) set({ time });
-    },
-    setFocus: (focus) => {
-      if (get().focus !== focus) set({ focus });
-    },
-    setPolity: (polity) => {
-      if (get().polity !== polity) set({ polity });
-    },
-    hydrate: ({ time, focus, polity = undefined }) => {
+        selected: next,
+        selSeq: get().selSeq + 1,
+        history,
+        polity: next ? next.polity : null,
+        selectedEvent: next && isEventLike(next) ? next.id : null,
+      });
+    const select = (kind: SelectionKind, id: string, opts: SelectOptions = {}) => {
       const s = get();
-      const p = polity ?? null;
-      if (timePointsEqual(s.time, time) && s.focus === focus && s.polity === p) return;
-      set({ time, focus, polity: p });
-    },
-  }));
+      const polity =
+        opts.polity !== undefined
+          ? opts.polity
+          : kind === 'polity'
+            ? id
+            : isPerson({ kind })
+              ? s.polity
+              : null;
+      const next: Selection = {
+        kind,
+        id,
+        seq: s.selSeq + 1,
+        polity,
+        ...(opts.from ? { from: opts.from } : {}),
+        ...(opts.focus !== undefined ? { focus: opts.focus } : {}),
+        ...(opts.detail ? { detail: opts.detail } : {}),
+      };
+      const cur = s.selected;
+      const history =
+        cur && !(cur.kind === kind && cur.id === id)
+          ? [...s.history, cur].slice(-HISTORY_LIMIT)
+          : s.history;
+      apply(next, history);
+    };
+    const initialSel: Selection | null = initial.polity
+      ? { kind: 'polity', id: initial.polity, seq: 0, polity: initial.polity }
+      : null;
+    return {
+      time: initial.time,
+      focus: initial.focus,
+      polity: initial.polity ?? null,
+      mapView: null,
+      setMapView: (mapView) => set({ mapView }),
+      selected: initialSel,
+      selSeq: 0,
+      history: [],
+      select,
+      back: () => {
+        const h = get().history;
+        if (!h.length) {
+          if (get().selected) apply(null, []);
+          return;
+        }
+        const prev = h[h.length - 1]!;
+        apply({ ...prev, seq: get().selSeq + 1, focus: true }, h.slice(0, -1));
+      },
+      clearSelection: () => {
+        const cur = get().selected;
+        if (!cur) return;
+        apply(null, [...get().history, cur].slice(-HISTORY_LIMIT));
+      },
+      openFigure: (id, opts = {}) => select(opts.prophet ? 'prophet' : 'figure', id, opts),
+      selectedEvent: null,
+      openEvent: (id, opts = {}) => select(opts.deep ? 'deepMarker' : 'event', id, opts),
+      closeEvent: () => {
+        if (isEventLike(get().selected)) get().back();
+      },
+      playing: false,
+      setPlaying: (playing) => {
+        if (get().playing !== playing) set({ playing });
+      },
+      story: null,
+      setStory: (story) => {
+        const s = get().story;
+        if (s?.id !== story?.id || s?.step !== story?.step) set({ story });
+      },
+      camera: null,
+      flyTo: (lon, lat) =>
+        set({ camera: { kind: 'point', lon, lat, seq: (get().camera?.seq ?? 0) + 1 } }),
+      fitBounds: (bbox) =>
+        set({ camera: { kind: 'bounds', bbox, seq: (get().camera?.seq ?? 0) + 1 } }),
+      setTime: (time) => {
+        if (!timePointsEqual(get().time, time)) set({ time });
+      },
+      setFocus: (focus) => {
+        if (get().focus !== focus) set({ focus });
+      },
+      /** The polity outlined on the map: a polity selection (or none). */
+      setPolity: (polity) => {
+        if (get().polity === polity) return;
+        if (polity) select('polity', polity);
+        else if (get().selected?.kind === 'polity') get().clearSelection();
+        else set({ polity: null });
+      },
+      hydrate: ({ time, focus, polity = undefined }) => {
+        const s = get();
+        const p = polity ?? null;
+        if (timePointsEqual(s.time, time) && s.focus === focus && s.polity === p) return;
+        set({ time, focus });
+        // Browser Back/Forward changed the URL's polity: that is the selection now.
+        if (s.polity !== p) {
+          if (p) select('polity', p);
+          else
+            apply(null, s.selected ? [...s.history, s.selected].slice(-HISTORY_LIMIT) : s.history);
+        }
+      },
+    };
+  });
 }
 
 export function selectUrlState(s: AtlasState): UrlState {

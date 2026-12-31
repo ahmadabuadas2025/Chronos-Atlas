@@ -76,7 +76,7 @@ function useApplyPick() {
       const year = targetYear(pick, s.time, figures, places);
       if (pick.kind === 'figure') {
         const f = figures.find((x) => x.id === pick.id);
-        if (f) open(f, year ?? undefined);
+        if (f) open(f, year ?? undefined, 'search');
         return;
       }
       const p = places.find((x) => x.key === pick.key);

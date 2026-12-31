@@ -67,6 +67,7 @@ export async function AppShell({
     name: { en: b.name.en, ar: b.name.ar },
     color: colors[b.color],
     note: b.note ? { en: b.note.en, ar: b.note.ar } : undefined,
+    select: { kind: 'civilization' as const, id: b.id, certainty: b.certainty },
   }));
 
   // Earliest civilizations: cultures and states as bands; settlements are map points only.
@@ -80,6 +81,7 @@ export async function AppShell({
       name: { en: c.name.en, ar: c.name.ar },
       color: colors[c.color],
       note: c.note ? { en: c.note.en, ar: c.note.ar } : undefined,
+      select: { kind: 'culture' as const, id: c.id, certainty: c.certainty },
     }));
 
   return (

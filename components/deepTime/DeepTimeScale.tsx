@@ -118,7 +118,7 @@ export function DeepTimeScale({
     const s = store.getState();
     s.setPlaying(false);
     s.setTime(ago(m.start.value));
-    s.openEvent(m.id);
+    s.openEvent(m.id, { deep: true, from: 'lane' });
   };
 
   const label = (l: { en: string; ar: string }) => (locale === 'ar' ? l.ar : l.en);

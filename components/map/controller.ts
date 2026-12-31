@@ -74,7 +74,11 @@ export interface ControllerOptions {
   reducedMotion: boolean;
   onView: (v: MapView) => void;
   onHover: (h: MapHover | null) => void;
-  onSelect: (polity: string | null) => void;
+  /**
+   * A click: what is under it (a polity, a capital, a place, an early site, a prophet's star),
+   * or null on empty map. The page turns it into the one selection.
+   */
+  onSelect: (hit: MapHover | null) => void;
   /** Source ids of the routes and cities on screen (for the credit line). */
   onSources: (ids: string[]) => void;
   /**
@@ -318,6 +322,8 @@ export class MapController {
   };
   private active: SlotName = 'pa';
   private ready = false;
+  /** A click that came before the style was ready (replayed once it is). */
+  private pendingClick: { x: number; y: number } | null = null;
   private year: number | null = null;
   private lastChange = 0;
   private direction: 1 | -1 = 1;
@@ -442,6 +448,17 @@ export class MapController {
       o.onHover(null);
     });
     this.map.on('click', (e) => this.click(e));
+    // Browser automation only (navigator.webdriver: Playwright, also against the live site):
+    // where a longitude/latitude is on screen, so tests can click a known place.
+    if (navigator.webdriver)
+      (window as unknown as { __atlasProject?: unknown }).__atlasProject = (
+        lon: number,
+        lat: number,
+      ) => {
+        const p = this.map.project([lon, lat]);
+        const r = this.map.getContainer().getBoundingClientRect();
+        return { x: r.left + p.x, y: r.top + p.y };
+      };
 
     fetch(`${GEO_BASE}/manifest.json`)
       .then((r) =>
@@ -1199,6 +1216,13 @@ export class MapController {
       }
       this.scheduleLabels();
       const status = this.year === null ? 'empty' : this.status;
+      // A click made before the map could answer it: replayed at the same point once the first
+      // borders are drawn (queryRenderedFeatures needs them rendered: the next idle).
+      const pending = this.pendingClick;
+      if (pending && this.ready && status !== 'loading') {
+        this.pendingClick = null;
+        this.map.once('idle', () => this.answer(pending.x, pending.y));
+      }
       const key = `${this.year}|${status}|${shown.map((p) => p.id).join(',')}`;
       if (key === this.lastViewKey) return;
       this.lastViewKey = key;
@@ -1421,8 +1445,30 @@ export class MapController {
   }
 
   private click(e: MapMouseEvent) {
-    const h = this.hit(e, false);
+    if (this.destroyed) return;
+    if (!this.ready || this.status === 'loading' || this.pendingClick) {
+      this.pendingClick = { x: e.point.x, y: e.point.y };
+      this.emit();
+      return;
+    }
+    this.answer(e.point.x, e.point.y);
+  }
+
+  private answer(x: number, y: number) {
+    if (this.destroyed) return;
+    const h = this.hit({ point: { x, y } } as MapMouseEvent);
+    // Roads are not selections: a click on one changes nothing.
+    if (h?.kind === 'route') return;
     const p = h?.kind === 'polity' ? h.props.p : h?.kind === 'capital' ? h.polity : null;
-    this.o.onSelect(p && p === this.selected ? null : p);
+    // A second click on the selected polity clears it.
+    this.o.onSelect(p && p === this.selected ? null : h);
+  }
+
+  /**
+   * A click at a point of the map box (CSS px): the picture shown before MapLibre had loaded
+   * uses the same camera, so a click on it is replayed here once the map is ready.
+   */
+  clickAt(x: number, y: number) {
+    this.click({ point: { x, y } } as MapMouseEvent);
   }
 }

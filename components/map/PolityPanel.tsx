@@ -19,7 +19,7 @@ export function PolityPanel() {
   const meta = useMapMeta();
   const polity = useAtlas((s) => s.polity);
   const view = useAtlas((s) => s.mapView);
-  const setPolity = useAtlas((s) => s.setPolity);
+  const clearSelection = useAtlas((s) => s.clearSelection);
   if (!polity || !meta) return null;
   const p = meta.polities[polity];
   if (!p) return null;
@@ -77,7 +77,7 @@ export function PolityPanel() {
       </p>
       <button
         type="button"
-        onClick={() => setPolity(null)}
+        onClick={() => clearSelection()}
         className="t-label mt-3 min-h-11 border border-(--control-line) px-3 hover:text-(--accent)"
       >
         {t('clear')}

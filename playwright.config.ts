@@ -7,6 +7,12 @@ const PREVIEW_URL = process.env.PREVIEW_URL?.replace(/\/+$/, '');
 // overwrites the evidence of a flaky one. Set once in the runner; workers inherit it.
 process.env.E2E_RUN_ID ??= new Date().toISOString().replace(/[:.]/g, '-');
 
+/**
+ * The core set that runs in every browser project (the full suite stays on chromium): first
+ * paint, the one selection and the Chronicle, timeline, lanes, Arabic RTL, accessibility.
+ */
+const CORE = /(first-paint|selection|timeline|lanes|arabic|a11y)\.spec\.ts$/;
+
 /** End-to-end tests run against a production build: `npm run build && npm run test:e2e`. */
 export default defineConfig({
   testDir: './e2e',
@@ -39,6 +45,12 @@ export default defineConfig({
         launchOptions: { args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] },
       },
       testIgnore: /-perf.spec.ts$/,
+    },
+    // Microsoft Edge (the installed browser, channel msedge): the core set (CORE below).
+    {
+      name: 'msedge',
+      use: { ...devices['Desktop Edge'], channel: 'msedge' },
+      testMatch: CORE,
     },
     // Release checks for a deployment (e2e/preview.spec.ts): PREVIEW_URL=… --project=preview.
     // They also run in the chromium project against the local production build.

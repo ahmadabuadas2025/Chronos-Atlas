@@ -228,7 +228,18 @@
         "limited": "Too many reports from here for now. Please try again later.",
         "failed": "The report could not be sent. Please try again later."
       }
-    }
+    },
+    "selectionKinds": {
+      "city": "Place",
+      "culture": "Culture",
+      "settlement": "Settlement",
+      "civilization": "Civilization",
+      "polity": "State",
+      "event": "Event"
+    },
+    "selectionRange": "{from} – {to}",
+    "selectionFrom": "From {from}",
+    "backPrevious": "Back"
   },
   "timeline": {
     "label": "Timeline",

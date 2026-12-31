@@ -234,7 +234,7 @@ const Cards = memo(function Cards({
     const region = visibleRegion(e.place);
     if (region) s.fitBounds(region.bbox);
     else if (e.place) s.flyTo(e.place.lon, e.place.lat);
-    s.openEvent(e.id);
+    s.openEvent(e.id, { from: 'top' });
   };
 
   // Arrow keys move between cards (mirrored in RTL); Home/End to the ends.
