@@ -1010,6 +1010,62 @@
           "reviewed": false
         }
       }
+    },
+    "selectionKinds": {
+      "city": {
+        "en": "Place",
+        "ar": "مكان",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "culture": {
+        "en": "Culture",
+        "ar": "ثقافة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "settlement": {
+        "en": "Settlement",
+        "ar": "مستوطنة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "civilization": {
+        "en": "Civilization",
+        "ar": "حضارة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "polity": {
+        "en": "State",
+        "ar": "دولة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "event": {
+        "en": "Event",
+        "ar": "حدث",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
+    },
+    "selectionRange": {
+      "en": "{from} – {to}",
+      "ar": "{from} – {to}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "selectionFrom": {
+      "en": "From {from}",
+      "ar": "منذ {from}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "backPrevious": {
+      "en": "Back",
+      "ar": "رجوع",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "timeline": {

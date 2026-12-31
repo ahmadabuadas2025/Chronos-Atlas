@@ -334,8 +334,8 @@ export const FigureLane = memo(function FigureLane({
                 onClick={() =>
                   // Order only: no date to move to. Traditional: the middle of the range.
                   p.it.tier === 'order' || p.it.tier === 'first'
-                    ? open(p.f)
-                    : open(p.f, p.it.mid ?? p.it.start)
+                    ? open(p.f, undefined, 'lane')
+                    : open(p.f, p.it.mid ?? p.it.start, 'lane')
                 }
                 data-tier={p.it.tier}
                 data-lane-item={p.it.figureId}

@@ -84,10 +84,11 @@ export function StoryPlayer() {
     s.setPlaying(false);
     if (step.focus) s.setFocus(step.focus);
     s.setTime(step.time);
-    if (step.polityId) s.setPolity(step.polityId);
+    if (step.polityId && step.ref.table !== 'events') s.setPolity(step.polityId);
     const at = step.camera ?? step.place;
     if (at && step.time.kind === 'year') s.flyTo(at.lon, at.lat);
-    if (step.ref.table === 'events') s.openEvent(step.ref.id, { focus: false });
+    if (step.ref.table === 'events')
+      s.openEvent(step.ref.id, { from: 'story', polity: step.polityId ?? null, focus: false });
   }, [step, store]);
 
   // Move focus into the panel when a story opens (and back to the menu when it closes).

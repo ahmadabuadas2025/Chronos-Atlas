@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 3 of 606 reviewed
+- UI strings: 3 of 615 reviewed
 - Data strings: 1 of 3995 reviewed
 
 ## UI strings (messages/ar.json)
@@ -205,6 +205,15 @@ sets the entry back to unreviewed.
 | `chronicle.report.states.sent` | Thank you. Your report was filed and will be checked against the sources. | شكرًا لك. سُجّل بلاغك، وسيُراجَع بمقارنته بالمصادر. |  |
 | `chronicle.report.states.limited` | Too many reports from here for now. Please try again later. | وصلت بلاغات كثيرة من هنا الآن. يُرجى المحاولة لاحقًا. |  |
 | `chronicle.report.states.failed` | The report could not be sent. Please try again later. | تعذّر إرسال البلاغ. يُرجى المحاولة لاحقًا. |  |
+| `chronicle.selectionKinds.city` | Place | مكان | Needs translation. |
+| `chronicle.selectionKinds.culture` | Culture | ثقافة | Needs translation. |
+| `chronicle.selectionKinds.settlement` | Settlement | مستوطنة | Needs translation. |
+| `chronicle.selectionKinds.civilization` | Civilization | حضارة | Needs translation. |
+| `chronicle.selectionKinds.polity` | State | دولة | Needs translation. |
+| `chronicle.selectionKinds.event` | Event | حدث | Needs translation. |
+| `chronicle.selectionRange` | {from} – {to} | {from} – {to} | Needs translation. |
+| `chronicle.selectionFrom` | From {from} | منذ {from} | Needs translation. |
+| `chronicle.backPrevious` | Back | رجوع | Needs translation. |
 | `timeline.label` | Timeline | الخط الزمني |  |
 | `timeline.earlier` | Earlier | أقدم |  |
 | `timeline.later` | Later | أحدث |  |

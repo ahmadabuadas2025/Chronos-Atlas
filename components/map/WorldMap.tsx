@@ -18,6 +18,7 @@ import { certaintyOf, type MapView } from '@/lib/map/view';
 import { motionEnabled, useMotion } from '@/lib/motion/settings';
 import { useAllChronicleData, useChronicleData } from '@/lib/chronicle/useChronicleData';
 import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
+import type { AtlasState } from '@/lib/store/atlas';
 import { formatTime } from '@/lib/time/format';
 import { MIN_YEAR, PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
 import type { MapController, MapHover } from './controller';
@@ -461,6 +462,25 @@ export function WorldMap() {
       live = false;
     };
   }, [wantMap]);
+  // Clicks on the map before the controller exists (the picture is pointer-events: none, so they
+  // land on the empty MapLibre box): kept, and replayed by the controller once it is ready.
+  const earlyClick = useRef<{ x: number; y: number; seq: number; at: number } | null>(null);
+  useEffect(() => {
+    const el = box.current;
+    if (!el) return;
+    const onClick = (e: MouseEvent) => {
+      if (ctl.current) return;
+      const r = el.getBoundingClientRect();
+      earlyClick.current = {
+        x: e.clientX - r.left,
+        y: e.clientY - r.top,
+        seq: store.getState().selSeq,
+        at: Date.now(),
+      };
+    };
+    el.addEventListener('click', onClick);
+    return () => el.removeEventListener('click', onClick);
+  }, [store]);
   // The live map has drawn its first borders (or found none): the picture fades out.
   const [liveReady, setLiveReady] = useState(false);
   // Slow frames while playing or dragging turn effects off one by one (lib/motion/adaptive.ts).
@@ -482,10 +502,16 @@ export function WorldMap() {
         if (v.status === 'ready' || v.status === 'empty') setLiveReady(true);
       },
       onHover: setHover,
-      onSelect: (p) => store.getState().setPolity(p),
+      onSelect: (h) => selectFromMap(store.getState(), h),
       onSources: setOverlaySources,
     });
     ctl.current = c;
+    // A click on the picture before MapLibre had loaded: answered at the same point now (the
+    // picture and the live map share the camera), unless something else was chosen since.
+    const early = earlyClick.current;
+    earlyClick.current = null;
+    if (early && early.seq === store.getState().selSeq && Date.now() - early.at < 15_000)
+      c.clickAt(early.x, early.y);
     c.setSelected(store.getState().polity);
     c.setYear(yearOf(store.getState().time));
     const unsubscribe = store.subscribe((s, prev) => {
@@ -841,4 +867,61 @@ export function WorldMap() {
       ) : null}
     </div>
   );
+}
+
+const CERTAINTY_OF = ['low', 'medium', 'high'] as const;
+
+/** A map click as the one selection (lib/store/selection.ts); empty map = the year overview. */
+function selectFromMap(s: AtlasState, h: MapHover | null) {
+  if (!h) return s.clearSelection();
+  switch (h.kind) {
+    case 'polity':
+      return s.select('polity', h.props.p, { from: 'map' });
+    case 'capital':
+      return s.select('polity', h.polity, { from: 'map' });
+    case 'place':
+      return s.select('city', `${h.props.d}:${h.props.n}:${h.props.s}`, {
+        from: 'map',
+        detail: {
+          name: { en: h.props.n, ar: h.props.a ?? null },
+          kind: 'city',
+          start: h.props.s,
+          end: h.props.e,
+          certainty: CERTAINTY_OF[h.props.c],
+          ...(h.props.me || h.props.m
+            ? { lines: [[h.props.me ?? h.props.m ?? '', h.props.m ?? h.props.me ?? '']] }
+            : {}),
+        },
+      });
+    case 'focus-place':
+      return s.select('city', h.place.id, {
+        from: 'map',
+        detail: {
+          name: { en: h.place.en, ar: h.place.ar },
+          kind: 'city',
+          start: h.place.start,
+          certainty: h.place.certainty,
+          note: h.place.note ? { en: h.place.note[0], ar: h.place.note[1] } : null,
+        },
+      });
+    case 'early-place': {
+      const first = h.place.items[0];
+      if (!first) return s.clearSelection();
+      return s.select('culture', first.id, {
+        from: 'map',
+        detail: {
+          name: { en: first.en, ar: first.ar },
+          kind: first.kind === 'settlement' ? 'settlement' : 'culture',
+          start: first.start,
+          end: first.end,
+          certainty: first.certainty,
+          lines: h.place.items.slice(1).map((i) => [i.en, i.ar] as [string, string]),
+        },
+      });
+    }
+    case 'prophet-star':
+      return s.openFigure(h.star.figureId, { prophet: true, from: 'map', polity: null });
+    default:
+      return undefined;
+  }
 }

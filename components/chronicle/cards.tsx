@@ -12,6 +12,7 @@ import { ReportError } from '@/components/chronicle/ReportError';
 import { Medallion } from '@/components/ui/Medallion';
 import { PictureFrame } from '@/components/ui/PictureFrame';
 import type { SourceRef } from '@/lib/chronicle/select';
+import type { SelectionDetail } from '@/lib/store/selection';
 import type {
   AtlasDocument,
   AtlasEvent,
@@ -395,6 +396,7 @@ export function FigureProfile({
       <button
         type="button"
         onClick={onBack}
+        data-testid="chronicle-back"
         className="t-label inline-flex min-h-11 items-center gap-1.5 border border-(--control-line) px-3 hover:text-(--accent)"
       >
         <ChevronIcon to="start" />
@@ -465,5 +467,53 @@ export function CardSkeleton({ lines = 3 }: { lines?: number }) {
         <div key={i} className={`skeleton mt-2 h-3 ${i === lines - 1 ? 'w-2/3' : 'w-full'}`} />
       ))}
     </div>
+  );
+}
+
+/**
+ * A map place or culture chosen on the map or the timeline (it has no record in the Chronicle's
+ * bundle): its name, kind, years, certainty and note, as the click gave them.
+ */
+export function SelectionCard({ detail, locale }: { detail: SelectionDetail; locale: Locale }) {
+  const t = useTranslations('chronicle');
+  const year = (y: number) => formatTime({ kind: 'year', year: y }, locale);
+  const name = locale === 'ar' ? (detail.name.ar ?? detail.name.en) : detail.name.en;
+  const nameLang = locale === 'ar' && !detail.name.ar ? 'en' : locale;
+  const note = detail.note ? (locale === 'ar' ? detail.note.ar : detail.note.en) : null;
+  return (
+    <section
+      aria-labelledby="selection-title"
+      className="flex flex-col gap-1 border border-(--line) p-3"
+      data-testid="selection-card"
+      data-kind={detail.kind}
+    >
+      <p className="t-caption text-(--fg-muted)">{t(`selectionKinds.${detail.kind}`)}</p>
+      <h3
+        id="selection-title"
+        tabIndex={-1}
+        lang={nameLang}
+        className="t-body font-semibold text-(--accent-strong)"
+      >
+        {name}
+      </h3>
+      {detail.start != null ? (
+        <p className="t-body-sm">
+          {detail.end != null
+            ? t('selectionRange', { from: year(detail.start), to: year(detail.end) })
+            : t('selectionFrom', { from: year(detail.start) })}
+        </p>
+      ) : null}
+      {(detail.lines ?? []).map(([en, ar], i) => (
+        <p key={i} className="t-body-sm text-(--fg-muted)">
+          {locale === 'ar' ? ar : en}
+        </p>
+      ))}
+      {note ? <p className="t-caption text-(--fg-muted)">{note}</p> : null}
+      {detail.certainty ? (
+        <div className="mt-1">
+          <CertaintyBadge level={detail.certainty} locale={locale} />
+        </div>
+      ) : null}
+    </section>
   );
 }

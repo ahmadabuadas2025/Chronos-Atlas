@@ -35,7 +35,10 @@ import {
   FigureCard,
   FigureProfile,
   ImageCard,
+  SelectionCard,
 } from './cards';
+import type { Figure } from '@/lib/data/schema';
+import { isEventLike, isPerson, type SelectionFrom } from '@/lib/store/selection';
 import { ChevronIcon } from '@/components/ui/icons';
 
 const TABS = ['overview', 'documents', 'images', 'people'] as const;
@@ -151,22 +154,27 @@ const ChronicleView = memo(function ChronicleView({
   const locale = useLocale() as Locale;
   const t = useTranslations('chronicle');
   const meta = useMapMeta();
-  const [tab, setTab] = useState<Tab>('overview');
-  const [profile, setProfile] = useState<string | null>(null);
-  const opener = useRef<HTMLButtonElement | null>(null);
-  /** Where focus returns on Back: this list, or the Key figures panel beside the map. */
-  const openedFrom = useRef<'list' | 'panel'>('list');
-  // The Top events window opens an event here (Overview, at the top, until Back).
-  const [openEvent, setOpenEvent] = useState<string | null>(null);
+  // Everything below follows the one selection (lib/store/selection.ts): the last click
+  // anywhere. The tab is the viewer's choice only until the next selection.
+  const selected = useAtlas((s) => s.selected);
+  const selSeq = useAtlas((s) => s.selSeq);
+  const select = useAtlas((s) => s.select);
+  const back = useAtlas((s) => s.back);
+  const currentPolity = useAtlas((s) => s.polity);
+  const canGoBack = useAtlas((s) => s.history.length > 0);
+  const [tabPick, setTabPick] = useState<{ seq: number; tab: Tab } | null>(null);
+  const defaultTab: Tab = isPerson(selected) ? 'people' : 'overview';
+  const tab = tabPick && tabPick.seq === selSeq ? tabPick.tab : defaultTab;
+  const setTab = (next: Tab) => setTabPick({ seq: selSeq, tab: next });
+  const profile = isPerson(selected) ? selected!.id : null;
+  const openEvent = isEventLike(selected) ? selected!.id : null;
+  const openPerson = (f: Figure, from: SelectionFrom) =>
+    select(f.kind === 'prophet' ? 'prophet' : 'figure', f.id, { from, polity: currentPolity });
+  // Focus moves to an opened event's title (not in story mode).
   const focusEvent = useRef(false);
-  const eventRequest = useAtlas((s) => s.eventRequest);
-  const closeEvent = useAtlas((s) => s.closeEvent);
   useEffect(() => {
-    if (!eventRequest) return;
-    setTab('overview');
-    setOpenEvent(eventRequest.id);
-    focusEvent.current = eventRequest.focus !== false;
-  }, [eventRequest]);
+    focusEvent.current = isEventLike(selected) && selected!.focus !== false;
+  }, [selected]);
   // Focus moves to the opened event's title once it is on screen (once per request).
   useEffect(() => {
     if (!focusEvent.current) return;
@@ -176,14 +184,6 @@ const ChronicleView = memo(function ChronicleView({
       focusEvent.current = false;
     }
   });
-  // The Key figures panel (and the timeline lanes) open a person here.
-  const figureRequest = useAtlas((s) => s.figureRequest);
-  useEffect(() => {
-    if (!figureRequest) return;
-    openedFrom.current = 'panel';
-    setTab('people');
-    setProfile(figureRequest.id);
-  }, [figureRequest]);
   const tabRefs = useRef<Record<Tab, HTMLButtonElement | null>>({
     overview: null,
     documents: null,
@@ -275,9 +275,9 @@ const ChronicleView = memo(function ChronicleView({
           <section aria-labelledby="event-detail-title" className="flex flex-col gap-2">
             <button
               type="button"
+              data-testid="chronicle-back"
               onClick={() => {
-                setOpenEvent(null);
-                closeEvent();
+                back();
                 requestAnimationFrame(() =>
                   (
                     document.querySelector(
@@ -299,6 +299,22 @@ const ChronicleView = memo(function ChronicleView({
               picture={pictureOf(opened.id)}
             />
           </section>
+        ) : null}
+        {selected?.detail ? (
+          <div className="flex flex-col gap-2">
+            {canGoBack ? (
+              <button
+                type="button"
+                onClick={back}
+                data-testid="chronicle-back"
+                className="t-label inline-flex min-h-11 items-center gap-1.5 self-start border border-(--control-line) px-3 hover:text-(--accent)"
+              >
+                <ChevronIcon to="start" />
+                {t('backPrevious')}
+              </button>
+            ) : null}
+            <SelectionCard detail={selected.detail} locale={locale} />
+          </div>
         ) : null}
         {overviewExtra}
         <section aria-labelledby="chronicle-events">
@@ -334,12 +350,7 @@ const ChronicleView = memo(function ChronicleView({
                   <button
                     type="button"
                     className="t-body-sm min-h-11 text-start underline-offset-2 hover:text-(--accent) hover:underline"
-                    onClick={(e) => {
-                      opener.current = e.currentTarget;
-                      openedFrom.current = 'list';
-                      setTab('people');
-                      setProfile(f.id);
-                    }}
+                    onClick={() => openPerson(f, 'list')}
                   >
                     {locale === 'ar' ? f.name.ar : f.name.en}
                     {f.reigns
@@ -396,9 +407,12 @@ const ChronicleView = memo(function ChronicleView({
             }
             figureName={(id) => data?.figures.find((f) => f.id === id)?.name[locale] ?? id}
             onBack={() => {
-              setProfile(null);
+              const from = selected?.from;
+              back();
+              // Opened from the People list: Back returns to that list (back() bumps selSeq once).
+              if (from === 'list') setTabPick({ seq: selSeq + 1, tab: 'people' });
               const target =
-                openedFrom.current === 'panel'
+                from === 'panel'
                   ? `[data-key-figure="${profileFigure.id}"]`
                   : `[data-figure="${profileFigure.id}"]`;
               requestAnimationFrame(() =>
@@ -414,11 +428,7 @@ const ChronicleView = memo(function ChronicleView({
                 figure={f}
                 reigning={reigningAt(f, shownTime)}
                 locale={locale}
-                onOpen={(id, el) => {
-                  opener.current = el;
-                  openedFrom.current = 'list';
-                  setProfile(id);
-                }}
+                onOpen={() => openPerson(f, 'list')}
               />
             ))}
           </m.ul>
