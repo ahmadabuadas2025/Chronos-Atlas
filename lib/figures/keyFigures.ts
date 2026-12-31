@@ -5,7 +5,7 @@
  */
 import { lifeRange, reigningAt, yearsAgoOf, type SacredRef } from '@/lib/chronicle/select';
 import type { Figure } from '@/lib/data/schema';
-import { MIN_YEAR, type TimePoint } from '@/lib/time/types';
+import { EARLY_MIN_YEAR, MIN_YEAR, type TimePoint } from '@/lib/time/types';
 import type { FocusMode } from '@/lib/url/state';
 
 export const FIGURE_FILTERS = ['all', 'prophets', 'rulers', 'scholars'] as const;
@@ -103,6 +103,10 @@ export interface LaneItem {
  * - historical (`born`/`died`, Muhammad ﷺ): a line with filled dots;
  * - traditional (`dating_range` from cited sources): a faint band with a hollow dot at its
  *   midpoint (`mid`);
+ * - first (the first prophet in the order, Ādam, when undated): first human in Islamic belief,
+ *   no date in scripture. Placed at the very start of the lane, before every early culture and
+ *   settlement (`FIRST_PROPHET_YEAR`, just before EARLY_MIN_YEAR); the position is not a date
+ *   and choosing him never moves time;
  * - order only (`dating: 'unknown'`): no date in any source. Placed evenly, in Ibn Kathīr's
  *   order (the sacred sequence), inside a labelled band: before the first dated prophet the
  *   band runs from 5000 BCE to that prophet's range ("Before Ibrāhīm"); later, from the
@@ -110,7 +114,10 @@ export interface LaneItem {
  *   in the order. The position shows order only.
  * Only prophets the Qur'an names (sacred entries with basis 'quran') are placed by order.
  */
-export type ProphetTier = 'historical' | 'traditional' | 'order';
+export type ProphetTier = 'historical' | 'traditional' | 'first' | 'order';
+
+/** Where the first prophet (Ādam) sits: before the earliest year any early culture may start. */
+export const FIRST_PROPHET_YEAR = EARLY_MIN_YEAR - 1;
 
 export interface OrderBand {
   id: string;
@@ -165,7 +172,20 @@ export function prophetLane(
   };
   const bands: OrderBand[] = [];
   const placed: LaneItem[] = [];
-  for (let i = 0; i < order.length;) {
+  // The first in the order (Ādam), when undated, opens the lane before every culture.
+  const firstId = order[0];
+  const hasFirst =
+    firstId !== undefined && !items.has(firstId) && byId.get(firstId)?.dating === 'unknown';
+  if (hasFirst)
+    placed.push({
+      id: firstId,
+      figureId: firstId,
+      start: FIRST_PROPHET_YEAR,
+      end: FIRST_PROPHET_YEAR,
+      attested: false,
+      tier: 'first',
+    });
+  for (let i = hasFirst ? 1 : 0; i < order.length;) {
     if (items.has(order[i]!) || byId.get(order[i]!)?.dating !== 'unknown') {
       i++;
       continue;
@@ -175,7 +195,7 @@ export function prophetLane(
       j++;
     const run = order.slice(i, j);
     const prev =
-      [...order.slice(0, i)]
+      [...order.slice(hasFirst ? 1 : 0, i)]
         .reverse()
         .map(anchor)
         .find((x) => x !== null) ?? null;

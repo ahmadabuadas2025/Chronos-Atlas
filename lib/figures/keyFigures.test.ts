@@ -7,11 +7,13 @@ import {
   figurePolityAt,
   isMuslimRuler,
   keyFigures,
+  FIRST_PROPHET_YEAR,
   prophetLane,
   rulerLane,
   stackLabels,
 } from './keyFigures';
 import sacredJson from '@/data/sacred_sequence.json';
+import earlyJson from '@/data/early_cultures.json';
 import { prophetStarsAt } from '@/lib/map/prophetStars';
 
 const figures = (figuresJson as unknown as Figure[]).map((f) => ({
@@ -86,9 +88,23 @@ describe('timeline lanes', () => {
 
   it('prophets: order only, evenly in their band, in Ibn Kathir order', () => {
     const { items, bands, undated } = prophetLane(figures, sacred);
+    // Ādam opens the lane, before every early culture and settlement, with no date of his own.
+    const adam = items.find((i) => i.id === 'adam')!;
+    expect(adam).toMatchObject({
+      tier: 'first',
+      start: FIRST_PROPHET_YEAR,
+      end: FIRST_PROPHET_YEAR,
+    });
+    expect(items[0]!.id).toBe('adam');
+    expect(FIRST_PROPHET_YEAR).toBeLessThan(
+      Math.min(...(earlyJson as { valid: { start: number } }[]).map((c) => c.valid.start)),
+    );
+    expect(adam.mid).toBeUndefined();
+    expect(adam.band).toBeUndefined();
     const before = bands.find((b) => b.kind === 'before-first')!;
     expect(before).toMatchObject({ start: -5000, end: -2000 });
-    expect(before.members).toEqual(['adam', 'idris', 'nuh', 'hud', 'salih']);
+    // Idris and Nuh, then Hud and Salih: order only, after Ādam, before Ibrahim.
+    expect(before.members).toEqual(['idris', 'nuh', 'hud', 'salih']);
     const ys = before.members.map((id) => items.find((i) => i.id === id)!.start);
     expect(ys).toEqual([...ys].sort((a, z) => a - z));
     const gaps = ys.slice(1).map((y, i) => y - ys[i]!);

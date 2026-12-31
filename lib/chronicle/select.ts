@@ -39,6 +39,8 @@ export interface SacredRef {
   order: number;
   basis: 'quran' | 'tradition';
   quran_refs: string[];
+  /** The sacred entry's note (Dhul-Kifl's debated prophethood; Nūḥ: ten qurūn after Ādam). */
+  note?: { en: string; ar: string } | null;
 }
 
 export interface ChronicleSelection {

@@ -167,13 +167,17 @@
       "locator": "1:73"
     },
     "order_uncertain": false,
-    "note": null,
+    "note": {
+      "en": "Between Ādam and Nūḥ were ten qurūn, in the hadith of Abū Umāmah (Ibn Ḥibbān's Ṣaḥīḥ, cited by Ibn Kathīr). A qarn may mean a century or a generation of people; Ibn Kathīr discusses both (Qaṣaṣ al-Anbiyāʾ 1:74–75). No calendar date follows from it.",
+      "ar": "بين آدم ونوح عشرة قرون، في حديث أبي أمامة (صحيح ابن حبان، نقله ابن كثير). والقرن قد يعني مئة سنة أو جيلًا من الناس، وقد ذكر ابن كثير المعنيين (قصص الأنبياء ١: ٧٤–٧٥). ولا يُستخرج من ذلك تاريخ.",
+      "ar_reviewed": false
+    },
     "reviewed_by": null,
     "created_by": "agent",
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-30",
     "certainty": "traditional",
     "source_ids": [
       "quran",

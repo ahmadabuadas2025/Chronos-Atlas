@@ -8,6 +8,11 @@ export type TimePoint = { kind: 'year'; year: number } | { kind: 'ago'; yearsAgo
 export const PRESENT_YEAR = 2026;
 /** Earliest calendar year on the recorded-history scale. */
 export const MIN_YEAR = -5000;
+/**
+ * Earliest calendar year an early culture or settlement may start (data/early_cultures.json).
+ * The Prophets lane places Ādam (scripture gives no date) just before it, so he comes first.
+ */
+export const EARLY_MIN_YEAR = -12000;
 /** 5000 BCE expressed as years ago (2026 + 5000 - 1, since there is no year 0). */
 export const ZONE_BOUNDARY_YEARS_AGO = PRESENT_YEAR - MIN_YEAR - 1;
 /** Start of the track: just before the Big Bang (13.787 ± 0.020 Ga, Planck 2018), so its range fits. */

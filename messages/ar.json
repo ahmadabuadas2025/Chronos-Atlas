@@ -2391,6 +2391,21 @@
         "ar": "مراحل الزمن السحيق",
         "reviewed": false,
         "notes": "Needs translation."
+      },
+      "deep_time_effects": {
+        "en": "Deep-time effects",
+        "ar": "آثار الزمن السحيق",
+        "reviewed": false
+      },
+      "early_cultures": {
+        "en": "Earliest civilizations",
+        "ar": "أقدم الحضارات",
+        "reviewed": false
+      },
+      "scripture_cards": {
+        "en": "Scripture cards",
+        "ar": "بطاقات النصوص المقدسة",
+        "reviewed": false
       }
     },
     "statuses": {
@@ -2772,6 +2787,17 @@
       "orderOnlyNote": {
         "en": "Position shows order only; scripture gives no date.",
         "ar": "الموضع يدل على الترتيب فقط؛ لا تذكر النصوص تاريخًا.",
+        "reviewed": false
+      },
+      "firstHuman": {
+        "en": "First human in Islamic belief — scripture gives no date",
+        "ar": "أول البشر في العقيدة الإسلامية — لم يحدد النص تاريخاً",
+        "reviewed": true,
+        "notes": "The owner's wording (2026-12-30)."
+      },
+      "firstNote": {
+        "en": "Placed first, before every culture and settlement on the timeline; the position is not a date.",
+        "ar": "وُضع أولًا، قبل كل ثقافة ومستوطنة على الخط الزمني؛ والموضع ليس تاريخًا.",
         "reviewed": false
       },
       "orderBandBefore": {

@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 2 of 601 reviewed
-- Data strings: 1 of 3994 reviewed
+- UI strings: 3 of 606 reviewed
+- Data strings: 1 of 3995 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -454,6 +454,9 @@ sets the entry back to unreviewed.
 | `review.tables.polities` | Polities | الكيانات السياسية |  |
 | `review.tables.country_periods` | Country periods | فترات الدول |  |
 | `review.tables.deep_time_stages` | Deep-time stages | مراحل الزمن السحيق | Needs translation. |
+| `review.tables.deep_time_effects` | Deep-time effects | آثار الزمن السحيق |  |
+| `review.tables.early_cultures` | Earliest civilizations | أقدم الحضارات |  |
+| `review.tables.scripture_cards` | Scripture cards | بطاقات النصوص المقدسة |  |
 | `review.statuses.draft` | Draft | مسودة |  |
 | `review.statuses.agent_verified` | AI-verified | تحقّق آلي |  |
 | `review.statuses.verified` | Verified | متحقق منه |  |
@@ -527,6 +530,8 @@ sets the entry back to unreviewed.
 | `figures.lanes.tierTraditional` | traditional range, not a historical date | مدى تقريبي من الروايات، لا تاريخ ثابت |  |
 | `figures.lanes.tierOrder` | order only, dates unknown | الترتيب فقط، التواريخ غير معروفة |  |
 | `figures.lanes.orderOnlyNote` | Position shows order only; scripture gives no date. | الموضع يدل على الترتيب فقط؛ لا تذكر النصوص تاريخًا. |  |
+| `figures.lanes.firstHuman` | First human in Islamic belief — scripture gives no date | أول البشر في العقيدة الإسلامية — لم يحدد النص تاريخاً | Reviewed. The owner's wording (2026-12-30). |
+| `figures.lanes.firstNote` | Placed first, before every culture and settlement on the timeline; the position is not a date. | وُضع أولًا، قبل كل ثقافة ومستوطنة على الخط الزمني؛ والموضع ليس تاريخًا. |  |
 | `figures.lanes.orderBandBefore` | Before {name} — dates unknown | قبل {name} — تواريخ غير معروفة |  |
 | `figures.lanes.orderBandBetween` | Order only — dates unknown | الترتيب فقط — تواريخ غير معروفة |  |
 | `figures.lanes.legendHistorical` | historical | تاريخي |  |
@@ -907,6 +912,7 @@ sets the entry back to unreviewed.
 | `sacred_sequence/sacred-idris summary` | A truthful prophet, raised to a high station. | نبي صدّيق رُفع مكانًا عليًّا. |  |
 | `sacred_sequence/sacred-nuh title` | Nuh | نوح |  |
 | `sacred_sequence/sacred-nuh summary` | Nuh calls his people; the flood and the ark. | دعوة نوح قومه، والطوفان والسفينة. |  |
+| `sacred_sequence/sacred-nuh note` | Between Ādam and Nūḥ were ten qurūn, in the hadith of Abū Umāmah (Ibn Ḥibbān's Ṣaḥīḥ, cited by Ibn Kathīr). A qarn may mean a century or a generation of people; Ibn Kathīr discusses both (Qaṣaṣ al-Anbiyāʾ 1:74–75). No calendar date follows from it. | بين آدم ونوح عشرة قرون، في حديث أبي أمامة (صحيح ابن حبان، نقله ابن كثير). والقرن قد يعني مئة سنة أو جيلًا من الناس، وقد ذكر ابن كثير المعنيين (قصص الأنبياء ١: ٧٤–٧٥). ولا يُستخرج من ذلك تاريخ. |  |
 | `sacred_sequence/sacred-hud title` | Hud | هود |  |
 | `sacred_sequence/sacred-hud summary` | Sent to the people of ʿĀd. | أُرسل إلى قوم عاد. |  |
 | `sacred_sequence/sacred-salih title` | Salih | صالح |  |

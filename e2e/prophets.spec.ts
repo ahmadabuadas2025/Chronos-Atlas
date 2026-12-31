@@ -61,9 +61,9 @@ test.describe('drafts shown', () => {
       await ready(page);
       const lane = page.getByTestId('lane-prophets');
       await expect(lane.locator('[data-tier="historical"]')).toHaveCount(1, { timeout: 30_000 });
-      // Before Ibrahim: Adam, Idris, Nuh, Hud, Salih in one dashed, labelled band.
+      // Before Ibrahim: Idris, Nuh, Hud, Salih in one dashed, labelled band (Adam opens the lane).
       const band = lane.locator('[data-order-band="before-first"]');
-      await expect(band).toHaveAttribute('data-members', 'adam idris nuh hud salih');
+      await expect(band).toHaveAttribute('data-members', 'idris nuh hud salih');
       if (locale === 'en') await expect(band).toContainText('dates unknown');
       await expect(page.getByTestId('prophet-legend')).toBeVisible();
       for (const zone of ['all', 'history'] as const) {
@@ -104,16 +104,73 @@ test.describe('drafts shown', () => {
     await ready(page);
     const before = await page.getByRole('slider').getAttribute('aria-valuetext');
     await page.click('[data-zone="history"]');
-    // Adam and Nuh share one group button at this zoom; one step in, Idris stands alone.
-    await expect(page.locator('[data-lane-group][data-members~="adam"]')).toBeAttached();
-    await page.getByRole('button', { name: 'Zoom in', exact: true }).first().click();
+    // Zoom in until Idris stands alone (not merged into a group button).
     const idris = page.locator('[data-lane-item="idris"]');
+    for (let i = 0; i < 5 && !(await idris.count()); i++)
+      await page.getByRole('button', { name: 'Zoom in', exact: true }).first().click();
     await expect(idris).toHaveAttribute('data-tier', 'order');
     await expect(idris).toHaveAttribute('title', /order only.*scripture gives no date/i);
     await idris.click();
     await expect(page.getByTestId('prophet-dating')).toHaveAttribute('data-tier', 'unknown');
     expect(await page.getByRole('slider').getAttribute('aria-valuetext')).toBe(before);
+    // Nuh's tooltip carries the hadith of Abu Umamah (ten qurun after Adam).
+    await expect(
+      page.locator('[data-lane-item="nuh"], [data-lane-group][data-members~="nuh"]').first(),
+    ).toBeAttached();
+    const nuh = page.locator('[data-lane-item="nuh"]');
+    if (await nuh.count())
+      await expect(nuh).toHaveAttribute('title', /ten qurūn.*Abū Umāmah|Abū Umāmah/);
   });
+
+  for (const locale of ['en', 'ar'] as const) {
+    test(`Adam (${locale}): first in the Prophets lane, before every culture, with no date`, async ({
+      page,
+    }) => {
+      // Around 10,000 years ago, zoomed in: the earliest cultures and Adam apart.
+      await page.goto(`/${locale}?t=-10ka`);
+      await ready(page);
+      for (let i = 0; i < 3; i++)
+        await page.getByRole('button', { name: ZOOM_IN[locale], exact: true }).first().click();
+      const lane = page.getByTestId('lane-prophets');
+      const adam = lane.locator('[data-lane-item="adam"]');
+      await expect(adam).toHaveAttribute('data-tier', 'first', { timeout: 30_000 });
+      const name = (await adam.getAttribute('aria-label')) ?? '';
+      expect(name).toContain(
+        locale === 'en'
+          ? 'First human in Islamic belief — scripture gives no date'
+          : 'أول البشر في العقيدة الإسلامية — لم يحدد النص تاريخاً',
+      );
+      // No numeric date anywhere in his name or tooltip (Latin or Arabic-Indic digits).
+      expect(name).not.toMatch(/[0-9٠-٩]/);
+      expect((await adam.getAttribute('title')) ?? '').not.toMatch(/[0-9٠-٩]/);
+      // First: his mark comes before every other prophet's mark and every civilization band
+      // (inline start: left in English, right in Arabic).
+      const marks = await page.evaluate((rtl) => {
+        const at = (el: Element, edge: 'start' | 'centre') => {
+          const r = el.getBoundingClientRect();
+          const x = edge === 'centre' ? r.left + r.width / 2 : rtl ? r.right : r.left;
+          return rtl ? -x : x;
+        };
+        const all = (sel: string, edge: 'start' | 'centre') =>
+          [...document.querySelectorAll(sel)].map((e) => at(e, edge));
+        return {
+          adam: at(document.querySelector('[data-lane-item="adam"] .fx-tick')!, 'centre'),
+          prophets: all(
+            '[data-testid="lane-prophets"] [data-lane-item]:not([data-lane-item="adam"]) .fx-tick',
+            'centre',
+          ),
+          cultures: all('[data-testid="lane-civilizations"] .fx-band', 'start'),
+        };
+      }, locale === 'ar');
+      expect(marks.cultures.length).toBeGreaterThan(0);
+      for (const x of [...marks.prophets, ...marks.cultures]) expect(marks.adam).toBeLessThan(x);
+      // Choosing him opens the profile without moving time.
+      const before = await page.getByRole('slider').getAttribute('aria-valuetext');
+      await adam.click();
+      await expect(page.getByTestId('prophet-dating')).toHaveAttribute('data-tier', 'unknown');
+      expect(await page.getByRole('slider').getAttribute('aria-valuetext')).toBe(before);
+    });
+  }
 
   test('map stars: inside a prophet’s band, all of them in the Abrahamic prophets focus', async ({
     page,

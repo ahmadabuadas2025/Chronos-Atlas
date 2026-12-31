@@ -20,6 +20,7 @@ import {
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { useAtlas } from '@/lib/store/provider';
 import { formatTime } from '@/lib/time/format';
+import { MIN_YEAR, PRESENT_YEAR } from '@/lib/time/types';
 import { toPosition } from '@/lib/time/scale';
 import { hitGroups } from '@/lib/time/hitGroups';
 import { toViewFraction, type View } from '@/lib/time/view';
@@ -33,7 +34,11 @@ const LABEL_PAD = 4;
 /** Spacing of traditional dots that share a midpoint (px, ≥ the 24px target size). */
 const FAN = 26;
 
-const yearPos = (y: number) => toPosition({ kind: 'year', year: y });
+/** A calendar year's position; before 5000 BCE (Ādam opens the lane there) as years ago. */
+const yearPos = (y: number) =>
+  toPosition(
+    y < MIN_YEAR ? { kind: 'ago', yearsAgo: PRESENT_YEAR - y - 1 } : { kind: 'year', year: y },
+  );
 
 /** What the Rulers lane shows: the selected polity, Muslim rulers (Islamic focus) or all. */
 export function useRulerLaneTitle(locale: Locale): string {
@@ -83,6 +88,13 @@ export const FigureLane = memo(function FigureLane({
   const rows = LANE_ROWS[kind];
 
   const byId = useMemo(() => new Map((data?.figures ?? []).map((f) => [f.id, f])), [data]);
+  const sacredNotes = useMemo(
+    () =>
+      new Map(
+        (data?.sacred ?? []).flatMap((e) => (e.note ? [[e.figure_id, e.note] as const] : [])),
+      ),
+    [data],
+  );
   const lane = useMemo(() => {
     if (!data) return null;
     if (kind === 'prophets') return prophetLane(data.figures, data.sacred ?? []);
@@ -101,13 +113,15 @@ export const FigureLane = memo(function FigureLane({
     const name = nameOf(f);
     if (kind !== 'prophets') return name;
     if (it?.tier === 'order') return name;
+    // Ādam: no date anywhere, the owner's wording instead.
+    if (it?.tier === 'first') return `${name} · ${t('firstHuman')}`;
     if (it?.tier === 'traditional' && f.dating_range)
       return `${name} · ${dating.range(f.dating_range, locale)}`;
     return `${name} · ${life(f, locale)}`;
   };
   const bandLabel = (b: OrderBand) => {
     if (b.kind === 'between') return t('orderBandBetween');
-    const first = lane?.items.find((x) => x.tier !== 'order');
+    const first = lane?.items.find((x) => x.tier !== 'order' && x.tier !== 'first');
     const f = first ? byId.get(first.figureId) : undefined;
     // The name alone (no honorific): it names a stretch of time, not the person.
     return f ? t('orderBandBefore', { name: f.name[locale] }) : t('orderBandBetween');
@@ -193,7 +207,11 @@ export const FigureLane = memo(function FigureLane({
   const describe = (it: LaneItem, text: string) => {
     if (kind === 'prophets') {
       const f = byId.get(it.figureId);
-      if (it.tier === 'order') return `${text}, ${t('tierOrder')}. ${t('orderOnlyNote')}`;
+      // The sacred entry's note (Nūḥ: ten qurūn after Ādam, hadith of Abū Umāmah).
+      const note = sacredNotes.get(it.figureId);
+      const withNote = (s: string) => (note ? `${s} ${note[locale]}` : s);
+      if (it.tier === 'first') return withNote(`${text}. ${t('firstNote')}`);
+      if (it.tier === 'order') return withNote(`${text}, ${t('tierOrder')}. ${t('orderOnlyNote')}`);
       if (it.tier === 'traditional' && f?.dating_range)
         return `${text}, ${t('tierTraditional')}. ${dating.detail(
           f.dating_range,
@@ -315,7 +333,9 @@ export const FigureLane = memo(function FigureLane({
                 title={p.label && kind !== 'prophets' ? undefined : name}
                 onClick={() =>
                   // Order only: no date to move to. Traditional: the middle of the range.
-                  p.it.tier === 'order' ? open(p.f) : open(p.f, p.it.mid ?? p.it.start)
+                  p.it.tier === 'order' || p.it.tier === 'first'
+                    ? open(p.f)
+                    : open(p.f, p.it.mid ?? p.it.start)
                 }
                 data-tier={p.it.tier}
                 data-lane-item={p.it.figureId}
@@ -370,7 +390,7 @@ export const FigureLane = memo(function FigureLane({
                       />
                     ) : null}
                   </>
-                ) : p.it.tier === 'order' ? (
+                ) : p.it.tier === 'order' || p.it.tier === 'first' ? (
                   <span
                     aria-hidden="true"
                     data-attested="false"

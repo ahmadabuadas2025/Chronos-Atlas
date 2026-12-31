@@ -13,7 +13,13 @@
 import { z } from 'zod';
 import { certaintyLevels } from '@/lib/design/labels';
 import { colors, type ColorToken } from '@/lib/design/tokens';
-import { MAX_YEARS_AGO, MIN_YEAR, PRESENT_YEAR, ZONE_BOUNDARY_YEARS_AGO } from '@/lib/time/types';
+import {
+  EARLY_MIN_YEAR,
+  MAX_YEARS_AGO,
+  MIN_YEAR,
+  PRESENT_YEAR,
+  ZONE_BOUNDARY_YEARS_AGO,
+} from '@/lib/time/types';
 
 // ---------- Primitives ----------
 
@@ -986,7 +992,7 @@ const earlyYear = z
   .number()
   .int()
   .refine((y) => y !== 0, 'there is no year 0')
-  .refine((y) => y >= -12000 && y <= PRESENT_YEAR, 'year must be within 12000 BCE … 2026');
+  .refine((y) => y >= EARLY_MIN_YEAR && y <= PRESENT_YEAR, 'year must be within 12000 BCE … 2026');
 
 /**
  * Earliest civilizations (data/early_cultures.json): cultures and states as sequences per

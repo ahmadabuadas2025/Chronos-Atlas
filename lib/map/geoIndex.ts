@@ -42,6 +42,15 @@ export function neighbourBucket(manifest: Manifest, index: number, direction: 1 
 
 /** Century chunk holding a year (calendar years; matches the build script). */
 export const centuryOf = (year: number) => Math.floor(year / 100);
+/**
+ * Whether a century has detail index files: only within the years the border data covers
+ * (the lod0 buckets, 3400 BCE … 2024). Asking outside them only fetched 404s.
+ */
+export function hasIndex(manifest: Manifest, century: number): boolean {
+  const first = manifest.lod0[0];
+  const last = manifest.lod0[manifest.lod0.length - 1];
+  return !!first && !!last && centuryOf(first[0]) <= century && century <= centuryOf(last[1]);
+}
 export const indexUrl = (lod: number, century: number) =>
   `${GEO_BASE}/lod${lod}/index/${century}.json`;
 export const snapshotUrl = (lod: number, id: string) => `${GEO_BASE}/lod${lod}/${id}.json`;

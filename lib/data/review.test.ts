@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { applyChange, counts, queue, TABLE_NAMES, type Tables } from './review';
+import { applyChange, counts, queue, REVIEW_TABLES, TABLE_NAMES, type Tables } from './review';
+import en from '@/messages/en.json';
 
 const root = join(__dirname, '..', '..');
 const data = Object.fromEntries(
@@ -100,5 +101,12 @@ describe('applyChange', () => {
         today,
       ).ok,
     ).toBe(false);
+  });
+});
+
+describe('review page labels', () => {
+  it('every review table has a label (no MISSING_MESSAGE on /review)', () => {
+    const labels = (en as { review: { tables: Record<string, string> } }).review.tables;
+    for (const t of REVIEW_TABLES) expect(labels[t], t).toBeTruthy();
   });
 });

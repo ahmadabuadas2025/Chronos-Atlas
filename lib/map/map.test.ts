@@ -6,6 +6,8 @@ import { encodeGeometry } from '../../scripts/data/build-geo.mjs';
 import { decodeFile, decodeRing, type EncodedFile } from './geoCodec';
 import {
   bucketIndex,
+  centuryOf,
+  hasIndex,
   lodForZoom,
   neighbourBucket,
   nextChange,
@@ -92,6 +94,14 @@ describe('what to load', () => {
     expect(bucketIndex(manifest, 2000)).toBe(-1);
     expect(neighbourBucket(manifest, 1, 1)).toBe(2);
     expect(neighbourBucket(manifest, 0, -1)).toBe(-1);
+  });
+
+  it('detail indexes only within the border data years (no 404s before 3400 BCE)', () => {
+    expect(hasIndex(manifest, centuryOf(-3400))).toBe(true);
+    expect(hasIndex(manifest, centuryOf(-3401))).toBe(false);
+    expect(hasIndex(manifest, centuryOf(-5000))).toBe(false);
+    expect(hasIndex(manifest, centuryOf(600))).toBe(true);
+    expect(hasIndex(manifest, centuryOf(700))).toBe(false);
   });
 
   const entries: IndexEntry[] = [
