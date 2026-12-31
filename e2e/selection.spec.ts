@@ -96,6 +96,9 @@ for (const locale of ['en', 'ar'] as const)
     const c = await project(page, POLITY_POINT);
     await page.mouse.click(c.x, c.y);
     await expect(page.getByTestId('polity-panel')).toBeVisible();
+    // The polity under the pointer, not one elsewhere (a replayed click once queried the
+    // map with a plain {x, y} and picked the Eastern Roman Empire here).
+    await expect(page).toHaveURL(/[?&]p=sasanian-empire(&|$)/);
     await expect(page.getByTestId('figure-profile')).toHaveCount(0);
     await step('overview');
     await tabsMatchCounts(page);

@@ -7,7 +7,13 @@ import { StoryPlayer } from '@/components/story/StoryPlayer';
 import { KeyFigures } from '@/components/figures/KeyFigures';
 import { Timeline } from '@/components/timeline/Timeline';
 import { LanePrefsProvider } from '@/components/timeline/LanePrefs';
-import { LANES_COOKIE, openLanesFrom } from '@/lib/timeline/lanes';
+import {
+  CIV_ROWS_COOKIE,
+  LANES_COOKIE,
+  closedCivRowsFrom,
+  openLanesFrom,
+} from '@/lib/timeline/lanes';
+import { civilizationRows } from '@/lib/timeline/civilizations';
 import { getDataSource } from '@/lib/data/static';
 import { deepTimeLane } from '@/lib/data/timelineLane';
 import { colors } from '@/lib/design/tokens';
@@ -53,7 +59,9 @@ export async function AppShell({
   timelineZone,
 }: AppShellProps) {
   const t = await getTranslations();
-  const openLanes = openLanesFrom((await cookies()).get(LANES_COOKIE)?.value);
+  const jar = await cookies();
+  const openLanes = openLanesFrom(jar.get(LANES_COOKIE)?.value);
+  const civClosed = closedCivRowsFrom(jar.get(CIV_ROWS_COOKIE)?.value);
   const data = getDataSource();
   const deepEvents = await data.getDeepTimeEvents();
   const lane = deepTimeLane(
@@ -70,19 +78,11 @@ export async function AppShell({
     select: { kind: 'civilization' as const, id: b.id, certainty: b.certainty },
   }));
 
-  // Earliest civilizations: cultures and states as bands; settlements are map points only.
-  const civilizations = (await data.getEarlyCultures())
-    .filter((c) => c.kind !== 'settlement')
-    .map((c) => ({
-      id: c.id,
-      start: c.valid.start,
-      startLatest: c.valid.start_latest,
-      end: c.valid.end,
-      name: { en: c.name.en, ar: c.name.ar },
-      color: colors[c.color],
-      note: c.note ? { en: c.note.en, ar: c.note.ar } : undefined,
-      select: { kind: 'culture' as const, id: c.id, certainty: c.certainty },
-    }));
+  // Civilizations overview lane: one row per continent (overview records + early cultures).
+  const civilizations = civilizationRows(
+    await data.getCivilizationsOverview(),
+    await data.getEarlyCultures(),
+  );
 
   return (
     <AtlasStoreProvider initialState={initialState}>
@@ -137,7 +137,7 @@ export async function AppShell({
                 drive), then Top events. Chosen over splitting the controls above Top events (2026-12-29). */}
                 {/* The viewer's open lanes come from a cookie, so the server HTML already has
                 the timeline's height (lib/timeline/lanes.ts). */}
-                <LanePrefsProvider initial={openLanes}>
+                <LanePrefsProvider initial={openLanes} initialCivClosed={civClosed}>
                   <Timeline
                     deepEras={lane.eras}
                     markers={lane.markers}

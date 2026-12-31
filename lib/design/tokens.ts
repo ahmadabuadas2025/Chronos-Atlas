@@ -86,3 +86,17 @@ export const contrastPairs: ContrastPair[] = [
   { fg: 'porphyry', bg: 'parchment', use: 'text' },
   { fg: 'inkMuted', bg: 'parchment', use: 'non-text' },
 ];
+
+/**
+ * One colour per continent row of the civilizations overview lane (timeline only; the map keeps
+ * its colours). Bands are graphics: each is at least 3:1 against the dark panel, obsidian and
+ * parchment (WCAG 1.4.11), tested in tokens.test.ts.
+ */
+export const CONTINENT_COLORS = {
+  asia: '#b0603f',
+  'west-asia': '#3a8257',
+  africa: '#9a6b22',
+  europe: '#5a76b0',
+  americas: '#9a5a9e',
+  oceania: '#2a7f84',
+} as const;

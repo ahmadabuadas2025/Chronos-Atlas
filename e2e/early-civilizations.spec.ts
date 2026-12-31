@@ -45,20 +45,30 @@ test('Arabic: names and the lane in Arabic', async ({ page }) => {
   await page.screenshot({ path: 'docs/screenshots/early-civilizations-ar.png', fullPage: true });
 });
 
-test('a band moves time to its start, deep time included (Ubaid, 6500 BCE = 8,525 years ago)', async ({
+test('Ubaid sits in the Asia row ("+N" where four traditions overlap); ranges and deep time', async ({
   page,
 }) => {
-  // 7000 BCE = 9,025 years ago: the Ubaid band starts later, inside deep time.
+  // 7000 BCE = 9,025 years ago. The Asia row (Mesopotamia, Elam, Indus, China) has more
+  // parallel sequences than its two rows: Ubaid is named in a "+N" group with its range.
   await ready(page, '/en?t=-9.025ka');
-  const band = page.locator('[data-testid="lane-civilizations"] [data-period="ubaid"]');
-  await expect(band).toBeVisible();
-  // The source gives the start as a range (6500–6200 BCE): striped, and said in the name.
-  await expect(band).toHaveAttribute('data-start-range', '');
-  await expect(band.locator('[data-start-range-mark]')).toBeAttached();
-  await expect(band).toHaveAttribute(
+  const asia = page.locator('[data-civ-row="asia"]');
+  const named = await asia
+    .locator('button')
+    .evaluateAll((els) => els.map((e) => e.getAttribute('aria-label') ?? '').join(' | '));
+  expect(named).toMatch(/Ubaid \(8,525 years ago – 3800 BCE\)/);
+
+  // A start given as a range is striped and said in the name (Tonga: 10th century).
+  await page.goto('/en?t=1500');
+  const tonga = page.locator('[data-civ-row="oceania"] [data-period="tonga"]');
+  await expect(tonga).toHaveAttribute('data-start-range', '');
+  await expect(tonga.locator('[data-start-range-mark]')).toBeAttached();
+  await expect(tonga).toHaveAttribute(
     'aria-label',
-    /began between .+ years ago and .+ years ago, ended 3800 BCE/,
+    /began between 901 CE and 1000 CE, ended today/,
   );
-  await band.click();
-  await expect(page).toHaveURL(/t=-8\.525ka/);
+
+  // A band in deep time moves time there (Aboriginal Australians, 65,000 years ago).
+  await page.locator('[data-zone="deep"]').click();
+  await page.locator('[data-civ-row="oceania"] [data-period="aboriginal-australians"]').click();
+  await expect(page).toHaveURL(/t=-65ka/);
 });

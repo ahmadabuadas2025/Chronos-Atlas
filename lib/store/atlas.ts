@@ -20,6 +20,9 @@ export interface AtlasState extends Omit<UrlState, 'polity'> {
   /** What the world map shows (not in the URL). */
   mapView: MapView | null;
   setMapView: (view: MapView) => void;
+  /** The polity under the pointer on the map (the civilizations lane highlights its band). */
+  hoverPolity: string | null;
+  setHoverPolity: (polity: string | null) => void;
   /** The one selection (lib/store/selection.ts); null = the year overview. */
   selected: Selection | null;
   /** Bumped on every change of `selected` (null included), so views reset their tab. */
@@ -92,6 +95,7 @@ export function createAtlasStore(initial: UrlState) {
         ...(opts.from ? { from: opts.from } : {}),
         ...(opts.focus !== undefined ? { focus: opts.focus } : {}),
         ...(opts.detail ? { detail: opts.detail } : {}),
+        ...(opts.linked?.length ? { linked: opts.linked } : {}),
       };
       const cur = s.selected;
       const history =
@@ -109,6 +113,10 @@ export function createAtlasStore(initial: UrlState) {
       polity: initial.polity ?? null,
       mapView: null,
       setMapView: (mapView) => set({ mapView }),
+      hoverPolity: null,
+      setHoverPolity: (hoverPolity) => {
+        if (get().hoverPolity !== hoverPolity) set({ hoverPolity });
+      },
       selected: initialSel,
       selSeq: 0,
       history: [],

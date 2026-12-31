@@ -1057,6 +1057,54 @@ export const earlyCulture = z
       ctx.addIssue({ code: 'custom', path: ['site'], message: 'a settlement needs a site' });
   });
 
+/** The continent rows of the civilizations overview lane (owner, 2026-12-31). */
+export const continents = ['asia', 'west-asia', 'africa', 'europe', 'americas', 'oceania'] as const;
+export type Continent = (typeof continents)[number];
+
+/**
+ * Civilizations overview (data/civilizations_overview.json): the main sequence per continent,
+ * from antiquity to today, not every state. A start or end given as a range keeps both ends
+ * (`start.latest`, `end.earliest`); `end: null` = continuing. Deep-time starts are years ago
+ * (Aboriginal Australians). Each record links the Cliopatria polities it covers (`polity_ids`)
+ * and quotes every source that dates it.
+ */
+export const civilizationOverview = z
+  .object({
+    id: slug,
+    continent: z.enum(continents),
+    name: localized,
+    start: z.union([
+      z.object({ year: earlyYear, latest: earlyYear.optional() }).strict(),
+      z.object({ ago: z.number().int().positive().max(3_000_000) }).strict(),
+    ]),
+    end: z.object({ year: earlyYear, earliest: earlyYear.optional() }).strict().nullable(),
+    /** A wider overview record this one belongs to (same continent). */
+    parent: slug.nullable(),
+    polity_ids: z.array(slug),
+    summary: localized,
+    note: localized.nullable(),
+    evidence: evidenceList.min(1, 'every date needs its quote'),
+    ...sourcedFields,
+  })
+  .strict()
+  .superRefine((r, ctx) => {
+    checkProvenance(r, ctx);
+    checkEvidence(r, ctx);
+    const issue = (path: string, message: string) =>
+      ctx.addIssue({ code: 'custom', path: [path], message });
+    const startYear = 'year' in r.start ? r.start.year : PRESENT_YEAR - r.start.ago;
+    if ('year' in r.start && r.start.latest !== undefined && r.start.latest <= r.start.year)
+      issue('start', 'start.latest must come after start.year');
+    if (r.end) {
+      if (r.end.year < startYear) issue('end', 'end must not come before start');
+      if (r.end.earliest !== undefined && r.end.earliest >= r.end.year)
+        issue('end', 'end.earliest must come before end.year');
+      const startLate = 'year' in r.start ? (r.start.latest ?? r.start.year) : startYear;
+      if (r.end.earliest !== undefined && r.end.earliest < startLate)
+        issue('end', 'the end range must not overlap the start range');
+    }
+  });
+
 export const tables = {
   sources: z.array(source),
   polities: z.array(polity),
@@ -1077,6 +1125,7 @@ export const tables = {
   deep_time_effects: z.array(deepTimeEffect),
   scripture_cards: z.array(scriptureCard),
   early_cultures: z.array(earlyCulture),
+  civilizations_overview: z.array(civilizationOverview),
 } as const;
 
 export type TableName = keyof typeof tables;
@@ -1096,6 +1145,7 @@ export type SacredEntry = z.infer<typeof sacredEntry>;
 export type HistoricalCapital = z.infer<typeof historicalCapital>;
 export type EraBand = z.infer<typeof eraBand>;
 export type EarlyCulture = z.infer<typeof earlyCulture>;
+export type CivilizationOverview = z.infer<typeof civilizationOverview>;
 export type MuslimRule = z.infer<typeof muslimRule>;
 export type FocusPlace = z.infer<typeof focusPlace>;
 export type Story = z.infer<typeof story>;
@@ -1128,4 +1178,5 @@ export interface Dataset {
   deep_time_effects: DeepTimeEffect[];
   scripture_cards: ScriptureCard[];
   early_cultures: EarlyCulture[];
+  civilizations_overview: CivilizationOverview[];
 }

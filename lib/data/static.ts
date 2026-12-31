@@ -21,6 +21,7 @@ import stories from '@/data/stories.json';
 import deepTimeStages from '@/data/deep_time_stages.json';
 import deepTimeEffects from '@/data/deep_time_effects.json';
 import earlyCultures from '@/data/early_cultures.json';
+import civilizationsOverview from '@/data/civilizations_overview.json';
 import scriptureCards from '@/data/scripture_cards.json';
 import { DEEP_TIME_SCENES } from '@/lib/flags';
 import { stageAnchor } from '@/lib/deepTime/stages';
@@ -118,6 +119,7 @@ export class StaticJsonSource implements DataSource {
       deep_time_stages: data.deep_time_stages.filter(visible),
       deep_time_effects: data.deep_time_effects.filter(visible),
       early_cultures: data.early_cultures.filter(visible),
+      civilizations_overview: data.civilizations_overview.filter(visible),
       scripture_cards: data.scripture_cards.filter(
         (s) => visible(s) && (!opts.publishedOnly || s.reviewed_by !== null),
       ),
@@ -252,6 +254,10 @@ export class StaticJsonSource implements DataSource {
     );
   }
 
+  async getCivilizationsOverview() {
+    return [...this.d.civilizations_overview];
+  }
+
   async getDeepTimeEvents() {
     return this.d.events
       .filter((e) => e.tags.includes('deep-time'))
@@ -380,8 +386,39 @@ export class StaticJsonSource implements DataSource {
 
   async getChronicle(): Promise<ChronicleBundle> {
     const { events, figures, documents, images } = this.d;
+    const polityById = new Map(this.d.polities.map((p) => [p.id, p]));
+    const civilizations = this.d.civilizations_overview.map((c) => ({
+      id: c.id,
+      continent: c.continent,
+      name: { en: c.name.en, ar: c.name.ar },
+      start: c.start,
+      end: c.end,
+      summary: { en: c.summary.en, ar: c.summary.ar },
+      note: c.note ? { en: c.note.en, ar: c.note.ar } : null,
+      certainty: c.certainty,
+      review_status: c.review_status,
+      source_ids: c.source_ids,
+      evidence: c.evidence,
+      polities: c.polity_ids
+        .flatMap((id) => {
+          const p = polityById.get(id);
+          return p
+            ? [
+                {
+                  id,
+                  name: { en: p.name.en, ar: p.name.ar },
+                  start: p.valid.start,
+                  end: p.valid.end,
+                },
+              ]
+            : [];
+        })
+        .sort((a, b) => a.start - b.start),
+    }));
     const cited = new Set(
-      [...events, ...figures, ...documents, ...images].flatMap((r) => r.source_ids),
+      [...events, ...figures, ...documents, ...images, ...civilizations].flatMap(
+        (r) => r.source_ids,
+      ),
     );
     const sources = this.d.sources
       .filter((s) => cited.has(s.id))
@@ -407,7 +444,7 @@ export class StaticJsonSource implements DataSource {
           ]
         : [],
     );
-    return { events, figures, documents, images, sources, sacred };
+    return { events, figures, documents, images, sources, sacred, civilizations };
   }
 }
 
@@ -438,6 +475,7 @@ export function getDataSource(): DataSource {
       deep_time_stages: deepTimeStages,
       deep_time_effects: deepTimeEffects,
       early_cultures: earlyCultures,
+      civilizations_overview: civilizationsOverview,
       scripture_cards: scriptureCards,
     }),
     {

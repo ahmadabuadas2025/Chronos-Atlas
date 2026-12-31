@@ -1691,5 +1691,1085 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-30"
+  },
+  {
+    "id": "britannica-abbasid-caliphate",
+    "kind": "reference",
+    "title": "Abbasid caliphate",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Abbasid-caliphate",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-achaemenian-empire",
+    "kind": "reference",
+    "title": "Achaemenid Empire",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Achaemenian-Empire",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-aksum-ancient-kingdom-africa",
+    "kind": "reference",
+    "title": "Aksum",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Aksum-ancient-kingdom-Africa",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-ancient-rome",
+    "kind": "reference",
+    "title": "Ancient Rome",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/ancient-Rome",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-angkor",
+    "kind": "reference",
+    "title": "Angkor",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Angkor",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-ayyubid-dynasty",
+    "kind": "reference",
+    "title": "Ayyubid dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Ayyubid-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-byzantine-empire",
+    "kind": "reference",
+    "title": "Byzantine Empire",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Byzantine-Empire",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-cahokia-mounds",
+    "kind": "reference",
+    "title": "Cahokia Mounds",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Cahokia-Mounds",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-caliphate",
+    "kind": "reference",
+    "title": "Caliphate",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Caliphate",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-carthage-ancient-city-tunisia",
+    "kind": "reference",
+    "title": "Carthage",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Carthage-ancient-city-Tunisia",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-declaration-of-independence",
+    "kind": "reference",
+    "title": "Declaration of Independence",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Declaration-of-Independence",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-delhi-sultanate",
+    "kind": "reference",
+    "title": "Delhi sultanate",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Delhi-sultanate",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-fatimid-dynasty",
+    "kind": "reference",
+    "title": "Fatimid dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Fatimid-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-ghana-historical-west-african-empire",
+    "kind": "reference",
+    "title": "Ghana",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Ghana-historical-West-African-empire",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-goryeo-dynasty",
+    "kind": "reference",
+    "title": "Goryeo dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Goryeo-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-great-zimbabwe",
+    "kind": "reference",
+    "title": "Great Zimbabwe",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Great-Zimbabwe",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-gupta-dynasty",
+    "kind": "reference",
+    "title": "Gupta dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Gupta-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-han-dynasty",
+    "kind": "reference",
+    "title": "Han dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Han-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-tonga-history",
+    "kind": "reference",
+    "title": "Tonga: History",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Tonga/History",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-holy-roman-empire",
+    "kind": "reference",
+    "title": "Holy Roman Empire",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Holy-Roman-Empire",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-huari",
+    "kind": "reference",
+    "title": "Huari",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Huari",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-inca",
+    "kind": "reference",
+    "title": "Inca",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Inca",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-joseon-dynasty",
+    "kind": "reference",
+    "title": "Joseon dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Joseon-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-kyivan-rus",
+    "kind": "reference",
+    "title": "Kyivan Rus",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Kyivan-Rus",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-lapita-culture",
+    "kind": "reference",
+    "title": "Lapita culture",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Lapita-culture",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-mamluk-dynasty-egypt-syria",
+    "kind": "reference",
+    "title": "Mamluk dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Mamluk-dynasty-Egypt-Syria",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-mauryan-empire",
+    "kind": "reference",
+    "title": "Mauryan empire",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Mauryan-Empire",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-maya-people",
+    "kind": "reference",
+    "title": "Maya",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Maya-people",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-meiji-restoration",
+    "kind": "reference",
+    "title": "Meiji Restoration",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/event/Meiji-Restoration",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-meroe",
+    "kind": "reference",
+    "title": "Meroe",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Meroe",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-ming-dynasty-chinese-history",
+    "kind": "reference",
+    "title": "Ming dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Ming-dynasty-Chinese-history",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-mongol-empire",
+    "kind": "reference",
+    "title": "Mongol empire",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Mongol-empire",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-mughal-dynasty",
+    "kind": "reference",
+    "title": "Mughal dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Mughal-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-mycenaean-civilization",
+    "kind": "reference",
+    "title": "Mycenaean civilization",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Mycenaean-civilization",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-olmec",
+    "kind": "reference",
+    "title": "Olmec",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Olmec",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-ottoman-empire",
+    "kind": "reference",
+    "title": "Ottoman Empire",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Ottoman-Empire",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-pachacuti-inca-yupanqui",
+    "kind": "reference",
+    "title": "Pachacuti Inca Yupanqui",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Pachacuti-Inca-Yupanqui",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-parthia",
+    "kind": "reference",
+    "title": "Parthia",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Parthia",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-phoenicia",
+    "kind": "reference",
+    "title": "Phoenicia",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Phoenicia",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-qin-dynasty",
+    "kind": "reference",
+    "title": "Qin dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Qin-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-qing-dynasty",
+    "kind": "reference",
+    "title": "Qing dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Qing-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-safavid-dynasty",
+    "kind": "reference",
+    "title": "Safavid dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Safavid-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-sasanian-dynasty",
+    "kind": "reference",
+    "title": "Sasanian dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Sasanian-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-songhai-empire",
+    "kind": "reference",
+    "title": "Songhai empire",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Songhai-empire",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-sui-dynasty",
+    "kind": "reference",
+    "title": "Sui dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Sui-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-tang-dynasty",
+    "kind": "reference",
+    "title": "Tang dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Tang-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-tenochtitlan",
+    "kind": "reference",
+    "title": "Tenochtitlan",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Tenochtitlan",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-three-kingdoms-period",
+    "kind": "reference",
+    "title": "Three Kingdoms period",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Three-Kingdoms-period",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-tiwanaku",
+    "kind": "reference",
+    "title": "Tiwanaku",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Tiwanaku",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-umayyad-dynasty-islamic-history",
+    "kind": "reference",
+    "title": "Umayyad dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-viking-people",
+    "kind": "reference",
+    "title": "Viking",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Viking-people",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-yuan-dynasty",
+    "kind": "reference",
+    "title": "Yuan dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Yuan-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-zhou-dynasty",
+    "kind": "reference",
+    "title": "Zhou dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Zhou-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-shang-dynasty",
+    "kind": "reference",
+    "title": "Shang dynasty",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Shang-dynasty",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
   }
 ]

@@ -1,0 +1,2296 @@
+[
+  {
+    "id": "zhou",
+    "continent": "asia",
+    "name": {
+      "en": "Zhou",
+      "ar": "سلالة تشو",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -1046
+    },
+    "end": {
+      "year": -256
+    },
+    "parent": null,
+    "polity_ids": [
+      "zhou-dynasty",
+      "eastern-zhou"
+    ],
+    "summary": {
+      "en": "Chinese dynasty after the Shang.",
+      "ar": "سلالة صينية خلفت سلالة شانغ.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-zhou-dynasty",
+        "locator": null,
+        "quote": "The most recent findings have placed the outright start of the dynasty at 1046 bce."
+      },
+      {
+        "source_id": "britannica-han-dynasty",
+        "locator": null,
+        "quote": "after the Zhou dynasty (1046–256 bce)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-zhou-dynasty",
+      "britannica-han-dynasty"
+    ]
+  },
+  {
+    "id": "qin",
+    "continent": "asia",
+    "name": {
+      "en": "Qin",
+      "ar": "سلالة تشين",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -221
+    },
+    "end": {
+      "year": -207
+    },
+    "parent": null,
+    "polity_ids": [
+      "qin-dynasty"
+    ],
+    "summary": {
+      "en": "The first imperial dynasty of China, from which the name China is derived.",
+      "ar": "أول سلالة إمبراطورية في الصين، ومنها اشتُق اسم الصين.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-qin-dynasty",
+        "locator": null,
+        "quote": "The Qin—which lasted only from 221 to 207 bce but from which the name China is derived"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-qin-dynasty"
+    ]
+  },
+  {
+    "id": "han",
+    "continent": "asia",
+    "name": {
+      "en": "Han",
+      "ar": "سلالة هان",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -206
+    },
+    "end": {
+      "year": 220
+    },
+    "parent": null,
+    "polity_ids": [
+      "han-dynasty"
+    ],
+    "summary": {
+      "en": "The second great imperial dynasty of China.",
+      "ar": "ثاني السلالات الإمبراطورية الكبرى في الصين.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-han-dynasty",
+        "locator": null,
+        "quote": "Han dynasty, the second great imperial dynasty of China (206 bce–220 ce)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-han-dynasty"
+    ]
+  },
+  {
+    "id": "sui",
+    "continent": "asia",
+    "name": {
+      "en": "Sui",
+      "ar": "سلالة سوي",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 581
+    },
+    "end": {
+      "year": 618
+    },
+    "parent": null,
+    "polity_ids": [
+      "sui-dynasty"
+    ],
+    "summary": {
+      "en": "Short-lived dynasty that reunified China.",
+      "ar": "سلالة قصيرة العمر أعادت توحيد الصين.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-sui-dynasty",
+        "locator": null,
+        "quote": "Sui dynasty, (581–618 ce), short-lived Chinese dynasty that unified the country after four centuries of fragmentation"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-sui-dynasty"
+    ]
+  },
+  {
+    "id": "tang",
+    "continent": "asia",
+    "name": {
+      "en": "Tang",
+      "ar": "سلالة تانغ",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 618
+    },
+    "end": {
+      "year": 907
+    },
+    "parent": null,
+    "polity_ids": [
+      "tang-dynasty"
+    ],
+    "summary": {
+      "en": "Chinese dynasty that succeeded the Sui.",
+      "ar": "سلالة صينية خلفت سلالة سوي.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-tang-dynasty",
+        "locator": null,
+        "quote": "Tang dynasty, (618–907 ce), Chinese dynasty that succeeded the short-lived Sui dynasty (581–618)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-tang-dynasty"
+    ]
+  },
+  {
+    "id": "mongol-yuan",
+    "continent": "asia",
+    "name": {
+      "en": "Mongol Empire and Yuan",
+      "ar": "الإمبراطورية المغولية وسلالة يوان",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1206,
+      "latest": 1271
+    },
+    "end": {
+      "year": 1368
+    },
+    "parent": null,
+    "polity_ids": [
+      "mongol-empire",
+      "yuan-dynasty"
+    ],
+    "summary": {
+      "en": "The Mongol empire founded by Genghis Khan, renamed the Yuan dynasty in China.",
+      "ar": "الإمبراطورية المغولية التي أسسها جنكيز خان، وسُمّيت في الصين سلالة يوان.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Starts as a range: 1206, the Mongol empire; 1271, the name Yuan.",
+      "ar": "البداية مدى: ١٢٠٦ للإمبراطورية المغولية، و١٢٧١ لاسم يوان.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-mongol-empire",
+        "locator": null,
+        "quote": "Mongol empire, empire founded by Genghis Khan in 1206."
+      },
+      {
+        "source_id": "britannica-yuan-dynasty",
+        "locator": null,
+        "quote": "The Mongol dynasty, which had been renamed the Yuan in 1271"
+      },
+      {
+        "source_id": "britannica-ming-dynasty-chinese-history",
+        "locator": null,
+        "quote": "succeeded the Yuan (Mongol) dynasty (1206–1368)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-mongol-empire",
+      "britannica-yuan-dynasty",
+      "britannica-ming-dynasty-chinese-history"
+    ]
+  },
+  {
+    "id": "ming",
+    "continent": "asia",
+    "name": {
+      "en": "Ming",
+      "ar": "سلالة مينغ",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1368
+    },
+    "end": {
+      "year": 1644
+    },
+    "parent": null,
+    "polity_ids": [
+      "ming-dynasty"
+    ],
+    "summary": {
+      "en": "Native Chinese rule between the Mongol and Manchu eras.",
+      "ar": "حكم صيني أصيل بين العهدين المغولي والمانشوري.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-ming-dynasty-chinese-history",
+        "locator": null,
+        "quote": "Ming dynasty, Chinese dynasty that lasted from 1368 to 1644"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-ming-dynasty-chinese-history"
+    ]
+  },
+  {
+    "id": "qing",
+    "continent": "asia",
+    "name": {
+      "en": "Qing",
+      "ar": "سلالة تشينغ",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1644
+    },
+    "end": {
+      "year": 1912,
+      "earliest": 1911
+    },
+    "parent": null,
+    "polity_ids": [
+      "qing-dynasty"
+    ],
+    "summary": {
+      "en": "The last imperial dynasty of China.",
+      "ar": "آخر السلالات الإمبراطورية في الصين.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-qing-dynasty",
+        "locator": null,
+        "quote": "Qing dynasty, the last of the imperial dynasties of China, spanning the years 1644 to 1911/12."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-qing-dynasty"
+    ]
+  },
+  {
+    "id": "maurya",
+    "continent": "asia",
+    "name": {
+      "en": "Mauryan Empire",
+      "ar": "الإمبراطورية الماورية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -321
+    },
+    "end": {
+      "year": -185
+    },
+    "parent": null,
+    "polity_ids": [
+      "maurya-empire"
+    ],
+    "summary": {
+      "en": "The first empire to encompass most of the Indian subcontinent.",
+      "ar": "أول إمبراطورية ضمّت معظم شبه القارة الهندية.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-mauryan-empire",
+        "locator": null,
+        "quote": "It lasted from about 321 to 185 bce and was the first empire to encompass most of the Indian subcontinent."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-mauryan-empire"
+    ]
+  },
+  {
+    "id": "gupta",
+    "continent": "asia",
+    "name": {
+      "en": "Gupta",
+      "ar": "سلالة غوبتا",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 301,
+      "latest": 333
+    },
+    "end": {
+      "year": 566,
+      "earliest": 534
+    },
+    "parent": null,
+    "polity_ids": [
+      "gupta-empire"
+    ],
+    "summary": {
+      "en": "Dynasty of northern and parts of central and western India.",
+      "ar": "سلالة حكمت شمال الهند وأجزاء من وسطها وغربها.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Given in centuries: early 4th to mid-6th century.",
+      "ar": "مذكورة بالقرون: من أوائل القرن الرابع إلى منتصف السادس.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-gupta-dynasty",
+        "locator": null,
+        "quote": "dynasty that ruled over northern and parts of central and western India from the early 4th to the mid-6th century ce."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-gupta-dynasty"
+    ]
+  },
+  {
+    "id": "delhi-sultanate",
+    "continent": "asia",
+    "name": {
+      "en": "Delhi Sultanate",
+      "ar": "سلطنة دلهي",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1206
+    },
+    "end": {
+      "year": 1526
+    },
+    "parent": null,
+    "polity_ids": [
+      "mamluk-dynasty",
+      "khalji-dynasty",
+      "tughlaq-dynasty",
+      "sayyid-dynasty",
+      "lodi-dynasty"
+    ],
+    "summary": {
+      "en": "Principal Muslim sultanate of north India.",
+      "ar": "السلطنة المسلمة الرئيسة في شمال الهند.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-delhi-sultanate",
+        "locator": null,
+        "quote": "Delhi sultanate, principal Muslim sultanate in north India from the 13th to the 16th century."
+      },
+      {
+        "source_id": "britannica-delhi-sultanate",
+        "locator": null,
+        "quote": "until the Mughal leader Babur destroyed it at the First Battle of Panipat on April 21, 1526."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-delhi-sultanate"
+    ]
+  },
+  {
+    "id": "mughal",
+    "continent": "asia",
+    "name": {
+      "en": "Mughal Empire",
+      "ar": "الإمبراطورية المغولية الهندية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1526
+    },
+    "end": {
+      "year": 1857
+    },
+    "parent": null,
+    "polity_ids": [
+      "mughal-empire"
+    ],
+    "summary": {
+      "en": "Muslim dynasty of India founded by Babur.",
+      "ar": "سلالة مسلمة في الهند أسسها بابر.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-mughal-dynasty",
+        "locator": null,
+        "quote": "The Mughal dynasty was founded by a Chagatai Turkic prince named Babur (reigned 1526–30)"
+      },
+      {
+        "source_id": "britannica-mughal-dynasty",
+        "locator": null,
+        "quote": "The Mughal state endured (at least in name) until 1857"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-mughal-dynasty"
+    ]
+  },
+  {
+    "id": "achaemenid",
+    "continent": "asia",
+    "name": {
+      "en": "Achaemenid Empire",
+      "ar": "الإمبراطورية الأخمينية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -559
+    },
+    "end": {
+      "year": -330
+    },
+    "parent": null,
+    "polity_ids": [
+      "achaemenid-empire"
+    ],
+    "summary": {
+      "en": "Ancient Iranian empire of the Persian kings.",
+      "ar": "إمبراطورية إيرانية قديمة حكمها ملوك فرس.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-achaemenian-empire",
+        "locator": null,
+        "quote": "Achaemenid Empire, (559–330 bce), ancient Iranian empire"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-achaemenian-empire"
+    ]
+  },
+  {
+    "id": "parthian",
+    "continent": "asia",
+    "name": {
+      "en": "Parthian Empire",
+      "ar": "الإمبراطورية البارثية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -247
+    },
+    "end": {
+      "year": 224
+    },
+    "parent": null,
+    "polity_ids": [
+      "parthian-empire"
+    ],
+    "summary": {
+      "en": "Iranian empire ended by the Sasanians.",
+      "ar": "إمبراطورية إيرانية أنهاها الساسانيون.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-parthia",
+        "locator": null,
+        "quote": "The term is also used in reference to the Parthian empire (247 bce–224 ce)."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-parthia"
+    ]
+  },
+  {
+    "id": "sasanian",
+    "continent": "asia",
+    "name": {
+      "en": "Sasanian Empire",
+      "ar": "الإمبراطورية الساسانية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 224
+    },
+    "end": {
+      "year": 651
+    },
+    "parent": null,
+    "polity_ids": [
+      "sasanian-empire"
+    ],
+    "summary": {
+      "en": "Iranian dynasty brought down by the Arab conquest.",
+      "ar": "سلالة إيرانية أسقطها الفتح العربي.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-sasanian-dynasty",
+        "locator": null,
+        "quote": "Sasanian dynasty, ancient Iranian dynasty that ruled an empire (224–651 ce)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-sasanian-dynasty"
+    ]
+  },
+  {
+    "id": "khmer",
+    "continent": "asia",
+    "name": {
+      "en": "Khmer Empire",
+      "ar": "إمبراطورية الخمير",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 801,
+      "latest": 900
+    },
+    "end": {
+      "year": 1431
+    },
+    "parent": null,
+    "polity_ids": [
+      "khmer-empire"
+    ],
+    "summary": {
+      "en": "Classical Cambodian kingdom ruled from Angkor.",
+      "ar": "المملكة الكمبودية الكلاسيكية وعاصمتها أنغكور.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-angkor",
+        "locator": null,
+        "quote": "It was the capital of the Khmer (Cambodian) empire from the 9th to the 15th century"
+      },
+      {
+        "source_id": "britannica-angkor",
+        "locator": null,
+        "quote": "captured and sacked Angkor in 1431"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-angkor"
+    ]
+  },
+  {
+    "id": "korea-three-kingdoms",
+    "continent": "asia",
+    "name": {
+      "en": "Three Kingdoms of Korea",
+      "ar": "الممالك الكورية الثلاث",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -57
+    },
+    "end": {
+      "year": 668
+    },
+    "parent": null,
+    "polity_ids": [
+      "goguryeo",
+      "baekje",
+      "silla"
+    ],
+    "summary": {
+      "en": "Silla, Goguryeo and Baekje.",
+      "ar": "سيلا وغوغوريو وبيكتشي.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "The founding dates come from legend.",
+      "ar": "تواريخ التأسيس مأخوذة من الأساطير.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-three-kingdoms-period",
+        "locator": null,
+        "quote": "the period (from c. 57 bce to 668 ce) when the country was divided into the kingdoms of Silla, Goguryeo, and Baekje."
+      },
+      {
+        "source_id": "britannica-three-kingdoms-period",
+        "locator": null,
+        "quote": "According to legends, Goguryeo was founded by Chumo in 37 bce, Baekje by Onjo in 18 bce, and Silla by Pak Hyeokgeose in 57 bce."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "low",
+    "source_ids": [
+      "britannica-three-kingdoms-period"
+    ]
+  },
+  {
+    "id": "goryeo",
+    "continent": "asia",
+    "name": {
+      "en": "Goryeo",
+      "ar": "مملكة غوريو",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 918,
+      "latest": 935
+    },
+    "end": {
+      "year": 1392
+    },
+    "parent": null,
+    "polity_ids": [
+      "goryeo"
+    ],
+    "summary": {
+      "en": "Dynasty that ruled the Korean peninsula.",
+      "ar": "سلالة حكمت شبه الجزيرة الكورية.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-goryeo-dynasty",
+        "locator": null,
+        "quote": "dynasty that ruled the Korean peninsula as the Goryeo kingdom from 935 to 1392 ce."
+      },
+      {
+        "source_id": "britannica-goryeo-dynasty",
+        "locator": null,
+        "quote": "Wang Kon, who in 918 overthrew the state of Later Goguryeo"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-goryeo-dynasty"
+    ]
+  },
+  {
+    "id": "joseon",
+    "continent": "asia",
+    "name": {
+      "en": "Joseon",
+      "ar": "مملكة جوسون",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1392
+    },
+    "end": {
+      "year": 1910
+    },
+    "parent": null,
+    "polity_ids": [
+      "joseon"
+    ],
+    "summary": {
+      "en": "The last and longest-lived dynasty of Korea.",
+      "ar": "آخر سلالات كوريا وأطولها عمراً.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-joseon-dynasty",
+        "locator": null,
+        "quote": "Joseon dynasty, the last and longest-lived imperial dynasty (1392–1910) of Korea."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-joseon-dynasty"
+    ]
+  },
+  {
+    "id": "modern-japan",
+    "continent": "asia",
+    "name": {
+      "en": "Japan since the Meiji Restoration",
+      "ar": "اليابان منذ إصلاح ميجي",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1868
+    },
+    "end": null,
+    "parent": null,
+    "polity_ids": [
+      "empire-of-japan",
+      "japan"
+    ],
+    "summary": {
+      "en": "Imperial rule restored in 1868.",
+      "ar": "عودة الحكم الإمبراطوري سنة ١٨٦٨.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-meiji-restoration",
+        "locator": null,
+        "quote": "Meiji Restoration, in Japanese history, the political revolution in 1868 that brought about the final demise of the Tokugawa shogunate"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-meiji-restoration"
+    ]
+  },
+  {
+    "id": "phoenicia",
+    "continent": "west-asia",
+    "name": {
+      "en": "Phoenicia",
+      "ar": "فينيقيا",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -1500,
+      "latest": -1401
+    },
+    "end": {
+      "year": -64
+    },
+    "parent": null,
+    "polity_ids": [
+      "phoenicia"
+    ],
+    "summary": {
+      "en": "Coastal region of merchants and colonizers (modern Lebanon).",
+      "ar": "إقليم ساحلي من التجار والمستوطنين (لبنان اليوم).",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Start: the Amarna Letters (15th century BCE) name the region Canaan. End: made part of the Roman province of Syria.",
+      "ar": "البداية: رسائل العمارنة (القرن ١٥ ق.م) تسمي الإقليم كنعان. النهاية: ضمّه إلى ولاية سوريا الرومانية.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-phoenicia",
+        "locator": null,
+        "quote": "The Amarna Letters, addressed to the Egyptian court in the 15th century bce by Phoenician and other rulers in their vicinity, make reference to “Canaan”"
+      },
+      {
+        "source_id": "britannica-phoenicia",
+        "locator": null,
+        "quote": "The region was later taken by Alexander the Great and in 64 bce was incorporated into the Roman province of Syria"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "low",
+    "source_ids": [
+      "britannica-phoenicia"
+    ]
+  },
+  {
+    "id": "rashidun",
+    "continent": "west-asia",
+    "name": {
+      "en": "Rashidun Caliphate",
+      "ar": "الخلافة الراشدة",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 632
+    },
+    "end": {
+      "year": 661
+    },
+    "parent": null,
+    "polity_ids": [
+      "rashidun-caliphate"
+    ],
+    "summary": {
+      "en": "The caliphate after the death of the Prophet Muhammad.",
+      "ar": "الخلافة بعد وفاة النبي محمد.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-caliphate",
+        "locator": null,
+        "quote": "in the centuries following the death (632 ce) of the Prophet Muhammad."
+      },
+      {
+        "source_id": "britannica-umayyad-dynasty-islamic-history",
+        "locator": null,
+        "quote": "the first great Muslim dynasty to rule the empire of the caliphate (661–750 ce)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-caliphate",
+      "britannica-umayyad-dynasty-islamic-history"
+    ]
+  },
+  {
+    "id": "umayyad",
+    "continent": "west-asia",
+    "name": {
+      "en": "Umayyad Caliphate",
+      "ar": "الخلافة الأموية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 661
+    },
+    "end": {
+      "year": 750
+    },
+    "parent": null,
+    "polity_ids": [
+      "umayyad-caliphate"
+    ],
+    "summary": {
+      "en": "The first great Muslim dynasty of the caliphate.",
+      "ar": "أولى السلالات المسلمة الكبرى في الخلافة.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-umayyad-dynasty-islamic-history",
+        "locator": null,
+        "quote": "Umayyad dynasty, the first great Muslim dynasty to rule the empire of the caliphate (661–750 ce)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-umayyad-dynasty-islamic-history"
+    ]
+  },
+  {
+    "id": "abbasid",
+    "continent": "west-asia",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الخلافة العباسية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 750
+    },
+    "end": {
+      "year": 1258
+    },
+    "parent": null,
+    "polity_ids": [
+      "abbasid-caliphate"
+    ],
+    "summary": {
+      "en": "Caliphate ended by the Mongol invasion.",
+      "ar": "خلافة أنهاها الغزو المغولي.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-abbasid-caliphate",
+        "locator": null,
+        "quote": "It overthrew the Umayyad caliphate in 750 ce and reigned as the Abbasid caliphate until it was destroyed by the Mongol invasion in 1258."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-abbasid-caliphate"
+    ]
+  },
+  {
+    "id": "ottoman",
+    "continent": "west-asia",
+    "name": {
+      "en": "Ottoman Empire",
+      "ar": "الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1300
+    },
+    "end": {
+      "year": 1922
+    },
+    "parent": null,
+    "polity_ids": [
+      "ottoman-empire"
+    ],
+    "summary": {
+      "en": "Empire founded by Osman I.",
+      "ar": "إمبراطورية أسسها عثمان الأول.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Founded \"about 1300\".",
+      "ar": "تأسست \"نحو سنة ١٣٠٠\".",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-ottoman-empire",
+        "locator": null,
+        "quote": "the nomadic Turkmen chief who founded both the dynasty and the empire about 1300."
+      },
+      {
+        "source_id": "britannica-ottoman-empire",
+        "locator": null,
+        "quote": "came to an end only in 1922"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-ottoman-empire"
+    ]
+  },
+  {
+    "id": "fatimid",
+    "continent": "west-asia",
+    "name": {
+      "en": "Fatimid Caliphate",
+      "ar": "الخلافة الفاطمية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 909
+    },
+    "end": {
+      "year": 1171
+    },
+    "parent": null,
+    "polity_ids": [
+      "fatimid-caliphate"
+    ],
+    "summary": {
+      "en": "Dynasty of North Africa and then the Middle East.",
+      "ar": "سلالة حكمت شمال أفريقيا ثم المشرق.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-fatimid-dynasty",
+        "locator": null,
+        "quote": "empire in North Africa and subsequently in the Middle East from 909 to 1171 ce"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-fatimid-dynasty"
+    ]
+  },
+  {
+    "id": "ayyubid",
+    "continent": "west-asia",
+    "name": {
+      "en": "Ayyubid Sultanate",
+      "ar": "الدولة الأيوبية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1169
+    },
+    "end": {
+      "year": 1260,
+      "earliest": 1250
+    },
+    "parent": null,
+    "polity_ids": [
+      "ayyubid-sultanate"
+    ],
+    "summary": {
+      "en": "Dynasty founded by Saladin in Egypt.",
+      "ar": "سلالة أسسها صلاح الدين في مصر.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Ended in Egypt in 1250; in parts of Syria until 1260.",
+      "ar": "انتهت في مصر سنة ١٢٥٠، وفي أجزاء من الشام سنة ١٢٦٠.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-mamluk-dynasty-egypt-syria",
+        "locator": null,
+        "quote": "The Kurdish general Saladin, who gained control of Egypt in 1169"
+      },
+      {
+        "source_id": "britannica-ayyubid-dynasty",
+        "locator": null,
+        "quote": "the dynasty persisted in some areas of Syria until 1260"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-mamluk-dynasty-egypt-syria",
+      "britannica-ayyubid-dynasty"
+    ]
+  },
+  {
+    "id": "mamluk",
+    "continent": "west-asia",
+    "name": {
+      "en": "Mamluk Sultanate",
+      "ar": "دولة المماليك",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1250
+    },
+    "end": {
+      "year": 1517
+    },
+    "parent": null,
+    "polity_ids": [
+      "mamluk-sultanate"
+    ],
+    "summary": {
+      "en": "Dynasty that ruled Egypt and Syria.",
+      "ar": "سلالة حكمت مصر والشام.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-mamluk-dynasty-egypt-syria",
+        "locator": null,
+        "quote": "which ruled Egypt and Syria from 1250 to 1517"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-mamluk-dynasty-egypt-syria"
+    ]
+  },
+  {
+    "id": "safavid",
+    "continent": "west-asia",
+    "name": {
+      "en": "Safavid dynasty",
+      "ar": "الدولة الصفوية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1501
+    },
+    "end": {
+      "year": 1736
+    },
+    "parent": null,
+    "polity_ids": [
+      "safavid-dynasty"
+    ],
+    "summary": {
+      "en": "Ruling dynasty of Iran.",
+      "ar": "السلالة الحاكمة في إيران.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-safavid-dynasty",
+        "locator": null,
+        "quote": "Safavid dynasty, (1501–1736), ruling dynasty of Iran"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-safavid-dynasty"
+    ]
+  },
+  {
+    "id": "kush-meroe",
+    "continent": "africa",
+    "name": {
+      "en": "Kush (Napata and Meroë)",
+      "ar": "مملكة كوش (نبتة ومروي)",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -750
+    },
+    "end": {
+      "year": 400,
+      "earliest": 301
+    },
+    "parent": null,
+    "polity_ids": [
+      "kingdom-of-kush"
+    ],
+    "summary": {
+      "en": "Nubian kingdom on the Nile, with its centre at Meroë.",
+      "ar": "مملكة نوبية على النيل مركزها مروي.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Start: Meroë as a centre of Kush (about 750 BCE). End: conquered by Aksum in the 4th century CE.",
+      "ar": "البداية: مروي مركزاً لكوش (نحو ٧٥٠ ق.م). النهاية: فتحتها أكسوم في القرن الرابع الميلادي.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-meroe",
+        "locator": null,
+        "quote": "Meroe was the southern administrative centre for the kingdom of Cush, beginning about 750 bce"
+      },
+      {
+        "source_id": "britannica-aksum-ancient-kingdom-africa",
+        "locator": null,
+        "quote": "Aksum eventually conquered Meroe in the 4th century"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-meroe",
+      "britannica-aksum-ancient-kingdom-africa"
+    ]
+  },
+  {
+    "id": "carthage",
+    "continent": "africa",
+    "name": {
+      "en": "Carthage",
+      "ar": "قرطاج",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -814
+    },
+    "end": {
+      "year": -146
+    },
+    "parent": null,
+    "polity_ids": [
+      "carthage"
+    ],
+    "summary": {
+      "en": "Phoenician city of North Africa.",
+      "ar": "مدينة فينيقية في شمال أفريقيا.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "The founding date is traditional.",
+      "ar": "تاريخ التأسيس تقليدي.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-carthage-ancient-city-tunisia",
+        "locator": null,
+        "quote": "According to tradition, Carthage was founded by the Phoenicians of Tyre in 814 bce"
+      },
+      {
+        "source_id": "britannica-carthage-ancient-city-tunisia",
+        "locator": null,
+        "quote": "The traditional date of the foundation of Carthage as 814 bce was probably exaggerated by the Carthaginians themselves"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-carthage-ancient-city-tunisia"
+    ]
+  },
+  {
+    "id": "ghana-empire",
+    "continent": "africa",
+    "name": {
+      "en": "Ghana Empire",
+      "ar": "إمبراطورية غانا",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 601,
+      "latest": 700
+    },
+    "end": {
+      "year": 1300,
+      "earliest": 1201
+    },
+    "parent": null,
+    "polity_ids": [
+      "ghana-empire"
+    ],
+    "summary": {
+      "en": "First of the great medieval trading empires of western Africa.",
+      "ar": "أولى الإمبراطوريات التجارية الكبرى في غرب أفريقيا في العصور الوسطى.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Flourished 7th–13th century; an unconfirmed tradition places its origins in the 4th century.",
+      "ar": "ازدهرت من القرن السابع إلى الثالث عشر؛ وتعيد رواية غير مؤكدة أصولها إلى القرن الرابع.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-ghana-historical-west-african-empire",
+        "locator": null,
+        "quote": "Ghana, first of the great medieval trading empires of western Africa (fl. 7th–13th century)."
+      },
+      {
+        "source_id": "britannica-ghana-historical-west-african-empire",
+        "locator": null,
+        "quote": "An unconfirmed tradition dates the origins of the kingdom to the 4th century ce."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "low",
+    "source_ids": [
+      "britannica-ghana-historical-west-african-empire"
+    ]
+  },
+  {
+    "id": "songhai",
+    "continent": "africa",
+    "name": {
+      "en": "Songhai Empire",
+      "ar": "إمبراطورية سونغاي",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1401,
+      "latest": 1500
+    },
+    "end": {
+      "year": 1600,
+      "earliest": 1501
+    },
+    "parent": null,
+    "polity_ids": [
+      "songhai-empire"
+    ],
+    "summary": {
+      "en": "Trading state on the middle Niger.",
+      "ar": "دولة تجارية على النيجر الأوسط.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-songhai-empire",
+        "locator": null,
+        "quote": "Songhai empire, great trading state of West Africa (flourished 15th–16th century)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-songhai-empire"
+    ]
+  },
+  {
+    "id": "great-zimbabwe",
+    "continent": "africa",
+    "name": {
+      "en": "Great Zimbabwe",
+      "ar": "زيمبابوي العظمى",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1001,
+      "latest": 1100
+    },
+    "end": {
+      "year": 1500,
+      "earliest": 1401
+    },
+    "parent": null,
+    "polity_ids": [],
+    "summary": {
+      "en": "Heart of a trading empire based on cattle, crops and gold.",
+      "ar": "قلب إمبراطورية تجارية قامت على الماشية والزراعة والذهب.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-great-zimbabwe",
+        "locator": null,
+        "quote": "Great Zimbabwe was the heart of a thriving trading empire from the 11th to the 15th centuries."
+      },
+      {
+        "source_id": "britannica-great-zimbabwe",
+        "locator": null,
+        "quote": "Great Zimbabwe was largely abandoned during the 15th century."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-great-zimbabwe"
+    ]
+  },
+  {
+    "id": "mycenaean",
+    "continent": "europe",
+    "name": {
+      "en": "Mycenaean civilization",
+      "ar": "الحضارة الميسينية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -1400
+    },
+    "end": {
+      "year": -1100
+    },
+    "parent": null,
+    "polity_ids": [
+      "mycenaean-greece"
+    ],
+    "summary": {
+      "en": "Bronze Age Greek civilization, heir of Minoan Crete.",
+      "ar": "حضارة يونانية من العصر البرونزي ورثت كريت المينوية.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-mycenaean-civilization",
+        "locator": null,
+        "quote": "the Mycenaean civilization of about 1400–1100 bce, which itself was the heir of the pre-Hellenic civilization of Minoan Crete."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-mycenaean-civilization"
+    ]
+  },
+  {
+    "id": "rome",
+    "continent": "europe",
+    "name": {
+      "en": "Rome",
+      "ar": "روما",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -753
+    },
+    "end": {
+      "year": 500,
+      "earliest": 401
+    },
+    "parent": null,
+    "polity_ids": [
+      "roman-kingdom",
+      "roman-republic",
+      "roman-empire"
+    ],
+    "summary": {
+      "en": "From the founding of the city to the end of the Western Empire.",
+      "ar": "من تأسيس المدينة إلى نهاية الإمبراطورية الغربية.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "753 BCE is the traditional founding date; the end of the West is given as the 5th century CE.",
+      "ar": "سنة ٧٥٣ ق.م تاريخ التأسيس التقليدي، ونهاية الغرب مذكورة بالقرن الخامس الميلادي.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-ancient-rome",
+        "locator": null,
+        "quote": "the regal period, which began in 753 bc"
+      },
+      {
+        "source_id": "britannica-ancient-rome",
+        "locator": null,
+        "quote": "the final eclipse of the Empire of the West in the 5th century ad."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-ancient-rome"
+    ]
+  },
+  {
+    "id": "byzantine",
+    "continent": "europe",
+    "name": {
+      "en": "Byzantine Empire",
+      "ar": "الإمبراطورية البيزنطية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 330
+    },
+    "end": {
+      "year": 1453
+    },
+    "parent": null,
+    "polity_ids": [
+      "eastern-roman-empire",
+      "byzantine-empire"
+    ],
+    "summary": {
+      "en": "The eastern half of the Roman Empire, centred on Constantinople.",
+      "ar": "النصف الشرقي من الإمبراطورية الرومانية، ومركزه القسطنطينية.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Starts with Constantinople as the \"new Rome\" (330).",
+      "ar": "يبدأ بالقسطنطينية \"روما الجديدة\" (٣٣٠).",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-byzantine-empire",
+        "locator": null,
+        "quote": "Refounded as the “new Rome” by the emperor Constantine I in 330"
+      },
+      {
+        "source_id": "britannica-byzantine-empire",
+        "locator": null,
+        "quote": "finally fell to Ottoman Turkish onslaughts in 1453."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-byzantine-empire"
+    ]
+  },
+  {
+    "id": "holy-roman-empire",
+    "continent": "europe",
+    "name": {
+      "en": "Holy Roman Empire",
+      "ar": "الإمبراطورية الرومانية المقدسة",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 800
+    },
+    "end": {
+      "year": 1806
+    },
+    "parent": null,
+    "polity_ids": [
+      "kingdom-of-the-franks",
+      "east-franks",
+      "holy-roman-empire",
+      "holy-roman-empire-minor-states"
+    ],
+    "summary": {
+      "en": "From Charlemagne's coronation to Francis II's abdication.",
+      "ar": "من تتويج شارلمان إلى تنازل فرانسيس الثاني.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-holy-roman-empire",
+        "locator": null,
+        "quote": "The Holy Roman Empire existed for over a millennium from 800 to 1806."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-holy-roman-empire"
+    ]
+  },
+  {
+    "id": "vikings",
+    "continent": "europe",
+    "name": {
+      "en": "Viking Age",
+      "ar": "عصر الفايكنغ",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 793
+    },
+    "end": {
+      "year": 1100,
+      "earliest": 1001
+    },
+    "parent": null,
+    "polity_ids": [],
+    "summary": {
+      "en": "Scandinavian seafarers who raided and colonized wide areas of Europe.",
+      "ar": "بحارة إسكندنافيون أغاروا على مناطق واسعة من أوروبا واستوطنوها.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Starts with the raid on Lindisfarne (793); Britannica gives the 9th to the 11th century.",
+      "ar": "يبدأ بالغارة على ليندسفارن (٧٩٣)؛ وتذكر بريتانيكا القرون من التاسع إلى الحادي عشر.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-viking-people",
+        "locator": null,
+        "quote": "the raid on the monastery of Lindisfarne [Holy Island] in 793"
+      },
+      {
+        "source_id": "britannica-viking-people",
+        "locator": null,
+        "quote": "raided and colonized wide areas of Europe from the 9th to the 11th century"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-viking-people"
+    ]
+  },
+  {
+    "id": "kyivan-rus",
+    "continent": "europe",
+    "name": {
+      "en": "Kyivan Rus",
+      "ar": "روس الكييفية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 882
+    },
+    "end": {
+      "year": 1300,
+      "earliest": 1201
+    },
+    "parent": null,
+    "polity_ids": [
+      "kievan-rus"
+    ],
+    "summary": {
+      "en": "The first East Slavic state.",
+      "ar": "أول دولة سلافية شرقية.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Ended by the Mongol conquest in the 13th century.",
+      "ar": "أنهاها الغزو المغولي في القرن الثالث عشر.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-kyivan-rus",
+        "locator": null,
+        "quote": "In 882 he seized Smolensk and Kyiv, and the latter city, owing to its strategic location on the Dnieper River, became the capital of Kyivan Rus."
+      },
+      {
+        "source_id": "britannica-kyivan-rus",
+        "locator": null,
+        "quote": "the 13th-century Mongol conquest decisively ended Kyiv’s power."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-kyivan-rus"
+    ]
+  },
+  {
+    "id": "olmec",
+    "continent": "americas",
+    "name": {
+      "en": "Olmec",
+      "ar": "الأولمك",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -1200
+    },
+    "end": {
+      "year": -400
+    },
+    "parent": null,
+    "polity_ids": [
+      "olmec-civilization"
+    ],
+    "summary": {
+      "en": "The first elaborate pre-Columbian civilization of Mesoamerica.",
+      "ar": "أول حضارة متطورة في أمريكا الوسطى قبل كولومبوس.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-olmec",
+        "locator": null,
+        "quote": "Olmec, the first elaborate pre-Columbian civilization of Mesoamerica (c. 1200–400 bce)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-olmec"
+    ]
+  },
+  {
+    "id": "classic-maya",
+    "continent": "americas",
+    "name": {
+      "en": "Classic Maya",
+      "ar": "المايا الكلاسيكية",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 250
+    },
+    "end": {
+      "year": 900
+    },
+    "parent": null,
+    "polity_ids": [
+      "mayan-city-states"
+    ],
+    "summary": {
+      "en": "The Classic Period of Maya culture.",
+      "ar": "العصر الكلاسيكي لحضارة المايا.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-maya-people",
+        "locator": null,
+        "quote": "The rise of the Maya began about 250 ce, and what is known to archaeologists as the Classic Period of Maya culture lasted until about 900 ce."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-maya-people"
+    ]
+  },
+  {
+    "id": "tiwanaku",
+    "continent": "americas",
+    "name": {
+      "en": "Tiwanaku",
+      "ar": "تيواناكو",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -200,
+      "latest": 200
+    },
+    "end": {
+      "year": 1000
+    },
+    "parent": null,
+    "polity_ids": [],
+    "summary": {
+      "en": "Andean centre near Lake Titicaca.",
+      "ar": "مركز أنديزي قرب بحيرة تيتيكاكا.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Scholars differ on its earliest remains.",
+      "ar": "يختلف الباحثون في تأريخ أقدم آثارها.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-tiwanaku",
+        "locator": null,
+        "quote": "Some scholars date the earliest remains found at the site to the early part of the Early Intermediate Period (c. 200 bce–200 ce)"
+      },
+      {
+        "source_id": "britannica-tiwanaku",
+        "locator": null,
+        "quote": "some construction, however, must have continued into the Middle Horizon (600–1000)"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "low",
+    "source_ids": [
+      "britannica-tiwanaku"
+    ]
+  },
+  {
+    "id": "wari",
+    "continent": "americas",
+    "name": {
+      "en": "Wari",
+      "ar": "واري",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 600
+    },
+    "end": {
+      "year": 1000
+    },
+    "parent": null,
+    "polity_ids": [],
+    "summary": {
+      "en": "Andean civilization of the central and northern highlands.",
+      "ar": "حضارة أنديزية في المرتفعات الوسطى والشمالية.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-huari",
+        "locator": null,
+        "quote": "gives its name to an Andean civilization of the central and northern highlands of the Middle Horizon (c. ad 600–1000)."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-huari"
+    ]
+  },
+  {
+    "id": "cahokia",
+    "continent": "americas",
+    "name": {
+      "en": "Cahokia (Mississippian)",
+      "ar": "كاهوكيا (ثقافة المسيسيبي)",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 950
+    },
+    "end": {
+      "year": 1350
+    },
+    "parent": null,
+    "polity_ids": [],
+    "summary": {
+      "en": "Urban centre of the Middle Mississippian culture.",
+      "ar": "مركز حضري لثقافة المسيسيبي الوسطى.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-cahokia-mounds",
+        "locator": null,
+        "quote": "Cahokia was first occupied in 700 ce and flourished for approximately four centuries (c. 950–1350)."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-cahokia-mounds"
+    ]
+  },
+  {
+    "id": "aztec",
+    "continent": "americas",
+    "name": {
+      "en": "Aztec (Tenochtitlan)",
+      "ar": "الأزتك (تينوتشتيتلان)",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1325
+    },
+    "end": {
+      "year": 1521
+    },
+    "parent": null,
+    "polity_ids": [
+      "tenochtitlan",
+      "aztec-triple-alliance"
+    ],
+    "summary": {
+      "en": "From the founding of Tenochtitlan to its destruction by the Spanish.",
+      "ar": "من تأسيس تينوتشتيتلان إلى تدميرها على يد الإسبان.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-tenochtitlan",
+        "locator": null,
+        "quote": "it was founded c. 1325 in the marshes of Lake Texcoco."
+      },
+      {
+        "source_id": "britannica-tenochtitlan",
+        "locator": null,
+        "quote": "It was destroyed by the Spanish conquistadores under Hernán Cortés in 1521."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-tenochtitlan"
+    ]
+  },
+  {
+    "id": "inca",
+    "continent": "americas",
+    "name": {
+      "en": "Inca Empire",
+      "ar": "إمبراطورية الإنكا",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1438
+    },
+    "end": {
+      "year": 1532
+    },
+    "parent": null,
+    "polity_ids": [
+      "inca-empire"
+    ],
+    "summary": {
+      "en": "Andean empire from Ecuador to central Chile.",
+      "ar": "إمبراطورية أنديزية من الإكوادور إلى وسط تشيلي.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Starts with Pachacuti's reign; ends with the Spanish conquest.",
+      "ar": "يبدأ بعهد باتشاكوتي وينتهي بالغزو الإسباني.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "britannica-pachacuti-inca-yupanqui",
+        "locator": null,
+        "quote": "was an Inca emperor (1438–71), an empire builder"
+      },
+      {
+        "source_id": "britannica-inca",
+        "locator": null,
+        "quote": "at the time of the Spanish conquest in 1532, ruled an empire"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-pachacuti-inca-yupanqui",
+      "britannica-inca"
+    ]
+  },
+  {
+    "id": "united-states",
+    "continent": "americas",
+    "name": {
+      "en": "United States",
+      "ar": "الولايات المتحدة",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 1776
+    },
+    "end": null,
+    "parent": null,
+    "polity_ids": [
+      "united-states-of-america"
+    ],
+    "summary": {
+      "en": "A country, not a civilization: shown from the Declaration of Independence.",
+      "ar": "دولة لا حضارة: تظهر منذ إعلان الاستقلال.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-declaration-of-independence",
+        "locator": null,
+        "quote": "approved by the Continental Congress on July 4, 1776"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "high",
+    "source_ids": [
+      "britannica-declaration-of-independence"
+    ]
+  },
+  {
+    "id": "aboriginal-australians",
+    "continent": "oceania",
+    "name": {
+      "en": "Aboriginal Australians",
+      "ar": "السكان الأصليون في أستراليا",
+      "ar_reviewed": false
+    },
+    "start": {
+      "ago": 65000
+    },
+    "end": null,
+    "parent": null,
+    "polity_ids": [],
+    "summary": {
+      "en": "People of Australia from at least 65,000 years ago to today.",
+      "ar": "شعوب أستراليا منذ ٦٥٬٠٠٠ سنة على الأقل حتى اليوم.",
+      "ar_reviewed": false
+    },
+    "note": {
+      "en": "Dated at Madjedbebe in northern Australia.",
+      "ar": "مؤرخة في موقع مادجيدبيبي شمال أستراليا.",
+      "ar_reviewed": false
+    },
+    "evidence": [
+      {
+        "source_id": "clarkson-2017",
+        "locator": "title",
+        "quote": "Human occupation of northern Australia by 65,000 years ago"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "clarkson-2017"
+    ]
+  },
+  {
+    "id": "lapita",
+    "continent": "oceania",
+    "name": {
+      "en": "Lapita",
+      "ar": "ثقافة لابيتا",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": -1600
+    },
+    "end": {
+      "year": -500
+    },
+    "parent": null,
+    "polity_ids": [],
+    "summary": {
+      "en": "The first settlers of Melanesia and much of Polynesia.",
+      "ar": "أوائل مستوطني ميلانيزيا ومعظم بولينيزيا.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-lapita-culture",
+        "locator": null,
+        "quote": "dating between 1600 and 500 bce."
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-lapita-culture"
+    ]
+  },
+  {
+    "id": "tonga",
+    "continent": "oceania",
+    "name": {
+      "en": "Tonga (Tuʻi Tonga, then the kingdom)",
+      "ar": "تونغا (سلالة توئي تونغا ثم المملكة)",
+      "ar_reviewed": false
+    },
+    "start": {
+      "year": 901,
+      "latest": 1000
+    },
+    "end": null,
+    "parent": null,
+    "polity_ids": [],
+    "summary": {
+      "en": "Ruled by the sacred Tuʻi Tonga line, then a unified kingdom from 1845.",
+      "ar": "حكمتها سلالة توئي تونغا المقدسة، ثم صارت مملكة موحدة منذ ١٨٤٥.",
+      "ar_reviewed": false
+    },
+    "note": null,
+    "evidence": [
+      {
+        "source_id": "britannica-tonga-history",
+        "locator": null,
+        "quote": "From at least the 10th century ce Tonga was ruled by a line of sacred kings and queens, the Tu‘i Tonga."
+      },
+      {
+        "source_id": "britannica-tonga-history",
+        "locator": null,
+        "quote": "During the king’s long reign (1845–93), Tonga became a unified and independent country"
+      }
+    ],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31",
+    "certainty": "medium",
+    "source_ids": [
+      "britannica-tonga-history"
+    ]
+  }
+]

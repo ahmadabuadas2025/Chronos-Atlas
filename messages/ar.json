@@ -1066,6 +1066,62 @@
       "ar": "رجوع",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "civ": {
+      "period": {
+        "en": "{start} to {end}",
+        "ar": "من {start} إلى {end}",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "between": {
+        "en": "between {early} and {late}",
+        "ar": "بين {early} و{late}",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "today": {
+        "en": "today",
+        "ar": "اليوم",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "states": {
+        "en": "States, in order",
+        "ar": "الدول بالترتيب",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "people": {
+        "en": "People",
+        "ar": "الأعلام",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "noPeople": {
+        "en": "No person of these states in the data yet.",
+        "ar": "لا أعلام من هذه الدول في البيانات بعد.",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "documents": {
+        "en": "Documents",
+        "ar": "الوثائق",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "images": {
+        "en": "Pictures",
+        "ar": "الصور",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "sources": {
+        "en": "Sources and the exact quotes",
+        "ar": "المصادر ونصوصها الحرفية",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
     }
   },
   "timeline": {
@@ -1215,8 +1271,52 @@
       "reviewed": true
     },
     "noCivilizations": {
-      "en": "No early civilization in this stretch.",
-      "ar": "لا حضارة مبكرة في هذه الحقبة.",
+      "en": "No civilization in this stretch.",
+      "ar": "لا حضارة في هذه الفترة.",
+      "reviewed": false,
+      "notes": "English changed (was: \"No early civilization in this stretch.\")."
+    },
+    "continents": {
+      "asia": {
+        "en": "Asia",
+        "ar": "آسيا",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "west-asia": {
+        "en": "West Asia & Islamic world",
+        "ar": "غرب آسيا والعالم الإسلامي",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "africa": {
+        "en": "Africa",
+        "ar": "أفريقيا",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "europe": {
+        "en": "Europe",
+        "ar": "أوروبا",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "americas": {
+        "en": "Americas",
+        "ar": "الأمريكتان",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "oceania": {
+        "en": "Oceania",
+        "ar": "أوقيانوسيا",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
+    },
+    "continentLane": {
+      "en": "{continent}: civilizations",
+      "ar": "{continent}: الحضارات",
       "reviewed": false,
       "notes": "Needs translation."
     }
@@ -1328,6 +1428,18 @@
       "en": "began between {early} and {late}, ended {end}",
       "ar": "بدأت بين {early} و{late}، وانتهت {end}",
       "reviewed": false
+    },
+    "today": {
+      "en": "today",
+      "ar": "اليوم",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "yearRange": {
+      "en": "between {early} and {late}",
+      "ar": "بين {early} و{late}",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "deepTime": {
@@ -2462,6 +2574,12 @@
         "en": "Scripture cards",
         "ar": "بطاقات النصوص المقدسة",
         "reviewed": false
+      },
+      "civilizations_overview": {
+        "en": "Civilizations overview",
+        "ar": "نظرة عامة على الحضارات",
+        "reviewed": false,
+        "notes": "Needs translation."
       }
     },
     "statuses": {

@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/Button';
 import { Chip } from '@/components/ui/Chip';
 import { MinusIcon, MotionIcon, PlusIcon } from '@/components/ui/icons';
 import { dirFor, type Locale } from '@/i18n/routing';
-import { colors } from '@/lib/design/tokens';
+import { CONTINENT_COLORS, colors } from '@/lib/design/tokens';
 import { ui } from '@/lib/i18n/catalog';
 import { rafThrottle } from '@/lib/perf/rafThrottle';
 import { useAtlas, useAtlasStoreApi } from '@/lib/store/provider';
@@ -40,7 +40,17 @@ import { FigureLane, ProphetLegend, useRulerLaneTitle } from './FigureLane';
 import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
 import { useCountry } from '@/lib/country/context';
 import { useLanePrefs } from './LanePrefs';
-import { COLLAPSIBLE_LANES, timelineRows, type LaneId } from '@/lib/timeline/lanes';
+import {
+  CIV_HEADER,
+  CIV_ROW_IDS,
+  CIV_SUB_ROWS,
+  COLLAPSIBLE_LANES,
+  civRowHeight,
+  timelineRows,
+  type CivRowId,
+  type LaneId,
+} from '@/lib/timeline/lanes';
+import { highlightedBands, type CivBand } from '@/lib/timeline/civilizations';
 
 /** The scene stages' lane: its own chunk, loaded only with DEEP_TIME_SCENES on. */
 const SceneStageLane = DEEP_TIME_SCENES
@@ -57,12 +67,15 @@ export interface TimelineProps {
   initialZone?: ZoneView;
   /** Era bands of the Islamic focus (DataSource.getEraBands), shown as a lane in that focus. */
   islamicEras?: LaneBand[];
-  /** Earliest civilizations (DataSource.getEarlyCultures: cultures and states), in every view. */
-  civilizations?: LaneBand[];
+  /**
+   * The civilizations overview, one band list per continent row (lib/timeline/civilizations.ts:
+   * the overview records and the early cultures), in every view.
+   */
+  civilizations?: Partial<Record<CivRowId, CivBand[]>>;
 }
 
-/** Rows of the civilizations lane (its grid row is 4.5rem = 3 × LANE_ROW). */
-const CIV_ROWS = 3;
+const NO_CIV: Partial<Record<CivRowId, CivBand[]>> = {};
+const NO_BANDS: CivBand[] = [];
 // Row heights and their order: lib/timeline/lanes.ts (`timelineRows`).
 const ZOOM_STEP = 2;
 /** Play speed: one timeline step every 120 ms. */
@@ -105,7 +118,7 @@ export function Timeline({
   markers,
   initialZone = 'all',
   islamicEras = [],
-  civilizations = [],
+  civilizations = NO_CIV,
 }: TimelineProps) {
   const locale = useLocale() as Locale;
   const dir = dirFor(locale);
@@ -118,7 +131,19 @@ export function Timeline({
   const time = useAtlas((s) => s.time);
   const focus = useAtlas((s) => s.focus);
   const islam = focus === 'islam';
-  const { open: openLanes, toggle: toggleLane } = useLanePrefs();
+  const { open: openLanes, toggle: toggleLane, civClosed, toggleCiv } = useLanePrefs();
+  // Map ↔ timeline: the polity under the pointer and the selected one light their bands;
+  // a chosen civilization stays lit.
+  const hoverPolity = useAtlas((s) => s.hoverPolity);
+  const selPolity = useAtlas((s) => s.polity);
+  const selCiv = useAtlas((s) =>
+    s.selected?.kind === 'civilization' || s.selected?.kind === 'culture' ? s.selected.id : null,
+  );
+  const civLit = useMemo(
+    () => highlightedBands(civilizations, [hoverPolity, selPolity], selCiv),
+    [civilizations, hoverPolity, selPolity, selCiv],
+  );
+  const tcont = useTranslations('timeline.continents');
   const [lanesMenu, setLanesMenu] = useState(false);
   const lanesMenuId = useId();
   const gridRows = {
@@ -126,7 +151,14 @@ export function Timeline({
       country: !!country,
       islam,
       scenes: DEEP_TIME_SCENES,
+      civClosed,
     }),
+  };
+  /** The civilizations lane's own rows: its header, then one row per continent. */
+  const civRows = {
+    gridTemplateRows: [CIV_HEADER, ...CIV_ROW_IDS.map((c) => civRowHeight(!civClosed.has(c)))].join(
+      ' ',
+    ),
   };
   const laneNames: Record<LaneId, string> = {
     eras: t('laneEras'),
@@ -423,6 +455,19 @@ export function Timeline({
               {laneNames[id]}
             </Chip>
           ))}
+          {openLanes.has('civilizations')
+            ? CIV_ROW_IDS.map((c) => (
+                <Chip
+                  key={c}
+                  size="sm"
+                  pressed={!civClosed.has(c)}
+                  onClick={() => toggleCiv(c)}
+                  data-civ-chip={c}
+                >
+                  {tcont(c)}
+                </Chip>
+              ))
+            : null}
         </div>
       ) : null}
     </div>
@@ -476,7 +521,33 @@ export function Timeline({
         <div className="t-caption hidden text-(--fg-muted) sm:grid" style={gridRows}>
           <span />
           {laneToggle('eras')}
-          {laneToggle('civilizations')}
+          {openLanes.has('civilizations') ? (
+            <div className="grid min-w-0" style={civRows} data-testid="civ-labels">
+              {laneToggle('civilizations')}
+              {CIV_ROW_IDS.map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  aria-expanded={!civClosed.has(c)}
+                  onClick={() => toggleCiv(c)}
+                  data-civ-toggle={c}
+                  className="flex min-h-6 min-w-0 items-center gap-1 self-start ps-2 text-start hover:text-(--fg)"
+                >
+                  <LaneCaret open={!civClosed.has(c)} />
+                  <span
+                    aria-hidden="true"
+                    className="inline-block size-2 shrink-0 rounded-full"
+                    style={{ backgroundColor: CONTINENT_COLORS[c] }}
+                  />
+                  <span className="truncate" title={tcont(c)}>
+                    {tcont(c)}
+                  </span>
+                </button>
+              ))}
+            </div>
+          ) : (
+            laneToggle('civilizations')
+          )}
           {laneToggle('markers')}
           {laneToggle('prophets')}
           {laneToggle('rulers', 'lane-rulers-title')}
@@ -575,22 +646,39 @@ export function Timeline({
             collapsedLane('eras')
           )}
 
-          {/* Earliest civilizations: cultures and states, sequences per region (BandLane packs
-          them on 3 rows; a handover year shares a row; the rest of a crowded stretch is a "+N"). */}
+          {/* Civilizations overview: a header row, then one row per continent (each collapsible;
+          two band rows, the rest of a crowded stretch is a "+N"; a handover year shares a row). */}
           {openLanes.has('civilizations') ? (
-            <BandLane
-              view={view}
-              width={width}
-              locale={locale}
-              measure={measure}
-              bands={civilizations}
-              maxRows={CIV_ROWS}
-              handover
-              testId="lane-civilizations"
-              label={t('laneCivilizations')}
-              empty={t('noCivilizations')}
-              onZoomTo={zoomTo}
-            />
+            <div className="grid min-w-0" style={civRows} data-testid="lane-civilizations">
+              <div aria-hidden="true" />
+              {CIV_ROW_IDS.map((c) =>
+                civClosed.has(c) ? (
+                  <div key={c} aria-hidden="true" className="relative" data-civ-collapsed={c}>
+                    <span
+                      className="absolute inset-x-0 top-1/2 border-t border-dashed"
+                      style={{ borderColor: CONTINENT_COLORS[c] }}
+                    />
+                  </div>
+                ) : (
+                  <div key={c} className="relative min-w-0" data-civ-row={c}>
+                    <BandLane
+                      view={view}
+                      width={width}
+                      locale={locale}
+                      measure={measure}
+                      bands={civilizations[c] ?? NO_BANDS}
+                      maxRows={CIV_SUB_ROWS}
+                      handover
+                      highlight={civLit}
+                      testId={`lane-civ-${c}`}
+                      label={t('continentLane', { continent: tcont(c) })}
+                      empty=""
+                      onZoomTo={zoomTo}
+                    />
+                  </div>
+                ),
+              )}
+            </div>
           ) : (
             collapsedLane('civilizations')
           )}

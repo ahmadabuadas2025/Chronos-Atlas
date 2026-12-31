@@ -162,7 +162,12 @@ test.describe('drafts shown', () => {
             '[data-testid="lane-prophets"] [data-lane-item]:not([data-lane-item="adam"]) .fx-tick',
             'centre',
           ),
-          cultures: all('[data-testid="lane-civilizations"] .fx-band', 'start'),
+          // Early cultures (Ubaid, Mehrgarh, …); the overview's Aboriginal Australians (65,000
+          // years ago, from the civilizations overview) start before him.
+          cultures: all(
+            '[data-testid="lane-civilizations"] button:not([data-period="aboriginal-australians"]) .fx-band',
+            'start',
+          ),
         };
       }, locale === 'ar');
       expect(marks.cultures.length).toBeGreaterThan(0);
