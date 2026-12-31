@@ -5,6 +5,7 @@ import type { Locale } from '@/i18n/routing';
 import type { SourceRef } from '@/lib/chronicle/select';
 import type { Figure } from '@/lib/data/schema';
 import { useDatingText } from './dating';
+import { localizeDigits } from '@/lib/i18n/text';
 
 /**
  * A prophet's dating tier in the Chronicle profile: historical, a traditional range with each
@@ -50,7 +51,8 @@ export function ProphetDating({
       ) : null}
       {r?.via ? (
         <p className="t-caption mt-1 text-(--fg-muted)">
-          {dating.via(r, nameOf)} ({sourceTitle(r.via.source_id)}, <bdi>{r.via.locator}</bdi>)
+          {dating.via(r, nameOf)} ({sourceTitle(r.via.source_id)},{' '}
+          <bdi>{localizeDigits(r.via.locator, locale)}</bdi>)
         </p>
       ) : null}
       {r && r.views.length ? (
@@ -63,7 +65,7 @@ export function ProphetDating({
                 data-tradition={view.tradition}
               >
                 {tradition}: <bdi>{span}</bdi>. <q lang="en">{view.quote}</q> (
-                {sourceTitle(view.source_id)}, <bdi>{view.locator}</bdi>)
+                {sourceTitle(view.source_id)}, <bdi>{localizeDigits(view.locator, locale)}</bdi>)
               </li>
             ))}
           </ul>
@@ -79,12 +81,12 @@ export function ProphetDating({
                 {p.name[locale]} ({t(`certainty.${p.certainty}`)}
                 {p.quran_refs.length ? (
                   <>
-                    , <bdi dir="ltr">{p.quran_refs.join(', ')}</bdi>
+                    , <bdi dir="ltr">{localizeDigits(p.quran_refs.join(', '), locale)}</bdi>
                   </>
                 ) : null}
                 {p.locator ? (
                   <>
-                    , {sourceTitle(p.source_id)} <bdi>{p.locator}</bdi>
+                    , {sourceTitle(p.source_id)} <bdi>{localizeDigits(p.locator, locale)}</bdi>
                   </>
                 ) : null}
                 ){p.note ? ` ${p.note[locale]}` : null}

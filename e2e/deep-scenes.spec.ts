@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
+import { RELIGIOUS_SHOWN } from './religious';
 
 /**
  * Deep-time scenes (DEEP_TIME_SCENES): before 10,000 BCE the map panel shows the scene; from
@@ -210,7 +211,7 @@ test.describe('scenes on', () => {
   });
 
   test('the sacred-texts card is a draft: not shown or served in production', async ({ page }) => {
-    test.skip(process.env.ATLAS_SHOW_DRAFTS === '1', 'drafts build shows it');
+    test.skip(RELIGIOUS_SHOWN, 'approved (or a drafts build): it shows');
     await page.goto('/en/deep-time?t=-4.5Ga');
     await hydrated(page);
     await expect(scene(page)).toHaveAttribute('data-scene', 'earth-forming', { timeout: 30_000 });
@@ -222,7 +223,7 @@ test.describe('scenes on', () => {
   test('drafts build: the sacred-texts card beside Earth forming on the deep-time page', async ({
     page,
   }) => {
-    test.skip(process.env.ATLAS_SHOW_DRAFTS !== '1', 'needs ATLAS_SHOW_DRAFTS=1');
+    test.skip(!RELIGIOUS_SHOWN, 'a draft: needs approval or ATLAS_SHOW_DRAFTS=1');
     await page.goto('/en/deep-time?t=-4.5Ga');
     await hydrated(page);
     const card = page.getByTestId('scripture-card');

@@ -5,6 +5,7 @@ import type { Locale } from '@/i18n/routing';
 import type { SacredStep } from '@/lib/data/source';
 import { honorificFor } from '@/lib/figures/honorific';
 import { formatNumber } from '@/lib/i18n/text';
+import { localizeDigits } from '@/lib/i18n/text';
 
 /**
  * The sacred-history lane of the deep-time view: an ordered chain (Creation → Adam → Shith →
@@ -107,7 +108,7 @@ export async function SacredLane({
                       <span lang="en" dir="ltr">
                         {sourceTitles[s.order_source.source_id] ?? s.order_source.source_id}
                       </span>{' '}
-                      <bdi dir="ltr">{s.order_source.locator}</bdi>
+                      <bdi dir="ltr">{localizeDigits(s.order_source.locator, locale)}</bdi>
                     </p>
                   ) : null}
                   {s.order_uncertain ? (

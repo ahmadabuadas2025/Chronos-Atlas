@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { RELIGIOUS_SHOWN } from './religious';
 
 /** Phase 10: the deep-time view, its sacred lane and the seam into recorded history. */
 
@@ -86,8 +87,8 @@ for (const locale of ['en', 'ar'] as const) {
     const lane = page.getByTestId('sacred-lane');
     await expect(lane.getByTestId('sacred-note')).toBeVisible();
     await expect(lane.locator('img, canvas')).toHaveCount(0);
-    // Production build without ATLAS_SHOW_DRAFTS: every sacred record is a draft, so none show.
-    if (process.env.ATLAS_SHOW_DRAFTS === '1') {
+    // The sacred steps show once approved (or in a drafts build); unapproved ones never do.
+    if (RELIGIOUS_SHOWN) {
       const ids = await lane
         .locator('[data-step]')
         .evaluateAll((els) => els.map((e) => e.getAttribute('data-step')));
@@ -107,7 +108,7 @@ for (const locale of ['en', 'ar'] as const) {
       ).toBeVisible();
       await expect(
         lane.locator('[data-step="sacred-hud"]').getByTestId('sacred-order'),
-      ).toContainText('1:119');
+      ).toContainText(locale === 'ar' ? '١:١١٩' : '1:119');
       // Verses are fetched on request (API mocked here) and credited; never stored.
       await page.route('https://api.alquran.cloud/**', (route) =>
         route.fulfill({

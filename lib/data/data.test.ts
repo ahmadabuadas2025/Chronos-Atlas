@@ -142,6 +142,7 @@ describe('validateDataset catches broken data', () => {
     const d = clone();
     d.events[0]!.agent_model = null;
     d.events[1]!.review_status = 'approved';
+    d.events[1]!.verified_by = null;
     const errs = errorsOf(d).join('\n');
     expect(errs).toMatch(/name their model/);
     expect(errs).toMatch(/name the verifier/);
@@ -176,6 +177,26 @@ describe('honorific rule on the data', () => {
 describe('StaticJsonSource', () => {
   const drafts = new StaticJsonSource(data, { publishedOnly: false });
   const published = new StaticJsonSource(data, { publishedOnly: true });
+  /**
+   * The owner approved every religious record (2026-12-31); the hiding rule is tested on a copy
+   * where they are drafts again, as any new religious record will be.
+   */
+  const asDrafts = (): Dataset => {
+    const d = clone();
+    for (const t of ['events', 'figures', 'documents', 'sacred_sequence', 'focus_places'] as const)
+      for (const r of d[t] as {
+        religious?: boolean;
+        review_status: string;
+        verified_by: string | null;
+      }[])
+        if (r.religious) {
+          r.review_status = 'draft';
+          r.verified_by = null;
+        }
+    for (const r of d.sacred_sequence) r.reviewed_by = null;
+    return d;
+  };
+  const unapproved = new StaticJsonSource(asDrafts(), { publishedOnly: true });
 
   it('HIDE_AGENT_RECORDS hides AI-verified records everywhere they are read (Chronicle, rulers)', async () => {
     const agent = data.figures.filter((f) => f.review_status === 'agent_verified').map((f) => f.id);
@@ -237,8 +258,10 @@ describe('StaticJsonSource', () => {
     const islam = await drafts.getEventsInWindow(t, w, { focus: 'islam' });
     expect(islam.every((e) => e.tags.includes('islam'))).toBe(true);
     expect(islam.map((e) => e.id)).not.toContain('battle-of-nineveh-627');
-    const pub = await published.getEventsInWindow(t, w);
+    const pub = await unapproved.getEventsInWindow(t, w);
     expect(pub.some((e) => e.religious)).toBe(false);
+    // Approved religious records do show when publishing.
+    expect((await published.getEventsInWindow(t, w)).map((e) => e.id)).toContain('hijra');
     expect(pub.map((e) => e.id)).toContain('battle-of-the-yarmuk');
   });
 
@@ -305,7 +328,8 @@ describe('StaticJsonSource', () => {
     expect(honorificFor(seq[1]!.figure!)).toBe('as');
     expect(honorificFor(seq[2]!.figure!)).toBe('as');
     expect(honorificFor(seq.at(-1)!.figure!)).toBe('pbuh');
-    expect(await published.getSacredSequence()).toEqual([]);
+    expect(await unapproved.getSacredSequence()).toEqual([]);
+    expect(await published.getSacredSequence()).toHaveLength(seq.length);
   });
 
   it('never shows rejected records', async () => {
@@ -372,8 +396,13 @@ describe('Islamic focus data (owner decisions 2026-12-26)', () => {
     expect(mecca.start_label?.ar.length).toBeGreaterThan(0);
     expect(mecca.start_source.source_id).toBe('morris-2018-macoraba');
     expect(mecca.note?.religious).toBe(true);
-    const pub = new StaticJsonSource(data, { publishedOnly: true });
-    const drafts = new StaticJsonSource(data, { publishedOnly: false });
+    const asDraft = structuredClone(data);
+    for (const p of asDraft.focus_places) {
+      p.review_status = 'draft';
+      p.verified_by = null;
+    }
+    const pub = new StaticJsonSource(asDraft, { publishedOnly: true });
+    const drafts = new StaticJsonSource(asDraft, { publishedOnly: false });
     expect((await pub.getFocusPlaces('islam')).find((p) => p.id === 'mecca')!.note).toBeNull();
     expect(
       (await drafts.getFocusPlaces('islam')).find((p) => p.id === 'mecca')!.note,

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { RELIGIOUS_SHOWN } from './religious';
 import { openAllLanes } from './lanes';
 
 /** Phase 12: animation pass (all behind the motion setting) and story mode. */
@@ -145,7 +146,8 @@ for (const locale of ['en', 'ar'] as const) {
     await expect(player).toBeFocused();
     // In production the four steps about the Prophet ﷺ wait for review: 12 − 4 = 8. With
     // ATLAS_SHOW_DRAFTS=1 (reviewers) all 12 show, from the first revelation.
-    const drafts = process.env.ATLAS_SHOW_DRAFTS === '1';
+    // Every religious step shows once approved (or in a drafts build).
+    const drafts = RELIGIOUS_SHOWN;
     const [first, second, year] = drafts
       ? ['first-revelation', 'hijra', locale === 'en' ? /^610 CE/ : /^٦١٠ م/]
       : ['ridda-wars', 'battle-of-the-yarmuk', locale === 'en' ? /^632 CE/ : /^٦٣٢ م/];
