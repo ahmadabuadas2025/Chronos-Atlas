@@ -363,3 +363,40 @@ Not added, because no source that could be read gave a date (never guessed):
 - **Areas**: no sourced outlines for these cultures, so the map shows points at their sites; Akkad,
   the Early Dynastic periods, Badari, Maadi, Yangshao and Longshan have no point (no sourced site
   position, or the capital is unlocated).
+
+## Civilizations overview (2026-12-31, `data/civilizations_overview.json`)
+
+51 records in six continent rows, plus the early cultures and states (`data/early_cultures.json`)
+before them. Every date quotes the body text of its source (Encyclopaedia Britannica articles,
+read on 2026-12-31; Clarkson et al. 2017 for Aboriginal Australians). Arabic names and summaries
+are unreviewed (`ar_reviewed: false`). All records are drafts by an agent.
+
+**Dates that differ from the owner's starting points, and why**
+
+- Achaemenid Empire: 559–330 BCE, not 550 (Britannica: "Achaemenid Empire, (559–330 bce)").
+- Phoenicia: 15th century BCE (the Amarna Letters) to 64 BCE ("in 64 bce was incorporated into
+  the Roman province of Syria"), not 1500–332; low certainty.
+- Ottoman Empire: about 1300 (Britannica: founded "about 1300"), not 1299; medium.
+- Rome: ends in the 5th century CE (Britannica: "the final eclipse of the Empire of the West in
+  the 5th century ad"), stored as 401–500, not 476.
+- Inca Empire: ends 1532 ("at the time of the Spanish conquest in 1532"), not 1533.
+
+**Stored as ranges, where the source gives a century or two dates**
+
+Gupta (start 301–333, end 534–566), Qing (end 1911–1912), Mongol Empire and Yuan (start
+1206–1271), Goryeo (start 918–935), Ayyubid (end 1250–1260), Kush (end 301–400), Viking Age (end
+1001–1100), Khmer (start 801–900), Ghana (601–700 to 1201–1300, low), Songhai, Great Zimbabwe,
+Tiwanaku (start 200 BCE–200 CE, low), Tonga (start 901–1000). Korean Three Kingdoms: low, the
+founding dates are legendary (Britannica).
+
+**Not added (no readable source or no quote in the body text)**
+
+- Britannica answered 403 (unreadable, not retried): Song dynasty, Mali, the Renaissance,
+  Mississippian culture, Māori, Babylonia, Ptolemaic Egypt. So Mesopotamia to 539 BCE, Egypt to
+  30 BCE, Song, Mali and the Māori have no record yet.
+- No date in the body text: Kofun Japan, Aksum's end, Ancient Greece (classical), Russia /
+  Russian Empire, Teotihuacan (only its apogee c. 500), the Maya to 1697, Polynesian voyaging,
+  the end of the Tuʻi Tonga line (1865), al-Andalus 756–1031, the Abbasids in Cairo 1261–1517.
+- UNESCO's World Heritage pages disallow AI agents in robots.txt; the Met Museum answered 429.
+  Neither was used.
+- Xia: Britannica calls it "quasi-legendary"; it is a note on the Shang, not a band.

@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import {
+  civilizationsHeight,
+  civRowsCookieValue,
+  closedCivRowsFrom,
+  type CivRowId,
   COLLAPSED_ROW,
   DEFAULT_OPEN_LANES,
   lanesCookieValue,
@@ -50,6 +54,19 @@ describe('timeline lanes', () => {
         scenes: false,
       },
     );
-    expect(all).toBe('3rem 2rem 4.5rem 2.75rem 4.5rem 4.5rem');
+    expect(all).toBe(
+      '3rem 2rem calc(1.75rem + 3rem + 3rem + 3rem + 3rem + 3rem + 3rem) 2.75rem 4.5rem 4.5rem',
+    );
+  });
+
+  it('continent rows: two band rows open, the thin row closed; the cookie lists the closed ones', () => {
+    expect(civilizationsHeight(new Set<CivRowId>(['oceania', 'africa']))).toBe(
+      'calc(1.75rem + 3rem + 3rem + 1.75rem + 3rem + 3rem + 1.75rem)',
+    );
+    expect(closedCivRowsFrom(undefined)).toEqual([]);
+    expect(closedCivRowsFrom('oceania,asia,bogus')).toEqual(['asia', 'oceania']);
+    expect(civRowsCookieValue([])).toBe('none');
+    expect(closedCivRowsFrom('none')).toEqual([]);
+    expect(civRowsCookieValue(['oceania', 'asia'])).toBe('asia,oceania');
   });
 });

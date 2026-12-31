@@ -21,6 +21,7 @@ import {
   type SourceRef,
 } from '@/lib/chronicle/select';
 import { useChronicleData } from '@/lib/chronicle/useChronicleData';
+import { CivilizationDetails } from './CivilizationDetails';
 import { aliveAt } from '@/lib/figures/keyFigures';
 import { useMapMeta } from '@/lib/map/useMapMeta';
 import { DURATION, EASE } from '@/lib/motion';
@@ -314,6 +315,20 @@ const ChronicleView = memo(function ChronicleView({
               </button>
             ) : null}
             <SelectionCard detail={selected.detail} locale={locale} />
+            {selected.kind === 'civilization' && data
+              ? (() => {
+                  const civ = data.civilizations?.find((c) => c.id === selected.id);
+                  return civ ? (
+                    <CivilizationDetails
+                      civ={civ}
+                      data={data}
+                      sources={sources}
+                      locale={locale}
+                      onOpenPerson={(f) => openPerson(f, 'list')}
+                    />
+                  ) : null;
+                })()
+              : null}
           </div>
         ) : null}
         {overviewExtra}

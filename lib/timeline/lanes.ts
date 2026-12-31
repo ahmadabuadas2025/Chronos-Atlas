@@ -40,10 +40,51 @@ export function lanesCookieValue(open: Iterable<LaneId>): string {
   return list.length ? list.join(',') : 'none';
 }
 
+/**
+ * Continent rows of the civilizations overview lane (lib/data/schema.ts `continents`), each
+ * collapsible on its own. Cookie `chronos-civ-rows`: the closed ones, comma-separated, or
+ * `none` (the default: all six open).
+ */
+export const CIV_ROWS_COOKIE = 'chronos-civ-rows';
+export const CIV_ROW_IDS = [
+  'asia',
+  'west-asia',
+  'africa',
+  'europe',
+  'americas',
+  'oceania',
+] as const;
+export type CivRowId = (typeof CIV_ROW_IDS)[number];
+
+export function closedCivRowsFrom(value: string | undefined | null): CivRowId[] {
+  if (!value) return [];
+  const asked = decodeURIComponent(value)
+    .split(',')
+    .map((s) => s.trim());
+  return CIV_ROW_IDS.filter((id) => asked.includes(id));
+}
+
+export function civRowsCookieValue(closed: Iterable<CivRowId>): string {
+  const set = new Set(closed);
+  const list = CIV_ROW_IDS.filter((id) => set.has(id));
+  return list.length ? list.join(',') : 'none';
+}
+
+/** Band rows per open continent row (overflow becomes "+N"). */
+export const CIV_SUB_ROWS = 2;
+/** One band row (LANE_ROW, 24 px). */
+const BAND_ROW_REM = 1.5;
+/** The lane's header row (its name, the whole lane's toggle): 28 px, room for the Arabic name. */
+export const CIV_HEADER = '1.75rem';
+/** Height of one continent row: two band rows open, the thin collapsed row closed. */
+export const civRowHeight = (open: boolean) =>
+  open ? `${CIV_SUB_ROWS * BAND_ROW_REM}rem` : '1.75rem';
+
 /** Row heights of the timeline grid (label column and plot share them). */
 export const ROW_HEIGHTS = {
   axis: '3rem',
   eras: '2rem',
+  /** Unused when open: the height comes from the continent rows (civilizationsHeight). */
   civilizations: '4.5rem',
   markers: '2.75rem',
   prophets: '4.5rem',
@@ -59,15 +100,20 @@ export const COLLAPSED_ROW = '1.75rem';
  * `grid-template-rows` for the timeline. Order: axis, eras, civilizations, deep-time markers,
  * prophets, rulers, then the country's periods, the Islamic eras and the scene stages when shown.
  */
+/** The open civilizations lane: its header plus each continent row. */
+export function civilizationsHeight(closed: ReadonlySet<CivRowId>): string {
+  return `calc(${[CIV_HEADER, ...CIV_ROW_IDS.map((c) => civRowHeight(!closed.has(c)))].join(' + ')})`;
+}
+
 export function timelineRows(
   open: ReadonlySet<LaneId>,
-  opts: { country: boolean; islam: boolean; scenes: boolean },
+  opts: { country: boolean; islam: boolean; scenes: boolean; civClosed?: ReadonlySet<CivRowId> },
 ): string {
   const lane = (id: LaneId) => (open.has(id) ? ROW_HEIGHTS[id] : COLLAPSED_ROW);
   const rows: string[] = [
     ROW_HEIGHTS.axis,
     lane('eras'),
-    lane('civilizations'),
+    open.has('civilizations') ? civilizationsHeight(opts.civClosed ?? new Set()) : COLLAPSED_ROW,
     lane('markers'),
     lane('prophets'),
     lane('rulers'),

@@ -239,7 +239,18 @@
     },
     "selectionRange": "{from} – {to}",
     "selectionFrom": "From {from}",
-    "backPrevious": "Back"
+    "backPrevious": "Back",
+    "civ": {
+      "period": "{start} to {end}",
+      "between": "between {early} and {late}",
+      "today": "today",
+      "states": "States, in order",
+      "people": "People",
+      "noPeople": "No person of these states in the data yet.",
+      "documents": "Documents",
+      "images": "Pictures",
+      "sources": "Sources and the exact quotes"
+    }
   },
   "timeline": {
     "label": "Timeline",
@@ -270,7 +281,16 @@
     "latinDigitsName": "Latin digits",
     "laneCivilizations": "Civilizations",
     "lanes": "Lanes",
-    "noCivilizations": "No early civilization in this stretch."
+    "noCivilizations": "No civilization in this stretch.",
+    "continents": {
+      "asia": "Asia",
+      "west-asia": "West Asia & Islamic world",
+      "africa": "Africa",
+      "europe": "Europe",
+      "americas": "Americas",
+      "oceania": "Oceania"
+    },
+    "continentLane": "{continent}: civilizations"
   },
   "country": {
     "title": "Country view",
@@ -292,7 +312,9 @@
     },
     "more": "+{count}",
     "moreLabel": "{count} more periods here: {names}",
-    "startRange": "began between {early} and {late}, ended {end}"
+    "startRange": "began between {early} and {late}, ended {end}",
+    "today": "today",
+    "yearRange": "between {early} and {late}"
   },
   "deepTime": {
     "title": "Deep time",

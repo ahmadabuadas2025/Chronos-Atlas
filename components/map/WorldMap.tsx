@@ -501,7 +501,11 @@ export function WorldMap() {
         store.getState().setMapView(v);
         if (v.status === 'ready' || v.status === 'empty') setLiveReady(true);
       },
-      onHover: setHover,
+      onHover: (h) => {
+        setHover(h);
+        const p = h?.kind === 'polity' ? h.props.p : h?.kind === 'capital' ? h.polity : null;
+        store.getState().setHoverPolity(p);
+      },
       onSelect: (h) => selectFromMap(store.getState(), h),
       onSources: setOverlaySources,
     });
@@ -512,11 +516,18 @@ export function WorldMap() {
     earlyClick.current = null;
     if (early && early.seq === store.getState().selSeq && Date.now() - early.at < 15_000)
       c.clickAt(early.x, early.y);
-    c.setSelected(store.getState().polity);
+    c.setSelected(store.getState().polity, store.getState().selected?.linked);
+    // A civilization chosen on the timeline before the live map existed: fit it now.
+    const chosen = store.getState().selected;
+    if (chosen?.linked?.length && chosen.from === 'lane') c.fitPolities(chosen.linked);
     c.setYear(yearOf(store.getState().time));
     const unsubscribe = store.subscribe((s, prev) => {
       if (s.time !== prev.time) c.setYear(yearOf(s.time));
-      if (s.polity !== prev.polity) c.setSelected(s.polity);
+      if (s.polity !== prev.polity || s.selected?.linked !== prev.selected?.linked)
+        c.setSelected(s.polity, s.selected?.linked);
+      // A civilization chosen on the timeline: fit its polities drawn at its start.
+      if (s.selSeq !== prev.selSeq && s.selected?.linked?.length && s.selected.from === 'lane')
+        c.fitPolities(s.selected.linked);
       if (s.camera && s.camera !== prev.camera) {
         const cam = s.camera;
         if (cam.kind === 'point') {

@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/ahmadabuadas2025/Chronos-Atlas/main/schema/data-contract.json",
   "title": "Chronos Atlas data contract",
-  "version": "1.6",
-  "hash": "59b7929a13cfa94c1cc1554b4de9fc9a8134be19cf2c87e94321c0a251af8c1d",
+  "version": "1.7",
+  "hash": "e24b8f6baa1bec7a67f94a9e05b59565e43613af25ea99dd031b919ac2d17e92",
   "generated_from": [
     "lib/data/schema.ts",
     "lib/agents/evidence.ts",
@@ -5866,6 +5866,299 @@
           "site",
           "wikidata_qid",
           "color",
+          "note",
+          "evidence",
+          "created_by",
+          "agent_model",
+          "verified_by",
+          "review_status",
+          "updated_at",
+          "certainty",
+          "source_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "civilizations_overview": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "continent": {
+            "type": "string",
+            "enum": [
+              "asia",
+              "west-asia",
+              "africa",
+              "europe",
+              "americas",
+              "oceania"
+            ]
+          },
+          "name": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar_reviewed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "en",
+              "ar",
+              "ar_reviewed"
+            ],
+            "additionalProperties": false
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "year": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "latest": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "year"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "ago": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0,
+                    "maximum": 3000000
+                  }
+                },
+                "required": [
+                  "ago"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "end": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "year": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "earliest": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "year"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "parent": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "polity_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "summary": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar_reviewed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "en",
+              "ar",
+              "ar_reviewed"
+            ],
+            "additionalProperties": false
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ar": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ar_reviewed": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "en",
+                  "ar",
+                  "ar_reviewed"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "evidence": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "locator": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "locator",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "created_by": {
+            "type": "string",
+            "enum": [
+              "human",
+              "agent"
+            ]
+          },
+          "agent_model": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "verified_by": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "review_status": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "agent_verified",
+              "verified",
+              "approved",
+              "rejected"
+            ]
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "traditional"
+            ]
+          },
+          "source_ids": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "continent",
+          "name",
+          "start",
+          "end",
+          "parent",
+          "polity_ids",
+          "summary",
           "note",
           "evidence",
           "created_by",

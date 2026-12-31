@@ -432,7 +432,7 @@ export class MapController {
       if (this.islam !== null) this.setIslamFocus(this.islam);
       if (this.stars.length) this.setProphetStars(this.stars);
       if (this.early.length) this.setEarlyPlaces(this.early);
-      this.setSelected(this.selected);
+      this.setSelected(this.selected, this.linked);
       this.applyLayers();
       void this.apply();
       this.updateTrips();
@@ -516,12 +516,69 @@ export class MapController {
     });
   }
 
-  setSelected(polity: string | null) {
+  private linked: string[] = [];
+
+  /** Outline the selected polity, and with it any linked ones (a civilization's polities). */
+  setSelected(polity: string | null, linked: readonly string[] = []) {
     this.selected = polity;
+    this.linked = [...linked];
     if (!this.ready) return;
+    const ids = [...new Set([...(polity ? [polity] : []), ...this.linked])];
     for (const s of ['pa', 'pb'] as const)
-      this.map.setFilter(`${s}-sel`, ['==', ['get', 'p'], polity ?? ''] as FilterSpecification);
+      this.map.setFilter(`${s}-sel`, ['in', ['get', 'p'], ['literal', ids]] as FilterSpecification);
+    this.o.container.dataset.outlined = ids.join(' ');
     this.scheduleLabels();
+  }
+
+  private fitSeq = 0;
+
+  /**
+   * Fit the camera to the polities drawn now among `ids` (a civilization's linked polities).
+   * The borders of a new year may still be loading: tries again every 250 ms for 15 s.
+   */
+  fitPolities(ids: readonly string[], tries = 60) {
+    const seq = ++this.fitSeq;
+    const attempt = (left: number) => {
+      if (this.destroyed || seq !== this.fitSeq) return;
+      if (!this.ready || this.status === 'loading') {
+        if (left > 0) setTimeout(() => attempt(left - 1), 250);
+        return;
+      }
+      const want = new Set(ids);
+      const year = this.year;
+      // Those drawn now; else (the time is just outside their years) every loaded shape of them.
+      const box = (anyYear: boolean) => {
+        const b = [Infinity, Infinity, -Infinity, -Infinity];
+        for (const src of ['pa', 'pb'] as const) {
+          if (!this.map.getSource(src)) continue;
+          for (const f of this.map.querySourceFeatures(src)) {
+            const pr = f.properties as { p?: string; s?: number; e?: number };
+            if (!pr.p || !want.has(pr.p)) continue;
+            if (!anyYear && year !== null && (pr.s! > year || pr.e! < year)) continue;
+            const walk = (c: unknown): void => {
+              if (Array.isArray(c) && typeof c[0] === 'number') {
+                const [x, y] = c as [number, number];
+                b[0] = Math.min(b[0]!, x);
+                b[1] = Math.min(b[1]!, y);
+                b[2] = Math.max(b[2]!, x);
+                b[3] = Math.max(b[3]!, y);
+              } else if (Array.isArray(c)) c.forEach(walk);
+            };
+            if ('coordinates' in f.geometry) walk(f.geometry.coordinates);
+          }
+        }
+        return b;
+      };
+      let b = box(false);
+      if (!Number.isFinite(b[0])) b = box(true);
+      if (!Number.isFinite(b[0])) {
+        if (left > 0) setTimeout(() => attempt(left - 1), 250);
+        return;
+      }
+      this.fitBounds(b as unknown as [number, number, number, number]);
+      this.o.container.dataset.fitPolities = ids.join(' ');
+    };
+    attempt(tries);
   }
 
   private layers: Record<'empires' | 'cities' | 'routes', boolean> = {
@@ -1430,7 +1487,9 @@ export class MapController {
     if (o) return { ...o, x, y } as MapHover;
     const slot = this.slots[this.active];
     if (!this.layerShown(`${slot.name}-fill`)) return null;
-    const feats = this.map.queryRenderedFeatures(e.point, { layers: [`${slot.name}-fill`] });
+    // [x, y], not e.point: a click replayed by answer() carries a plain {x, y}, which
+    // queryRenderedFeatures does not read as a point (it returned polities elsewhere on the map).
+    const feats = this.map.queryRenderedFeatures([x, y], { layers: [`${slot.name}-fill`] });
     for (const f of feats) {
       const p = slot.props.get(String(f.properties.id));
       if (p && slot.visible.has(p.id)) return { kind: 'polity', x, y, props: p };

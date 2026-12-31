@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 3 of 615 reviewed
-- Data strings: 1 of 3995 reviewed
+- UI strings: 3 of 634 reviewed
+- Data strings: 1 of 4113 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -214,6 +214,15 @@ sets the entry back to unreviewed.
 | `chronicle.selectionRange` | {from} – {to} | {from} – {to} | Needs translation. |
 | `chronicle.selectionFrom` | From {from} | منذ {from} | Needs translation. |
 | `chronicle.backPrevious` | Back | رجوع | Needs translation. |
+| `chronicle.civ.period` | {start} to {end} | من {start} إلى {end} | Needs translation. |
+| `chronicle.civ.between` | between {early} and {late} | بين {early} و{late} | Needs translation. |
+| `chronicle.civ.today` | today | اليوم | Needs translation. |
+| `chronicle.civ.states` | States, in order | الدول بالترتيب | Needs translation. |
+| `chronicle.civ.people` | People | الأعلام | Needs translation. |
+| `chronicle.civ.noPeople` | No person of these states in the data yet. | لا أعلام من هذه الدول في البيانات بعد. | Needs translation. |
+| `chronicle.civ.documents` | Documents | الوثائق | Needs translation. |
+| `chronicle.civ.images` | Pictures | الصور | Needs translation. |
+| `chronicle.civ.sources` | Sources and the exact quotes | المصادر ونصوصها الحرفية | Needs translation. |
 | `timeline.label` | Timeline | الخط الزمني |  |
 | `timeline.earlier` | Earlier | أقدم |  |
 | `timeline.later` | Later | أحدث |  |
@@ -242,7 +251,14 @@ sets the entry back to unreviewed.
 | `timeline.latinDigitsName` | Latin digits | أرقام لاتينية | Needs translation. |
 | `timeline.laneCivilizations` | Civilizations | الحضارات | Needs translation. |
 | `timeline.lanes` | Lanes | المسارات | Reviewed. |
-| `timeline.noCivilizations` | No early civilization in this stretch. | لا حضارة مبكرة في هذه الحقبة. | Needs translation. |
+| `timeline.noCivilizations` | No civilization in this stretch. | لا حضارة في هذه الفترة. | English changed (was: "No early civilization in this stretch."). |
+| `timeline.continents.asia` | Asia | آسيا | Needs translation. |
+| `timeline.continents.west-asia` | West Asia & Islamic world | غرب آسيا والعالم الإسلامي | Needs translation. |
+| `timeline.continents.africa` | Africa | أفريقيا | Needs translation. |
+| `timeline.continents.europe` | Europe | أوروبا | Needs translation. |
+| `timeline.continents.americas` | Americas | الأمريكتان | Needs translation. |
+| `timeline.continents.oceania` | Oceania | أوقيانوسيا | Needs translation. |
+| `timeline.continentLane` | {continent}: civilizations | {continent}: الحضارات | Needs translation. |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
 | `country.backToWorld` | Back to world | العودة إلى العالم | Needs translation. |
@@ -261,6 +277,8 @@ sets the entry back to unreviewed.
 | `country.more` | +{count} | +{count} | Needs translation. |
 | `country.moreLabel` | {count} more periods here: {names} | {count} فترات أخرى هنا: {names} | Needs translation. |
 | `country.startRange` | began between {early} and {late}, ended {end} | بدأت بين {early} و{late}، وانتهت {end} |  |
+| `country.today` | today | اليوم | Needs translation. |
+| `country.yearRange` | between {early} and {late} | بين {early} و{late} | Needs translation. |
 | `deepTime.title` | Deep time | الزمن السحيق |  |
 | `deepTime.subtitle` | From the Big Bang to the dawn of recorded history | من الانفجار العظيم إلى فجر التاريخ المدوَّن |  |
 | `deepTime.scaleLabel` | Deep time on a logarithmic scale, from 13.82 billion years ago to 5000 BCE | الزمن السحيق على مقياس لوغاريتمي، من ١٣٫٨٢ مليار سنة مضت إلى ٥٠٠٠ ق.م | Needs translation. |
@@ -466,6 +484,7 @@ sets the entry back to unreviewed.
 | `review.tables.deep_time_effects` | Deep-time effects | آثار الزمن السحيق |  |
 | `review.tables.early_cultures` | Earliest civilizations | أقدم الحضارات |  |
 | `review.tables.scripture_cards` | Scripture cards | بطاقات النصوص المقدسة |  |
+| `review.tables.civilizations_overview` | Civilizations overview | نظرة عامة على الحضارات | Needs translation. |
 | `review.statuses.draft` | Draft | مسودة |  |
 | `review.statuses.agent_verified` | AI-verified | تحقّق آلي |  |
 | `review.statuses.verified` | Verified | متحقق منه |  |
@@ -4615,7 +4634,7 @@ sets the entry back to unreviewed.
 | `early_cultures/longshan note` | Central China; Erlitou (with its disputed link to the Xia) is not shown yet: the Radiocarbon review of its dating (Zhang et al. 2021) gives no dates in its abstract, and the full text is paywalled. | وسط الصين؛ ولا تظهر إرليتو بعد (وصلتها بسلالة شيا موضع خلاف): لا يذكر ملخص مراجعة تأريخها في مجلة Radiocarbon (تشانغ وآخرون ٢٠٢١) أي تواريخ، ونصها الكامل غير متاح مجانًا. |  |
 | `early_cultures/shang name` | Shang | سلالة شانغ |  |
 | `early_cultures/shang site.name` | Yinxu (Anyang) | ين شيو (آنيانغ) |  |
-| `early_cultures/shang note` | Start from Columbia's Asia for Educators (c. 1600 BCE); end 1046 BCE from UNESCO (Yin Xu, the late Shang capital from about 1300 BCE). | البداية من موقع جامعة كولومبيا (نحو ١٦٠٠ ق.م)، والنهاية ١٠٤٦ ق.م من اليونسكو (ين شيو، عاصمة شانغ المتأخرة منذ نحو ١٣٠٠ ق.م). |  |
+| `early_cultures/shang note` | Start from Columbia's Asia for Educators (c. 1600 BCE); end 1046 BCE from UNESCO (Yin Xu, the late Shang capital from about 1300 BCE). The Xia, which tradition places before the Shang, is called quasi-legendary (Britannica), so it has no band. | البداية من موقع جامعة كولومبيا (نحو ١٦٠٠ ق.م)، والنهاية ١٠٤٦ ق.م من اليونسكو (ين شيو، عاصمة شانغ المتأخرة منذ نحو ١٣٠٠ ق.م). أما سلالة شيا التي تضعها الرواية قبل شانغ فتصفها بريتانيكا بأنها شبه أسطورية، لذلك لا نطاق لها. |  |
 | `early_cultures/gobekli-tepe name` | Göbekli Tepe | غوبيكلي تيبي |  |
 | `early_cultures/gobekli-tepe site.name` | Göbekli Tepe | غوبيكلي تيبي |  |
 | `early_cultures/jericho-tell-es-sultan name` | Jericho (Tell es-Sultan) | أريحا (تل السلطان) |  |
@@ -4627,5 +4646,123 @@ sets the entry back to unreviewed.
 | `early_cultures/eridu name` | Eridu | إريدو |  |
 | `early_cultures/eridu site.name` | Eridu | إريدو |  |
 | `early_cultures/eridu note` | The source dates Uruk, Ur and Eridu together by millennium; Eridu's earliest levels are older, but no source checked dates them. | يؤرخ المصدر أوروك وأور وإريدو معًا بالألفيات؛ وطبقات إريدو الأولى أقدم، لكن لم يؤرخها أي مصدر رُوجع. |  |
+| `civilizations_overview/zhou name` | Zhou | سلالة تشو |  |
+| `civilizations_overview/zhou summary` | Chinese dynasty after the Shang. | سلالة صينية خلفت سلالة شانغ. |  |
+| `civilizations_overview/qin name` | Qin | سلالة تشين |  |
+| `civilizations_overview/qin summary` | The first imperial dynasty of China, from which the name China is derived. | أول سلالة إمبراطورية في الصين، ومنها اشتُق اسم الصين. |  |
+| `civilizations_overview/han name` | Han | سلالة هان |  |
+| `civilizations_overview/han summary` | The second great imperial dynasty of China. | ثاني السلالات الإمبراطورية الكبرى في الصين. |  |
+| `civilizations_overview/sui name` | Sui | سلالة سوي |  |
+| `civilizations_overview/sui summary` | Short-lived dynasty that reunified China. | سلالة قصيرة العمر أعادت توحيد الصين. |  |
+| `civilizations_overview/tang name` | Tang | سلالة تانغ |  |
+| `civilizations_overview/tang summary` | Chinese dynasty that succeeded the Sui. | سلالة صينية خلفت سلالة سوي. |  |
+| `civilizations_overview/mongol-yuan name` | Mongol Empire and Yuan | الإمبراطورية المغولية وسلالة يوان |  |
+| `civilizations_overview/mongol-yuan summary` | The Mongol empire founded by Genghis Khan, renamed the Yuan dynasty in China. | الإمبراطورية المغولية التي أسسها جنكيز خان، وسُمّيت في الصين سلالة يوان. |  |
+| `civilizations_overview/mongol-yuan note` | Starts as a range: 1206, the Mongol empire; 1271, the name Yuan. | البداية مدى: ١٢٠٦ للإمبراطورية المغولية، و١٢٧١ لاسم يوان. |  |
+| `civilizations_overview/ming name` | Ming | سلالة مينغ |  |
+| `civilizations_overview/ming summary` | Native Chinese rule between the Mongol and Manchu eras. | حكم صيني أصيل بين العهدين المغولي والمانشوري. |  |
+| `civilizations_overview/qing name` | Qing | سلالة تشينغ |  |
+| `civilizations_overview/qing summary` | The last imperial dynasty of China. | آخر السلالات الإمبراطورية في الصين. |  |
+| `civilizations_overview/maurya name` | Mauryan Empire | الإمبراطورية الماورية |  |
+| `civilizations_overview/maurya summary` | The first empire to encompass most of the Indian subcontinent. | أول إمبراطورية ضمّت معظم شبه القارة الهندية. |  |
+| `civilizations_overview/gupta name` | Gupta | سلالة غوبتا |  |
+| `civilizations_overview/gupta summary` | Dynasty of northern and parts of central and western India. | سلالة حكمت شمال الهند وأجزاء من وسطها وغربها. |  |
+| `civilizations_overview/gupta note` | Given in centuries: early 4th to mid-6th century. | مذكورة بالقرون: من أوائل القرن الرابع إلى منتصف السادس. |  |
+| `civilizations_overview/delhi-sultanate name` | Delhi Sultanate | سلطنة دلهي |  |
+| `civilizations_overview/delhi-sultanate summary` | Principal Muslim sultanate of north India. | السلطنة المسلمة الرئيسة في شمال الهند. |  |
+| `civilizations_overview/mughal name` | Mughal Empire | الإمبراطورية المغولية الهندية |  |
+| `civilizations_overview/mughal summary` | Muslim dynasty of India founded by Babur. | سلالة مسلمة في الهند أسسها بابر. |  |
+| `civilizations_overview/achaemenid name` | Achaemenid Empire | الإمبراطورية الأخمينية |  |
+| `civilizations_overview/achaemenid summary` | Ancient Iranian empire of the Persian kings. | إمبراطورية إيرانية قديمة حكمها ملوك فرس. |  |
+| `civilizations_overview/parthian name` | Parthian Empire | الإمبراطورية البارثية |  |
+| `civilizations_overview/parthian summary` | Iranian empire ended by the Sasanians. | إمبراطورية إيرانية أنهاها الساسانيون. |  |
+| `civilizations_overview/sasanian name` | Sasanian Empire | الإمبراطورية الساسانية |  |
+| `civilizations_overview/sasanian summary` | Iranian dynasty brought down by the Arab conquest. | سلالة إيرانية أسقطها الفتح العربي. |  |
+| `civilizations_overview/khmer name` | Khmer Empire | إمبراطورية الخمير |  |
+| `civilizations_overview/khmer summary` | Classical Cambodian kingdom ruled from Angkor. | المملكة الكمبودية الكلاسيكية وعاصمتها أنغكور. |  |
+| `civilizations_overview/korea-three-kingdoms name` | Three Kingdoms of Korea | الممالك الكورية الثلاث |  |
+| `civilizations_overview/korea-three-kingdoms summary` | Silla, Goguryeo and Baekje. | سيلا وغوغوريو وبيكتشي. |  |
+| `civilizations_overview/korea-three-kingdoms note` | The founding dates come from legend. | تواريخ التأسيس مأخوذة من الأساطير. |  |
+| `civilizations_overview/goryeo name` | Goryeo | مملكة غوريو |  |
+| `civilizations_overview/goryeo summary` | Dynasty that ruled the Korean peninsula. | سلالة حكمت شبه الجزيرة الكورية. |  |
+| `civilizations_overview/joseon name` | Joseon | مملكة جوسون |  |
+| `civilizations_overview/joseon summary` | The last and longest-lived dynasty of Korea. | آخر سلالات كوريا وأطولها عمراً. |  |
+| `civilizations_overview/modern-japan name` | Japan since the Meiji Restoration | اليابان منذ إصلاح ميجي |  |
+| `civilizations_overview/modern-japan summary` | Imperial rule restored in 1868. | عودة الحكم الإمبراطوري سنة ١٨٦٨. |  |
+| `civilizations_overview/phoenicia name` | Phoenicia | فينيقيا |  |
+| `civilizations_overview/phoenicia summary` | Coastal region of merchants and colonizers (modern Lebanon). | إقليم ساحلي من التجار والمستوطنين (لبنان اليوم). |  |
+| `civilizations_overview/phoenicia note` | Start: the Amarna Letters (15th century BCE) name the region Canaan. End: made part of the Roman province of Syria. | البداية: رسائل العمارنة (القرن ١٥ ق.م) تسمي الإقليم كنعان. النهاية: ضمّه إلى ولاية سوريا الرومانية. |  |
+| `civilizations_overview/rashidun name` | Rashidun Caliphate | الخلافة الراشدة |  |
+| `civilizations_overview/rashidun summary` | The caliphate after the death of the Prophet Muhammad. | الخلافة بعد وفاة النبي محمد. |  |
+| `civilizations_overview/umayyad name` | Umayyad Caliphate | الخلافة الأموية |  |
+| `civilizations_overview/umayyad summary` | The first great Muslim dynasty of the caliphate. | أولى السلالات المسلمة الكبرى في الخلافة. |  |
+| `civilizations_overview/abbasid name` | Abbasid Caliphate | الخلافة العباسية |  |
+| `civilizations_overview/abbasid summary` | Caliphate ended by the Mongol invasion. | خلافة أنهاها الغزو المغولي. |  |
+| `civilizations_overview/ottoman name` | Ottoman Empire | الدولة العثمانية |  |
+| `civilizations_overview/ottoman summary` | Empire founded by Osman I. | إمبراطورية أسسها عثمان الأول. |  |
+| `civilizations_overview/ottoman note` | Founded "about 1300". | تأسست "نحو سنة ١٣٠٠". |  |
+| `civilizations_overview/fatimid name` | Fatimid Caliphate | الخلافة الفاطمية |  |
+| `civilizations_overview/fatimid summary` | Dynasty of North Africa and then the Middle East. | سلالة حكمت شمال أفريقيا ثم المشرق. |  |
+| `civilizations_overview/ayyubid name` | Ayyubid Sultanate | الدولة الأيوبية |  |
+| `civilizations_overview/ayyubid summary` | Dynasty founded by Saladin in Egypt. | سلالة أسسها صلاح الدين في مصر. |  |
+| `civilizations_overview/ayyubid note` | Ended in Egypt in 1250; in parts of Syria until 1260. | انتهت في مصر سنة ١٢٥٠، وفي أجزاء من الشام سنة ١٢٦٠. |  |
+| `civilizations_overview/mamluk name` | Mamluk Sultanate | دولة المماليك |  |
+| `civilizations_overview/mamluk summary` | Dynasty that ruled Egypt and Syria. | سلالة حكمت مصر والشام. |  |
+| `civilizations_overview/safavid name` | Safavid dynasty | الدولة الصفوية |  |
+| `civilizations_overview/safavid summary` | Ruling dynasty of Iran. | السلالة الحاكمة في إيران. |  |
+| `civilizations_overview/kush-meroe name` | Kush (Napata and Meroë) | مملكة كوش (نبتة ومروي) |  |
+| `civilizations_overview/kush-meroe summary` | Nubian kingdom on the Nile, with its centre at Meroë. | مملكة نوبية على النيل مركزها مروي. |  |
+| `civilizations_overview/kush-meroe note` | Start: Meroë as a centre of Kush (about 750 BCE). End: conquered by Aksum in the 4th century CE. | البداية: مروي مركزاً لكوش (نحو ٧٥٠ ق.م). النهاية: فتحتها أكسوم في القرن الرابع الميلادي. |  |
+| `civilizations_overview/carthage name` | Carthage | قرطاج |  |
+| `civilizations_overview/carthage summary` | Phoenician city of North Africa. | مدينة فينيقية في شمال أفريقيا. |  |
+| `civilizations_overview/carthage note` | The founding date is traditional. | تاريخ التأسيس تقليدي. |  |
+| `civilizations_overview/ghana-empire name` | Ghana Empire | إمبراطورية غانا |  |
+| `civilizations_overview/ghana-empire summary` | First of the great medieval trading empires of western Africa. | أولى الإمبراطوريات التجارية الكبرى في غرب أفريقيا في العصور الوسطى. |  |
+| `civilizations_overview/ghana-empire note` | Flourished 7th–13th century; an unconfirmed tradition places its origins in the 4th century. | ازدهرت من القرن السابع إلى الثالث عشر؛ وتعيد رواية غير مؤكدة أصولها إلى القرن الرابع. |  |
+| `civilizations_overview/songhai name` | Songhai Empire | إمبراطورية سونغاي |  |
+| `civilizations_overview/songhai summary` | Trading state on the middle Niger. | دولة تجارية على النيجر الأوسط. |  |
+| `civilizations_overview/great-zimbabwe name` | Great Zimbabwe | زيمبابوي العظمى |  |
+| `civilizations_overview/great-zimbabwe summary` | Heart of a trading empire based on cattle, crops and gold. | قلب إمبراطورية تجارية قامت على الماشية والزراعة والذهب. |  |
+| `civilizations_overview/mycenaean name` | Mycenaean civilization | الحضارة الميسينية |  |
+| `civilizations_overview/mycenaean summary` | Bronze Age Greek civilization, heir of Minoan Crete. | حضارة يونانية من العصر البرونزي ورثت كريت المينوية. |  |
+| `civilizations_overview/rome name` | Rome | روما |  |
+| `civilizations_overview/rome summary` | From the founding of the city to the end of the Western Empire. | من تأسيس المدينة إلى نهاية الإمبراطورية الغربية. |  |
+| `civilizations_overview/rome note` | 753 BCE is the traditional founding date; the end of the West is given as the 5th century CE. | سنة ٧٥٣ ق.م تاريخ التأسيس التقليدي، ونهاية الغرب مذكورة بالقرن الخامس الميلادي. |  |
+| `civilizations_overview/byzantine name` | Byzantine Empire | الإمبراطورية البيزنطية |  |
+| `civilizations_overview/byzantine summary` | The eastern half of the Roman Empire, centred on Constantinople. | النصف الشرقي من الإمبراطورية الرومانية، ومركزه القسطنطينية. |  |
+| `civilizations_overview/byzantine note` | Starts with Constantinople as the "new Rome" (330). | يبدأ بالقسطنطينية "روما الجديدة" (٣٣٠). |  |
+| `civilizations_overview/holy-roman-empire name` | Holy Roman Empire | الإمبراطورية الرومانية المقدسة |  |
+| `civilizations_overview/holy-roman-empire summary` | From Charlemagne's coronation to Francis II's abdication. | من تتويج شارلمان إلى تنازل فرانسيس الثاني. |  |
+| `civilizations_overview/vikings name` | Viking Age | عصر الفايكنغ |  |
+| `civilizations_overview/vikings summary` | Scandinavian seafarers who raided and colonized wide areas of Europe. | بحارة إسكندنافيون أغاروا على مناطق واسعة من أوروبا واستوطنوها. |  |
+| `civilizations_overview/vikings note` | Starts with the raid on Lindisfarne (793); Britannica gives the 9th to the 11th century. | يبدأ بالغارة على ليندسفارن (٧٩٣)؛ وتذكر بريتانيكا القرون من التاسع إلى الحادي عشر. |  |
+| `civilizations_overview/kyivan-rus name` | Kyivan Rus | روس الكييفية |  |
+| `civilizations_overview/kyivan-rus summary` | The first East Slavic state. | أول دولة سلافية شرقية. |  |
+| `civilizations_overview/kyivan-rus note` | Ended by the Mongol conquest in the 13th century. | أنهاها الغزو المغولي في القرن الثالث عشر. |  |
+| `civilizations_overview/olmec name` | Olmec | الأولمك |  |
+| `civilizations_overview/olmec summary` | The first elaborate pre-Columbian civilization of Mesoamerica. | أول حضارة متطورة في أمريكا الوسطى قبل كولومبوس. |  |
+| `civilizations_overview/classic-maya name` | Classic Maya | المايا الكلاسيكية |  |
+| `civilizations_overview/classic-maya summary` | The Classic Period of Maya culture. | العصر الكلاسيكي لحضارة المايا. |  |
+| `civilizations_overview/tiwanaku name` | Tiwanaku | تيواناكو |  |
+| `civilizations_overview/tiwanaku summary` | Andean centre near Lake Titicaca. | مركز أنديزي قرب بحيرة تيتيكاكا. |  |
+| `civilizations_overview/tiwanaku note` | Scholars differ on its earliest remains. | يختلف الباحثون في تأريخ أقدم آثارها. |  |
+| `civilizations_overview/wari name` | Wari | واري |  |
+| `civilizations_overview/wari summary` | Andean civilization of the central and northern highlands. | حضارة أنديزية في المرتفعات الوسطى والشمالية. |  |
+| `civilizations_overview/cahokia name` | Cahokia (Mississippian) | كاهوكيا (ثقافة المسيسيبي) |  |
+| `civilizations_overview/cahokia summary` | Urban centre of the Middle Mississippian culture. | مركز حضري لثقافة المسيسيبي الوسطى. |  |
+| `civilizations_overview/aztec name` | Aztec (Tenochtitlan) | الأزتك (تينوتشتيتلان) |  |
+| `civilizations_overview/aztec summary` | From the founding of Tenochtitlan to its destruction by the Spanish. | من تأسيس تينوتشتيتلان إلى تدميرها على يد الإسبان. |  |
+| `civilizations_overview/inca name` | Inca Empire | إمبراطورية الإنكا |  |
+| `civilizations_overview/inca summary` | Andean empire from Ecuador to central Chile. | إمبراطورية أنديزية من الإكوادور إلى وسط تشيلي. |  |
+| `civilizations_overview/inca note` | Starts with Pachacuti's reign; ends with the Spanish conquest. | يبدأ بعهد باتشاكوتي وينتهي بالغزو الإسباني. |  |
+| `civilizations_overview/united-states name` | United States | الولايات المتحدة |  |
+| `civilizations_overview/united-states summary` | A country, not a civilization: shown from the Declaration of Independence. | دولة لا حضارة: تظهر منذ إعلان الاستقلال. |  |
+| `civilizations_overview/aboriginal-australians name` | Aboriginal Australians | السكان الأصليون في أستراليا |  |
+| `civilizations_overview/aboriginal-australians summary` | People of Australia from at least 65,000 years ago to today. | شعوب أستراليا منذ ٦٥٬٠٠٠ سنة على الأقل حتى اليوم. |  |
+| `civilizations_overview/aboriginal-australians note` | Dated at Madjedbebe in northern Australia. | مؤرخة في موقع مادجيدبيبي شمال أستراليا. |  |
+| `civilizations_overview/lapita name` | Lapita | ثقافة لابيتا |  |
+| `civilizations_overview/lapita summary` | The first settlers of Melanesia and much of Polynesia. | أوائل مستوطني ميلانيزيا ومعظم بولينيزيا. |  |
+| `civilizations_overview/tonga name` | Tonga (Tuʻi Tonga, then the kingdom) | تونغا (سلالة توئي تونغا ثم المملكة) |  |
+| `civilizations_overview/tonga summary` | Ruled by the sacred Tuʻi Tonga line, then a unified kingdom from 1845. | حكمتها سلالة توئي تونغا المقدسة، ثم صارت مملكة موحدة منذ ١٨٤٥. |  |
 | `scripture_cards/quran-21-30 title` | In sacred texts | في النصوص المقدسة |  |
 | `scripture_cards/quran-21-30 note` | Scripture, shown as scripture: it is not a scientific source, and the captions do not rest on it. | نصّ مقدّس يُعرض بوصفه نصًّا مقدّسًا: ليس مصدرًا علميًّا، ولا تستند إليه التعليقات. |  |

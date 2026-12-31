@@ -117,6 +117,17 @@ export function validateDataset(
       if (p.region) ref('sources', `events/${e.id}`, 'place.region', p.region.source_id);
     }
   }
+  // Civilizations overview: linked polities and the parent exist (same continent).
+  for (const c of data.civilizations_overview) {
+    for (const p of c.polity_ids)
+      ref('polities', `civilizations_overview/${c.id}`, 'polity_ids', p);
+    if (c.parent) {
+      ref('civilizations_overview', `civilizations_overview/${c.id}`, 'parent', c.parent);
+      const parent = data.civilizations_overview.find((x) => x.id === c.parent);
+      if (parent && parent.continent !== c.continent)
+        errors.push(`civilizations_overview/${c.id}: parent is on another continent`);
+    }
+  }
   for (const s of data.border_snapshots)
     ref('polities', `border_snapshots/${s.id}`, 'polity_id', s.polity_id);
   for (const e of data.events) {

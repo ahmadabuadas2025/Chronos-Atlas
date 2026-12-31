@@ -12,6 +12,7 @@ import type {
   TimeValue,
   When,
 } from '@/lib/data/schema';
+import type { Certainty } from '@/lib/design/labels';
 import { neverPictured } from '@/lib/figures/imagePolicy';
 import { stepAt } from '@/lib/time/scale';
 import { PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
@@ -31,6 +32,25 @@ export interface ChronicleBundle {
   sources: SourceRef[];
   /** Published sacred-sequence entries (Ibn Kathīr's order and Qur'an references). */
   sacred?: SacredRef[];
+  /** The civilizations overview, with its linked polities resolved (oldest first). */
+  civilizations?: CivilizationRef[];
+}
+
+/** A civilizations-overview record as the Chronicle shows it. */
+export interface CivilizationRef {
+  id: string;
+  continent: string;
+  name: { en: string; ar: string | null };
+  start: { year: number; latest?: number } | { ago: number };
+  end: { year: number; earliest?: number } | null;
+  summary: { en: string; ar: string | null };
+  note: { en: string; ar: string | null } | null;
+  certainty: Certainty;
+  review_status: string;
+  source_ids: string[];
+  evidence: { source_id: string; locator: string | null; quote: string }[];
+  /** Linked Cliopatria polities, by start. */
+  polities: { id: string; name: { en: string; ar: string | null }; start: number; end: number }[];
 }
 
 /** A sacred-sequence entry as the Prophets lane and profiles need it. */

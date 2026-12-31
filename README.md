@@ -129,6 +129,12 @@ approves them (`ATLAS_SHOW_DRAFTS=1` shows drafts locally). With that flag, `/en
 and unreviewed Arabic with their sources; Approve / Reject / Edit write back to `data/*.json`
 (validated first) and refresh the Arabic review sheet.
 
+The timeline's Civilizations lane has six continent rows (Asia; West Asia and the Islamic world;
+Africa; Europe; the Americas; Oceania), each collapsible, built from `data/civilizations_overview.json`
+(51 records, each date quoted from its source, ranges kept where a source gives a century) and the
+early cultures before them. Choosing a band outlines its Cliopatria polities on the map and opens it
+in the Chronicle; hovering a polity on the map lights its band.
+
 The 25 prophets named in the Qur'an appear on the Prophets lane in Ibn Kathīr's order, in three
 labelled tiers: historical (Muhammad ﷺ), a traditional range drawn from cited views (never shown
 as a historical date), and order only (no date in any source we can cite). Their traditional

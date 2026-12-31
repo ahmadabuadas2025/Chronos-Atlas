@@ -30,12 +30,23 @@ export interface LaneBand {
   /** When the source gives the start as a range: its latest year (`start` is the earliest). */
   startLatest?: number;
   end: number;
+  /** When the source gives the end as a range: its earliest year (`end` is the latest). */
+  endEarliest?: number;
+  /** Continues to the present (shown as "to today"). */
+  continuing?: boolean;
   name: { en: string; ar: string | null };
   color: string;
   /** Shown in the tooltip and read with the name (e.g. the Ayyubids' Hama branch). */
   note?: { en: string; ar: string | null };
   /** Choosing the band also selects this (lib/store/selection.ts); else it only moves time. */
-  select?: { kind: SelectionKind; id: string; polity?: string | null; certainty?: Certainty };
+  select?: {
+    kind: SelectionKind;
+    id: string;
+    polity?: string | null;
+    certainty?: Certainty;
+    /** Polities outlined with it on the map, the camera fitted to them (civilizations). */
+    linked?: string[];
+  };
 }
 const MARK_TOP = 17;
 const LABEL_PAD = 4;
@@ -104,8 +115,11 @@ export const BandLane = memo(function BandLane({
   label,
   empty,
   handover = false,
+  highlight,
   onZoomTo,
 }: LaneProps & {
+  /** Band ids drawn highlighted (the polity hovered or selected on the map belongs to them). */
+  highlight?: ReadonlySet<string>;
   bands: readonly LaneBand[];
   maxRows: number;
   /** Bands written as handovers (one ends the year the next starts) may share a row. */
@@ -137,7 +151,13 @@ export const BandLane = memo(function BandLane({
         late === undefined
           ? m0
           : Math.min(m1, Math.max(m0, toViewFraction(view, yearPos(late)) * width));
-      return [{ it, text, m0, m1, u, lw: Math.ceil(measure(text)) + LABEL_PAD }];
+      // The uncertain end (a published range) starts at v; drawn striped from v to m1.
+      const early = it.kind === 'more' ? undefined : it.period.endEarliest;
+      const v =
+        early === undefined
+          ? m1
+          : Math.max(u, Math.min(m1, toViewFraction(view, yearPos(early)) * width));
+      return [{ it, text, m0, m1, u, v, lw: Math.ceil(measure(text)) + LABEL_PAD }];
     });
     // A label starts at its band and shows only if it ends before the next band on its row.
     const labelled = xs.map((x, k) => {
@@ -151,8 +171,8 @@ export const BandLane = memo(function BandLane({
   }, [rows, view, width, measure, locale, t]);
 
   return (
-    <div className="relative" data-testid={testId}>
-      {!placed.length ? (
+    <div className="relative h-full" data-testid={testId}>
+      {!placed.length && empty ? (
         <p className="t-caption absolute start-1 top-1 text-(--fg-muted)">
           {tRoot('noData')} {empty}
         </p>
@@ -186,14 +206,18 @@ export const BandLane = memo(function BandLane({
           const range = (a: number, b: number) =>
             `${formatTime(timeOf(a), locale)} – ${formatTime(timeOf(b), locale)}`;
           const late = it.kind === 'more' ? undefined : it.period.startLatest;
+          const endEarly = it.kind === 'more' ? undefined : it.period.endEarliest;
+          const fmt = (y: number) => formatTime(timeOf(y), locale);
+          const endText =
+            it.kind !== 'more' && it.period.continuing
+              ? t('today')
+              : endEarly === undefined
+                ? fmt(it.end)
+                : t('yearRange', { early: fmt(endEarly), late: fmt(it.end) });
           const span =
             late === undefined
-              ? range(it.start, it.end)
-              : t('startRange', {
-                  early: formatTime(timeOf(it.start), locale),
-                  late: formatTime(timeOf(late), locale),
-                  end: formatTime(timeOf(it.end), locale),
-                });
+              ? `${fmt(it.start)} – ${endText}`
+              : t('startRange', { early: fmt(it.start), late: fmt(late), end: endText });
           const more = it.kind === 'more';
           const name = more
             ? t('moreLabel', {
@@ -213,6 +237,7 @@ export const BandLane = memo(function BandLane({
           const color = more ? colors.bronze : it.period.color;
           const off = x.m0 - unit.x0;
           const key = more ? `more-${it.start}` : it.period.id;
+          const lit = !more && !!highlight?.has(it.period.id);
           return (
             <li
               key={key}
@@ -239,6 +264,7 @@ export const BandLane = memo(function BandLane({
                   if (sel)
                     s.select(sel.kind, sel.id, {
                       from: 'lane',
+                      ...(sel.linked?.length ? { linked: sel.linked } : {}),
                       ...(sel.polity !== undefined ? { polity: sel.polity } : {}),
                       ...(sel.kind === 'polity'
                         ? {}
@@ -258,6 +284,8 @@ export const BandLane = memo(function BandLane({
                 data-note={!more && it.period.note ? '' : undefined}
                 data-period-more={more ? it.periods.length : undefined}
                 data-start-range={late === undefined ? undefined : ''}
+                data-end-range={endEarly === undefined ? undefined : ''}
+                data-highlight={lit ? '' : undefined}
                 data-row={it.row}
               >
                 {x.label ? (
@@ -282,6 +310,33 @@ export const BandLane = memo(function BandLane({
                     ...(more ? { color } : { backgroundColor: color }),
                   }}
                 />
+                {lit ? (
+                  <span
+                    aria-hidden="true"
+                    className="absolute rounded-sm outline-2 outline-gold-bright"
+                    style={{
+                      insetInlineStart: off - 2,
+                      width: x.m1 - x.m0 + 4,
+                      top: MARK_TOP - 2,
+                      height: 10,
+                    }}
+                  />
+                ) : null}
+                {x.v < x.m1 ? (
+                  <span
+                    aria-hidden="true"
+                    data-end-range-mark
+                    className="absolute h-1.5 border-e border-obsidian bg-obsidian"
+                    style={{
+                      insetInlineStart: off + x.v - x.m0,
+                      width: x.m1 - x.v,
+                      top: MARK_TOP,
+                      color,
+                    }}
+                  >
+                    <span className="absolute inset-0 bg-[repeating-linear-gradient(90deg,currentColor_0_2px,transparent_2px_5px)]" />
+                  </span>
+                ) : null}
                 {x.u > x.m0 ? (
                   // The start range: the band's colour striped over the dark, so it reads as
                   // "began somewhere in here" rather than a firm start.

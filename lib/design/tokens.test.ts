@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { contrastRatio, wcagLevel } from './contrast';
-import { colors, contrastPairs, contrastTarget } from './tokens';
+import { CONTINENT_COLORS, colors, contrastPairs, contrastTarget } from './tokens';
 
 describe('contrastRatio', () => {
   it('matches WCAG reference values', () => {
@@ -25,4 +25,12 @@ describe('design token pairings', () => {
       );
     });
   }
+});
+
+describe('continent colours (civilizations overview lane)', () => {
+  it('reach 3:1 against the dark panel, obsidian and parchment', () => {
+    for (const [k, c] of Object.entries(CONTINENT_COLORS))
+      for (const bg of [colors.panel, colors.obsidian, colors.parchment])
+        expect(contrastRatio(c, bg), `${k} on ${bg}`).toBeGreaterThanOrEqual(3);
+  });
 });

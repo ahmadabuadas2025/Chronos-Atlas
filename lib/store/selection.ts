@@ -36,6 +36,8 @@ export interface Selection {
   /** false: show without moving keyboard focus (story mode). */
   focus?: boolean;
   detail?: SelectionDetail;
+  /** Polities outlined together with it (a civilization's linked Cliopatria polities). */
+  linked?: string[];
 }
 
 export interface SelectOptions {
@@ -44,6 +46,7 @@ export interface SelectOptions {
   from?: SelectionFrom;
   focus?: boolean;
   detail?: SelectionDetail;
+  linked?: string[];
 }
 
 /** The Back stack keeps this many steps. */

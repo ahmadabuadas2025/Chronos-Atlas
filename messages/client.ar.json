@@ -239,7 +239,18 @@
     },
     "selectionRange": "{from} – {to}",
     "selectionFrom": "منذ {from}",
-    "backPrevious": "رجوع"
+    "backPrevious": "رجوع",
+    "civ": {
+      "period": "من {start} إلى {end}",
+      "between": "بين {early} و{late}",
+      "today": "اليوم",
+      "states": "الدول بالترتيب",
+      "people": "الأعلام",
+      "noPeople": "لا أعلام من هذه الدول في البيانات بعد.",
+      "documents": "الوثائق",
+      "images": "الصور",
+      "sources": "المصادر ونصوصها الحرفية"
+    }
   },
   "timeline": {
     "label": "الخط الزمني",
@@ -270,7 +281,16 @@
     "latinDigitsName": "أرقام لاتينية",
     "laneCivilizations": "الحضارات",
     "lanes": "المسارات",
-    "noCivilizations": "لا حضارة مبكرة في هذه الحقبة."
+    "noCivilizations": "لا حضارة في هذه الفترة.",
+    "continents": {
+      "asia": "آسيا",
+      "west-asia": "غرب آسيا والعالم الإسلامي",
+      "africa": "أفريقيا",
+      "europe": "أوروبا",
+      "americas": "الأمريكتان",
+      "oceania": "أوقيانوسيا"
+    },
+    "continentLane": "{continent}: الحضارات"
   },
   "country": {
     "title": "عرض الدولة",
@@ -292,7 +312,9 @@
     },
     "more": "+{count}",
     "moreLabel": "{count} فترات أخرى هنا: {names}",
-    "startRange": "بدأت بين {early} و{late}، وانتهت {end}"
+    "startRange": "بدأت بين {early} و{late}، وانتهت {end}",
+    "today": "اليوم",
+    "yearRange": "بين {early} و{late}"
   },
   "deepTime": {
     "title": "الزمن السحيق",

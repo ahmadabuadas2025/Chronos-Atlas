@@ -12,6 +12,7 @@ import type {
   DeepTimeEffect,
   ScriptureCard,
   EarlyCulture,
+  CivilizationOverview,
   EraBand,
   FocusPlace,
   MuslimRule,
@@ -96,6 +97,8 @@ export interface DataSource {
   getEraBands(focus: 'islam'): Promise<EraBand[]>;
   /** Earliest civilizations: cultures, states and settlements, oldest first. */
   getEarlyCultures(): Promise<EarlyCulture[]>;
+  /** The civilizations overview: main sequence per continent (lib/data/schema.ts). */
+  getCivilizationsOverview(): Promise<CivilizationOverview[]>;
   getSources(ids: readonly string[]): Promise<Source[]>;
   getImage(id: string): Promise<AtlasImage | null>;
   getDocuments(filters?: { focus?: Focus }): Promise<AtlasDocument[]>;
