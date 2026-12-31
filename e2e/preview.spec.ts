@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { approved, approvedCount } from './religious';
 
 /**
  * Release checks for a deployment: run against a Netlify Deploy Preview with
@@ -21,7 +22,7 @@ async function mapReady(page: Page) {
   await expect(page.locator('.map-label').first()).toBeVisible();
 }
 
-test.describe('religious drafts are hidden', () => {
+test.describe('religious drafts are hidden, approved records shown', () => {
   test('the published data holds no unapproved religious record', async ({ request }) => {
     const res = await request.get('/api/chronicle');
     expect(res.ok()).toBe(true);
@@ -35,10 +36,16 @@ test.describe('religious drafts are hidden', () => {
       );
       expect(leaked.map((r) => `${table}/${r.id}`)).toEqual([]);
     }
-    // Known drafts (prophets, the Hijra), whatever their flags say.
+    // Known religious records (prophets, the Hijra): served exactly when the owner approved
+    // them, whatever the bundle's own flags say (checked against data/).
     const ids = new Set([...(bundle.events ?? []), ...(bundle.figures ?? [])].map((r) => r.id));
-    for (const id of ['muhammad', 'adam', 'hijra', 'first-revelation'])
-      expect(ids.has(id)).toBe(false);
+    for (const [table, id] of [
+      ['figures', 'muhammad'],
+      ['figures', 'adam'],
+      ['events', 'hijra'],
+      ['events', 'first-revelation'],
+    ] as const)
+      expect(ids.has(id), `${table}/${id}`).toBe(approved(table, id));
   });
 
   test('the sacred lane shows no unapproved step, and /review is not public', async ({
@@ -48,7 +55,8 @@ test.describe('religious drafts are hidden', () => {
     await page.goto('/en/deep-time');
     const lane = page.getByTestId('sacred-lane');
     await expect(lane.getByTestId('sacred-note')).toBeVisible({ timeout: 30_000 });
-    await expect(lane.locator('[data-step]')).toHaveCount(0);
+    // Approved steps only (all 27 since the owner's approval on 2026-12-31).
+    await expect(lane.locator('[data-step]')).toHaveCount(approvedCount('sacred_sequence'));
     expect((await request.get('/en/review')).status()).toBe(404);
   });
 });

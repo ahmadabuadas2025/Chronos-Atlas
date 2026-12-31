@@ -1,8 +1,9 @@
 import { expect, test, type Page } from '@playwright/test';
+import { published } from './religious';
 
 test.use({ viewport: { width: 1440, height: 900 } });
 
-const drafts = process.env.ATLAS_SHOW_DRAFTS === '1';
+const drafts = published('era_bands', 'prophetic-era');
 
 async function ready(page: Page) {
   await expect(page.getByTestId('world-map')).toHaveAttribute('data-status', 'ready', {

@@ -6,7 +6,10 @@ import { expect, test, type Page } from '@playwright/test';
  * the traditional-location stars. All religious drafts: these run against a build made with
  * ATLAS_SHOW_DRAFTS=1 (see CLAUDE.md); a production build shows none of it.
  */
-const DRAFTS = process.env.ATLAS_SHOW_DRAFTS === '1';
+import { RELIGIOUS_SHOWN } from './religious';
+
+/** Prophets show in a drafts build, and in production once the owner approved them. */
+const DRAFTS = RELIGIOUS_SHOWN;
 
 test.use({ viewport: { width: 1440, height: 900 } });
 
@@ -51,7 +54,7 @@ const ZOOM_IN = { en: 'Zoom in', ar: 'تكبير' } as const;
 
 test.describe('drafts shown', () => {
   test.describe.configure({ timeout: 90_000 });
-  test.skip(!DRAFTS, 'religious drafts: run with ATLAS_SHOW_DRAFTS=1');
+  test.skip(!DRAFTS, 'prophets not visible: unapproved drafts and no ATLAS_SHOW_DRAFTS=1');
 
   for (const locale of ['en', 'ar'] as const) {
     test(`Prophets lane (${locale}): three tiers, labels apart on ≤ 3 rows at every zoom`, async ({
@@ -207,7 +210,7 @@ test.describe('drafts shown', () => {
 });
 
 test('production build: no prophet drafts on the lane or the map', async ({ page }) => {
-  test.skip(DRAFTS, 'checks the build without drafts');
+  test.skip(DRAFTS, 'the prophets are visible (approved, or a drafts build)');
   await page.goto('/en?t=-850&focus=prophets');
   await ready(page);
   await expect(page.getByTestId('lane-prophets').locator('[data-lane-item]')).toHaveCount(0);

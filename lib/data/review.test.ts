@@ -9,13 +9,30 @@ const data = Object.fromEntries(
   TABLE_NAMES.map((t) => [t, JSON.parse(readFileSync(join(root, 'data', `${t}.json`), 'utf8'))]),
 ) as Tables;
 const find = (d: Tables, table: keyof Tables, id: string) => d[table].find((r) => r.id === id)!;
+/** The data as it was before the owner's approval (2026-12-31): events and sacred lane drafts. */
+const drafts = (() => {
+  const d = structuredClone(data);
+  for (const t of ['events', 'sacred_sequence'] as const)
+    for (const r of d[t] as {
+      review_status: string;
+      verified_by: string | null;
+      reviewed_by?: string | null;
+    }[]) {
+      r.review_status = 'draft';
+      r.verified_by = null;
+      if (t === 'sacred_sequence') r.reviewed_by = null;
+    }
+  return d;
+})();
 
 describe('review queue', () => {
   it('lists drafts and records with unreviewed Arabic', () => {
-    expect(queue(data, 'events', 'pending').length).toBeGreaterThan(40);
+    expect(queue(drafts, 'events', 'pending').length).toBeGreaterThan(40);
+    expect(queue(data, 'events', 'pending')).toEqual([]);
     const arabic = queue(data, 'events', 'arabic');
     expect(arabic.find((q) => q.id === 'kitos-war')!.unreviewedArabic).toEqual(['summary']);
-    expect(counts(data).sacred_sequence.pending).toBe(27);
+    expect(counts(drafts).sacred_sequence.pending).toBe(27);
+    expect(counts(data).sacred_sequence.pending).toBe(0);
   });
 });
 
@@ -24,7 +41,7 @@ describe('applyChange', () => {
 
   it('approve records the reviewer; the sacred lane also gets reviewed_by', () => {
     const r = applyChange(
-      data,
+      drafts,
       { kind: 'approve', table: 'sacred_sequence', id: 'sacred-musa', reviewer: 'A. Reviewer' },
       today,
     );
@@ -37,7 +54,7 @@ describe('applyChange', () => {
       updated_at: today,
     });
     // The input is untouched.
-    expect(find(data, 'sacred_sequence', 'sacred-musa').review_status).toBe('draft');
+    expect(find(drafts, 'sacred_sequence', 'sacred-musa').review_status).toBe('draft');
   });
 
   it('reject marks the record rejected', () => {

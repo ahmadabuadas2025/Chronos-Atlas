@@ -3,6 +3,7 @@
 import { useTranslations } from 'next-intl';
 import { useId, useState } from 'react';
 import type { Locale } from '@/i18n/routing';
+import { localizeDigits } from '@/lib/i18n/text';
 
 /** The verses come from here at view time; the atlas stores references only, never the text. */
 export const QURAN_API = 'https://api.alquran.cloud/v1';
@@ -70,7 +71,7 @@ export function QuranRefs({ refs, locale }: { refs: readonly string[]; locale: L
             className="text-(--accent) underline underline-offset-2"
             dir="ltr"
           >
-            <bdi>{r}</bdi>
+            <bdi>{localizeDigits(r, locale)}</bdi>
           </a>
         </span>
       ))}
@@ -115,7 +116,7 @@ function QuranRef({ refText, locale }: { refText: string; locale: Locale }) {
         onClick={toggle}
         data-testid="quran-toggle"
       >
-        {open ? t('hide') : t('show')} <bdi dir="ltr">{refText}</bdi>
+        {open ? t('hide') : t('show')} <bdi dir="ltr">{localizeDigits(refText, locale)}</bdi>
       </button>
       <div id={panel} hidden={!open} data-testid="quran-verses" data-state={state.kind}>
         {state.kind === 'loading' ? <p>{t('loading')}</p> : null}

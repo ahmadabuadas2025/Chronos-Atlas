@@ -7,6 +7,7 @@ import type { Locale } from '@/i18n/routing';
 import { useAllChronicleData } from '@/lib/chronicle/useChronicleData';
 import { honorificFor } from '@/lib/figures/honorific';
 import type { ProphetStar } from '@/lib/map/prophetStars';
+import { localizeDigits } from '@/lib/i18n/text';
 
 /**
  * Tooltip of a prophet's star: the name in both languages with the honorific (rule B), the
@@ -59,8 +60,11 @@ export function ProphetStarTooltip({
       </p>
       <p className="t-caption mt-1" data-testid="star-source">
         {p.basis === 'quran'
-          ? t('starQuran', { refs: p.quran_refs.join(', ') })
-          : t('starTradition', { source: source?.title ?? p.source_id, locator: p.locator ?? '' })}
+          ? t('starQuran', { refs: localizeDigits(p.quran_refs.join(', '), locale) })
+          : t('starTradition', {
+              source: source?.title ?? p.source_id,
+              locator: localizeDigits(p.locator ?? '', locale),
+            })}
       </p>
       {p.note ? <p className="t-caption mt-1 text-(--fg-muted)">{p.note[locale]}</p> : null}
       <div className="mt-2">
