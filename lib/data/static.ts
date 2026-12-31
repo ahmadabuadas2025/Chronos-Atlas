@@ -396,7 +396,15 @@ export class StaticJsonSource implements DataSource {
       }));
     const sacred = this.d.sacred_sequence.flatMap((e) =>
       e.figure_id
-        ? [{ figure_id: e.figure_id, order: e.order, basis: e.basis, quran_refs: e.quran_refs }]
+        ? [
+            {
+              figure_id: e.figure_id,
+              order: e.order,
+              basis: e.basis,
+              quran_refs: e.quran_refs,
+              note: e.note ? { en: e.note.en, ar: e.note.ar } : null,
+            },
+          ]
         : [],
     );
     return { events, figures, documents, images, sources, sacred };

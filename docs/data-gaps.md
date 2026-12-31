@@ -136,10 +136,21 @@ owner approves it in /review.
 
 - **Order** is Ibn Kathīr's (the sacred sequence above). Only the 25 prophets named in the
   Qur'an are placed by order; Shith (tradition only) is not on the lane.
-- **Order only, no date (`dating: unknown`)**: Adam, Idris, Nuh, Hud, Salih (in the band "Before
+- **Adam: first, no date** (owner, 2026-12-30): `dating: unknown`, no range. He opens the Prophets
+  lane before every early culture and settlement (just before 12000 BCE, the earliest year the
+  schema allows a culture to start; `FIRST_PROPHET_YEAR`), labelled "First human in Islamic belief
+  — scripture gives no date" (owner's wording, EN + AR). No year appears in his label or tooltip,
+  and choosing him never moves time. His map stars keep "traditions differ".
+- **Considered and rejected for Adam**: the Byzantine Anno Mundi (the creation era of Byzantine
+  chronology). It is a Christian chronicle reckoning, not an Islamic source, and would give Adam a
+  calendar date scripture does not give; the owner rejected it (2026-12-30).
+- **Order only, no date (`dating: unknown`)**: Idris, Nuh, Hud, Salih (in the band "Before
   Ibrahim — dates unknown", 5000–2000 BCE on the scale, evenly spaced; a position, not a
   date), Ayyub and Dhul-Kifl (order uncertain, owner's instruction: a dashed band between Yusuf
-  and Musa). No source we could cite gives any of them a date; none is invented.
+  and Musa). No source we could cite gives any of them a date; none is invented. Nūḥ's sacred
+  entry notes the hadith of Abū Umāmah: ten qurūn between Ādam and Nūḥ (Ibn Ḥibbān, cited by Ibn
+  Kathīr, Qaṣaṣ 1:74–75; a qarn = a century or a generation), shown in his lane tooltip and the
+  sacred lane. It gives no calendar date.
 - **Traditional ranges (`dating: traditional`)**: from English Wikipedia articles, each quote
   stored with its revision id (Britannica refuses automated fetches; the quotes cite the
   scholarship and chronologies they report). Each range is the span covering the views listed

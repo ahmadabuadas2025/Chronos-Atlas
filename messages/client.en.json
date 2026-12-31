@@ -480,6 +480,8 @@
       "tierTraditional": "traditional range, not a historical date",
       "tierOrder": "order only, dates unknown",
       "orderOnlyNote": "Position shows order only; scripture gives no date.",
+      "firstHuman": "First human in Islamic belief — scripture gives no date",
+      "firstNote": "Placed first, before every culture and settlement on the timeline; the position is not a date.",
       "orderBandBefore": "Before {name} — dates unknown",
       "orderBandBetween": "Order only — dates unknown",
       "legendHistorical": "historical",

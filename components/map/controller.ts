@@ -25,6 +25,7 @@ import {
   bucketIndex,
   bucketUrl,
   centuryOf,
+  hasIndex,
   GEO_BASE,
   indexUrl,
   lodForZoom,
@@ -875,8 +876,11 @@ export class MapController {
       const b = m.lod0[i]!;
       return { key: `0:${i}`, lod, urls: [bucketUrl(b)], range: [b[0], b[1]] };
     }
+    // No detail files outside the border data's years (before 3400 BCE): nothing to fetch.
+    if (!hasIndex(m, centuryOf(year))) return null;
     const entries = await this.index(lod, centuryOf(year));
-    if (this.moving) void this.index(lod, centuryOf(year) + this.direction);
+    const next = centuryOf(year) + this.direction;
+    if (this.moving && hasIndex(m, next)) void this.index(lod, next);
     const ids = snapshotsAt(entries, year, this.viewBounds()).map((e) => e[0]);
     if (!ids.length) return null;
     return {
@@ -1024,7 +1028,12 @@ export class MapController {
   }
 
   private showYear(slot: Slot, year: number | null, animate: boolean) {
-    if (!slot.key) return;
+    // Nothing loaded yet (the page opened in deep time): still publish the view, so the map
+    // reports 'empty' rather than staying 'loading'.
+    if (!slot.key) {
+      this.emit();
+      return;
+    }
     const want = year === null ? new Set<string>() : this.idsAt(slot, year);
     const entering = [...want].filter((id) => !slot.visible.has(id));
     const exiting = [...slot.visible].filter((id) => !want.has(id));
