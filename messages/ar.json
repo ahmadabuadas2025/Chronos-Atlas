@@ -1319,6 +1319,32 @@
       "ar": "{continent}: الحضارات",
       "reviewed": false,
       "notes": "Needs translation."
+    },
+    "civForms": {
+      "legend": {
+        "en": "How bands are drawn",
+        "ar": "كيف تُرسم الأشرطة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "state": {
+        "en": "State or empire",
+        "ar": "دولة أو إمبراطورية",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "culture": {
+        "en": "Culture (peoples, not a state)",
+        "ar": "ثقافة (شعوب، لا دولة)",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "period": {
+        "en": "Period",
+        "ar": "حقبة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
     }
   },
   "country": {
@@ -3003,6 +3029,12 @@
         "en": "Prophets lane key",
         "ar": "مفتاح مسار الأنبياء",
         "reviewed": false
+      },
+      "orderBandFirst": {
+        "en": "Undated: from Ādam to the next prophet",
+        "ar": "بلا تاريخ: من آدم إلى النبي التالي",
+        "reviewed": false,
+        "notes": "Needs translation."
       }
     },
     "dating": {

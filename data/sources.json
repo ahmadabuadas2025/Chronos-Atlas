@@ -2771,5 +2771,65 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-new-south-wales",
+    "kind": "reference",
+    "title": "New South Wales",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/New-South-Wales",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-australia",
+    "kind": "reference",
+    "title": "Australia",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Australia",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
+  },
+  {
+    "id": "britannica-australia-history",
+    "kind": "reference",
+    "title": "Australia: History",
+    "authors": [
+      "Britannica Editors"
+    ],
+    "year": null,
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Australia/History",
+    "doi": null,
+    "license": null,
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-31"
   }
 ]

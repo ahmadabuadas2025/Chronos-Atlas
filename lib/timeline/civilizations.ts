@@ -1,4 +1,4 @@
-import type { CivilizationOverview, EarlyCulture } from '@/lib/data/schema';
+import type { CivilizationKind, CivilizationOverview, EarlyCulture } from '@/lib/data/schema';
 import { CONTINENT_COLORS } from '@/lib/design/tokens';
 import type { Certainty } from '@/lib/design/labels';
 import { PRESENT_YEAR } from '@/lib/time/types';
@@ -15,6 +15,8 @@ export interface CivBand {
   continuing?: boolean;
   name: { en: string; ar: string | null };
   color: string;
+  /** Cultures and periods are drawn hatched and thin; states and empires solid. */
+  form: CivilizationKind;
   note?: { en: string; ar: string | null };
   select: {
     kind: 'civilization' | 'culture';
@@ -67,6 +69,7 @@ export function civilizationRows(
       ...(c.end ? {} : { continuing: true }),
       name: { en: c.name.en, ar: c.name.ar },
       color: CONTINENT_COLORS[c.continent],
+      form: c.kind,
       ...(c.note ? { note: { en: c.note.en, ar: c.note.ar } } : {}),
       select: {
         kind: 'civilization',
@@ -86,6 +89,7 @@ export function civilizationRows(
       end: c.valid.end,
       name: { en: c.name.en, ar: c.name.ar },
       color: CONTINENT_COLORS[continent],
+      form: c.kind === 'state' ? 'state' : 'culture',
       ...(c.note ? { note: { en: c.note.en, ar: c.note.ar } } : {}),
       select: { kind: 'culture', id: c.id, certainty: c.certainty },
     });

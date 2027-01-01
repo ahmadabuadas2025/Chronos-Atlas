@@ -1068,10 +1068,16 @@ export type Continent = (typeof continents)[number];
  * (Aboriginal Australians). Each record links the Cliopatria polities it covers (`polity_ids`)
  * and quotes every source that dates it.
  */
+/** How a civilization band is drawn: cultures and periods hatched and thin, states and empires solid. */
+export const civilizationKinds = ['culture', 'state', 'empire', 'period'] as const;
+export type CivilizationKind = (typeof civilizationKinds)[number];
+
 export const civilizationOverview = z
   .object({
     id: slug,
     continent: z.enum(continents),
+    /** culture (peoples, no state), state, empire, or period (an age, e.g. the Viking Age). */
+    kind: z.enum(civilizationKinds),
     name: localized,
     start: z.union([
       z.object({ year: earlyYear, latest: earlyYear.optional() }).strict(),

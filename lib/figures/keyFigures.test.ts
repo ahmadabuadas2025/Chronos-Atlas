@@ -8,6 +8,7 @@ import {
   isMuslimRuler,
   keyFigures,
   FIRST_PROPHET_YEAR,
+  firstProphetYear,
   prophetLane,
   rulerLane,
   stackLabels,
@@ -86,6 +87,19 @@ describe('timeline lanes', () => {
     expect(items.every((i) => i.start !== 0 && i.end !== 0 && i.mid !== 0)).toBe(true);
   });
 
+  it('prophets: Ādam stands before the earliest band drawn, in deep time', () => {
+    // Aboriginal Australian peoples: 65,000 years ago (calendar year 2026 − 65,000 − 1).
+    const earliest = 2026 - 65_000 - 1;
+    const y = firstProphetYear(earliest);
+    expect(y).toBeLessThan(earliest);
+    expect(2026 - y - 1).toBe(82_000); // a quarter further back, rounded to a thousand years
+    expect(firstProphetYear(null)).toBe(FIRST_PROPHET_YEAR);
+    expect(firstProphetYear(-3000)).toBe(FIRST_PROPHET_YEAR); // never after an early culture
+    const { items, bands } = prophetLane(figures, sacred, earliest);
+    expect(items[0]).toMatchObject({ id: 'adam', tier: 'first', start: y });
+    expect(bands[0]).toMatchObject({ kind: 'first', start: y });
+  });
+
   it('prophets: order only, evenly in their band, in Ibn Kathir order', () => {
     const { items, bands, undated } = prophetLane(figures, sacred);
     // Ādam opens the lane, before every early culture and settlement, with no date of his own.
@@ -101,6 +115,10 @@ describe('timeline lanes', () => {
     );
     expect(adam.mid).toBeUndefined();
     expect(adam.band).toBeUndefined();
+    // Ādam's undated stretch runs to the next prophet placed (Idrīs).
+    const first = bands.find((b) => b.kind === 'first')!;
+    expect(first).toMatchObject({ start: FIRST_PROPHET_YEAR, members: ['adam'] });
+    expect(first.end).toBe(items.find((i) => i.id === 'idris')!.start);
     const before = bands.find((b) => b.kind === 'before-first')!;
     expect(before).toMatchObject({ start: -5000, end: -2000 });
     // Idris and Nuh, then Hud and Salih: order only, after Ādam, before Ibrahim.

@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/ahmadabuadas2025/Chronos-Atlas/main/schema/data-contract.json",
   "title": "Chronos Atlas data contract",
-  "version": "1.7",
-  "hash": "e24b8f6baa1bec7a67f94a9e05b59565e43613af25ea99dd031b919ac2d17e92",
+  "version": "1.8",
+  "hash": "438c6da32a54349bf79697a4856ab7c64d342adce9336aea9fd25b5a66331e4a",
   "generated_from": [
     "lib/data/schema.ts",
     "lib/agents/evidence.ts",
@@ -5900,6 +5900,15 @@
               "oceania"
             ]
           },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "culture",
+              "state",
+              "empire",
+              "period"
+            ]
+          },
           "name": {
             "type": "object",
             "properties": {
@@ -6153,6 +6162,7 @@
         "required": [
           "id",
           "continent",
+          "kind",
           "name",
           "start",
           "end",

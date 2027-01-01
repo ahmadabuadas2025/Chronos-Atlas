@@ -36,6 +36,8 @@ export interface LaneBand {
   continuing?: boolean;
   name: { en: string; ar: string | null };
   color: string;
+  /** Civilizations lane: cultures and periods are drawn thin and hatched, states solid. */
+  form?: 'culture' | 'state' | 'empire' | 'period';
   /** Shown in the tooltip and read with the name (e.g. the Ayyubids' Hama branch). */
   note?: { en: string; ar: string | null };
   /** Choosing the band also selects this (lib/store/selection.ts); else it only moves time. */
@@ -286,6 +288,7 @@ export const BandLane = memo(function BandLane({
                 data-start-range={late === undefined ? undefined : ''}
                 data-end-range={endEarly === undefined ? undefined : ''}
                 data-highlight={lit ? '' : undefined}
+                data-form={more ? undefined : it.period.form}
                 data-row={it.row}
               >
                 {x.label ? (
@@ -300,16 +303,25 @@ export const BandLane = memo(function BandLane({
                     {x.text}
                   </span>
                 ) : null}
-                <span
-                  aria-hidden="true"
-                  className={`fx-band absolute h-1.5 border-x border-obsidian opacity-90 group-hover:opacity-100 ${more ? 'bg-[repeating-linear-gradient(90deg,currentColor_0_3px,transparent_3px_5px)]' : ''}`}
-                  style={{
-                    insetInlineStart: off,
-                    width: x.m1 - x.m0,
-                    top: MARK_TOP,
-                    ...(more ? { color } : { backgroundColor: color }),
-                  }}
-                />
+                {(() => {
+                  // Cultures: a thinner, hatched band (peoples, not a state); periods: thin and
+                  // solid; states and empires (and every other lane's bands): the full band.
+                  const form = more ? undefined : it.period.form;
+                  const thin = form === 'culture' || form === 'period';
+                  return (
+                    <span
+                      aria-hidden="true"
+                      className={`fx-band absolute border-x border-obsidian opacity-90 group-hover:opacity-100 ${thin ? 'h-[3px]' : 'h-1.5'} ${more ? 'bg-[repeating-linear-gradient(90deg,currentColor_0_3px,transparent_3px_5px)]' : form === 'culture' ? 'bg-[repeating-linear-gradient(135deg,currentColor_0_2px,transparent_2px_4px)]' : ''}`}
+                      style={{
+                        insetInlineStart: off,
+                        width: x.m1 - x.m0,
+                        top: thin ? MARK_TOP + 1.5 : MARK_TOP,
+                        ...(more || form === 'culture' ? { color } : { backgroundColor: color }),
+                      }}
+                      data-band-mark={form ?? 'band'}
+                    />
+                  );
+                })()}
                 {lit ? (
                   <span
                     aria-hidden="true"

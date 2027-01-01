@@ -5,7 +5,7 @@
  */
 import { lifeRange, reigningAt, yearsAgoOf, type SacredRef } from '@/lib/chronicle/select';
 import type { Figure } from '@/lib/data/schema';
-import { EARLY_MIN_YEAR, MIN_YEAR, type TimePoint } from '@/lib/time/types';
+import { EARLY_MIN_YEAR, MIN_YEAR, PRESENT_YEAR, type TimePoint } from '@/lib/time/types';
 import type { FocusMode } from '@/lib/url/state';
 
 export const FIGURE_FILTERS = ['all', 'prophets', 'rulers', 'scholars'] as const;
@@ -104,9 +104,11 @@ export interface LaneItem {
  * - traditional (`dating_range` from cited sources): a faint band with a hollow dot at its
  *   midpoint (`mid`);
  * - first (the first prophet in the order, Ādam, when undated): first human in Islamic belief,
- *   no date in scripture. Placed at the very start of the lane, before every early culture and
- *   settlement (`FIRST_PROPHET_YEAR`, just before EARLY_MIN_YEAR); the position is not a date
- *   and choosing him never moves time;
+ *   no date in scripture. Placed at the start of the human record on the timeline, before every
+ *   culture, state and settlement drawn (`firstProphetYear(earliest)`, in the deep-time zone
+ *   when the earliest band is there), with a dashed "undated" stretch (band kind 'first') to
+ *   the next prophet placed in the order (Idrīs or Nūḥ). The position is not a date and
+ *   choosing him never moves time;
  * - order only (`dating: 'unknown'`): no date in any source. Placed evenly, in Ibn Kathīr's
  *   order (the sacred sequence), inside a labelled band: before the first dated prophet the
  *   band runs from 5000 BCE to that prophet's range ("Before Ibrāhīm"); later, from the
@@ -116,22 +118,42 @@ export interface LaneItem {
  */
 export type ProphetTier = 'historical' | 'traditional' | 'first' | 'order';
 
-/** Where the first prophet (Ādam) sits: before the earliest year any early culture may start. */
+/** Where the first prophet (Ādam) sits without other bands: before any early culture's start. */
 export const FIRST_PROPHET_YEAR = EARLY_MIN_YEAR - 1;
+
+/**
+ * Ādam's place on the lane, given the calendar year the earliest drawn band starts (cultures
+ * and civilizations, e.g. Aboriginal Australian peoples 65,000 years ago): a quarter further
+ * back in years ago, rounded to a thousand years, so he stands clear of it on the log scale.
+ * Never after FIRST_PROPHET_YEAR. Not a date: a position before the human record.
+ */
+export function firstProphetYear(earliest?: number | null): number {
+  if (earliest === undefined || earliest === null || earliest > FIRST_PROPHET_YEAR)
+    return FIRST_PROPHET_YEAR;
+  const ago = PRESENT_YEAR - earliest - 1;
+  const back = Math.ceil((ago * 1.25) / 1000) * 1000;
+  return PRESENT_YEAR - back - 1;
+}
 
 export interface OrderBand {
   id: string;
   start: number;
   end: number;
-  /** 'before-first': before the first dated prophet (Ibrāhīm); 'between': any other run. */
-  kind: 'before-first' | 'between';
+  /**
+   * 'before-first': before the first dated prophet (Ibrāhīm); 'between': any other run;
+   * 'first': Ādam's undated stretch, from his mark to the next prophet placed.
+   */
+  kind: 'before-first' | 'between' | 'first';
   members: string[];
 }
 
 export function prophetLane(
   figures: readonly Figure[],
   sacred: readonly SacredRef[] = [],
+  /** Calendar year the earliest drawn culture or civilization band starts. */
+  earliest?: number | null,
 ): { items: LaneItem[]; undated: number; bands: OrderBand[] } {
+  const adamYear = firstProphetYear(earliest);
   const prophets = figures.filter((f) => f.kind === 'prophet');
   const items = new Map<string, LaneItem>();
   for (const f of prophets) {
@@ -180,8 +202,8 @@ export function prophetLane(
     placed.push({
       id: firstId,
       figureId: firstId,
-      start: FIRST_PROPHET_YEAR,
-      end: FIRST_PROPHET_YEAR,
+      start: adamYear,
+      end: adamYear,
       attested: false,
       tier: 'first',
     });
@@ -232,6 +254,23 @@ export function prophetLane(
       });
     }
     i = j;
+  }
+
+  // Ādam's undated stretch: dashed, from his mark to the next prophet placed in the order.
+  if (hasFirst) {
+    const next = order
+      .slice(1)
+      .map((id) => placed.find((x) => x.figureId === id) ?? items.get(id))
+      .find((x) => x !== undefined);
+    const end = next ? (next.mid ?? next.start) : null;
+    if (end !== null && end > adamYear)
+      bands.unshift({
+        id: `first-${firstId}`,
+        start: adamYear,
+        end,
+        kind: 'first',
+        members: [firstId],
+      });
   }
 
   const all = [...items.values(), ...placed];

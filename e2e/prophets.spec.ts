@@ -129,8 +129,8 @@ test.describe('drafts shown', () => {
     test(`Adam (${locale}): first in the Prophets lane, before every culture, with no date`, async ({
       page,
     }) => {
-      // Around 10,000 years ago, zoomed in: the earliest cultures and Adam apart.
-      await page.goto(`/${locale}?t=-10ka`);
+      // Around 40,000 years ago, zoomed in: Adam (before 65,000 years ago) and the bands apart.
+      await page.goto(`/${locale}?t=-40ka`);
       await ready(page);
       for (let i = 0; i < 3; i++)
         await page.getByRole('button', { name: ZOOM_IN[locale], exact: true }).first().click();
@@ -162,15 +162,14 @@ test.describe('drafts shown', () => {
             '[data-testid="lane-prophets"] [data-lane-item]:not([data-lane-item="adam"]) .fx-tick',
             'centre',
           ),
-          // Early cultures (Ubaid, Mehrgarh, …); the overview's Aboriginal Australians (65,000
-          // years ago, from the civilizations overview) start before him.
-          cultures: all(
-            '[data-testid="lane-civilizations"] button:not([data-period="aboriginal-australians"]) .fx-band',
-            'start',
-          ),
+          // Every culture, state and settlement band, Aboriginal Australian peoples (65,000 years
+          // ago) included: Ādam opens the human record before all of them.
+          cultures: all('[data-testid="lane-civilizations"] button[data-period] .fx-band', 'start'),
+          undated: document.querySelector('[data-order-band="first"]') ? 1 : 0,
         };
       }, locale === 'ar');
       expect(marks.cultures.length).toBeGreaterThan(0);
+      expect(marks.undated).toBe(1); // his dashed undated stretch to Idrīs
       for (const x of [...marks.prophets, ...marks.cultures]) expect(marks.adam).toBeLessThan(x);
       // Choosing him opens the profile without moving time.
       const before = await page.getByRole('slider').getAttribute('aria-valuetext');

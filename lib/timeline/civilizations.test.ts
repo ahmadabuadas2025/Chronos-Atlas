@@ -8,6 +8,7 @@ import { civilizationContents } from '@/lib/chronicle/civilization';
 import type { ChronicleBundle, CivilizationRef } from '@/lib/chronicle/select';
 import { CONTINENT_COLORS } from '@/lib/design/tokens';
 import { PRESENT_YEAR } from '@/lib/time/types';
+import { firstProphetYear } from '@/lib/figures/keyFigures';
 
 const ov = tables.civilizations_overview.parse(overview);
 const ec = tables.early_cultures.parse(early);
@@ -70,5 +71,44 @@ describe('civilization contents', () => {
     const shown = new Set(c.images.map((i) => i.subject.id));
     for (const f of figs)
       if (f.kind === 'prophet' || f.is_companion) expect(shown.has(f.id)).toBe(false);
+  });
+});
+
+describe('civilizations overview: kinds, Australia and Ādam', () => {
+  const recs = tables.civilizations_overview.parse(overview);
+  const rows = civilizationRows(recs, tables.early_cultures.parse(early));
+
+  it('every band has a form; cultures and periods are not states', () => {
+    for (const bands of Object.values(rows)) for (const b of bands) expect(b.form).toBeTruthy();
+    expect(recs.find((r) => r.id === 'vikings')?.kind).toBe('period');
+    expect(recs.find((r) => r.id === 'rome')?.kind).toBe('empire');
+  });
+
+  it('Australia: peoples and cultures until the British colony (1788), then the Federation (1901)', () => {
+    const abo = recs.find((r) => r.id === 'aboriginal-australians')!;
+    expect(abo.kind).toBe('culture');
+    expect(abo.name.en).toBe('Aboriginal Australian peoples (cultures, not a state)');
+    const australian = recs.filter(
+      (r) => r.continent === 'oceania' && /Australia|New South Wales/.test(r.name.en),
+    );
+    for (const r of australian)
+      if (r.kind === 'state' || r.kind === 'empire')
+        expect('year' in r.start && r.start.year >= 1788).toBe(true);
+    const nsw = recs.find((r) => r.id === 'new-south-wales')!;
+    const fed = recs.find((r) => r.id === 'australia-federation')!;
+    expect([nsw.kind, fed.kind]).toEqual(['state', 'state']);
+    expect(nsw.start).toEqual({ year: 1788 });
+    expect(fed.start).toEqual({ year: 1901 });
+    expect(fed.polity_ids).toContain('commonwealth-of-australia');
+  });
+
+  it('Ādam stands before every culture, civilization and settlement band', () => {
+    const starts = [
+      ...Object.values(rows).flatMap((r) => r.map((b) => b.start)),
+      ...tables.early_cultures.parse(early).map((c) => c.valid.start),
+    ];
+    const adam = firstProphetYear(Math.min(...starts));
+    for (const s of starts) expect(adam).toBeLessThan(s);
+    expect(PRESENT_YEAR - adam - 1).toBeGreaterThan(65_000); // in deep time, before Madjedbebe
   });
 });

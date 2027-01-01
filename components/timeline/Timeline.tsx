@@ -143,7 +143,13 @@ export function Timeline({
     () => highlightedBands(civilizations, [hoverPolity, selPolity], selCiv),
     [civilizations, hoverPolity, selPolity, selCiv],
   );
+  // Where the human record starts on the lanes (Ādam's mark goes before it).
+  const earliestBand = useMemo(() => {
+    const starts = Object.values(civilizations).flatMap((r) => (r ?? []).map((b) => b.start));
+    return starts.length ? Math.min(...starts) : null;
+  }, [civilizations]);
   const tcont = useTranslations('timeline.continents');
+  const tcf = useTranslations('timeline.civForms');
   const [lanesMenu, setLanesMenu] = useState(false);
   const lanesMenuId = useId();
   const gridRows = {
@@ -650,7 +656,22 @@ export function Timeline({
           two band rows, the rest of a crowded stretch is a "+N"; a handover year shares a row). */}
           {openLanes.has('civilizations') ? (
             <div className="grid min-w-0" style={civRows} data-testid="lane-civilizations">
-              <div aria-hidden="true" />
+              {/* Legend: how cultures, periods and states are drawn (PeriodLane data-form). */}
+              <ul
+                className="t-caption flex min-w-0 items-center gap-x-3 overflow-hidden ps-1 whitespace-nowrap text-(--fg-muted)"
+                aria-label={tcf('legend')}
+                data-testid="civ-legend"
+              >
+                {(['state', 'culture', 'period'] as const).map((f) => (
+                  <li key={f} className="flex items-center gap-1" data-civ-legend={f}>
+                    <span
+                      aria-hidden="true"
+                      className={`inline-block w-5 text-(--fg) ${f === 'state' ? 'h-1.5 bg-current' : f === 'period' ? 'h-[3px] bg-current' : 'h-[3px] bg-[repeating-linear-gradient(135deg,currentColor_0_2px,transparent_2px_4px)]'}`}
+                    />
+                    {tcf(f)}
+                  </li>
+                ))}
+              </ul>
               {CIV_ROW_IDS.map((c) =>
                 civClosed.has(c) ? (
                   <div key={c} aria-hidden="true" className="relative" data-civ-collapsed={c}>
@@ -701,6 +722,7 @@ export function Timeline({
           {openLanes.has('prophets') ? (
             <FigureLane
               kind="prophets"
+              earliest={earliestBand}
               view={view}
               width={width}
               locale={locale}
