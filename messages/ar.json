@@ -3032,9 +3032,9 @@
       },
       "orderBandFirst": {
         "en": "Undated: from Ādam to the next prophet",
-        "ar": "بلا تاريخ: من آدم إلى النبي التالي",
+        "ar": "بلا تاريخ حتى النبي التالي",
         "reviewed": false,
-        "notes": "Needs translation."
+        "notes": "Avoids آدم: the madda of آ is clipped at the top of the lane's first row."
       }
     },
     "dating": {

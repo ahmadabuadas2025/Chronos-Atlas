@@ -570,7 +570,7 @@ sets the entry back to unreviewed.
 | `figures.lanes.legendTraditional` | traditional range | مدى تقريبي |  |
 | `figures.lanes.legendOrder` | order only | الترتيب فقط |  |
 | `figures.lanes.legendLabel` | Prophets lane key | مفتاح مسار الأنبياء |  |
-| `figures.lanes.orderBandFirst` | Undated: from Ādam to the next prophet | بلا تاريخ: من آدم إلى النبي التالي | Needs translation. |
+| `figures.lanes.orderBandFirst` | Undated: from Ādam to the next prophet | بلا تاريخ حتى النبي التالي | Avoids آدم: the madda of آ is clipped at the top of the lane's first row. |
 | `figures.dating.circa` | c. {range} | نحو {range} |  |
 | `figures.dating.onEarth` | on earth c. {range} | في الأرض نحو {range} |  |
 | `figures.dating.traditions.scholarly` | modern scholarship | الدراسات الحديثة |  |
