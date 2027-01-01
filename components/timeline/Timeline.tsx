@@ -36,6 +36,7 @@ import { useHandleSpring } from './useHandleSpring';
 import { StoryMenu } from '@/components/story/StoryMenu';
 import { setDigitStyle, useDigitStyle } from '@/lib/i18n/digits';
 import { setMotionSetting, useMotion, useMotionSetting } from '@/lib/motion/settings';
+import { EventLane } from './EventLane';
 import { FigureLane, ProphetLegend, useRulerLaneTitle } from './FigureLane';
 import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
 import { useCountry } from '@/lib/country/context';
@@ -169,6 +170,7 @@ export function Timeline({
   const laneNames: Record<LaneId, string> = {
     eras: t('laneEras'),
     civilizations: t('laneCivilizations'),
+    events: t('laneEvents'),
     markers: t('laneMarkers'),
     prophets: tf('prophets'),
     rulers: rulersTitle,
@@ -554,6 +556,7 @@ export function Timeline({
           ) : (
             laneToggle('civilizations')
           )}
+          {laneToggle('events')}
           {laneToggle('markers')}
           {laneToggle('prophets')}
           {laneToggle('rulers', 'lane-rulers-title')}
@@ -702,6 +705,19 @@ export function Timeline({
             </div>
           ) : (
             collapsedLane('civilizations')
+          )}
+
+          {/* Ranked events (tiers follow the zoom) */}
+          {openLanes.has('events') ? (
+            <EventLane
+              view={view}
+              width={width}
+              locale={locale}
+              measure={measure}
+              onZoomTo={zoomTo}
+            />
+          ) : (
+            collapsedLane('events')
           )}
 
           {/* Deep-time markers lane */}

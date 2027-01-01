@@ -250,6 +250,21 @@
       "documents": "Documents",
       "images": "Pictures",
       "sources": "Sources and the exact quotes"
+    },
+    "eventDetails": {
+      "people": "People",
+      "documents": "Documents (primary sources)",
+      "images": "More pictures",
+      "quotes": "What the sources say"
+    },
+    "topics": {
+      "politics-war": "Politics and war",
+      "religion": "Religion",
+      "science-technology": "Science and technology",
+      "culture-art": "Culture and art",
+      "economy-trade": "Economy and trade",
+      "exploration": "Exploration",
+      "disaster": "Disaster"
     }
   },
   "timeline": {
@@ -296,7 +311,8 @@
       "state": "State or empire",
       "culture": "Culture (peoples, not a state)",
       "period": "Period"
-    }
+    },
+    "laneEvents": "Events"
   },
   "country": {
     "title": "Country view",
@@ -617,5 +633,38 @@
     "scripture": "Scripture, not a scientific source",
     "markers": "Scene stages",
     "markersGroup": "{count} stages: {names}"
+  },
+  "events": {
+    "lane": "Events on the timeline",
+    "noneInView": "No ranked event in this stretch.",
+    "topics": {
+      "politics-war": "Politics and war",
+      "religion": "Religion",
+      "science-technology": "Science and technology",
+      "culture-art": "Culture and art",
+      "economy-trade": "Economy and trade",
+      "exploration": "Exploration",
+      "disaster": "Disaster"
+    }
+  },
+  "eventsPanel": {
+    "centuryCe": "{n, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} century CE",
+    "centuryBce": "{n, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} century BCE",
+    "previous": "Previous century",
+    "next": "Next century",
+    "region": "Region",
+    "topic": "Category",
+    "tradition": "Sources",
+    "all": "All",
+    "world": "World",
+    "islamic": "Islamic sources",
+    "western": "Western sources",
+    "both": "Both",
+    "count": "{n, plural, one {# event} other {# events}} shown",
+    "loading": "Loading the century’s events…",
+    "none": "No ranked events for this century yet.",
+    "noneFiltered": "No event matches these filters.",
+    "topTen": "One of the ten most important events of this century",
+    "topTenShort": "Top 10"
   }
 }

@@ -250,6 +250,21 @@
       "documents": "الوثائق",
       "images": "الصور",
       "sources": "المصادر ونصوصها الحرفية"
+    },
+    "eventDetails": {
+      "people": "الأشخاص",
+      "documents": "الوثائق (مصادر أولية)",
+      "images": "صور أخرى",
+      "quotes": "ما تقوله المصادر"
+    },
+    "topics": {
+      "politics-war": "السياسة والحرب",
+      "religion": "الدين",
+      "science-technology": "العلوم والتقنية",
+      "culture-art": "الثقافة والفن",
+      "economy-trade": "الاقتصاد والتجارة",
+      "exploration": "الاستكشاف",
+      "disaster": "الكوارث"
     }
   },
   "timeline": {
@@ -296,7 +311,8 @@
       "state": "دولة أو إمبراطورية",
       "culture": "ثقافة (شعوب، لا دولة)",
       "period": "حقبة"
-    }
+    },
+    "laneEvents": "الأحداث"
   },
   "country": {
     "title": "عرض الدولة",
@@ -777,5 +793,38 @@
     "scripture": "نصّ مقدّس، لا مصدر علمي",
     "markers": "مراحل المشهد",
     "markersGroup": "{count} مراحل: {names}"
+  },
+  "events": {
+    "lane": "الأحداث على الخط الزمني",
+    "noneInView": "لا حدث مصنّفًا في هذه الفترة.",
+    "topics": {
+      "politics-war": "السياسة والحرب",
+      "religion": "الدين",
+      "science-technology": "العلوم والتقنية",
+      "culture-art": "الثقافة والفن",
+      "economy-trade": "الاقتصاد والتجارة",
+      "exploration": "الاستكشاف",
+      "disaster": "الكوارث"
+    }
+  },
+  "eventsPanel": {
+    "centuryCe": "القرن {nText} الميلادي",
+    "centuryBce": "القرن {nText} قبل الميلاد",
+    "previous": "القرن السابق",
+    "next": "القرن التالي",
+    "region": "المنطقة",
+    "topic": "الفئة",
+    "tradition": "المصادر",
+    "all": "الكل",
+    "world": "العالم",
+    "islamic": "مصادر إسلامية",
+    "western": "مصادر غربية",
+    "both": "كلاهما",
+    "count": "{n, plural, zero {لا أحداث معروضة} one {حدث واحد معروض} two {حدثان معروضان} few {{nText} أحداث معروضة} many {{nText} حدثًا معروضًا} other {{nText} حدث معروض}}",
+    "loading": "جارٍ تحميل أحداث القرن…",
+    "none": "لا أحداث مصنّفة لهذا القرن بعد.",
+    "noneFiltered": "لا حدث يطابق هذه المرشحات.",
+    "topTen": "من أهم عشرة أحداث في هذا القرن",
+    "topTenShort": "أهم ١٠"
   }
 }

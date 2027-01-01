@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import { Suspense, type ReactNode } from 'react';
 import { Chronicle } from '@/components/chronicle/Chronicle';
 import { TopEvents } from '@/components/events/TopEvents';
+import { EventsPanel } from '@/components/events/EventsPanel';
 import { StoryPlayer } from '@/components/story/StoryPlayer';
 import { KeyFigures } from '@/components/figures/KeyFigures';
 import { Timeline } from '@/components/timeline/Timeline';
@@ -154,6 +155,8 @@ export async function AppShell({
                   className="fx-height shrink-0"
                   style={{ height: 'var(--top-events-free, 0px)' }}
                 />
+                {/* The century's events (below Top events, so the map above never moves). */}
+                <EventsPanel />
               </main>
 
               <aside

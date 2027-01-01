@@ -7,7 +7,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 3 of 639 reviewed
+- UI strings: 3 of 678 reviewed
 - Data strings: 1 of 4117 reviewed
 
 ## UI strings (messages/ar.json)
@@ -223,6 +223,17 @@ sets the entry back to unreviewed.
 | `chronicle.civ.documents` | Documents | الوثائق | Needs translation. |
 | `chronicle.civ.images` | Pictures | الصور | Needs translation. |
 | `chronicle.civ.sources` | Sources and the exact quotes | المصادر ونصوصها الحرفية | Needs translation. |
+| `chronicle.eventDetails.people` | People | الأشخاص | Needs translation. |
+| `chronicle.eventDetails.documents` | Documents (primary sources) | الوثائق (مصادر أولية) | Needs translation. |
+| `chronicle.eventDetails.images` | More pictures | صور أخرى | Needs translation. |
+| `chronicle.eventDetails.quotes` | What the sources say | ما تقوله المصادر | Needs translation. |
+| `chronicle.topics.politics-war` | Politics and war | السياسة والحرب | Needs translation. |
+| `chronicle.topics.religion` | Religion | الدين | Needs translation. |
+| `chronicle.topics.science-technology` | Science and technology | العلوم والتقنية | Needs translation. |
+| `chronicle.topics.culture-art` | Culture and art | الثقافة والفن | Needs translation. |
+| `chronicle.topics.economy-trade` | Economy and trade | الاقتصاد والتجارة | Needs translation. |
+| `chronicle.topics.exploration` | Exploration | الاستكشاف | Needs translation. |
+| `chronicle.topics.disaster` | Disaster | الكوارث | Needs translation. |
 | `timeline.label` | Timeline | الخط الزمني |  |
 | `timeline.earlier` | Earlier | أقدم |  |
 | `timeline.later` | Later | أحدث |  |
@@ -263,6 +274,7 @@ sets the entry back to unreviewed.
 | `timeline.civForms.state` | State or empire | دولة أو إمبراطورية | Needs translation. |
 | `timeline.civForms.culture` | Culture (peoples, not a state) | ثقافة (شعوب، لا دولة) | Needs translation. |
 | `timeline.civForms.period` | Period | حقبة | Needs translation. |
+| `timeline.laneEvents` | Events | الأحداث | Needs translation. |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
 | `country.backToWorld` | Back to world | العودة إلى العالم | Needs translation. |
@@ -653,6 +665,33 @@ sets the entry back to unreviewed.
 | `deepScenes.scripture` | Scripture, not a scientific source | نصّ مقدّس، لا مصدر علمي | Needs translation. |
 | `deepScenes.markers` | Scene stages | مراحل المشهد | Needs translation. |
 | `deepScenes.markersGroup` | {count} stages: {names} | {count} مراحل: {names} | Needs translation. |
+| `events.lane` | Events on the timeline | الأحداث على الخط الزمني | Needs translation. |
+| `events.noneInView` | No ranked event in this stretch. | لا حدث مصنّفًا في هذه الفترة. | Needs translation. |
+| `events.topics.politics-war` | Politics and war | السياسة والحرب | Needs translation. |
+| `events.topics.religion` | Religion | الدين | Needs translation. |
+| `events.topics.science-technology` | Science and technology | العلوم والتقنية | Needs translation. |
+| `events.topics.culture-art` | Culture and art | الثقافة والفن | Needs translation. |
+| `events.topics.economy-trade` | Economy and trade | الاقتصاد والتجارة | Needs translation. |
+| `events.topics.exploration` | Exploration | الاستكشاف | Needs translation. |
+| `events.topics.disaster` | Disaster | الكوارث | Needs translation. |
+| `eventsPanel.centuryCe` | {n, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} century CE | القرن {nText} الميلادي | Needs translation. |
+| `eventsPanel.centuryBce` | {n, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} century BCE | القرن {nText} قبل الميلاد | Needs translation. |
+| `eventsPanel.previous` | Previous century | القرن السابق | Needs translation. |
+| `eventsPanel.next` | Next century | القرن التالي | Needs translation. |
+| `eventsPanel.region` | Region | المنطقة | Needs translation. |
+| `eventsPanel.topic` | Category | الفئة | Needs translation. |
+| `eventsPanel.tradition` | Sources | المصادر | Needs translation. |
+| `eventsPanel.all` | All | الكل | Needs translation. |
+| `eventsPanel.world` | World | العالم | Needs translation. |
+| `eventsPanel.islamic` | Islamic sources | مصادر إسلامية | Needs translation. |
+| `eventsPanel.western` | Western sources | مصادر غربية | Needs translation. |
+| `eventsPanel.both` | Both | كلاهما | Needs translation. |
+| `eventsPanel.count` | {n, plural, one {# event} other {# events}} shown | {n, plural, zero {لا أحداث معروضة} one {حدث واحد معروض} two {حدثان معروضان} few {{nText} أحداث معروضة} many {{nText} حدثًا معروضًا} other {{nText} حدث معروض}} | Needs translation. |
+| `eventsPanel.loading` | Loading the century’s events… | جارٍ تحميل أحداث القرن… | Needs translation. |
+| `eventsPanel.none` | No ranked events for this century yet. | لا أحداث مصنّفة لهذا القرن بعد. | Needs translation. |
+| `eventsPanel.noneFiltered` | No event matches these filters. | لا حدث يطابق هذه المرشحات. | Needs translation. |
+| `eventsPanel.topTen` | One of the ten most important events of this century | من أهم عشرة أحداث في هذا القرن | Needs translation. |
+| `eventsPanel.topTenShort` | Top 10 | أهم ١٠ | Needs translation. |
 
 ## Data strings (data/*.json; key = table/id field)
 

@@ -2,8 +2,10 @@
  * Which timeline lanes are open. Shared by the server layout (reads the cookie, so the first
  * paint has the viewer's layout) and the client setting; no React here.
  *
- * Cookie `chronos-lanes`: the open lanes in canonical order, comma-separated, or `none`.
- * No cookie (or an unreadable one) = the default: Eras, Civilizations and Prophets open.
+ * Cookie `chronos-lanes`: `v2;` then the open lanes in canonical order, comma-separated, or
+ * `none`. No cookie (or an unreadable one) = the default: Eras, Civilizations, Events and
+ * Prophets open. A cookie from before the Events lane (no `v2;`) keeps its choices and opens
+ * Events, the new default.
  */
 export const LANES_COOKIE = 'chronos-lanes';
 
@@ -11,33 +13,37 @@ export const LANES_COOKIE = 'chronos-lanes';
 export const COLLAPSIBLE_LANES = [
   'eras',
   'civilizations',
+  'events',
   'markers',
   'prophets',
   'rulers',
 ] as const;
 export type LaneId = (typeof COLLAPSIBLE_LANES)[number];
 
-export const DEFAULT_OPEN_LANES: readonly LaneId[] = ['eras', 'civilizations', 'prophets'];
+export const DEFAULT_OPEN_LANES: readonly LaneId[] = ['eras', 'civilizations', 'events', 'prophets'];
+const V2 = 'v2;';
 
 const isLane = (s: string): s is LaneId => (COLLAPSIBLE_LANES as readonly string[]).includes(s);
 
 /** The open lanes a cookie value asks for, in canonical order. */
 export function openLanesFrom(value: string | undefined | null): LaneId[] {
   if (value === undefined || value === null) return [...DEFAULT_OPEN_LANES];
-  const v = decodeURIComponent(value).trim();
-  if (v === 'none') return [];
+  let v = decodeURIComponent(value).trim();
+  const legacy = !v.startsWith(V2);
+  if (!legacy) v = v.slice(V2.length);
+  if (v === 'none') return legacy ? ['events'] : [];
   const asked = v.split(',').map((s) => s.trim());
-  const open = COLLAPSIBLE_LANES.filter((id) => asked.includes(id));
   // Nothing recognisable (e.g. a hand-edited cookie): fall back to the default.
-  if (!open.length && !asked.some(isLane)) return [...DEFAULT_OPEN_LANES];
-  return open;
+  if (!asked.some(isLane)) return [...DEFAULT_OPEN_LANES];
+  if (legacy) asked.push('events');
+  return COLLAPSIBLE_LANES.filter((id) => asked.includes(id));
 }
 
 /** The cookie value for a set of open lanes. */
 export function lanesCookieValue(open: Iterable<LaneId>): string {
   const set = new Set(open);
   const list = COLLAPSIBLE_LANES.filter((id) => set.has(id));
-  return list.length ? list.join(',') : 'none';
+  return V2 + (list.length ? list.join(',') : 'none');
 }
 
 /**
@@ -87,6 +93,8 @@ export const ROW_HEIGHTS = {
   /** Unused when open: the height comes from the continent rows (civilizationsHeight). */
   civilizations: '4.5rem',
   markers: '2.75rem',
+  /** Three rows of 24 px (EVENT_ROWS × EVENT_ROW). */
+  events: '4.5rem',
   prophets: '4.5rem',
   rulers: '4.5rem',
   periods: '4.5rem',
@@ -97,7 +105,7 @@ export const ROW_HEIGHTS = {
 export const COLLAPSED_ROW = '1.75rem';
 
 /**
- * `grid-template-rows` for the timeline. Order: axis, eras, civilizations, deep-time markers,
+ * `grid-template-rows` for the timeline. Order: axis, eras, civilizations, events, deep-time markers,
  * prophets, rulers, then the country's periods, the Islamic eras and the scene stages when shown.
  */
 /** The open civilizations lane: its header plus each continent row. */
@@ -114,6 +122,7 @@ export function timelineRows(
     ROW_HEIGHTS.axis,
     lane('eras'),
     open.has('civilizations') ? civilizationsHeight(opts.civClosed ?? new Set()) : COLLAPSED_ROW,
+    lane('events'),
     lane('markers'),
     lane('prophets'),
     lane('rulers'),

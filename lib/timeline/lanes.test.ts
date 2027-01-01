@@ -13,19 +13,22 @@ import {
 } from './lanes';
 
 describe('timeline lanes', () => {
-  it('defaults to Eras, Civilizations and Prophets open', () => {
-    expect(openLanesFrom(undefined)).toEqual(['eras', 'civilizations', 'prophets']);
+  it('defaults to Eras, Civilizations, Events and Prophets open', () => {
+    expect(openLanesFrom(undefined)).toEqual(['eras', 'civilizations', 'events', 'prophets']);
     expect(openLanesFrom(null)).toEqual([...DEFAULT_OPEN_LANES]);
     expect(openLanesFrom('junk')).toEqual([...DEFAULT_OPEN_LANES]);
   });
 
   it('round-trips through the cookie, in canonical order', () => {
     const open: LaneId[] = ['rulers', 'eras'];
-    expect(lanesCookieValue(open)).toBe('eras,rulers');
+    expect(lanesCookieValue(open)).toBe('v2;eras,rulers');
     expect(openLanesFrom(lanesCookieValue(open))).toEqual(['eras', 'rulers']);
-    expect(lanesCookieValue([])).toBe('none');
-    expect(openLanesFrom('none')).toEqual([]);
-    expect(openLanesFrom('eras%2Cmarkers,bogus')).toEqual(['eras', 'markers']);
+    expect(lanesCookieValue([])).toBe('v2;none');
+    expect(openLanesFrom('v2;none')).toEqual([]);
+    expect(openLanesFrom('v2;eras%2Cmarkers,bogus')).toEqual(['eras', 'markers']);
+    // A cookie from before the Events lane keeps its choices and opens the new lane.
+    expect(openLanesFrom('eras,rulers')).toEqual(['eras', 'events', 'rulers']);
+    expect(openLanesFrom('none')).toEqual(['events']);
   });
 
   it('collapsed lanes keep a 24 px row; extra lanes follow in order', () => {
@@ -41,13 +44,14 @@ describe('timeline lanes', () => {
       COLLAPSED_ROW,
       COLLAPSED_ROW,
       COLLAPSED_ROW,
+      COLLAPSED_ROW,
       '4.5rem',
       '6rem',
       '2.25rem',
     ]);
     expect(COLLAPSED_ROW).toBe('1.75rem');
     const all = timelineRows(
-      new Set<LaneId>(['eras', 'civilizations', 'markers', 'prophets', 'rulers']),
+      new Set<LaneId>(['eras', 'civilizations', 'events', 'markers', 'prophets', 'rulers']),
       {
         country: false,
         islam: false,
@@ -55,7 +59,7 @@ describe('timeline lanes', () => {
       },
     );
     expect(all).toBe(
-      '3rem 2rem calc(1.75rem + 3rem + 3rem + 3rem + 3rem + 3rem + 3rem) 2.75rem 4.5rem 4.5rem',
+      '3rem 2rem calc(1.75rem + 3rem + 3rem + 3rem + 3rem + 3rem + 3rem) 4.5rem 2.75rem 4.5rem 4.5rem',
     );
   });
 

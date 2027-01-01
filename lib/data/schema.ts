@@ -218,6 +218,12 @@ export const source = z
     /** Version or release of a dataset. */
     version: z.string().min(1).nullable(),
     accessed: z.number().int().min(1990).max(2100),
+    /**
+     * The historiographical tradition it belongs to, for the events' balance rules: classical
+     * Islamic chronicles (al-Ṭabarī, Ibn al-Athīr, Ibn Kathīr, Ibn Khaldūn) and Western
+     * reference works (Britannica, Oxford, Cambridge, UNESCO). Null: neither (datasets, papers).
+     */
+    tradition: z.enum(['islamic', 'western']).nullable().default(null),
     ...provenanceFields,
   })
   .strict()
@@ -305,12 +311,58 @@ export const eventCategory = z.enum([
   'migration',
 ]);
 
+/** The continent rows of the civilizations lane and the events' regions (the owner's grouping). */
+export const continents = ['asia', 'west-asia', 'africa', 'europe', 'americas', 'oceania'] as const;
+export type Continent = (typeof continents)[number];
+
+/** What kind of change an event is (the events panel's category filter and colours). */
+export const eventTopics = [
+  'politics-war',
+  'religion',
+  'science-technology',
+  'culture-art',
+  'economy-trade',
+  'exploration',
+  'disaster',
+] as const;
+export type EventTopic = (typeof eventTopics)[number];
+
+/** Where an event belongs on the continent rows; `world` for global ones. */
+export const eventRegions = [...continents, 'world'] as const;
+
+/** One source's words for a fact of an event (as published, untranslated). */
+export const eventEvidence = z
+  .object({
+    source_id: slug,
+    locator: z.string().trim().min(1).nullable(),
+    quote: z.string().trim().min(1),
+  })
+  .strict();
+
 export const event = z
   .object({
     id: slug,
     title: localized,
     when,
     category: eventCategory,
+    /** `dev`: a development over a dated range (early centuries), not a single event. */
+    type: z.enum(['event', 'dev']).default('event'),
+    topic: z.enum(eventTopics).nullable().default(null),
+    regions: z.array(z.enum(eventRegions)).default([]),
+    /**
+     * Rank within its century (scripts/data/rank-events.mjs): 1 = top 10, 2 = top 30, 3 = the
+     * rest. Null for deep-time events. `score` is the ranking vote it came from.
+     */
+    tier: z.union([z.literal(1), z.literal(2), z.literal(3)]).nullable().default(null),
+    score: z.number().min(0).nullable().default(null),
+    /** Wikipedias covering it (Wikidata sitelinks), one input of the score. */
+    sitelinks: z.number().int().min(0).nullable().default(null),
+    /** One of the owner's seed anchors (data/raw/events_seed_anchors.csv): always kept. */
+    anchor: z.boolean().default(false),
+    /** Contested: neutral wording and at least two sources with differing perspectives. */
+    sensitive: z.boolean().default(false),
+    evidence: z.array(eventEvidence).default([]),
+    document_ids: z.array(slug).default([]),
     /** Focus tags: "islam", "prophets", "deep-time", … */
     tags: z.array(slug).default([]),
     /** 1 (minor) … 5 (world-defining); ranks the top-events window. */
@@ -1058,8 +1110,6 @@ export const earlyCulture = z
   });
 
 /** The continent rows of the civilizations overview lane (owner, 2026-12-31). */
-export const continents = ['asia', 'west-asia', 'africa', 'europe', 'americas', 'oceania'] as const;
-export type Continent = (typeof continents)[number];
 
 /**
  * Civilizations overview (data/civilizations_overview.json): the main sequence per continent,

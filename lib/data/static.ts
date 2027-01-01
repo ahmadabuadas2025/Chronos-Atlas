@@ -2,6 +2,8 @@
  * StaticJsonSource: the DataSource over the JSON tables in /data (validated with Zod at load).
  * Server-side only (pages and server components); clients get the small results as props.
  */
+import { calendarSpan, inCentury, type Century } from '@/lib/events/century';
+import type { CenturyEvents, EventIndexEntry } from '@/lib/events/types';
 import { shareAt } from '@/lib/country/logic';
 import borderSnapshots from '@/data/border_snapshots.json';
 import countryPeriods from '@/data/country_periods.json';
@@ -384,8 +386,54 @@ export class StaticJsonSource implements DataSource {
     return out;
   }
 
+  /**
+   * Events ranked per century (with a tier) load per century (getCenturyEvents) and in the
+   * light lane index (getEventIndex), not in the Chronicle bundle, which every page fetches.
+   */
+  async getCenturyEvents(c: Century): Promise<CenturyEvents> {
+    const events = this.d.events.filter((e) => {
+      if (e.tier === null) return false;
+      const span = calendarSpan(e.when);
+      return span !== null && inCentury(c, span[0], span[1]);
+    });
+    const cited = new Set(events.flatMap((e) => [...e.source_ids, ...e.evidence.map((x) => x.source_id)]));
+    const sources = this.d.sources
+      .filter((s) => cited.has(s.id))
+      .map(({ id, title, authors, year, url, doi, license, tradition }) => ({
+        id,
+        title,
+        authors,
+        year,
+        url,
+        doi,
+        license,
+        tradition,
+      }));
+    return { century: c, events, sources };
+  }
+
+  async getEventIndex(): Promise<EventIndexEntry[]> {
+    return this.d.events.flatMap((e) => {
+      const span = e.tier === null ? null : calendarSpan(e.when);
+      if (!span || e.tier === null) return [];
+      return [
+        {
+          id: e.id,
+          title: { en: e.title.en, ar: e.title.ar },
+          start: span[0],
+          end: span[1],
+          tier: e.tier,
+          topic: e.topic,
+          regions: e.regions,
+          type: e.type,
+        },
+      ];
+    });
+  }
+
   async getChronicle(): Promise<ChronicleBundle> {
-    const { events, figures, documents, images } = this.d;
+    const { figures, documents, images } = this.d;
+    const events = this.d.events.filter((e) => e.tier === null);
     const polityById = new Map(this.d.polities.map((p) => [p.id, p]));
     const civilizations = this.d.civilizations_overview.map((c) => ({
       id: c.id,

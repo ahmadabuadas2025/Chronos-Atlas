@@ -100,3 +100,14 @@ export const CONTINENT_COLORS = {
   americas: '#9a5a9e',
   oceania: '#2a7f84',
 } as const;
+
+/** Event topics (Events lane dots, events panel chips): each ≥ 3:1 on panel, obsidian and parchment. */
+export const EVENT_TOPIC_COLORS = {
+  'politics-war': '#b8563a',
+  religion: '#3f8a5a',
+  'science-technology': '#4f7fb8',
+  'culture-art': '#a2579e',
+  'economy-trade': '#9a7420',
+  exploration: '#2a8288',
+  disaster: '#8a7a6a',
+} as const;

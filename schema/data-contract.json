@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/ahmadabuadas2025/Chronos-Atlas/main/schema/data-contract.json",
   "title": "Chronos Atlas data contract",
-  "version": "1.8",
-  "hash": "438c6da32a54349bf79697a4856ab7c64d342adce9336aea9fd25b5a66331e4a",
+  "version": "1.9",
+  "hash": "cf9353164b62eddf37ca0b244a0176a805d4a40452884614156565709efe0127",
   "generated_from": [
     "lib/data/schema.ts",
     "lib/agents/evidence.ts",
@@ -232,6 +232,21 @@
             "type": "integer",
             "minimum": 1990,
             "maximum": 2100
+          },
+          "tradition": {
+            "default": null,
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "islamic",
+                  "western"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
           },
           "created_by": {
             "type": "string",
@@ -973,6 +988,149 @@
               "cultural",
               "migration"
             ]
+          },
+          "type": {
+            "default": "event",
+            "type": "string",
+            "enum": [
+              "event",
+              "dev"
+            ]
+          },
+          "topic": {
+            "default": null,
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "politics-war",
+                  "religion",
+                  "science-technology",
+                  "culture-art",
+                  "economy-trade",
+                  "exploration",
+                  "disaster"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "regions": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "asia",
+                "west-asia",
+                "africa",
+                "europe",
+                "americas",
+                "oceania",
+                "world"
+              ]
+            }
+          },
+          "tier": {
+            "default": null,
+            "anyOf": [
+              {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "const": 1
+                  },
+                  {
+                    "type": "number",
+                    "const": 2
+                  },
+                  {
+                    "type": "number",
+                    "const": 3
+                  }
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "score": {
+            "default": null,
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sitelinks": {
+            "default": null,
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "anchor": {
+            "default": false,
+            "type": "boolean"
+          },
+          "sensitive": {
+            "default": false,
+            "type": "boolean"
+          },
+          "evidence": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "locator": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "locator",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "document_ids": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
           },
           "tags": {
             "default": [],
