@@ -277,7 +277,9 @@ export const FigureLane = memo(function FigureLane({
             {x.label ? (
               <span
                 className="t-caption absolute leading-[17px] whitespace-nowrap text-(--fg-muted)"
-                style={{ insetInlineStart: x.lx - x.m0, top: x.row * LANE_ROW }}
+                // Arabic (Amiri, 1.8 line box) is 27 px tall on this 17 px line: the first row
+                // goes 5 px down so the lane's top edge never cuts it; the last row fits as is.
+                style={{ insetInlineStart: x.lx - x.m0, top: x.row ? x.row * LANE_ROW : 5 }}
                 data-lane-label
                 data-row={x.row}
               >
