@@ -981,7 +981,17 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 21,
+    "anchor": true,
+    "sensitive": false,
+    "score": 75.4,
+    "tier": 2
   },
   {
     "id": "hijra",
@@ -1029,7 +1039,17 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 93,
+    "anchor": true,
+    "sensitive": false,
+    "score": 82.3,
+    "tier": 1
   },
   {
     "id": "battle-of-badr",
@@ -1087,7 +1107,17 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 81,
+    "anchor": true,
+    "sensitive": false,
+    "score": 80.2,
+    "tier": 2
   },
   {
     "id": "battle-of-uhud",
@@ -1145,7 +1175,17 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "score": 57.3,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 64,
+    "anchor": false,
+    "sensitive": false
   },
   {
     "id": "battle-of-the-trench",
@@ -1203,7 +1243,17 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "score": 56.2,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 56,
+    "anchor": false,
+    "sensitive": false
   },
   {
     "id": "treaty-of-hudaybiyyah",
@@ -1261,7 +1311,17 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "score": 60.6,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 46,
+    "anchor": false,
+    "sensitive": false
   },
   {
     "id": "battle-of-mutah",
@@ -1318,7 +1378,17 @@
     "certainty": "traditional",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 48.3,
+    "tier": 3,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 44,
+    "anchor": false,
+    "sensitive": false
   },
   {
     "id": "conquest-of-mecca",
@@ -1377,7 +1447,17 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 42,
+    "anchor": true,
+    "sensitive": false,
+    "score": 80.9,
+    "tier": 1
   },
   {
     "id": "death-of-muhammad",
@@ -1425,7 +1505,17 @@
     "source_ids": [
       "wikidata",
       "quran"
-    ]
+    ],
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": null,
+    "anchor": true,
+    "sensitive": false,
+    "score": 45,
+    "tier": 3
   },
   {
     "id": "ridda-wars",
@@ -1498,7 +1588,17 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 52.9,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 37,
+    "anchor": false,
+    "sensitive": false
   },
   {
     "id": "muslim-conquest-of-persia",
@@ -1572,7 +1672,18 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 68.4,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia",
+      "asia"
+    ],
+    "sitelinks": 57,
+    "anchor": false,
+    "sensitive": false
   },
   {
     "id": "battle-of-the-yarmuk",
@@ -1632,8 +1743,32 @@
     "updated_at": "2026-12-31",
     "certainty": "medium",
     "source_ids": [
-      "wikidata"
-    ]
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ],
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 61,
+    "anchor": true,
+    "sensitive": false,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of the Yarmuk, oldid 1393249587",
+        "quote": "The battle consisted of a series of engagements that lasted for six days in August 636, near the Yarmouk River"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "2:258 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "ذكر وقعة اليرموك فلما تكامل جمع المسلمين باليرموك وكانوا سبعة وعشرين ألفا"
+      }
+    ],
+    "score": 93.9,
+    "tier": 1
   },
   {
     "id": "battle-of-al-qadisiyyah",
@@ -1692,8 +1827,32 @@
     "updated_at": "2026-12-31",
     "certainty": "medium",
     "source_ids": [
-      "wikidata"
-    ]
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ],
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 43,
+    "anchor": true,
+    "sensitive": false,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of al-Qadisiyyah, oldid 1391868392",
+        "quote": "took place between the armies of the Rashidun Caliphate and the Sasanian Empire in November 636"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "2:330 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "يوم القادسية ستة آلاف فدفنوا في الخندق"
+      }
+    ],
+    "score": 85.1,
+    "tier": 1
   },
   {
     "id": "siege-of-jerusalem-637",
@@ -1752,8 +1911,32 @@
     "updated_at": "2026-12-31",
     "certainty": "medium",
     "source_ids": [
-      "wikidata"
-    ]
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ],
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 32,
+    "anchor": true,
+    "sensitive": false,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "First Muslim conquest of Jerusalem, oldid 1393369358",
+        "quote": "Between 636 and 637/38, during the Muslim conquest of the Levant, the Rashidun Caliphate took Jerusalem from the Byzantine Empire."
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "2:347 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "ذكر فتح بيت المقدس وهو إيلياء في هذه السنة فتح بيت المقدس وقيل سنة ست عشرة"
+      }
+    ],
+    "score": 82.7,
+    "tier": 1
   },
   {
     "id": "arab-conquest-of-egypt",
@@ -1815,7 +1998,17 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 58.9,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "africa"
+    ],
+    "sitelinks": 37,
+    "anchor": false,
+    "sensitive": false
   },
   {
     "id": "battle-of-nahavand",
@@ -1876,8 +2069,32 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata",
-      "iranica-nehavand"
-    ]
+      "iranica-nehavand",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ],
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 32,
+    "anchor": true,
+    "sensitive": false,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of Nahavand, oldid 1380331186",
+        "quote": "was fought in 642 between the Rashidun Muslim forces under An-Numan ibn Muqarrin and Sasanian army under King Yazdegerd III"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "2:411 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "ذكر وقعة نهاوند قيل فيها كانت وقعة نهاوند وقيل كانت سنة ثمان عشرة وقيل سنة تسع عشرة"
+      }
+    ],
+    "score": 76.7,
+    "tier": 2
   },
   {
     "id": "assassination-of-uthman",
@@ -1933,7 +2150,17 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 52.3,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 16,
+    "anchor": false,
+    "sensitive": true
   },
   {
     "id": "first-fitna",
@@ -2007,7 +2234,17 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 59.9,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 42,
+    "anchor": false,
+    "sensitive": true
   },
   {
     "id": "battle-of-the-camel",
@@ -2064,7 +2301,17 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 54.1,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 43,
+    "anchor": false,
+    "sensitive": true
   },
   {
     "id": "battle-of-siffin",
@@ -2124,7 +2371,17 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 53.7,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 41,
+    "anchor": false,
+    "sensitive": true
   },
   {
     "id": "assassination-of-ali",
@@ -2180,7 +2437,17 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 52.3,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 16,
+    "anchor": false,
+    "sensitive": true
   },
   {
     "id": "umayyad-caliphate-founded",
@@ -2209,7 +2476,7 @@
     ],
     "place": null,
     "color": null,
-    "wikidata_qid": null,
+    "wikidata_qid": "Q8575586",
     "summary": {
       "en": "Mu’awiya becomes caliph and the caliphate passes to the Umayyad family, ruling from Damascus.",
       "ar": "أصبح معاوية خليفة وانتقلت الخلافة إلى بني أمية وعاصمتهم دمشق.",
@@ -2223,8 +2490,32 @@
     "updated_at": "2026-12-31",
     "certainty": "medium",
     "source_ids": [
-      "wikidata"
-    ]
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ],
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 91,
+    "anchor": true,
+    "sensitive": false,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Umayyad Caliphate, oldid 1393667774",
+        "quote": "was the second Islamic caliphate, ruled by the Umayyad dynasty from 661 to 750"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "3:271 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "تسليم الحسن بن علي الخلافة إلي معاوية"
+      }
+    ],
+    "score": 86.2,
+    "tier": 1
   },
   {
     "id": "byzantine-sasanian-war-602-628",
@@ -2296,7 +2587,18 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 58.9,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia",
+      "europe"
+    ],
+    "sitelinks": 37,
+    "anchor": false,
+    "sensitive": false
   },
   {
     "id": "battle-of-nineveh-627",
@@ -2351,7 +2653,17 @@
     "certainty": "medium",
     "source_ids": [
       "wikidata"
-    ]
+    ],
+    "score": 52.4,
+    "tier": 2,
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 35,
+    "anchor": false,
+    "sensitive": false
   },
   {
     "id": "tang-dynasty-founded",
@@ -2379,7 +2691,7 @@
     ],
     "place": null,
     "color": null,
-    "wikidata_qid": null,
+    "wikidata_qid": "Q9683",
     "summary": {
       "en": "The Tang dynasty replaces the Sui and reunifies China.",
       "ar": "حلّت سلالة تانغ محل سلالة سوي وأعادت توحيد الصين.",
@@ -2393,8 +2705,26 @@
     "updated_at": "2026-12-31",
     "certainty": "medium",
     "source_ids": [
-      "wikidata"
-    ]
+      "wikidata",
+      "wikipedia"
+    ],
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 129,
+    "anchor": true,
+    "sensitive": false,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Tang dynasty, oldid 1393126608",
+        "quote": "The Tang dynasty was an imperial dynasty of China that ruled from 618 to 907"
+      }
+    ],
+    "score": 84,
+    "tier": 1
   },
   {
     "id": "dinosaurs-dawn",
@@ -2680,6 +3010,5076 @@
     "certainty": "medium",
     "source_ids": [
       "bennett-2021"
+    ]
+  },
+  {
+    "id": "xuanzang-journey-to-india",
+    "title": {
+      "en": "Xuanzang's journey to India",
+      "ar": "رحلة شوان تسانغ إلى الهند",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 629
+      },
+      "end": {
+        "year": 645
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "exploration",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 78,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 73.9,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Xuanzang, oldid 1393824005",
+        "quote": "the travelogue of his journey to the Indian subcontinent in 629–645, his efforts to bring at least 657 Indian texts to China"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q42063",
+    "summary": {
+      "en": "The Chinese Buddhist monk Xuanzang travels to the Indian subcontinent and brings hundreds of Indian texts back to China.",
+      "ar": "يرتحل الراهب البوذي الصيني شوان تسانغ إلى شبه القارة الهندية، ويعود إلى الصين بمئات النصوص الهندية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "farewell-pilgrimage",
+    "title": {
+      "en": "Farewell Pilgrimage",
+      "ar": "حجة الوداع",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 632
+      }
+    },
+    "category": "religious",
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 30,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 72.2,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Farewell Pilgrimage, oldid 1388973452",
+        "quote": "the Hajj pilgrimage that Muhammad performed in the Islamic year 10 AH, following the Conquest of Mecca"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": true,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [
+      "muhammad"
+    ],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q3352027",
+    "summary": {
+      "en": "Muhammad performs the Hajj pilgrimage in the year 10 AH, after the conquest of Mecca.",
+      "ar": "يؤدي محمد فريضة الحج في السنة العاشرة للهجرة، بعد فتح مكة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "taika-reform",
+    "title": {
+      "en": "Taika Reforms",
+      "ar": "إصلاحات تايكا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 645
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 36,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 67.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Taika Reform, oldid 1379693599",
+        "quote": "were a set of doctrines established by Emperor Kōtoku (孝徳天皇 Kōtoku tennō) in the year 645"
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Taika Reform, oldid 1379693599",
+        "quote": "They were written shortly after the death of Prince Shōtoku and the defeat of the Soga clan"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q570140",
+    "summary": {
+      "en": "Emperor Kōtoku establishes the Taika Reforms in Japan, written shortly after the fall of the Soga clan.",
+      "ar": "يُصدر الإمبراطور كوتوكو إصلاحات تايكا في اليابان، وقد كُتبت بعد سقوط عشيرة سوغا بقليل.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "uthmanic-codex",
+    "title": {
+      "en": "The Uthmanic codex of the Qur'an",
+      "ar": "المصحف العثماني",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 645
+      }
+    },
+    "category": "religious",
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 13,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 65.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Uthmanic codex, oldid 1384988862",
+        "quote": "is the only edition of the Quran compiled by the third Rashidun caliph Uthman ibn Affan. He ordered it to be copied and the copies sent to Islamic countries"
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Uthmanic codex, oldid 1384988862",
+        "quote": "The collection and copying of the Quran began in late 24 AH and early 25 AH"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": true,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q24577654",
+    "summary": {
+      "en": "The third caliph, Uthman ibn Affan, has the Qur'an copied in one edition and the copies sent to the Muslim lands.",
+      "ar": "يأمر الخليفة الثالث عثمان بن عفان بنسخ القرآن في مصحف واحد وإرسال النسخ إلى الأمصار.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "end-of-the-sasanian-empire",
+    "title": {
+      "en": "End of the Sasanian Empire",
+      "ar": "نهاية الإمبراطورية الساسانية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 651
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 108,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 87.6,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Sasanian Empire, oldid 1394185656",
+        "quote": "was an Iranian empire that was founded and ruled by the House of Sasan from 224 to 651 AD"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "3:14 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "ذكر مقتل يزدجرد بن شهريار في هذه السنة هرب يزدجرد من فارس إلي خراسان"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q83891",
+    "summary": {
+      "en": "The last Sasanian king, Yazdegerd III, flees east and is killed, ending four centuries of Sasanian rule in Iran.",
+      "ar": "يفرّ آخر ملوك الساسانيين يزدجرد الثالث شرقًا ويُقتل، فتنتهي أربعة قرون من حكم الساسانيين لإيران.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "battle-of-karbala",
+    "title": {
+      "en": "Battle of Karbala",
+      "ar": "معركة كربلاء",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 680
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 64,
+    "anchor": true,
+    "sensitive": true,
+    "tier": 1,
+    "score": 94.3,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of Karbala, oldid 1385691860",
+        "quote": "was fought on 10 October 680 (10 Muharram in the year 61 AH of the Islamic calendar) between the forces of the second Umayyad caliph Yazid I"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "3:407 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "ذكر مقتل الحسين رضي الله عنه وسار الحسين من شراف"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Karbala",
+        "ar": "كربلاء",
+        "ar_reviewed": false
+      },
+      "lon": 44.03138888888889,
+      "lat": 32.61527777777778,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q626058",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q626058",
+    "summary": {
+      "en": "At Karbala in Iraq, the army of the Umayyad caliph Yazid I fights and kills Husayn ibn Ali, grandson of Muhammad, and most of his small force.",
+      "ar": "في كربلاء بالعراق يقاتل جيشُ الخليفة الأموي يزيد بن معاوية الحسينَ بن علي حفيد النبي محمد، فيُقتل هو ومعظم من معه من قلة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "dome-of-the-rock",
+    "title": {
+      "en": "Dome of the Rock built",
+      "ar": "بناء قبة الصخرة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 691
+      },
+      "end": {
+        "year": 692
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 87,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 85.8,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Dome of the Rock, oldid 1392678218",
+        "quote": "Its initial construction was undertaken by the Umayyad Caliphate on the orders of Abd al-Malik during the Second Fitna in 691–692 CE, and it has been built on top of the Foundation Stone"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": null,
+      "lon": 35.235277777778,
+      "lat": 31.778055555556,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q172077",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q172077",
+    "summary": {
+      "en": "The Umayyad caliph Abd al-Malik has the Dome of the Rock built in Jerusalem over the Foundation Stone.",
+      "ar": "يأمر الخليفة الأموي عبد الملك بن مروان ببناء قبة الصخرة في القدس فوق الصخرة المشرّفة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "nara-period-begins",
+    "title": {
+      "en": "Nara period begins",
+      "ar": "بداية عصر نارا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 710
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 62,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 63.5,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Nara period, oldid 1382796629",
+        "quote": "of the history of Japan covers the years from 710 to 794"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 2,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q189178",
+    "summary": {
+      "en": "Japan's Nara period begins; it lasts until 794.",
+      "ar": "يبدأ عصر نارا في تاريخ اليابان، ويستمر حتى أواخر القرن الثامن.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "muslim-conquest-of-iberia",
+    "title": {
+      "en": "Muslim conquest of Iberia begins",
+      "ar": "بداية الفتح الإسلامي للأندلس",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 711
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 47,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 84.5,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Muslim conquest of the Iberian Peninsula, oldid 1393560858",
+        "quote": "military commander Tariq ibn Ziyad departed from North Africa under the command of Musa ibn Nusayr in early 711 to cross the Straits of Gibraltar"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "4:264 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "وفيها غزا طارق بن زياد مولى موسى بن نصير الأندلس في اثني عشر ألفا"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1455917",
+    "summary": {
+      "en": "Tariq ibn Ziyad crosses the Strait of Gibraltar with an army, beginning the Muslim conquest of the Visigothic kingdom.",
+      "ar": "يعبر طارق بن زياد مضيق جبل طارق بجيشه، فيبدأ الفتح الإسلامي لمملكة القوط الغربيين.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "battle-of-tours",
+    "title": {
+      "en": "Battle of Tours",
+      "ar": "معركة بلاط الشهداء",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 732
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 69,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 81.3,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of Tours, oldid 1394053417",
+        "quote": "was fought on 10 October 732, and was an important battle during the Umayyad invasion of Gaul"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Poitiers",
+        "ar": "بواتييه",
+        "ar_reviewed": false
+      },
+      "lon": 0.5343888888888889,
+      "lat": 46.987611111111114,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q173077",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q173077",
+    "summary": {
+      "en": "Frankish forces defeat an Umayyad army between Tours and Poitiers during the Umayyad invasion of Gaul.",
+      "ar": "تهزم قوات الفرنجة جيشًا أمويًّا بين تور وبواتييه خلال الحملة الأموية على بلاد الغال.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "abbasid-revolution",
+    "title": {
+      "en": "Abbasid revolution",
+      "ar": "الثورة العباسية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 750
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 33,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 81.8,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Abbasid revolution, oldid 1393126954",
+        "quote": "was the overthrow of the Umayyad Caliphate (661–750), the second major caliphate, by the Hashimiyya movement, resulting in the establishment of the Abbasid Caliphate (750–1517)"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "5:63 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "في هذه السنة بويع أبو العباس عبد الله بن محمد بن علي بن عبد الله بن عباس بالخلافة"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q5933860",
+    "summary": {
+      "en": "The Hashimiyya movement overthrows the Umayyad Caliphate, and Abu al-Abbas is proclaimed the first Abbasid caliph.",
+      "ar": "تُطيح الدعوة الهاشمية بالخلافة الأموية، ويُبايَع أبو العباس أولَ خليفة عباسي.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "battle-of-talas",
+    "title": {
+      "en": "Battle of Talas",
+      "ar": "معركة طلاس",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 751
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 47,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 72.5,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of Talas, oldid 1391579757",
+        "quote": "was an armed confrontation between the Abbasid Caliphate along with the Tibetan Empire against the Tang dynasty and its allies in 751"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Talas River",
+        "ar": "نهر طلاس",
+        "ar_reviewed": false
+      },
+      "lon": 72.233333333333,
+      "lat": 42.525,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q492415",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q492415",
+    "summary": {
+      "en": "Abbasid and Tibetan forces defeat a Tang Chinese army in Central Asia.",
+      "ar": "تهزم القوات العباسية والتبتية جيشًا صينيًّا من أسرة تانغ في آسيا الوسطى.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "an-lushan-rebellion",
+    "title": {
+      "en": "An Lushan rebellion",
+      "ar": "تمرد آن لوشان",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 755
+      },
+      "end": {
+        "year": 763
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 40,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 72.3,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "An Lushan rebellion, oldid 1392442656",
+        "quote": "was a civil war in China that lasted from 755 to 763, at the approximate midpoint of the Tang dynasty"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q253774",
+    "summary": {
+      "en": "The general An Lushan rebels against the Tang dynasty, starting a civil war that lasts eight years.",
+      "ar": "يتمرد القائد آن لوشان على أسرة تانغ، فتندلع حرب أهلية تدوم ثماني سنوات.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "emirate-of-cordoba",
+    "title": {
+      "en": "Umayyad emirate of Córdoba",
+      "ar": "قيام إمارة قرطبة الأموية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 756
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 59,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 80.2,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Umayyad state of Córdoba, oldid 1384921914",
+        "quote": "From 756 it was ruled as an independent emirate until Abd al-Rahman III proclaimed himself as caliph in 929."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": null,
+      "lon": -4.78,
+      "lat": 37.88,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q1337854",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q1337854",
+    "summary": {
+      "en": "An Umayyad prince who escaped the Abbasids founds an independent emirate in al-Andalus with its capital at Córdoba.",
+      "ar": "يؤسس أمير أموي نجا من العباسيين إمارة مستقلة في الأندلس عاصمتها قرطبة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "baghdad-founded",
+    "title": {
+      "en": "Baghdad founded",
+      "ar": "تأسيس بغداد",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 762
+      },
+      "end": {
+        "year": 766
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 35,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 87.3,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Round City of Baghdad, oldid 1391578150",
+        "quote": "built by the Abbasid Caliph al-Mansur in 762–766 AD as the official residence of the Abbasid court"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "5:165 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "فيها ابتدأ المنصور في بناء مدينة بغداد"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Baghdad",
+        "ar": "بغداد",
+        "ar_reviewed": false
+      },
+      "lon": 44.335,
+      "lat": 33.3475,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q1191316",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q1191316",
+    "summary": {
+      "en": "The Abbasid caliph al-Mansur builds the Round City of Baghdad as the seat of his court.",
+      "ar": "يبني الخليفة العباسي أبو جعفر المنصور مدينة بغداد المدوّرة مقرًّا لبلاطه.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "borobudur-begun",
+    "title": {
+      "en": "Borobudur built",
+      "ar": "بناء معبد بوروبودور",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 780
+      },
+      "end": {
+        "year": 824
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 104,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 78.4,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Borobudur, oldid 1394241135",
+        "quote": "Loosely, the Sailendra began c. 780, and continued stages two and three c. 792 through to an unremarkable fourth stage during their decline c. 824."
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": null,
+      "lon": 110.20384,
+      "lat": -7.60793,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q42798",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q42798",
+    "summary": {
+      "en": "Under the Sailendra dynasty of Java, work begins on the Buddhist temple of Borobudur, built in stages.",
+      "ar": "في عهد أسرة شايلندرا في جاوة يبدأ بناء معبد بوروبودور البوذي على مراحل.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "low",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "sack-of-lindisfarne",
+    "title": {
+      "en": "Viking raid on Lindisfarne",
+      "ar": "غارة الفايكنغ على ليندسفارن",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 793
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 4,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 55.2,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Sack of Lindisfarne, oldid 1393547437",
+        "quote": "The Sacking of Lindisfarne was a Viking raid in AD 793, targeting the monastery on Lindisfarne"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Lindisfarne",
+        "ar": "ليندسفارن",
+        "ar_reviewed": false
+      },
+      "lon": -1.801,
+      "lat": 55.669,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q133850450",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q133850450",
+    "summary": {
+      "en": "Vikings raid the monastery on the island of Lindisfarne off northeastern England.",
+      "ar": "يُغير الفايكنغ على دير جزيرة ليندسفارن قبالة الساحل الشمالي الشرقي لإنجلترا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "paper-in-abbasid-baghdad",
+    "title": {
+      "en": "Paper replaces parchment in Baghdad",
+      "ar": "الورق يحلّ محل الرق في بغداد",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 762
+      },
+      "end": {
+        "year": 800
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "science-technology",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 17,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 60,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "History of paper, oldid 1390724536",
+        "quote": "During the 8th century, paper started to replace parchment as the primary writing material for administrative uses in Baghdad, the capital of Abbasids."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1811550",
+    "summary": {
+      "en": "Paper, made in the Islamic world from the eighth century, replaces parchment for the administration of the Abbasid capital.",
+      "ar": "يحلّ الورق، الذي انتشرت صناعته في العالم الإسلامي منذ القرن الثامن، محلَّ الرق في دواوين العاصمة العباسية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "coronation-of-charlemagne",
+    "title": {
+      "en": "Charlemagne crowned emperor",
+      "ar": "تتويج شارلمان إمبراطورًا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 800
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 191,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 90,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Charlemagne, oldid 1393211788",
+        "quote": "was King of the Franks from 768, King of the Lombards from 774, and Emperor of what is now known as the Carolingian Empire from 800"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q3044",
+    "summary": {
+      "en": "Charlemagne, king of the Franks and the Lombards, becomes emperor of what is now called the Carolingian Empire.",
+      "ar": "يصبح شارلمان، ملك الفرنجة واللومبارديين، إمبراطورًا على ما يُعرف اليوم بالإمبراطورية الكارولنجية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "khmer-empire-founded",
+    "title": {
+      "en": "Khmer Empire founded",
+      "ar": "قيام إمبراطورية الخمير",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 802
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 83,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 82.2,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Khmer Empire, oldid 1386610712",
+        "quote": "The beginning of the Khmer Empire is conventionally dated to 802 CE, when Khmer prince Jayavarman II declared himself chakravartin"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q201705",
+    "summary": {
+      "en": "The Khmer prince Jayavarman II declares himself universal ruler, the conventional start of the Khmer Empire.",
+      "ar": "يعلن الأمير الخميري جيافارمان الثاني نفسه ملكًا على العالم، وهو المبدأ المعتاد لتأريخ إمبراطورية الخمير.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "al-khwarizmi-algebra",
+    "title": {
+      "en": "Al-Khwarizmi's algebra",
+      "ar": "كتاب الجبر والمقابلة للخوارزمي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 820
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "science-technology",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 28,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 73.1,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Al-Jabr, oldid 1388275722",
+        "quote": "is an Arabic-language mathematical treatise on algebra written in Baghdad around 820 by Persian mathematician Al-Khwarizmi"
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Al-Jabr, oldid 1388275722",
+        "quote": "commonly abbreviated Al-Jabr or Algebra (Arabic: الجبر)"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q8369",
+    "summary": {
+      "en": "In Baghdad, al-Khwarizmi writes his treatise on algebra, the book that gave the subject its name.",
+      "ar": "يؤلف الخوارزمي في بغداد كتابه في الجبر والمقابلة، وهو الكتاب الذي أعطى هذا العلم اسمه.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "house-of-wisdom",
+    "title": {
+      "en": "House of Wisdom becomes a public academy",
+      "ar": "بيت الحكمة مجمعًا علميًّا عامًّا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 813
+      },
+      "end": {
+        "year": 833
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "science-technology",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 56,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 83.9,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "House of Wisdom, oldid 1389442457",
+        "quote": "During the reign of the seventh Abbasid caliph al-Ma'mun (r. 813 – 833 AD), it was turned into a public academy and a library."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": null,
+      "lon": 44.3836,
+      "lat": 33.3423,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q33018",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q33018",
+    "summary": {
+      "en": "Under the caliph al-Ma'mun, Baghdad's House of Wisdom becomes a public academy and library.",
+      "ar": "في عهد الخليفة المأمون يصبح بيت الحكمة في بغداد مجمعًا علميًّا ومكتبة عامة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "treaty-of-verdun",
+    "title": {
+      "en": "Treaty of Verdun",
+      "ar": "معاهدة فردان",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 843
+      }
+    },
+    "category": "treaty",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 70,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 85.8,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Treaty of Verdun, oldid 1375173001",
+        "quote": "agreed to on 10 August 843, ended the Carolingian civil war and divided the Carolingian Empire between Lothair I, Louis II and Charles II"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Verdun",
+        "ar": "فردان",
+        "ar_reviewed": false
+      },
+      "lon": 5.385,
+      "lat": 49.10527777777778,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q134840",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q134840",
+    "summary": {
+      "en": "Charlemagne's grandsons end their civil war and divide the Carolingian Empire into three kingdoms.",
+      "ar": "ينهي أحفاد شارلمان حربهم الأهلية ويقسمون الإمبراطورية الكارولنجية إلى ثلاث ممالك.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "sahih-al-bukhari",
+    "title": {
+      "en": "Al-Bukhari completes his Sahih",
+      "ar": "البخاري يتم صحيحه",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 846
+      }
+    },
+    "category": "religious",
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 68,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 80.5,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Sahih al-Bukhari, oldid 1392831196",
+        "quote": "completed the work in Bukhara around 846 CE (232 AH)"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": true,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1023470",
+    "summary": {
+      "en": "Al-Bukhari completes his collection of hadith, the Sahih, in Bukhara.",
+      "ar": "يُتمّ الإمام البخاري في بخارى جمعه للحديث المعروف بالصحيح.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "al-qarawiyyin-founded",
+    "title": {
+      "en": "Al-Qarawiyyin founded in Fez",
+      "ar": "تأسيس جامع القرويين في فاس",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 857
+      },
+      "end": {
+        "year": 859
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "africa"
+    ],
+    "sitelinks": 68,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 79.5,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "University of al-Qarawiyyin, oldid 1393049233",
+        "quote": "It was founded as a mosque by Fatima al-Fihri in 857–859 and subsequently became one of the leading spiritual and educational centers of the Islamic Golden Age."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": null,
+      "lon": -4.9733333333333,
+      "lat": 34.064444444444,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q378014",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q378014",
+    "summary": {
+      "en": "Fatima al-Fihri founds the mosque of al-Qarawiyyin in Fez, which becomes a leading centre of learning.",
+      "ar": "تؤسس فاطمة الفهرية جامع القرويين في فاس، الذي يصبح من أبرز مراكز العلم.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "diamond-sutra-printed",
+    "title": {
+      "en": "Diamond Sutra printed",
+      "ar": "طباعة سوترا الماس",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 868
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "science-technology",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 54,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 78.6,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Diamond Sutra, oldid 1390083438",
+        "quote": "It dates back to May 11, 868 CE and is broadly considered to be the oldest extant printed book"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q494235",
+    "summary": {
+      "en": "A printed copy of the Diamond Sutra is made in China; it is considered the oldest surviving printed book.",
+      "ar": "تُطبع في الصين نسخة من سوترا الماس تُعدّ أقدم كتاب مطبوع باقٍ.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "alfred-the-great-king",
+    "title": {
+      "en": "Alfred the Great becomes king",
+      "ar": "ألفريد العظيم ملكًا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 871
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 102,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 78,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Alfred the Great, oldid 1389072197",
+        "quote": "was King of the West Saxons from 871 to 886, and King of the Anglo-Saxons from 886 until his death in 899"
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Alfred the Great, oldid 1389072197",
+        "quote": "made an agreement with the Vikings, dividing England between Anglo-Saxon territory and the Viking-ruled Danelaw"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q83476",
+    "summary": {
+      "en": "Alfred becomes king of the West Saxons; he later makes an agreement with the Vikings that divides England.",
+      "ar": "يصبح ألفريد ملكًا على الساكسونيين الغربيين، ثم يعقد مع الفايكنغ اتفاقًا يقسم إنجلترا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "kievan-rus-founded",
+    "title": {
+      "en": "Kievan Rus' founded",
+      "ar": "قيام روس الكييفية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 882
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 98,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 83.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Kievan Rus', oldid 1393532342",
+        "quote": "According to the Primary Chronicle, the first ruler to unite East Slavic lands into what would become Kievan Rus' was Varangian prince Oleg the Wise (r. 879–912)."
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Kievan Rus', oldid 1393532342",
+        "quote": "took control of the city of Kiev, laying the foundation of the"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1108445",
+    "summary": {
+      "en": "Oleg the Wise takes Kiev and unites East Slavic lands into what becomes Kievan Rus'.",
+      "ar": "يستولي أوليغ الحكيم على كييف ويوحّد أراضي السلاف الشرقيين فيما سيصبح روس الكييفية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "fatimid-caliphate-founded",
+    "title": {
+      "en": "Fatimid Caliphate founded",
+      "ar": "قيام الخلافة الفاطمية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 909
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "africa"
+    ],
+    "sitelinks": 83,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 80.8,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Fatimid Caliphate, oldid 1391012926",
+        "quote": "accepted as the Imam of the movement, becoming the first caliph and the founder of the dynasty in 909"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "6:452 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "المهدي عبيد الله بأبي عبد الله الشيعي ومسيره إلى سجلماسة"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q160307",
+    "summary": {
+      "en": "After the conquest of Ifriqiya, Abdallah al-Mahdi is proclaimed the first Fatimid caliph.",
+      "ar": "بعد السيطرة على إفريقية يُعلَن عبيد الله المهدي أولَ خليفة فاطمي.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "caliphate-of-cordoba-proclaimed",
+    "title": {
+      "en": "Caliphate of Córdoba proclaimed",
+      "ar": "إعلان خلافة قرطبة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 929
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 71,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 74.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Caliphate of Córdoba, oldid 1384921914",
+        "quote": "From 756 it was ruled as an independent emirate until Abd al-Rahman III proclaimed himself as caliph in 929."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q171740",
+    "summary": {
+      "en": "Abd al-Rahman III, Umayyad ruler of al-Andalus, proclaims himself caliph.",
+      "ar": "يعلن عبد الرحمن الناصر، الحاكم الأموي للأندلس، نفسه خليفة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "buyids-take-baghdad",
+    "title": {
+      "en": "Buyids take Baghdad",
+      "ar": "البويهيون يدخلون بغداد",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 945
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 52,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 71.5,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Buyid dynasty, oldid 1394374287",
+        "quote": "In 945, the youngest brother, Ahmad ibn Buya, conquered Iraq and made Baghdad his capital."
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "7:207 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "فلما قدم معز الدولة بغداد قيل أن المطيع انتقل إليه واستتر عنده"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q273874",
+    "summary": {
+      "en": "Ahmad ibn Buya, later called Mu'izz al-Dawla, conquers Iraq and makes Baghdad his capital; the Abbasid caliphs remain under Buyid control.",
+      "ar": "يستولي أحمد بن بويه، الملقب بمعز الدولة، على العراق ويتخذ بغداد عاصمة له، ويبقى الخلفاء العباسيون تحت سلطة البويهيين.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "tui-tonga-expansion",
+    "title": {
+      "en": "Tuʻi Tonga expansion begins",
+      "ar": "بداية توسّع تونغا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 950
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "oceania"
+    ],
+    "sitelinks": 30,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 62.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Tuʻi Tonga Empire, oldid 1382346407",
+        "quote": "are descriptions sometimes given to Tongan expansionism and projected hegemony in Oceania which began around 950 CE"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q842390",
+    "summary": {
+      "en": "Tongan expansion and influence across Oceania, sometimes called the Tuʻi Tonga Empire, begins around this time.",
+      "ar": "يبدأ نحو هذا الوقت توسّع تونغا ونفوذها في أوقيانوسيا، وهو ما يُسمّى أحيانًا إمبراطورية توي تونغا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "low",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "song-dynasty-founded",
+    "title": {
+      "en": "Song dynasty founded",
+      "ar": "قيام أسرة سونغ",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 960
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 99,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 77.1,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Song dynasty, oldid 1391305301",
+        "quote": "was an imperial dynasty of China that ruled from 960 to 1279"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q7462",
+    "summary": {
+      "en": "The Song dynasty begins its rule of China, which lasts until 1279.",
+      "ar": "تبدأ أسرة سونغ حكم الصين، ويستمر حكمها حتى أواخر القرن الثالث عشر.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "otto-i-crowned-emperor",
+    "title": {
+      "en": "Otto I crowned emperor",
+      "ar": "تتويج أوتو الأول إمبراطورًا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 962
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 182,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 81.4,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Holy Roman Empire, oldid 1394322854",
+        "quote": "was revived again in 962 with the crowning of Otto of Saxony as emperor by Pope John XII"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q12548",
+    "summary": {
+      "en": "Pope John XII crowns Otto of Saxony emperor, reviving the imperial title in what becomes the Holy Roman Empire.",
+      "ar": "يتوّج البابا يوحنا الثاني عشر أوتو الساكسوني إمبراطورًا، فيُحيي اللقب الإمبراطوري فيما سيُعرف بالإمبراطورية الرومانية المقدسة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "cairo-founded",
+    "title": {
+      "en": "Cairo founded",
+      "ar": "تأسيس القاهرة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 969
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "africa"
+    ],
+    "sitelinks": 262,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 94,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Cairo, oldid 1394223084",
+        "quote": "Thereafter, Cairo was founded in 969, and became the official seat and capital of the Fatimid Caliphate in 973."
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "7:310 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "ولما استقر جوهر بمصر شرع في بناء القاهرة"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": null,
+      "lon": 31.235833333333332,
+      "lat": 30.044444444444444,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q85",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q85",
+    "summary": {
+      "en": "After taking Egypt, the Fatimid general Jawhar begins building Cairo, which becomes the Fatimid capital.",
+      "ar": "بعد دخول مصر يشرع القائد الفاطمي جوهر الصقلي في بناء القاهرة، التي تصبح عاصمة الفاطميين.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "al-azhar-dedicated",
+    "title": {
+      "en": "Al-Azhar Mosque opens",
+      "ar": "افتتاح الجامع الأزهر",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 972
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "africa"
+    ],
+    "sitelinks": 41,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 69.8,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Al-Azhar Mosque, oldid 1391430119",
+        "quote": "After its dedication in 972, and with the hiring by mosque authorities of 35 scholars in 989, the mosque slowly developed into what it is today."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Cairo",
+        "ar": "القاهرة",
+        "ar_reviewed": false
+      },
+      "lon": 31.262696,
+      "lat": 30.045726,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q312342",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q312342",
+    "summary": {
+      "en": "The Fatimids dedicate the al-Azhar Mosque in Cairo, which grows into a centre of learning.",
+      "ar": "يفتتح الفاطميون الجامع الأزهر في القاهرة، الذي يغدو مركزًا للعلم.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "norse-settle-greenland",
+    "title": {
+      "en": "Norse settle Greenland",
+      "ar": "استيطان النورديين لغرينلاند",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 986
+      }
+    },
+    "category": "migration",
+    "type": "event",
+    "topic": "exploration",
+    "regions": [
+      "americas"
+    ],
+    "sitelinks": 11,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 55.8,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Norse settlements in Greenland, oldid 1392721262",
+        "quote": "Norse settlements in Greenland were established after 986 CE by settlers coming from Iceland."
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q16488964",
+    "summary": {
+      "en": "Settlers from Iceland found Norse settlements in Greenland.",
+      "ar": "يؤسس مستوطنون قادمون من آيسلندا مستوطنات نوردية في غرينلاند.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "christianization-of-kievan-rus",
+    "title": {
+      "en": "Baptism of Kievan Rus'",
+      "ar": "تنصير روس الكييفية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 988
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 35,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 69.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Christianization of Kievan Rus', oldid 1391907064",
+        "quote": "988 (the year is disputed), when Vladimir the Great was baptized in Chersonesus (Korsun) and proceeded to baptize his family and people in Kiev"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q573211",
+    "summary": {
+      "en": "Vladimir the Great is baptized and has his family and the people of Kiev baptized.",
+      "ar": "يتعمّد فلاديمير العظيم ويعمّد أسرته وأهل كييف.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "norse-reach-vinland",
+    "title": {
+      "en": "Norse reach Vinland",
+      "ar": "وصول النورديين إلى فينلاند",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1000
+      }
+    },
+    "category": "migration",
+    "type": "event",
+    "topic": "exploration",
+    "regions": [
+      "americas"
+    ],
+    "sitelinks": 53,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 66.6,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Vinland, oldid 1392092139",
+        "quote": "Leif Erikson landed there around AD 1000, nearly five centuries before the voyages of Christopher Columbus and John Cabot."
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q192823",
+    "summary": {
+      "en": "Leif Erikson lands on the coast of North America the Norse called Vinland.",
+      "ar": "ينزل لايف إريكسون على ساحل أمريكا الشمالية الذي سمّاه النورديون فينلاند.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "shahnameh-completed",
+    "title": {
+      "en": "Ferdowsi completes the Shahnameh",
+      "ar": "الفردوسي يتم الشاهنامه",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1010
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 132,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 84,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Shahnameh, oldid 1393562537",
+        "quote": "is a long epic poem written by the Persian poet Ferdowsi between c. 977 and 1010 CE and is the national epic of Greater Iran"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q8279",
+    "summary": {
+      "en": "The Persian poet Ferdowsi completes the Shahnameh, the national epic of Greater Iran.",
+      "ar": "يُتمّ الشاعر الفارسي الفردوسي الشاهنامه، الملحمة الوطنية لإيران الكبرى.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "tale-of-genji",
+    "title": {
+      "en": "The Tale of Genji",
+      "ar": "حكاية غنجي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1010
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 117,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 77,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "The Tale of Genji, oldid 1392306111",
+        "quote": "is a classic work of Japanese literature said to have been written by the noblewoman, poet, and lady-in-waiting Murasaki Shikibu around the peak of the Heian period, in the early 11th century"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q8269",
+    "summary": {
+      "en": "Murasaki Shikibu, a lady of the Heian court, writes The Tale of Genji, a classic of Japanese literature.",
+      "ar": "تكتب موراساكي شيكيبو، إحدى سيدات بلاط هييان، حكاية غنجي، وهي من روائع الأدب الياباني.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "canon-of-medicine",
+    "title": {
+      "en": "Ibn Sina's Canon of Medicine",
+      "ar": "القانون في الطب لابن سينا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1025
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "science-technology",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 47,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 75.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "The Canon of Medicine, oldid 1384222856",
+        "quote": "is an encyclopedia of medicine in five books compiled by Ibn Sina (ابن سینا, Avicenna) and completed in 1025"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q466060",
+    "summary": {
+      "en": "Ibn Sina completes the Canon of Medicine, a medical encyclopedia in five books.",
+      "ar": "يُتمّ ابن سينا كتاب القانون في الطب، وهو موسوعة طبية في خمسة كتب.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "chola-invasion-of-srivijaya",
+    "title": {
+      "en": "Chola expedition to Srivijaya",
+      "ar": "حملة تشولا على سريفيجايا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1025
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 12,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 59,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Chola invasion of Srivijaya, oldid 1383342096",
+        "quote": "In 1025 AD, the Chola Emperor Rajendra I launched naval invasions on Srivijaya in Maritime Southeast Asia, leading to the fall of the Sailendra dynasty of Srivijaya."
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q16957926",
+    "summary": {
+      "en": "The Chola emperor Rajendra I sends naval invasions against Srivijaya in maritime Southeast Asia.",
+      "ar": "يشنّ إمبراطور تشولا راجندرا الأول غزوات بحرية على مملكة سريفيجايا في جنوب شرق آسيا البحري.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "great-schism",
+    "title": {
+      "en": "East–West Schism",
+      "ar": "الانشقاق العظيم",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1054
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 92,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 87.1,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "The Great Schism (1054), oldid 1392895678",
+        "quote": "is the break of communion between the Catholic Church and the Eastern Orthodox Church since 1054"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q51648",
+    "summary": {
+      "en": "Communion breaks between the Catholic Church and the Eastern Orthodox Church.",
+      "ar": "تنقطع الشركة بين الكنيسة الكاثوليكية والكنيسة الأرثوذكسية الشرقية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "seljuks-enter-baghdad",
+    "title": {
+      "en": "Seljuks enter Baghdad",
+      "ar": "السلاجقة يدخلون بغداد",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1055
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 55,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 81.9,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Tughril I, oldid 1384075200",
+        "quote": "He would later establish the Seljuk Sultanate after conquering Persia and taking the Abbasid capital of Baghdad from the Buyids in 1055."
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "8:322 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "وصول طغرلبك إلى بغداد والخطبة له بها"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q144565",
+    "summary": {
+      "en": "The Seljuk leader Tughril takes Baghdad from the Buyids, and the Friday sermon is read in his name.",
+      "ar": "يأخذ الزعيم السلجوقي طغرل بك بغداد من البويهيين، وتُقام الخطبة باسمه.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "norman-conquest-of-england",
+    "title": {
+      "en": "Norman conquest of England",
+      "ar": "الغزو النورماني لإنجلترا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1066
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 68,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 84.6,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Norman Conquest, oldid 1393204618",
+        "quote": "The battle began at about 9 am on 14 October 1066 and lasted all day"
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Norman Conquest, oldid 1393204618",
+        "quote": "William's force defeated Harold, who was killed in the engagement, and William became king."
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q200485",
+    "summary": {
+      "en": "William of Normandy defeats and kills King Harold at the Battle of Hastings and becomes king of England.",
+      "ar": "يهزم وليام النورماندي الملك هارولد ويقتله في معركة هاستينغز، ويصبح ملكًا على إنجلترا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "nizamiyya-of-baghdad",
+    "title": {
+      "en": "Nizamiyya madrasa of Baghdad founded",
+      "ar": "تأسيس المدرسة النظامية في بغداد",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1065
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 18,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 67.1,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Nizamiyya of Baghdad, oldid 1359556150",
+        "quote": "was one of the first Nizamiyyas, established in 1065 in Baghdad"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "8:375 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "ابتدئ بعمارة المدرسة النظامية ببغداد"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q4703031",
+    "summary": {
+      "en": "Work begins in Baghdad on the Nizamiyya, one of the first madrasas of the Seljuk vizier Nizam al-Mulk.",
+      "ar": "يبدأ في بغداد بناء المدرسة النظامية، من أوائل المدارس التي أنشأها الوزير السلجوقي نظام الملك.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "battle-of-manzikert",
+    "title": {
+      "en": "Battle of Manzikert",
+      "ar": "معركة ملاذكرد",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1071
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 65,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 94.3,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of Manzikert, oldid 1394365191",
+        "quote": "was fought between the Byzantine Empire and the Seljuk Empire on 26 August 1071 near Manzikert"
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of Manzikert, oldid 1394365191",
+        "quote": "This led to the mass movement of Turks into central Anatolia"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "8:389 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "أسره بعض غلمان كوهرائين فأراد قتله ولم يعرفه"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": null,
+      "lon": 42.59,
+      "lat": 39.1,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q200032",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q200032",
+    "summary": {
+      "en": "The Seljuks defeat the Byzantine army and capture the emperor; Turks then move into central Anatolia.",
+      "ar": "يهزم السلاجقة الجيش البيزنطي ويأسرون الإمبراطور، ثم يتدفق الترك إلى وسط الأناضول.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "battle-of-sagrajas",
+    "title": {
+      "en": "Battle of Sagrajas (al-Zallaqa)",
+      "ar": "معركة الزلاقة",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1086
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 45,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 79.3,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of Sagrajas, oldid 1393682932",
+        "quote": "was a conflict fought in 1086 between the Almoravid army, led by their king, Yusuf ibn Tashfin, and the forces of King Alfonso VI of Castile"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "8:445 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "الزلاقة بالأندلس وهزيمة الفرنج"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Badajoz",
+        "ar": "بطليوس",
+        "ar_reviewed": false
+      },
+      "lon": -6.901389,
+      "lat": 38.923056,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q392538",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q392538",
+    "summary": {
+      "en": "The Almoravid army of Yusuf ibn Tashfin defeats Alfonso VI of Castile in al-Andalus.",
+      "ar": "يهزم جيش المرابطين بقيادة يوسف بن تاشفين ألفونسو السادس ملك قشتالة في الأندلس.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "siege-of-jerusalem-1099",
+    "title": {
+      "en": "Crusaders take Jerusalem",
+      "ar": "الصليبيون يستولون على القدس",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1099
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 49,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 87,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Siege of Jerusalem (1099), oldid 1393369447",
+        "quote": "The siege of Jerusalem from 7 June 1099 to 15 July 1099 marked the successful end of the First Crusade, and the founding of the Kingdom of Jerusalem soon afterwards."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Jerusalem",
+        "ar": "القدس",
+        "ar_reviewed": false
+      },
+      "lon": 35.2167,
+      "lat": 31.7833,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q456993",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q456993",
+    "summary": {
+      "en": "The armies of the First Crusade take Jerusalem after a siege and found the Kingdom of Jerusalem.",
+      "ar": "تستولي جيوش الحملة الصليبية الأولى على القدس بعد حصار، وتؤسس مملكة بيت المقدس.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "great-zimbabwe-rises",
+    "title": {
+      "en": "Great Zimbabwe begins to rise",
+      "ar": "بداية نهوض زيمبابوي العظمى",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 1001
+      },
+      "end": {
+        "year": 1100
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "africa"
+    ],
+    "sitelinks": 75,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 78.4,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Great Zimbabwe, oldid 1392682295",
+        "quote": "Major construction on the city began in the 11th century and continued until the 15th century."
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Great Zimbabwe, oldid 1392682295",
+        "quote": "served as the capital of the Kingdom of Great Zimbabwe from the 13th century"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": null,
+      "lon": 30.933,
+      "lat": -20.27,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q209217",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q209217",
+    "summary": {
+      "en": "Major stone construction begins at Great Zimbabwe, later the capital of a kingdom in southern Africa.",
+      "ar": "يبدأ البناء الحجري الكبير في زيمبابوي العظمى، التي ستصبح عاصمة مملكة في جنوب إفريقيا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "cahokia-at-its-height",
+    "title": {
+      "en": "Cahokia at its height",
+      "ar": "كاهوكيا في أوج ازدهارها",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1100
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "americas"
+    ],
+    "sitelinks": 54,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 75.8,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Cahokia, oldid 1393660749",
+        "quote": "At its apex around 1100 AD, the city covered about 6 square miles (16 km2), included about 120 earthworks in a wide range of sizes, shapes, and functions, and had a population of between 15,000 and 20,000 people."
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "East St. Louis",
+        "ar": "سانت لويس الشرقية",
+        "ar_reviewed": false
+      },
+      "lon": -90.064444444444,
+      "lat": 38.653888888889,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q333661",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q333661",
+    "summary": {
+      "en": "Cahokia, on the Mississippi, reaches its peak with about 120 earthworks and 15,000 to 20,000 people.",
+      "ar": "تبلغ كاهوكيا على نهر المسيسيبي أوجها، بنحو مئة وعشرين منشأة ترابية وما بين خمسة عشر وعشرين ألف نسمة.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "death-of-al-ghazali",
+    "title": {
+      "en": "Al-Ghazali dies",
+      "ar": "وفاة الغزالي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1111
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 150,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 78,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Al-Ghazali, oldid 1393225316",
+        "quote": "c. 1058 – 19 December 1111), latinized as Algazelus, was a Persian Sunni Muslim scholar and polymath"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q9546",
+    "summary": {
+      "en": "Abu Hamid al-Ghazali, the Persian Sunni scholar, jurist and philosopher, dies.",
+      "ar": "يتوفى أبو حامد الغزالي، العالم السني الفارسي والفقيه والفيلسوف.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "angkor-wat-built",
+    "title": {
+      "en": "Angkor Wat built",
+      "ar": "بناء أنغكور وات",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 1113
+      },
+      "end": {
+        "year": 1150
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 140,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 88.5,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Angkor Wat, oldid 1393332561",
+        "quote": "it was constructed between 1113 and 1150 CE during the reign of the Khmer king Suryavarman II as a Hindu temple dedicated to Vishnu"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Mainland Southeast Asia",
+        "ar": "الهند الصينية",
+        "ar_reviewed": false
+      },
+      "lon": 103.86666666667,
+      "lat": 13.4125,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q43473",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q43473",
+    "summary": {
+      "en": "The Khmer king Suryavarman II builds Angkor Wat as a Hindu temple dedicated to Vishnu.",
+      "ar": "يبني الملك الخميري سوريافارمان الثاني معبد أنغكور وات معبدًا هندوسيًّا مكرّسًا لفيشنو.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "siege-of-edessa-1144",
+    "title": {
+      "en": "Zengi takes Edessa",
+      "ar": "زنكي يفتح الرها",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1144
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 25,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 74,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Siege of Edessa (1144), oldid 1371517961",
+        "quote": "The siege of Edessa took place from 28 November to 24 December 1144, resulting in the fall of the capital of the County of Edessa to Imad al-Din Zengi"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "9:331 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "في هذه السنة سادس جمادى الآخرة فتح أتابك عماد الدين زنكي بن آقسنقر مدينة الرها من الفرنج"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Edessa",
+        "ar": "الرها",
+        "ar_reviewed": false
+      },
+      "lon": 38.8,
+      "lat": 37.15,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q2083368",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q2083368",
+    "summary": {
+      "en": "Imad al-Din Zengi, atabeg of Mosul and Aleppo, takes Edessa, capital of the first crusader county.",
+      "ar": "يفتح عماد الدين زنكي، أتابك الموصل وحلب، مدينة الرها عاصمة أول إمارة صليبية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "tabula-rogeriana",
+    "title": {
+      "en": "Al-Idrisi's world atlas",
+      "ar": "نزهة المشتاق للإدريسي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1154
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "science-technology",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 36,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 66.8,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Tabula Rogeriana, oldid 1385316434",
+        "quote": "is an atlas commissioned by the Norman King Roger II in 1138 and completed by the Moroccan geographer Muhammad al-Idrisi in 1154"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q1089336",
+    "summary": {
+      "en": "The geographer al-Idrisi completes the atlas commissioned by King Roger II of Sicily.",
+      "ar": "يُتمّ الجغرافي الإدريسي الأطلس الذي كلّفه به الملك روجر الثاني ملك صقلية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "end-of-the-fatimid-caliphate",
+    "title": {
+      "en": "Saladin ends the Fatimid Caliphate",
+      "ar": "صلاح الدين ينهي الخلافة الفاطمية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1171
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "africa"
+    ],
+    "sitelinks": 83,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 84.3,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Fatimid Caliphate, oldid 1391012926",
+        "quote": "In 1171, Saladin abolished the dynasty's rule and founded the Ayyubid dynasty"
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "10:33 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "الخطبة العباسية بمصر وانقراض الدولة العلوية في هذه السنة في ثاني جمعة من المحرم"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q160307",
+    "summary": {
+      "en": "Saladin ends Fatimid rule in Egypt; the Friday sermon is read for the Abbasid caliph and the Ayyubid dynasty begins.",
+      "ar": "ينهي صلاح الدين حكم الفاطميين في مصر، فتُقام الخطبة للخليفة العباسي وتبدأ الدولة الأيوبية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "kamakura-shogunate",
+    "title": {
+      "en": "Kamakura shogunate begins",
+      "ar": "بداية شوغونية كاماكورا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1185
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 36,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 66.8,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Kamakura shogunate, oldid 1392317400",
+        "quote": "was the feudal military government of Japan during the Kamakura period from 1185 to 1333"
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Kamakura shogunate, oldid 1392317400",
+        "quote": "In the past, the most popular theory was that the year was 1192"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q736839",
+    "summary": {
+      "en": "A feudal military government, the Kamakura shogunate, begins to rule Japan.",
+      "ar": "تبدأ شوغونية كاماكورا، وهي حكومة عسكرية إقطاعية، حكم اليابان.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "battle-of-hattin",
+    "title": {
+      "en": "Battle of Hattin",
+      "ar": "معركة حطين",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1187
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 62,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 93,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of Hattin, oldid 1393529590",
+        "quote": "The Battle of Hattin took place on 4 July 1187, between the Crusader states of the Levant and the forces of the Ayyubid Sultanate of Egypt, led by Sultan Saladin."
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "10:146 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "اصبح صلاح الدين والمسلمون يوم السبت لخمس بقين من ربيع الآخر فركبوا وتقدموا إلى الفرنج"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Horns of Hattin",
+        "ar": "قرون حطين",
+        "ar_reviewed": false
+      },
+      "lon": 35.45955555555555,
+      "lat": 32.79830555555556,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q233568",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q233568",
+    "summary": {
+      "en": "Saladin's Ayyubid army defeats the forces of the crusader states near Lake Tiberias.",
+      "ar": "يهزم جيش صلاح الدين الأيوبي قوات الإمارات الصليبية قرب بحيرة طبرية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "siege-of-jerusalem-1187",
+    "title": {
+      "en": "Saladin retakes Jerusalem",
+      "ar": "صلاح الدين يسترد القدس",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1187
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 44,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 90.3,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Siege of Jerusalem (1187), oldid 1384264893",
+        "quote": "The siege of Jerusalem lasted from 20 September to 2 October 1187, when Balian of Ibelin surrendered the city to the forces of the Ayyubid Sultanate under sultan Saladin."
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "10:154 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "فتح البيت المقدس لما فرغ صلاح الدين من أمر عسقلان"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Jerusalem",
+        "ar": "القدس",
+        "ar_reviewed": false
+      },
+      "lon": 35.2167,
+      "lat": 31.7833,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q815161",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q815161",
+    "summary": {
+      "en": "After a siege, Balian of Ibelin surrenders Jerusalem to Saladin.",
+      "ar": "بعد حصار يسلّم باليان الإبليني القدس إلى صلاح الدين.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "second-battle-of-tarain",
+    "title": {
+      "en": "Second Battle of Tarain",
+      "ar": "معركة تارين الثانية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1192
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 16,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 71.6,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Second Battle of Tarain, oldid 1393396407",
+        "quote": "was fought in 1192 between the Ghurid forces of Muhammad Ghuri and the Rajput Confederacy of Prithviraj Chauhan"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Taraori",
+        "ar": "تراوري",
+        "ar_reviewed": false
+      },
+      "lon": 76.94,
+      "lat": 29.78,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q2890128",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q2890128",
+    "summary": {
+      "en": "Muhammad of Ghor defeats the Rajput confederacy of Prithviraj Chauhan in northern India.",
+      "ar": "يهزم محمد الغوري تحالف الراجبوت بقيادة بريثفيراج تشوهان في شمال الهند.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "death-of-ibn-rushd",
+    "title": {
+      "en": "Ibn Rushd dies",
+      "ar": "وفاة ابن رشد",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1198
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "europe",
+      "africa"
+    ],
+    "sitelinks": 132,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 77,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Averroes, oldid 1393580512",
+        "quote": "Ibn Rushd (14 April 1126 – 11 December 1198), Latinized as Averroes, was an Andalusi polymath and jurist"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q39837",
+    "summary": {
+      "en": "Ibn Rushd (Averroes), the Andalusi philosopher, physician and jurist, dies.",
+      "ar": "يتوفى ابن رشد، الفيلسوف والطبيب والفقيه الأندلسي.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "sack-of-constantinople-1204",
+    "title": {
+      "en": "Fourth Crusade sacks Constantinople",
+      "ar": "الحملة الصليبية الرابعة تنهب القسطنطينية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1204
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 38,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 81.3,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Sack of Constantinople, oldid 1390226198",
+        "quote": "The sack of Constantinople occurred in April 1204 and marked the culmination of the Fourth Crusade."
+      },
+      {
+        "source_id": "ibn-athir-kamil",
+        "locator": "10:288 (OpenITI 0630IbnAthirCizzDin.Kamil.JK000911-ara1)",
+        "quote": "في هذه السنة في شعبان ملك الفرنج مدينة القسطنطينية من الروم"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Constantinople",
+        "ar": "القسطنطينية",
+        "ar_reviewed": false
+      },
+      "lon": 28.945,
+      "lat": 41.0375,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q1750892",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q1750892",
+    "summary": {
+      "en": "The armies of the Fourth Crusade take and sack Constantinople, the Byzantine capital.",
+      "ar": "تستولي جيوش الحملة الصليبية الرابعة على القسطنطينية عاصمة البيزنطيين وتنهبها.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-athir-kamil"
+    ]
+  },
+  {
+    "id": "genghis-khan-proclaimed",
+    "title": {
+      "en": "Genghis Khan proclaimed ruler of the Mongols",
+      "ar": "مبايعة جنكيز خان حاكمًا للمغول",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1206
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 145,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 87.1,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Mongol Empire, oldid 1394062312",
+        "quote": "known by the title of Genghis Khan (c. 1162–1227), whom a council proclaimed as the ruler of all Mongols in 1206"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q12557",
+    "summary": {
+      "en": "A council proclaims Temüjin, known as Genghis Khan, ruler of all the Mongols; the Mongol Empire begins.",
+      "ar": "يُعلن مجلسٌ تيموجين، المعروف بجنكيز خان، حاكمًا على جميع المغول، فتبدأ الإمبراطورية المغولية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "delhi-sultanate-founded",
+    "title": {
+      "en": "Delhi Sultanate founded",
+      "ar": "قيام سلطنة دلهي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1206
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 80,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 76.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Delhi Sultanate, oldid 1393295766",
+        "quote": "The sultanate was established in 1206 in the former Ghurid territories in India."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q229411",
+    "summary": {
+      "en": "The Delhi Sultanate is established in the former Ghurid lands of India.",
+      "ar": "تقوم سلطنة دلهي في الأراضي الهندية التي كانت للغوريين.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "magna-carta",
+    "title": {
+      "en": "Magna Carta",
+      "ar": "الماغنا كارتا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1215
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 112,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 85.2,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Magna Carta, oldid 1393714121",
+        "quote": "is a royal charter of rights sealed by King John of England at Runnymede, near Windsor, on 15 June 1215."
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q12519",
+    "summary": {
+      "en": "King John of England seals Magna Carta, a royal charter of rights, at Runnymede.",
+      "ar": "يختم الملك جون ملك إنجلترا الماغنا كارتا، وهي ميثاق ملكي للحقوق، في رنيميد.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "mali-empire-founded",
+    "title": {
+      "en": "Sundiata founds the Mali Empire",
+      "ar": "سونجاتا يؤسس إمبراطورية مالي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1235
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "africa"
+    ],
+    "sitelinks": 105,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 78.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Mali Empire, oldid 1391204714",
+        "quote": "The Mali Empire was an empire in West Africa from c. 1235 to 1610. The empire was founded by Sundiata Keita"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q184536",
+    "summary": {
+      "en": "Sundiata Keita founds the Mali Empire in West Africa.",
+      "ar": "يؤسس سونجاتا كيتا إمبراطورية مالي في غرب إفريقيا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "mamluk-sultanate-founded",
+    "title": {
+      "en": "Mamluk Sultanate founded",
+      "ar": "قيام دولة المماليك",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1250
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "africa",
+      "west-asia"
+    ],
+    "sitelinks": 72,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 76,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Mamluk Sultanate, oldid 1393840283",
+        "quote": "The sultanate was established with the overthrow of the Ayyubid dynasty in Egypt in 1250 and was conquered by the Ottoman Empire in 1517."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q282428",
+    "summary": {
+      "en": "The Mamluks overthrow the Ayyubid dynasty in Egypt and found a sultanate that lasts until 1517.",
+      "ar": "يُطيح المماليك بالدولة الأيوبية في مصر ويؤسسون سلطنة تدوم حتى أوائل القرن السادس عشر.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "siege-of-baghdad-1258",
+    "title": {
+      "en": "Mongols sack Baghdad",
+      "ar": "سقوط بغداد بيد المغول",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1258
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 56,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 90.1,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Siege of Baghdad, oldid 1392845258",
+        "quote": "The Siege of Baghdad, also known as the Sack of Baghdad, took place in early 1258."
+      },
+      {
+        "source_id": "ibn-kathir-bidaya",
+        "locator": "17:356 (OpenITI 0774IbnKathir.Bidaya.Shamela0004445-ara1)",
+        "quote": "فيها أخذت التتار بغداد وقتلوا أكثر أهلها حتى الخليفة، وانقضت دولة بني العباس منها."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Baghdad",
+        "ar": "بغداد",
+        "ar_reviewed": false
+      },
+      "lon": 44.335,
+      "lat": 33.3475,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q369560",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q369560",
+    "summary": {
+      "en": "Hulegu's Mongol army takes Baghdad, kills the caliph and most of the people, ending Abbasid rule there.",
+      "ar": "يستولي جيش هولاكو المغولي على بغداد ويقتل الخليفة وأكثر أهلها، فتنتهي دولة بني العباس فيها.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-kathir-bidaya"
+    ]
+  },
+  {
+    "id": "battle-of-ain-jalut",
+    "title": {
+      "en": "Battle of Ain Jalut",
+      "ar": "معركة عين جالوت",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1260
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 52,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 89.6,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Battle of Ain Jalut, oldid 1393692073",
+        "quote": "was fought between the Bahri Mamluks of Egypt and the Ilkhanate on 3 September 1260 near the spring of Ain Jalut"
+      },
+      {
+        "source_id": "ibn-kathir-bidaya",
+        "locator": "17:352 (OpenITI 0774IbnKathir.Bidaya.Shamela0004445-ara1)",
+        "quote": "فقدر الله كسر التتار على يديه بعين جالوت"
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Well of Harod",
+        "ar": "عين جالوت",
+        "ar_reviewed": false
+      },
+      "lon": 35.357,
+      "lat": 32.55,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q244356",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q244356",
+    "summary": {
+      "en": "The Bahri Mamluks of Egypt defeat the army of the Mongol Ilkhanate in Galilee.",
+      "ar": "يهزم المماليك البحرية من مصر جيش المغول الإيلخانيين في الجليل.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia",
+      "ibn-kathir-bidaya"
+    ]
+  },
+  {
+    "id": "summa-theologiae",
+    "title": {
+      "en": "Aquinas writes the Summa Theologiae",
+      "ar": "الأكويني يكتب الخلاصة اللاهوتية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 1265
+      },
+      "end": {
+        "year": 1274
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "religion",
+    "regions": [
+      "europe"
+    ],
+    "sitelinks": 39,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 65.5,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Summa Theologica, oldid 1393163407",
+        "quote": "He worked on it from the time of Clement IV (after 1265) until the end of his life."
+      },
+      {
+        "source_id": "wikipedia",
+        "locator": "Summa Theologica, oldid 1393163407",
+        "quote": "is the best-known work of Thomas Aquinas (1225–1274)"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q653871",
+    "summary": {
+      "en": "Thomas Aquinas works on the Summa Theologiae, a compendium of Catholic theology, until his death.",
+      "ar": "يعمل توما الأكويني على الخلاصة اللاهوتية، وهي جامع لتعاليم اللاهوت الكاثوليكي، حتى وفاته.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "yuan-dynasty-proclaimed",
+    "title": {
+      "en": "Kublai Khan proclaims the Yuan dynasty",
+      "ar": "قوبلاي خان يعلن أسرة يوان",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1271
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "asia"
+    ],
+    "sitelinks": 105,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 78.7,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Yuan dynasty, oldid 1394345378",
+        "quote": "it was not until 1271 that Kublai Khan officially proclaimed the dynasty in the traditional Han style, and the conquest was not complete until 1279"
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q7313",
+    "summary": {
+      "en": "Kublai Khan proclaims the Yuan dynasty in the Chinese manner; the Southern Song fall in 1279.",
+      "ar": "يعلن قوبلاي خان قيام أسرة يوان على الطريقة الصينية، وتسقط أسرة سونغ الجنوبية بعد ثماني سنوات.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "travels-of-marco-polo",
+    "title": {
+      "en": "Marco Polo's travels",
+      "ar": "رحلات ماركو بولو",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "span",
+      "start": {
+        "year": 1271
+      },
+      "end": {
+        "year": 1295
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "exploration",
+    "regions": [
+      "asia",
+      "europe"
+    ],
+    "sitelinks": 39,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 65.5,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "The Travels of Marco Polo, oldid 1393844203",
+        "quote": "It describes Polo's travels through Asia between 1271 and 1295, and his experiences at the court of Kublai Khan."
+      }
+    ],
+    "document_ids": [],
+    "tags": [],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q654562",
+    "summary": {
+      "en": "Marco Polo travels through Asia and serves at the court of Kublai Khan; his account becomes a famous book.",
+      "ar": "يرتحل ماركو بولو في آسيا ويقيم في بلاط قوبلاي خان، ويغدو كتاب رحلته مشهورًا.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "death-of-rumi",
+    "title": {
+      "en": "Rumi dies",
+      "ar": "وفاة جلال الدين الرومي",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1273
+      }
+    },
+    "category": "cultural",
+    "type": "event",
+    "topic": "culture-art",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 161,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 75.9,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Rumi, oldid 1394097829",
+        "quote": "(30 September 1207 – 17 December 1273), commonly known as Rumi, was a Persian Sufi mystic, poet, and founder of the Islamic brotherhood known as the Mevlevi Order."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 3,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q43347",
+    "summary": {
+      "en": "Jalal al-Din Rumi, the Persian Sufi poet and founder of the Mevlevi order, dies.",
+      "ar": "يتوفى جلال الدين الرومي، الشاعر الصوفي الفارسي ومؤسس الطريقة المولوية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "fall-of-acre-1291",
+    "title": {
+      "en": "Fall of Acre",
+      "ar": "فتح عكا",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1291
+      }
+    },
+    "category": "military",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 36,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 2,
+    "score": 75.9,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Siege of Acre (1291), oldid 1392108366",
+        "quote": "The siege of Acre (also called the fall of Acre) took place in 1291 and resulted in the Crusaders' losing control of Acre to the Mamluk Sultanate of Egypt."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 4,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": {
+      "name": {
+        "en": "Acre",
+        "ar": "عكا",
+        "ar_reviewed": false
+      },
+      "lon": 35.08333333,
+      "lat": 32.93333333,
+      "scale": "site",
+      "certainty": null,
+      "source": {
+        "wikidata": "Q325985",
+        "property": "P625"
+      },
+      "region": null
+    },
+    "color": null,
+    "wikidata_qid": "Q325985",
+    "summary": {
+      "en": "The Mamluk Sultanate takes Acre from the crusaders.",
+      "ar": "تفتح السلطنة المملوكية عكا وتنتزعها من الصليبيين.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
+    ]
+  },
+  {
+    "id": "ottoman-state-founded",
+    "title": {
+      "en": "Ottoman state founded",
+      "ar": "قيام الدولة العثمانية",
+      "ar_reviewed": false
+    },
+    "when": {
+      "kind": "point",
+      "at": {
+        "year": 1299
+      }
+    },
+    "category": "political",
+    "type": "event",
+    "topic": "politics-war",
+    "regions": [
+      "west-asia"
+    ],
+    "sitelinks": 214,
+    "anchor": true,
+    "sensitive": false,
+    "tier": 1,
+    "score": 90,
+    "evidence": [
+      {
+        "source_id": "wikipedia",
+        "locator": "Ottoman Empire, oldid 1392794486",
+        "quote": "The empire emerged from a beylik, or principality, founded in northwestern Anatolia in c. 1299 by the Turkoman tribal leader Osman I."
+      }
+    ],
+    "document_ids": [],
+    "tags": [
+      "islam"
+    ],
+    "importance": 5,
+    "religious": false,
+    "quran_refs": [],
+    "polity_ids": [],
+    "figure_ids": [],
+    "place": null,
+    "color": null,
+    "wikidata_qid": "Q12560",
+    "summary": {
+      "en": "Osman I founds a principality in northwestern Anatolia, the beginning of the Ottoman state.",
+      "ar": "يؤسس عثمان الأول إمارة في شمال غرب الأناضول، هي بداية الدولة العثمانية.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata",
+      "wikipedia"
     ]
   }
 ]

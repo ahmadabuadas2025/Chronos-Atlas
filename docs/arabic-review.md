@@ -8,7 +8,7 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 sets the entry back to unreviewed.
 
 - UI strings: 3 of 678 reviewed
-- Data strings: 1 of 4117 reviewed
+- Data strings: 1 of 4288 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -825,6 +825,177 @@ sets the entry back to unreviewed.
 | `events/bacho-kiro summary` | Directly dated Homo sapiens remains from Bacho Kiro Cave, Bulgaria, show modern humans in the mid-latitudes of Eurasia before 45,000 years ago. | بقايا مؤرخة مباشرة للإنسان العاقل من كهف باتشو كيرو في بلغاريا تُظهر وجود الإنسان الحديث في العروض الوسطى من أوراسيا قبل ٤٥ ألف سنة. |  |
 | `events/white-sands-footprints title` | Human footprints at White Sands | آثار أقدام بشرية في الرمال البيضاء |  |
 | `events/white-sands-footprints summary` | Human footprints by an ancient lake in White Sands, New Mexico, date to about 23,000–21,000 years ago, during the Last Glacial Maximum. | آثار أقدام بشرية عند بحيرة قديمة في الرمال البيضاء بنيو مكسيكو، تعود إلى نحو ٢٣ ألفًا إلى ٢١ ألف سنة، في ذروة العصر الجليدي الأخير. |  |
+| `events/xuanzang-journey-to-india title` | Xuanzang's journey to India | رحلة شوان تسانغ إلى الهند |  |
+| `events/xuanzang-journey-to-india summary` | The Chinese Buddhist monk Xuanzang travels to the Indian subcontinent and brings hundreds of Indian texts back to China. | يرتحل الراهب البوذي الصيني شوان تسانغ إلى شبه القارة الهندية، ويعود إلى الصين بمئات النصوص الهندية. |  |
+| `events/farewell-pilgrimage title` | Farewell Pilgrimage | حجة الوداع |  |
+| `events/farewell-pilgrimage summary` | Muhammad performs the Hajj pilgrimage in the year 10 AH, after the conquest of Mecca. | يؤدي محمد فريضة الحج في السنة العاشرة للهجرة، بعد فتح مكة. |  |
+| `events/taika-reform title` | Taika Reforms | إصلاحات تايكا |  |
+| `events/taika-reform summary` | Emperor Kōtoku establishes the Taika Reforms in Japan, written shortly after the fall of the Soga clan. | يُصدر الإمبراطور كوتوكو إصلاحات تايكا في اليابان، وقد كُتبت بعد سقوط عشيرة سوغا بقليل. |  |
+| `events/uthmanic-codex title` | The Uthmanic codex of the Qur'an | المصحف العثماني |  |
+| `events/uthmanic-codex summary` | The third caliph, Uthman ibn Affan, has the Qur'an copied in one edition and the copies sent to the Muslim lands. | يأمر الخليفة الثالث عثمان بن عفان بنسخ القرآن في مصحف واحد وإرسال النسخ إلى الأمصار. |  |
+| `events/end-of-the-sasanian-empire title` | End of the Sasanian Empire | نهاية الإمبراطورية الساسانية |  |
+| `events/end-of-the-sasanian-empire summary` | The last Sasanian king, Yazdegerd III, flees east and is killed, ending four centuries of Sasanian rule in Iran. | يفرّ آخر ملوك الساسانيين يزدجرد الثالث شرقًا ويُقتل، فتنتهي أربعة قرون من حكم الساسانيين لإيران. |  |
+| `events/battle-of-karbala title` | Battle of Karbala | معركة كربلاء |  |
+| `events/battle-of-karbala place.name` | Karbala | كربلاء |  |
+| `events/battle-of-karbala summary` | At Karbala in Iraq, the army of the Umayyad caliph Yazid I fights and kills Husayn ibn Ali, grandson of Muhammad, and most of his small force. | في كربلاء بالعراق يقاتل جيشُ الخليفة الأموي يزيد بن معاوية الحسينَ بن علي حفيد النبي محمد، فيُقتل هو ومعظم من معه من قلة. |  |
+| `events/dome-of-the-rock title` | Dome of the Rock built | بناء قبة الصخرة |  |
+| `events/dome-of-the-rock summary` | The Umayyad caliph Abd al-Malik has the Dome of the Rock built in Jerusalem over the Foundation Stone. | يأمر الخليفة الأموي عبد الملك بن مروان ببناء قبة الصخرة في القدس فوق الصخرة المشرّفة. |  |
+| `events/nara-period-begins title` | Nara period begins | بداية عصر نارا |  |
+| `events/nara-period-begins summary` | Japan's Nara period begins; it lasts until 794. | يبدأ عصر نارا في تاريخ اليابان، ويستمر حتى أواخر القرن الثامن. |  |
+| `events/muslim-conquest-of-iberia title` | Muslim conquest of Iberia begins | بداية الفتح الإسلامي للأندلس |  |
+| `events/muslim-conquest-of-iberia summary` | Tariq ibn Ziyad crosses the Strait of Gibraltar with an army, beginning the Muslim conquest of the Visigothic kingdom. | يعبر طارق بن زياد مضيق جبل طارق بجيشه، فيبدأ الفتح الإسلامي لمملكة القوط الغربيين. |  |
+| `events/battle-of-tours title` | Battle of Tours | معركة بلاط الشهداء |  |
+| `events/battle-of-tours place.name` | Poitiers | بواتييه |  |
+| `events/battle-of-tours summary` | Frankish forces defeat an Umayyad army between Tours and Poitiers during the Umayyad invasion of Gaul. | تهزم قوات الفرنجة جيشًا أمويًّا بين تور وبواتييه خلال الحملة الأموية على بلاد الغال. |  |
+| `events/abbasid-revolution title` | Abbasid revolution | الثورة العباسية |  |
+| `events/abbasid-revolution summary` | The Hashimiyya movement overthrows the Umayyad Caliphate, and Abu al-Abbas is proclaimed the first Abbasid caliph. | تُطيح الدعوة الهاشمية بالخلافة الأموية، ويُبايَع أبو العباس أولَ خليفة عباسي. |  |
+| `events/battle-of-talas title` | Battle of Talas | معركة طلاس |  |
+| `events/battle-of-talas place.name` | Talas River | نهر طلاس |  |
+| `events/battle-of-talas summary` | Abbasid and Tibetan forces defeat a Tang Chinese army in Central Asia. | تهزم القوات العباسية والتبتية جيشًا صينيًّا من أسرة تانغ في آسيا الوسطى. |  |
+| `events/an-lushan-rebellion title` | An Lushan rebellion | تمرد آن لوشان |  |
+| `events/an-lushan-rebellion summary` | The general An Lushan rebels against the Tang dynasty, starting a civil war that lasts eight years. | يتمرد القائد آن لوشان على أسرة تانغ، فتندلع حرب أهلية تدوم ثماني سنوات. |  |
+| `events/emirate-of-cordoba title` | Umayyad emirate of Córdoba | قيام إمارة قرطبة الأموية |  |
+| `events/emirate-of-cordoba summary` | An Umayyad prince who escaped the Abbasids founds an independent emirate in al-Andalus with its capital at Córdoba. | يؤسس أمير أموي نجا من العباسيين إمارة مستقلة في الأندلس عاصمتها قرطبة. |  |
+| `events/baghdad-founded title` | Baghdad founded | تأسيس بغداد |  |
+| `events/baghdad-founded place.name` | Baghdad | بغداد |  |
+| `events/baghdad-founded summary` | The Abbasid caliph al-Mansur builds the Round City of Baghdad as the seat of his court. | يبني الخليفة العباسي أبو جعفر المنصور مدينة بغداد المدوّرة مقرًّا لبلاطه. |  |
+| `events/borobudur-begun title` | Borobudur built | بناء معبد بوروبودور |  |
+| `events/borobudur-begun summary` | Under the Sailendra dynasty of Java, work begins on the Buddhist temple of Borobudur, built in stages. | في عهد أسرة شايلندرا في جاوة يبدأ بناء معبد بوروبودور البوذي على مراحل. |  |
+| `events/sack-of-lindisfarne title` | Viking raid on Lindisfarne | غارة الفايكنغ على ليندسفارن |  |
+| `events/sack-of-lindisfarne place.name` | Lindisfarne | ليندسفارن |  |
+| `events/sack-of-lindisfarne summary` | Vikings raid the monastery on the island of Lindisfarne off northeastern England. | يُغير الفايكنغ على دير جزيرة ليندسفارن قبالة الساحل الشمالي الشرقي لإنجلترا. |  |
+| `events/paper-in-abbasid-baghdad title` | Paper replaces parchment in Baghdad | الورق يحلّ محل الرق في بغداد |  |
+| `events/paper-in-abbasid-baghdad summary` | Paper, made in the Islamic world from the eighth century, replaces parchment for the administration of the Abbasid capital. | يحلّ الورق، الذي انتشرت صناعته في العالم الإسلامي منذ القرن الثامن، محلَّ الرق في دواوين العاصمة العباسية. |  |
+| `events/coronation-of-charlemagne title` | Charlemagne crowned emperor | تتويج شارلمان إمبراطورًا |  |
+| `events/coronation-of-charlemagne summary` | Charlemagne, king of the Franks and the Lombards, becomes emperor of what is now called the Carolingian Empire. | يصبح شارلمان، ملك الفرنجة واللومبارديين، إمبراطورًا على ما يُعرف اليوم بالإمبراطورية الكارولنجية. |  |
+| `events/khmer-empire-founded title` | Khmer Empire founded | قيام إمبراطورية الخمير |  |
+| `events/khmer-empire-founded summary` | The Khmer prince Jayavarman II declares himself universal ruler, the conventional start of the Khmer Empire. | يعلن الأمير الخميري جيافارمان الثاني نفسه ملكًا على العالم، وهو المبدأ المعتاد لتأريخ إمبراطورية الخمير. |  |
+| `events/al-khwarizmi-algebra title` | Al-Khwarizmi's algebra | كتاب الجبر والمقابلة للخوارزمي |  |
+| `events/al-khwarizmi-algebra summary` | In Baghdad, al-Khwarizmi writes his treatise on algebra, the book that gave the subject its name. | يؤلف الخوارزمي في بغداد كتابه في الجبر والمقابلة، وهو الكتاب الذي أعطى هذا العلم اسمه. |  |
+| `events/house-of-wisdom title` | House of Wisdom becomes a public academy | بيت الحكمة مجمعًا علميًّا عامًّا |  |
+| `events/house-of-wisdom summary` | Under the caliph al-Ma'mun, Baghdad's House of Wisdom becomes a public academy and library. | في عهد الخليفة المأمون يصبح بيت الحكمة في بغداد مجمعًا علميًّا ومكتبة عامة. |  |
+| `events/treaty-of-verdun title` | Treaty of Verdun | معاهدة فردان |  |
+| `events/treaty-of-verdun place.name` | Verdun | فردان |  |
+| `events/treaty-of-verdun summary` | Charlemagne's grandsons end their civil war and divide the Carolingian Empire into three kingdoms. | ينهي أحفاد شارلمان حربهم الأهلية ويقسمون الإمبراطورية الكارولنجية إلى ثلاث ممالك. |  |
+| `events/sahih-al-bukhari title` | Al-Bukhari completes his Sahih | البخاري يتم صحيحه |  |
+| `events/sahih-al-bukhari summary` | Al-Bukhari completes his collection of hadith, the Sahih, in Bukhara. | يُتمّ الإمام البخاري في بخارى جمعه للحديث المعروف بالصحيح. |  |
+| `events/al-qarawiyyin-founded title` | Al-Qarawiyyin founded in Fez | تأسيس جامع القرويين في فاس |  |
+| `events/al-qarawiyyin-founded summary` | Fatima al-Fihri founds the mosque of al-Qarawiyyin in Fez, which becomes a leading centre of learning. | تؤسس فاطمة الفهرية جامع القرويين في فاس، الذي يصبح من أبرز مراكز العلم. |  |
+| `events/diamond-sutra-printed title` | Diamond Sutra printed | طباعة سوترا الماس |  |
+| `events/diamond-sutra-printed summary` | A printed copy of the Diamond Sutra is made in China; it is considered the oldest surviving printed book. | تُطبع في الصين نسخة من سوترا الماس تُعدّ أقدم كتاب مطبوع باقٍ. |  |
+| `events/alfred-the-great-king title` | Alfred the Great becomes king | ألفريد العظيم ملكًا |  |
+| `events/alfred-the-great-king summary` | Alfred becomes king of the West Saxons; he later makes an agreement with the Vikings that divides England. | يصبح ألفريد ملكًا على الساكسونيين الغربيين، ثم يعقد مع الفايكنغ اتفاقًا يقسم إنجلترا. |  |
+| `events/kievan-rus-founded title` | Kievan Rus' founded | قيام روس الكييفية |  |
+| `events/kievan-rus-founded summary` | Oleg the Wise takes Kiev and unites East Slavic lands into what becomes Kievan Rus'. | يستولي أوليغ الحكيم على كييف ويوحّد أراضي السلاف الشرقيين فيما سيصبح روس الكييفية. |  |
+| `events/fatimid-caliphate-founded title` | Fatimid Caliphate founded | قيام الخلافة الفاطمية |  |
+| `events/fatimid-caliphate-founded summary` | After the conquest of Ifriqiya, Abdallah al-Mahdi is proclaimed the first Fatimid caliph. | بعد السيطرة على إفريقية يُعلَن عبيد الله المهدي أولَ خليفة فاطمي. |  |
+| `events/caliphate-of-cordoba-proclaimed title` | Caliphate of Córdoba proclaimed | إعلان خلافة قرطبة |  |
+| `events/caliphate-of-cordoba-proclaimed summary` | Abd al-Rahman III, Umayyad ruler of al-Andalus, proclaims himself caliph. | يعلن عبد الرحمن الناصر، الحاكم الأموي للأندلس، نفسه خليفة. |  |
+| `events/buyids-take-baghdad title` | Buyids take Baghdad | البويهيون يدخلون بغداد |  |
+| `events/buyids-take-baghdad summary` | Ahmad ibn Buya, later called Mu'izz al-Dawla, conquers Iraq and makes Baghdad his capital; the Abbasid caliphs remain under Buyid control. | يستولي أحمد بن بويه، الملقب بمعز الدولة، على العراق ويتخذ بغداد عاصمة له، ويبقى الخلفاء العباسيون تحت سلطة البويهيين. |  |
+| `events/tui-tonga-expansion title` | Tuʻi Tonga expansion begins | بداية توسّع تونغا |  |
+| `events/tui-tonga-expansion summary` | Tongan expansion and influence across Oceania, sometimes called the Tuʻi Tonga Empire, begins around this time. | يبدأ نحو هذا الوقت توسّع تونغا ونفوذها في أوقيانوسيا، وهو ما يُسمّى أحيانًا إمبراطورية توي تونغا. |  |
+| `events/song-dynasty-founded title` | Song dynasty founded | قيام أسرة سونغ |  |
+| `events/song-dynasty-founded summary` | The Song dynasty begins its rule of China, which lasts until 1279. | تبدأ أسرة سونغ حكم الصين، ويستمر حكمها حتى أواخر القرن الثالث عشر. |  |
+| `events/otto-i-crowned-emperor title` | Otto I crowned emperor | تتويج أوتو الأول إمبراطورًا |  |
+| `events/otto-i-crowned-emperor summary` | Pope John XII crowns Otto of Saxony emperor, reviving the imperial title in what becomes the Holy Roman Empire. | يتوّج البابا يوحنا الثاني عشر أوتو الساكسوني إمبراطورًا، فيُحيي اللقب الإمبراطوري فيما سيُعرف بالإمبراطورية الرومانية المقدسة. |  |
+| `events/cairo-founded title` | Cairo founded | تأسيس القاهرة |  |
+| `events/cairo-founded summary` | After taking Egypt, the Fatimid general Jawhar begins building Cairo, which becomes the Fatimid capital. | بعد دخول مصر يشرع القائد الفاطمي جوهر الصقلي في بناء القاهرة، التي تصبح عاصمة الفاطميين. |  |
+| `events/al-azhar-dedicated title` | Al-Azhar Mosque opens | افتتاح الجامع الأزهر |  |
+| `events/al-azhar-dedicated place.name` | Cairo | القاهرة |  |
+| `events/al-azhar-dedicated summary` | The Fatimids dedicate the al-Azhar Mosque in Cairo, which grows into a centre of learning. | يفتتح الفاطميون الجامع الأزهر في القاهرة، الذي يغدو مركزًا للعلم. |  |
+| `events/norse-settle-greenland title` | Norse settle Greenland | استيطان النورديين لغرينلاند |  |
+| `events/norse-settle-greenland summary` | Settlers from Iceland found Norse settlements in Greenland. | يؤسس مستوطنون قادمون من آيسلندا مستوطنات نوردية في غرينلاند. |  |
+| `events/christianization-of-kievan-rus title` | Baptism of Kievan Rus' | تنصير روس الكييفية |  |
+| `events/christianization-of-kievan-rus summary` | Vladimir the Great is baptized and has his family and the people of Kiev baptized. | يتعمّد فلاديمير العظيم ويعمّد أسرته وأهل كييف. |  |
+| `events/norse-reach-vinland title` | Norse reach Vinland | وصول النورديين إلى فينلاند |  |
+| `events/norse-reach-vinland summary` | Leif Erikson lands on the coast of North America the Norse called Vinland. | ينزل لايف إريكسون على ساحل أمريكا الشمالية الذي سمّاه النورديون فينلاند. |  |
+| `events/shahnameh-completed title` | Ferdowsi completes the Shahnameh | الفردوسي يتم الشاهنامه |  |
+| `events/shahnameh-completed summary` | The Persian poet Ferdowsi completes the Shahnameh, the national epic of Greater Iran. | يُتمّ الشاعر الفارسي الفردوسي الشاهنامه، الملحمة الوطنية لإيران الكبرى. |  |
+| `events/tale-of-genji title` | The Tale of Genji | حكاية غنجي |  |
+| `events/tale-of-genji summary` | Murasaki Shikibu, a lady of the Heian court, writes The Tale of Genji, a classic of Japanese literature. | تكتب موراساكي شيكيبو، إحدى سيدات بلاط هييان، حكاية غنجي، وهي من روائع الأدب الياباني. |  |
+| `events/canon-of-medicine title` | Ibn Sina's Canon of Medicine | القانون في الطب لابن سينا |  |
+| `events/canon-of-medicine summary` | Ibn Sina completes the Canon of Medicine, a medical encyclopedia in five books. | يُتمّ ابن سينا كتاب القانون في الطب، وهو موسوعة طبية في خمسة كتب. |  |
+| `events/chola-invasion-of-srivijaya title` | Chola expedition to Srivijaya | حملة تشولا على سريفيجايا |  |
+| `events/chola-invasion-of-srivijaya summary` | The Chola emperor Rajendra I sends naval invasions against Srivijaya in maritime Southeast Asia. | يشنّ إمبراطور تشولا راجندرا الأول غزوات بحرية على مملكة سريفيجايا في جنوب شرق آسيا البحري. |  |
+| `events/great-schism title` | East–West Schism | الانشقاق العظيم |  |
+| `events/great-schism summary` | Communion breaks between the Catholic Church and the Eastern Orthodox Church. | تنقطع الشركة بين الكنيسة الكاثوليكية والكنيسة الأرثوذكسية الشرقية. |  |
+| `events/seljuks-enter-baghdad title` | Seljuks enter Baghdad | السلاجقة يدخلون بغداد |  |
+| `events/seljuks-enter-baghdad summary` | The Seljuk leader Tughril takes Baghdad from the Buyids, and the Friday sermon is read in his name. | يأخذ الزعيم السلجوقي طغرل بك بغداد من البويهيين، وتُقام الخطبة باسمه. |  |
+| `events/norman-conquest-of-england title` | Norman conquest of England | الغزو النورماني لإنجلترا |  |
+| `events/norman-conquest-of-england summary` | William of Normandy defeats and kills King Harold at the Battle of Hastings and becomes king of England. | يهزم وليام النورماندي الملك هارولد ويقتله في معركة هاستينغز، ويصبح ملكًا على إنجلترا. |  |
+| `events/nizamiyya-of-baghdad title` | Nizamiyya madrasa of Baghdad founded | تأسيس المدرسة النظامية في بغداد |  |
+| `events/nizamiyya-of-baghdad summary` | Work begins in Baghdad on the Nizamiyya, one of the first madrasas of the Seljuk vizier Nizam al-Mulk. | يبدأ في بغداد بناء المدرسة النظامية، من أوائل المدارس التي أنشأها الوزير السلجوقي نظام الملك. |  |
+| `events/battle-of-manzikert title` | Battle of Manzikert | معركة ملاذكرد |  |
+| `events/battle-of-manzikert summary` | The Seljuks defeat the Byzantine army and capture the emperor; Turks then move into central Anatolia. | يهزم السلاجقة الجيش البيزنطي ويأسرون الإمبراطور، ثم يتدفق الترك إلى وسط الأناضول. |  |
+| `events/battle-of-sagrajas title` | Battle of Sagrajas (al-Zallaqa) | معركة الزلاقة |  |
+| `events/battle-of-sagrajas place.name` | Badajoz | بطليوس |  |
+| `events/battle-of-sagrajas summary` | The Almoravid army of Yusuf ibn Tashfin defeats Alfonso VI of Castile in al-Andalus. | يهزم جيش المرابطين بقيادة يوسف بن تاشفين ألفونسو السادس ملك قشتالة في الأندلس. |  |
+| `events/siege-of-jerusalem-1099 title` | Crusaders take Jerusalem | الصليبيون يستولون على القدس |  |
+| `events/siege-of-jerusalem-1099 place.name` | Jerusalem | القدس |  |
+| `events/siege-of-jerusalem-1099 summary` | The armies of the First Crusade take Jerusalem after a siege and found the Kingdom of Jerusalem. | تستولي جيوش الحملة الصليبية الأولى على القدس بعد حصار، وتؤسس مملكة بيت المقدس. |  |
+| `events/great-zimbabwe-rises title` | Great Zimbabwe begins to rise | بداية نهوض زيمبابوي العظمى |  |
+| `events/great-zimbabwe-rises summary` | Major stone construction begins at Great Zimbabwe, later the capital of a kingdom in southern Africa. | يبدأ البناء الحجري الكبير في زيمبابوي العظمى، التي ستصبح عاصمة مملكة في جنوب إفريقيا. |  |
+| `events/cahokia-at-its-height title` | Cahokia at its height | كاهوكيا في أوج ازدهارها |  |
+| `events/cahokia-at-its-height place.name` | East St. Louis | سانت لويس الشرقية |  |
+| `events/cahokia-at-its-height summary` | Cahokia, on the Mississippi, reaches its peak with about 120 earthworks and 15,000 to 20,000 people. | تبلغ كاهوكيا على نهر المسيسيبي أوجها، بنحو مئة وعشرين منشأة ترابية وما بين خمسة عشر وعشرين ألف نسمة. |  |
+| `events/death-of-al-ghazali title` | Al-Ghazali dies | وفاة الغزالي |  |
+| `events/death-of-al-ghazali summary` | Abu Hamid al-Ghazali, the Persian Sunni scholar, jurist and philosopher, dies. | يتوفى أبو حامد الغزالي، العالم السني الفارسي والفقيه والفيلسوف. |  |
+| `events/angkor-wat-built title` | Angkor Wat built | بناء أنغكور وات |  |
+| `events/angkor-wat-built place.name` | Mainland Southeast Asia | الهند الصينية |  |
+| `events/angkor-wat-built summary` | The Khmer king Suryavarman II builds Angkor Wat as a Hindu temple dedicated to Vishnu. | يبني الملك الخميري سوريافارمان الثاني معبد أنغكور وات معبدًا هندوسيًّا مكرّسًا لفيشنو. |  |
+| `events/siege-of-edessa-1144 title` | Zengi takes Edessa | زنكي يفتح الرها |  |
+| `events/siege-of-edessa-1144 place.name` | Edessa | الرها |  |
+| `events/siege-of-edessa-1144 summary` | Imad al-Din Zengi, atabeg of Mosul and Aleppo, takes Edessa, capital of the first crusader county. | يفتح عماد الدين زنكي، أتابك الموصل وحلب، مدينة الرها عاصمة أول إمارة صليبية. |  |
+| `events/tabula-rogeriana title` | Al-Idrisi's world atlas | نزهة المشتاق للإدريسي |  |
+| `events/tabula-rogeriana summary` | The geographer al-Idrisi completes the atlas commissioned by King Roger II of Sicily. | يُتمّ الجغرافي الإدريسي الأطلس الذي كلّفه به الملك روجر الثاني ملك صقلية. |  |
+| `events/end-of-the-fatimid-caliphate title` | Saladin ends the Fatimid Caliphate | صلاح الدين ينهي الخلافة الفاطمية |  |
+| `events/end-of-the-fatimid-caliphate summary` | Saladin ends Fatimid rule in Egypt; the Friday sermon is read for the Abbasid caliph and the Ayyubid dynasty begins. | ينهي صلاح الدين حكم الفاطميين في مصر، فتُقام الخطبة للخليفة العباسي وتبدأ الدولة الأيوبية. |  |
+| `events/kamakura-shogunate title` | Kamakura shogunate begins | بداية شوغونية كاماكورا |  |
+| `events/kamakura-shogunate summary` | A feudal military government, the Kamakura shogunate, begins to rule Japan. | تبدأ شوغونية كاماكورا، وهي حكومة عسكرية إقطاعية، حكم اليابان. |  |
+| `events/battle-of-hattin title` | Battle of Hattin | معركة حطين |  |
+| `events/battle-of-hattin place.name` | Horns of Hattin | قرون حطين |  |
+| `events/battle-of-hattin summary` | Saladin's Ayyubid army defeats the forces of the crusader states near Lake Tiberias. | يهزم جيش صلاح الدين الأيوبي قوات الإمارات الصليبية قرب بحيرة طبرية. |  |
+| `events/siege-of-jerusalem-1187 title` | Saladin retakes Jerusalem | صلاح الدين يسترد القدس |  |
+| `events/siege-of-jerusalem-1187 place.name` | Jerusalem | القدس |  |
+| `events/siege-of-jerusalem-1187 summary` | After a siege, Balian of Ibelin surrenders Jerusalem to Saladin. | بعد حصار يسلّم باليان الإبليني القدس إلى صلاح الدين. |  |
+| `events/second-battle-of-tarain title` | Second Battle of Tarain | معركة تارين الثانية |  |
+| `events/second-battle-of-tarain place.name` | Taraori | تراوري |  |
+| `events/second-battle-of-tarain summary` | Muhammad of Ghor defeats the Rajput confederacy of Prithviraj Chauhan in northern India. | يهزم محمد الغوري تحالف الراجبوت بقيادة بريثفيراج تشوهان في شمال الهند. |  |
+| `events/death-of-ibn-rushd title` | Ibn Rushd dies | وفاة ابن رشد |  |
+| `events/death-of-ibn-rushd summary` | Ibn Rushd (Averroes), the Andalusi philosopher, physician and jurist, dies. | يتوفى ابن رشد، الفيلسوف والطبيب والفقيه الأندلسي. |  |
+| `events/sack-of-constantinople-1204 title` | Fourth Crusade sacks Constantinople | الحملة الصليبية الرابعة تنهب القسطنطينية |  |
+| `events/sack-of-constantinople-1204 place.name` | Constantinople | القسطنطينية |  |
+| `events/sack-of-constantinople-1204 summary` | The armies of the Fourth Crusade take and sack Constantinople, the Byzantine capital. | تستولي جيوش الحملة الصليبية الرابعة على القسطنطينية عاصمة البيزنطيين وتنهبها. |  |
+| `events/genghis-khan-proclaimed title` | Genghis Khan proclaimed ruler of the Mongols | مبايعة جنكيز خان حاكمًا للمغول |  |
+| `events/genghis-khan-proclaimed summary` | A council proclaims Temüjin, known as Genghis Khan, ruler of all the Mongols; the Mongol Empire begins. | يُعلن مجلسٌ تيموجين، المعروف بجنكيز خان، حاكمًا على جميع المغول، فتبدأ الإمبراطورية المغولية. |  |
+| `events/delhi-sultanate-founded title` | Delhi Sultanate founded | قيام سلطنة دلهي |  |
+| `events/delhi-sultanate-founded summary` | The Delhi Sultanate is established in the former Ghurid lands of India. | تقوم سلطنة دلهي في الأراضي الهندية التي كانت للغوريين. |  |
+| `events/magna-carta title` | Magna Carta | الماغنا كارتا |  |
+| `events/magna-carta summary` | King John of England seals Magna Carta, a royal charter of rights, at Runnymede. | يختم الملك جون ملك إنجلترا الماغنا كارتا، وهي ميثاق ملكي للحقوق، في رنيميد. |  |
+| `events/mali-empire-founded title` | Sundiata founds the Mali Empire | سونجاتا يؤسس إمبراطورية مالي |  |
+| `events/mali-empire-founded summary` | Sundiata Keita founds the Mali Empire in West Africa. | يؤسس سونجاتا كيتا إمبراطورية مالي في غرب إفريقيا. |  |
+| `events/mamluk-sultanate-founded title` | Mamluk Sultanate founded | قيام دولة المماليك |  |
+| `events/mamluk-sultanate-founded summary` | The Mamluks overthrow the Ayyubid dynasty in Egypt and found a sultanate that lasts until 1517. | يُطيح المماليك بالدولة الأيوبية في مصر ويؤسسون سلطنة تدوم حتى أوائل القرن السادس عشر. |  |
+| `events/siege-of-baghdad-1258 title` | Mongols sack Baghdad | سقوط بغداد بيد المغول |  |
+| `events/siege-of-baghdad-1258 place.name` | Baghdad | بغداد |  |
+| `events/siege-of-baghdad-1258 summary` | Hulegu's Mongol army takes Baghdad, kills the caliph and most of the people, ending Abbasid rule there. | يستولي جيش هولاكو المغولي على بغداد ويقتل الخليفة وأكثر أهلها، فتنتهي دولة بني العباس فيها. |  |
+| `events/battle-of-ain-jalut title` | Battle of Ain Jalut | معركة عين جالوت |  |
+| `events/battle-of-ain-jalut place.name` | Well of Harod | عين جالوت |  |
+| `events/battle-of-ain-jalut summary` | The Bahri Mamluks of Egypt defeat the army of the Mongol Ilkhanate in Galilee. | يهزم المماليك البحرية من مصر جيش المغول الإيلخانيين في الجليل. |  |
+| `events/summa-theologiae title` | Aquinas writes the Summa Theologiae | الأكويني يكتب الخلاصة اللاهوتية |  |
+| `events/summa-theologiae summary` | Thomas Aquinas works on the Summa Theologiae, a compendium of Catholic theology, until his death. | يعمل توما الأكويني على الخلاصة اللاهوتية، وهي جامع لتعاليم اللاهوت الكاثوليكي، حتى وفاته. |  |
+| `events/yuan-dynasty-proclaimed title` | Kublai Khan proclaims the Yuan dynasty | قوبلاي خان يعلن أسرة يوان |  |
+| `events/yuan-dynasty-proclaimed summary` | Kublai Khan proclaims the Yuan dynasty in the Chinese manner; the Southern Song fall in 1279. | يعلن قوبلاي خان قيام أسرة يوان على الطريقة الصينية، وتسقط أسرة سونغ الجنوبية بعد ثماني سنوات. |  |
+| `events/travels-of-marco-polo title` | Marco Polo's travels | رحلات ماركو بولو |  |
+| `events/travels-of-marco-polo summary` | Marco Polo travels through Asia and serves at the court of Kublai Khan; his account becomes a famous book. | يرتحل ماركو بولو في آسيا ويقيم في بلاط قوبلاي خان، ويغدو كتاب رحلته مشهورًا. |  |
+| `events/death-of-rumi title` | Rumi dies | وفاة جلال الدين الرومي |  |
+| `events/death-of-rumi summary` | Jalal al-Din Rumi, the Persian Sufi poet and founder of the Mevlevi order, dies. | يتوفى جلال الدين الرومي، الشاعر الصوفي الفارسي ومؤسس الطريقة المولوية. |  |
+| `events/fall-of-acre-1291 title` | Fall of Acre | فتح عكا |  |
+| `events/fall-of-acre-1291 place.name` | Acre | عكا |  |
+| `events/fall-of-acre-1291 summary` | The Mamluk Sultanate takes Acre from the crusaders. | تفتح السلطنة المملوكية عكا وتنتزعها من الصليبيين. |  |
+| `events/ottoman-state-founded title` | Ottoman state founded | قيام الدولة العثمانية |  |
+| `events/ottoman-state-founded summary` | Osman I founds a principality in northwestern Anatolia, the beginning of the Ottoman state. | يؤسس عثمان الأول إمارة في شمال غرب الأناضول، هي بداية الدولة العثمانية. |  |
 | `figures/muhammad name` | Muhammad | محمد |  |
 | `figures/muhammad summary` | The Prophet of Islam ﷺ; born in Mecca, he died in Medina in 632. | نبي الإسلام ﷺ؛ وُلد في مكة وتوفي في المدينة سنة ٦٣٢. |  |
 | `figures/muhammad traditional_places.0.name` | Mecca | مكة |  |

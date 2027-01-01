@@ -20,6 +20,8 @@ export const EVENT_ROW = 24;
 export const EVENT_ROWS = 3;
 const MARK_TOP = 18;
 const LABEL_PAD = 4;
+/** Room a group's "+N" takes on the label line (px). */
+const COUNT_WIDTH = 24;
 /** Dot diameter by tier (px): the century's top ten largest. */
 const DOT = { 1: 10, 2: 8, 3: 6 } as const;
 
@@ -96,7 +98,13 @@ export const EventLane = memo(function EventLane({
         x1: st.label ? Math.max(x.lx + x.lw, x.m1) : x.m1,
       };
     });
-    return hitGroups(stacked, width);
+    const units = hitGroups(stacked, width);
+    // A group's "+N" sits on the label line: hide it where a label on its row covers it.
+    const labels = stacked.filter((x) => x.label).map((x) => [x.row, x.lx, x.lx + x.lw] as const);
+    return units.map((u) => ({
+      ...u,
+      countHidden: labels.some(([r, a, z]) => r === u.row && a < u.x0 + COUNT_WIDTH && z > u.x0),
+    }));
   }, [index, view, width, locale, measure, maxTier]);
 
   const describe = (e: EventIndexEntry, text: string) => {
@@ -133,6 +141,7 @@ export const EventLane = memo(function EventLane({
                 }}
                 rowHeight={EVENT_ROW}
                 markTop={MARK_TOP}
+                countHidden={unit.countHidden}
                 locale={locale}
                 onZoomTo={onZoomTo}
               />

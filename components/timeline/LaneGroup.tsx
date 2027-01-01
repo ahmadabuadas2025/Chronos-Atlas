@@ -29,12 +29,15 @@ export function LaneGroup({
   markTop,
   locale,
   onZoomTo,
+  countHidden = false,
 }: {
   unit: HitUnit<GroupMember & { row: number; x0: number; x1: number }>;
   rowHeight: number;
   markTop: number;
   locale: Locale;
   onZoomTo?: (from: number, to: number) => void;
+  /** Leave out the "+N" (a label on the same row covers that spot); the marks stay. */
+  countHidden?: boolean;
 }) {
   const t = useTranslations('timeline');
   const members = unit.items;
@@ -59,9 +62,10 @@ export function LaneGroup({
         data-members={members.map((m) => m.id).join(' ')}
         data-row={unit.row}
       >
-        {w >= 24 ? (
+        {w >= 24 && !countHidden ? (
           <span
             aria-hidden="true"
+            data-lane-count
             className="t-caption absolute top-0 start-0 leading-[17px] whitespace-nowrap text-(--accent-strong)"
           >
             {`+${formatNumber(count, locale)}`}

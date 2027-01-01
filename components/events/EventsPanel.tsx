@@ -6,7 +6,7 @@ import { ChevronIcon } from '@/components/ui/icons';
 import type { Locale } from '@/i18n/routing';
 import { useAllChronicleData } from '@/lib/chronicle/useChronicleData';
 import type { AtlasEvent, EventTopic } from '@/lib/data/schema';
-import { eventRegions, eventTopics } from '@/lib/data/schema';
+import { eventRegions, eventTopics } from '@/lib/data/vocab';
 import { CONTINENT_COLORS, EVENT_TOPIC_COLORS, colors } from '@/lib/design/tokens';
 import {
   calendarSpan,

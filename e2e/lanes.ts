@@ -5,7 +5,7 @@ export async function openAllLanes(context: BrowserContext, baseURL: string | un
   await context.addCookies([
     {
       name: 'chronos-lanes',
-      value: 'eras,civilizations,markers,prophets,rulers',
+      value: 'v2:eras,civilizations,events,markers,prophets,rulers',
       url: baseURL ?? 'http://localhost:3100',
     },
   ]);

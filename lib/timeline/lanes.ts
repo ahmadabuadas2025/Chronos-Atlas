@@ -2,9 +2,9 @@
  * Which timeline lanes are open. Shared by the server layout (reads the cookie, so the first
  * paint has the viewer's layout) and the client setting; no React here.
  *
- * Cookie `chronos-lanes`: `v2;` then the open lanes in canonical order, comma-separated, or
+ * Cookie `chronos-lanes`: `v2:` then the open lanes in canonical order, comma-separated, or
  * `none`. No cookie (or an unreadable one) = the default: Eras, Civilizations, Events and
- * Prophets open. A cookie from before the Events lane (no `v2;`) keeps its choices and opens
+ * Prophets open. A cookie from before the Events lane (no `v2:`) keeps its choices and opens
  * Events, the new default.
  */
 export const LANES_COOKIE = 'chronos-lanes';
@@ -20,8 +20,14 @@ export const COLLAPSIBLE_LANES = [
 ] as const;
 export type LaneId = (typeof COLLAPSIBLE_LANES)[number];
 
-export const DEFAULT_OPEN_LANES: readonly LaneId[] = ['eras', 'civilizations', 'events', 'prophets'];
-const V2 = 'v2;';
+export const DEFAULT_OPEN_LANES: readonly LaneId[] = [
+  'eras',
+  'civilizations',
+  'events',
+  'prophets',
+];
+/** `:` and not `;`: a semicolon ends a cookie's value, so browsers kept only "v2". */
+const V2 = 'v2:';
 
 const isLane = (s: string): s is LaneId => (COLLAPSIBLE_LANES as readonly string[]).includes(s);
 

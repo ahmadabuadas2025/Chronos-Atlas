@@ -84,8 +84,8 @@ function matchesFocus(tags: readonly string[], focus: FocusMode | undefined) {
 
 export interface StaticJsonSourceOptions {
   /**
-   * Publishing mode: religious records are shown only once approved (and sacred-lane
-   * entries only with a reviewer). Rejected records are never shown.
+   * Publishing mode: religious and sensitive (contested) records are shown only once approved
+   * (and sacred-lane entries only with a reviewer). Rejected records are never shown.
    */
   publishedOnly: boolean;
   /**
@@ -103,10 +103,12 @@ export class StaticJsonSource implements DataSource {
     data: Dataset,
     private readonly opts: StaticJsonSourceOptions,
   ) {
-    const visible = <T extends { review_status: string; religious?: boolean }>(r: T) =>
+    const visible = <T extends { review_status: string; religious?: boolean; sensitive?: boolean }>(
+      r: T,
+    ) =>
       r.review_status !== 'rejected' &&
       !(opts.hideAgentRecords && r.review_status === 'agent_verified') &&
-      (!opts.publishedOnly || !r.religious || r.review_status === 'approved');
+      (!opts.publishedOnly || !(r.religious || r.sensitive) || r.review_status === 'approved');
     this.d = {
       ...data,
       polities: data.polities.filter(visible),
@@ -396,7 +398,9 @@ export class StaticJsonSource implements DataSource {
       const span = calendarSpan(e.when);
       return span !== null && inCentury(c, span[0], span[1]);
     });
-    const cited = new Set(events.flatMap((e) => [...e.source_ids, ...e.evidence.map((x) => x.source_id)]));
+    const cited = new Set(
+      events.flatMap((e) => [...e.source_ids, ...e.evidence.map((x) => x.source_id)]),
+    );
     const sources = this.d.sources
       .filter((s) => cited.has(s.id))
       .map(({ id, title, authors, year, url, doi, license, tradition }) => ({

@@ -89,7 +89,15 @@ test('an empty window collapses to one line; the map never changes size', async 
   await expect(page.getByTestId('top-events')).toHaveAttribute('data-collapsed', 'false');
   const map = await page.locator('#map-stage').boundingBox();
   const full = (await page.getByTestId('top-events').boundingBox())!.height;
-  const page0 = await page.evaluate(() => document.querySelector('main')!.scrollHeight);
+  // The events panel under the timeline holds a different number of cards per century, so
+  // the page height is compared without it.
+  const height = () =>
+    page.evaluate(
+      () =>
+        document.querySelector('main')!.scrollHeight -
+        document.querySelector('[data-testid="events-panel"]')!.getBoundingClientRect().height,
+    );
+  const page0 = await height();
   // Same page, a moment without published events: one line, the freed height goes to the
   // spacer at the end of the column, so nothing above moves.
   await page.goto('/en?t=-4000');
@@ -103,7 +111,8 @@ test('an empty window collapses to one line; the map never changes size', async 
   );
   await expect.poll(async () => (await box.boundingBox())!.height).toBeLessThan(full / 3);
   expect(await page.locator('#map-stage').boundingBox()).toEqual(map);
-  expect(await page.evaluate(() => document.querySelector('main')!.scrollHeight)).toBe(page0);
+  await expect(page.getByTestId('events-panel-empty')).toBeVisible({ timeout: 30_000 });
+  expect(Math.abs((await height()) - page0)).toBeLessThanOrEqual(1);
   // One line: the message never wraps.
   const line = await page
     .getByTestId('top-events-empty')

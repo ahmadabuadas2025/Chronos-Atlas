@@ -311,24 +311,9 @@ export const eventCategory = z.enum([
   'migration',
 ]);
 
-/** The continent rows of the civilizations lane and the events' regions (the owner's grouping). */
-export const continents = ['asia', 'west-asia', 'africa', 'europe', 'americas', 'oceania'] as const;
-export type Continent = (typeof continents)[number];
-
-/** What kind of change an event is (the events panel's category filter and colours). */
-export const eventTopics = [
-  'politics-war',
-  'religion',
-  'science-technology',
-  'culture-art',
-  'economy-trade',
-  'exploration',
-  'disaster',
-] as const;
-export type EventTopic = (typeof eventTopics)[number];
-
-/** Where an event belongs on the continent rows; `world` for global ones. */
-export const eventRegions = [...continents, 'world'] as const;
+export { continents, eventTopics, eventRegions } from './vocab';
+export type { Continent, EventTopic } from './vocab';
+import { continents, eventTopics, eventRegions } from './vocab';
 
 /** One source's words for a fact of an event (as published, untranslated). */
 export const eventEvidence = z
@@ -353,7 +338,10 @@ export const event = z
      * Rank within its century (scripts/data/rank-events.mjs): 1 = top 10, 2 = top 30, 3 = the
      * rest. Null for deep-time events. `score` is the ranking vote it came from.
      */
-    tier: z.union([z.literal(1), z.literal(2), z.literal(3)]).nullable().default(null),
+    tier: z
+      .union([z.literal(1), z.literal(2), z.literal(3)])
+      .nullable()
+      .default(null),
     score: z.number().min(0).nullable().default(null),
     /** Wikipedias covering it (Wikidata sitelinks), one input of the score. */
     sitelinks: z.number().int().min(0).nullable().default(null),

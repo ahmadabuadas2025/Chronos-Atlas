@@ -21,11 +21,11 @@ describe('timeline lanes', () => {
 
   it('round-trips through the cookie, in canonical order', () => {
     const open: LaneId[] = ['rulers', 'eras'];
-    expect(lanesCookieValue(open)).toBe('v2;eras,rulers');
+    expect(lanesCookieValue(open)).toBe('v2:eras,rulers');
     expect(openLanesFrom(lanesCookieValue(open))).toEqual(['eras', 'rulers']);
-    expect(lanesCookieValue([])).toBe('v2;none');
-    expect(openLanesFrom('v2;none')).toEqual([]);
-    expect(openLanesFrom('v2;eras%2Cmarkers,bogus')).toEqual(['eras', 'markers']);
+    expect(lanesCookieValue([])).toBe('v2:none');
+    expect(openLanesFrom('v2:none')).toEqual([]);
+    expect(openLanesFrom('v2:eras%2Cmarkers,bogus')).toEqual(['eras', 'markers']);
     // A cookie from before the Events lane keeps its choices and opens the new lane.
     expect(openLanesFrom('eras,rulers')).toEqual(['eras', 'events', 'rulers']);
     expect(openLanesFrom('none')).toEqual(['events']);

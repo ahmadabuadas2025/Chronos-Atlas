@@ -8,6 +8,7 @@ import { join } from 'node:path';
  */
 type Row = {
   id: string;
+  tier?: number | null;
   religious?: boolean;
   note?: { religious?: boolean } | null;
   review_status?: string;
@@ -24,7 +25,11 @@ const rows = (table: string): Row[] => {
 };
 const isReligious = (r: Row) => r.religious === true || r.note?.religious === true;
 
-/** Religious records still waiting for the owner's approval, as `table/id`. */
+/**
+ * Religious records still waiting for the owner's approval, as `table/id`. Ranked century
+ * events (a tier) are left out: they arrive as drafts batch by batch, and e2e/events.spec.ts
+ * checks them itself; the specs using this look at prophets, the sacred lane and stories.
+ */
 export function religiousDrafts(): string[] {
   return readdirSync(dataDir)
     .filter((f) => f.endsWith('.json'))
@@ -32,7 +37,11 @@ export function religiousDrafts(): string[] {
       const table = f.slice(0, -5);
       return rows(table)
         .filter(
-          (r) => isReligious(r) && r.review_status !== 'approved' && r.review_status !== 'rejected',
+          (r) =>
+            isReligious(r) &&
+            !(table === 'events' && r.tier != null) &&
+            r.review_status !== 'approved' &&
+            r.review_status !== 'rejected',
         )
         .map((r) => `${table}/${r.id}`);
     });

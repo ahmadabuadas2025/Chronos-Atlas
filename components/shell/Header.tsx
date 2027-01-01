@@ -108,7 +108,9 @@ export function Header() {
           className="flex min-h-11 shrink-0 items-center gap-2 text-(--accent)"
         >
           <CompassLogo className="size-9" />
-          <span className="t-display-md whitespace-nowrap text-(--accent-strong) [&:lang(en)]:text-[1.125rem]">
+          {/* Smaller English wordmark on narrow phones: at 375px the 18px one pushed the buttons
+              19px past the edge. */}
+          <span className="t-display-md whitespace-nowrap text-(--accent-strong) [&:lang(en)]:text-[1.125rem] max-[420px]:[&:lang(en)]:text-[0.9375rem]">
             {t('app.name')}
           </span>
         </Link>
