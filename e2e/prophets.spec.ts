@@ -52,6 +52,38 @@ async function expectLabelsApart(page: Page) {
 
 const ZOOM_IN = { en: 'Zoom in', ar: 'تكبير' } as const;
 
+// Adam's undated band: the Arabic label keeps آدم (alef with madda, dal, meem) and its
+// glyph box (Amiri, marks included) stays inside the lane, at several widths and zooms.
+test.describe('Adam band label (ar)', () => {
+  test.skip(!DRAFTS, 'prophets lane hidden in this build');
+  for (const width of [768, 1280, 1920]) {
+    test(`label box inside the lane's top edge @ ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto('/ar');
+      await ready(page);
+      const label = page.locator('[data-order-band="first"] [data-lane-label]');
+      await expect(label).toHaveCount(1, { timeout: 30_000 });
+      const r = await label.evaluate((el) => {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        const box = range.getBoundingClientRect();
+        const lane = el.closest('ul')!.getBoundingClientRect();
+        return {
+          codes: [...(el.textContent ?? '')].map((c) => c.codePointAt(0)!),
+          above: lane.top - box.top,
+          below: box.bottom - lane.bottom,
+        };
+      });
+      // آدم = U+0622 U+062F U+0645, checked by code point (never by terminal output).
+      const adam = [0x622, 0x62f, 0x645];
+      const at = r.codes.findIndex((_, i) => adam.every((c, k) => r.codes[i + k] === c));
+      expect(at, `code points ${r.codes.map((c) => c.toString(16)).join(' ')}`).toBeGreaterThan(-1);
+      expect(r.above, 'px of the label above the lane top').toBeLessThanOrEqual(0);
+      expect(r.below, 'px of the label below the lane bottom').toBeLessThanOrEqual(0);
+    });
+  }
+});
+
 test.describe('drafts shown', () => {
   test.describe.configure({ timeout: 90_000 });
   test.skip(!DRAFTS, 'prophets not visible: unapproved drafts and no ATLAS_SHOW_DRAFTS=1');
