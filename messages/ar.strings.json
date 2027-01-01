@@ -667,7 +667,7 @@
       "legendTraditional": "مدى تقريبي",
       "legendOrder": "الترتيب فقط",
       "legendLabel": "مفتاح مسار الأنبياء",
-      "orderBandFirst": "بلا تاريخ حتى النبي التالي"
+      "orderBandFirst": "بلا تاريخ: من آدم إلى النبي التالي"
     },
     "dating": {
       "circa": "نحو {range}",
