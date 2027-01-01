@@ -1,0 +1,1557 @@
+{
+  "_note": "Suggested picks for the unclear anchors (Claude, 2027-01-01): confident / check / none, with a reason. Confident ones and none are copied to anchor-picks.json; check ones wait for the owner.",
+  "-5000|Ubaid temple building at Eridu": {
+    "status": "check",
+    "picks": ["Q210065"],
+    "labels": ["Eridu"],
+    "runner_up": null,
+    "reason": "the site, not the temple building; Wikidata dates it 4900 BCE"
+  },
+  "-5000|Rice farming at Hemudu (Yangtze)": {
+    "status": "confident",
+    "picks": ["Q948642"],
+    "labels": ["Hemudu culture"],
+    "runner_up": null,
+    "reason": "the culture itself (Wikidata gives no dates)"
+  },
+  "-4500|Megalithic monuments of Carnac (Brittany)": {
+    "status": "confident",
+    "picks": ["Q833850"],
+    "labels": ["Carnac stones"],
+    "runner_up": null,
+    "reason": "the monuments themselves"
+  },
+  "-4000|Uruk period begins: first cities in Sumer": {
+    "status": "confident",
+    "picks": ["Q731494"],
+    "labels": ["Uruk period"],
+    "runner_up": null,
+    "reason": "the period; starts 4000 BCE"
+  },
+  "-3500|Earliest wheeled vehicles appear": {
+    "status": "check",
+    "picks": ["Q446"],
+    "labels": ["wheel"],
+    "runner_up": null,
+    "reason": "the wheel as an object, not its first use"
+  },
+  "-3300|Otzi the Iceman dies in the Alps": {
+    "status": "confident",
+    "picks": ["Q171291"],
+    "labels": ["Ötzi"],
+    "runner_up": null,
+    "reason": "the mummy; dated 3275–3230 BCE"
+  },
+  "-3300|Early Harappan towns in the Indus valley": {
+    "status": "check",
+    "picks": ["Q42534"],
+    "labels": ["Indus Valley Civilization"],
+    "runner_up": null,
+    "reason": "the whole civilization, not its early phase"
+  },
+  "-3100|Unification of Egypt (Narmer)": {
+    "status": "confident",
+    "picks": ["Q187979"],
+    "labels": ["Early Dynastic Period of Egypt"],
+    "runner_up": "Q189582",
+    "reason": "the period that unification begins; starts 3100 BCE"
+  },
+  "-3000|Stonehenge first phase": {
+    "status": "confident",
+    "picks": ["Q39671"],
+    "labels": ["Stonehenge"],
+    "runner_up": null,
+    "reason": "the monument; first phase 3000 BCE"
+  },
+  "-3000|Caral-Supe cities in Peru": {
+    "status": "confident",
+    "picks": ["Q153836"],
+    "labels": ["Caral–Supe civilization"],
+    "runner_up": null,
+    "reason": "the civilization itself"
+  },
+  "-2900|Early Dynastic Sumerian city-states": {
+    "status": "confident",
+    "picks": ["Q716742"],
+    "labels": ["Early Dynastic period"],
+    "runner_up": null,
+    "reason": "the period; 2900–2350 BCE"
+  },
+  "-2600|Mohenjo-daro and Harappa flourish": {
+    "status": "confident",
+    "picks": ["Q5725", "Q185562"],
+    "labels": ["Mohenjo-daro", "Harappa"],
+    "runner_up": null,
+    "reason": "the two cities, one item each"
+  },
+  "-2600|Royal Cemetery of Ur": {
+    "status": "confident",
+    "picks": ["Q1796355"],
+    "labels": ["Royal Cemetery at Ur"],
+    "runner_up": null,
+    "reason": "the cemetery itself"
+  },
+  "-2334|Sargon of Akkad founds the first empire": {
+    "status": "confident",
+    "picks": ["Q4461035"],
+    "labels": ["Akkadian Empire"],
+    "runner_up": null,
+    "reason": "the empire; inception 2334 BCE"
+  },
+  "-2100|Ziggurat of Ur (Ur-Nammu) and Ur III state": {
+    "status": "confident",
+    "picks": ["Q202927", "Q723587"],
+    "labels": ["Ziggurat of Ur", "Third Dynasty of Ur"],
+    "runner_up": null,
+    "reason": "the ziggurat and the dynasty, one item each"
+  },
+  "-2100|Earliest Gilgamesh poems written": {
+    "status": "confident",
+    "picks": ["Q8272"],
+    "labels": ["Epic of Gilgamesh"],
+    "runner_up": null,
+    "reason": "the epic itself"
+  },
+  "-1900|Minoan palaces at Knossos": {
+    "status": "confident",
+    "picks": ["Q173527"],
+    "labels": ["Knossos"],
+    "runner_up": null,
+    "reason": "the palace site"
+  },
+  "-1792|Hammurabi becomes king of Babylon": {
+    "status": "check",
+    "picks": ["Q36359"],
+    "labels": ["Hammurabi"],
+    "runner_up": null,
+    "reason": "the person; no item for his accession"
+  },
+  "-1754|Code of Hammurabi": {
+    "status": "confident",
+    "picks": ["Q93304"],
+    "labels": ["Code of Hammurabi"],
+    "runner_up": null,
+    "reason": "the code itself"
+  },
+  "-1650|Hyksos rule in Lower Egypt": {
+    "status": "confident",
+    "picks": ["Q728479"],
+    "labels": ["Fifteenth Dynasty of Egypt"],
+    "runner_up": null,
+    "reason": "the Hyksos dynasty; 1650–1550 BCE"
+  },
+  "-1600|Shang dynasty founded": {
+    "status": "confident",
+    "picks": ["Q128938"],
+    "labels": ["Shang dynasty"],
+    "runner_up": null,
+    "reason": "the dynasty; inception 1600 BCE"
+  },
+  "-1550|New Kingdom of Egypt begins": {
+    "status": "confident",
+    "picks": ["Q180568"],
+    "labels": ["Egyptian Empire"],
+    "runner_up": null,
+    "reason": "the period; starts 1550 BCE"
+  },
+  "-1500|Ibrahim (AS) and his family (traditional range)": {
+    "status": "check",
+    "picks": ["Q1768161"],
+    "labels": ["Abraham in Islām"],
+    "runner_up": null,
+    "reason": "the figure in Islam (religious; stays a draft)"
+  },
+  "-1323|Tutankhamun dies": {
+    "status": "confident",
+    "picks": ["Q12154"],
+    "labels": ["Tutankhamun"],
+    "runner_up": null,
+    "reason": "the person; Wikidata death 1324 BCE"
+  },
+  "-1250|Musa (AS) and the Exodus (traditional range)": {
+    "status": "check",
+    "picks": ["Q1990155"],
+    "labels": ["Moses in Islam"],
+    "runner_up": "Q1233823",
+    "reason": "the figure in Islam, not the Exodus (religious)"
+  },
+  "-1200|Olmec centre at San Lorenzo": {
+    "status": "confident",
+    "picks": ["Q772613"],
+    "labels": ["San Lorenzo Tenochtitlán"],
+    "runner_up": null,
+    "reason": "the site itself"
+  },
+  "-1046|Zhou conquer the Shang": {
+    "status": "confident",
+    "picks": ["Q1273506"],
+    "labels": ["Battle of Muye"],
+    "runner_up": null,
+    "reason": "the battle that ended the Shang; 1046 BCE"
+  },
+  "-1000|Dawud (AS) rules in Jerusalem (traditional)": {
+    "status": "check",
+    "picks": ["Q1257863"],
+    "labels": ["David in Islam"],
+    "runner_up": null,
+    "reason": "the figure in Islam (religious; stays a draft)"
+  },
+  "-970|Sulayman (AS) and the Temple (traditional)": {
+    "status": "check",
+    "picks": ["Q1768167"],
+    "labels": ["Solomon in Islam"],
+    "runner_up": null,
+    "reason": "the figure in Islam (religious); not the Temple"
+  },
+  "-879|Ashurnasirpal II builds Nimrud": {
+    "status": "check",
+    "picks": ["Q237614"],
+    "labels": ["Nimrud"],
+    "runner_up": null,
+    "reason": "the city; Ashurnasirpal rebuilt it, Wikidata dates it from 1300 BCE"
+  },
+  "-776|First Olympic Games": {
+    "status": "confident",
+    "picks": ["Q188468"],
+    "labels": ["ancient Olympic Games"],
+    "runner_up": null,
+    "reason": "the ancient Games; start 776 BCE"
+  },
+  "-771|Zhou move east: Spring and Autumn period": {
+    "status": "confident",
+    "picks": ["Q185047"],
+    "labels": ["Spring and Autumn period"],
+    "runner_up": null,
+    "reason": "the period; starts 771 BCE"
+  },
+  "-750|Homeric epics composed": {
+    "status": "confident",
+    "picks": ["Q8275", "Q35160"],
+    "labels": ["Iliad", "Odyssey"],
+    "runner_up": null,
+    "reason": "the Iliad and the Odyssey, one item each"
+  },
+  "-722|Assyria conquers Samaria": {
+    "status": "confident",
+    "picks": ["Q3625264"],
+    "labels": ["Assyrian captivity"],
+    "runner_up": null,
+    "reason": "the deportation after the fall of Samaria"
+  },
+  "-650|Library of Ashurbanipal at Nineveh": {
+    "status": "confident",
+    "picks": ["Q856544"],
+    "labels": ["Library of Ashurbanipal"],
+    "runner_up": null,
+    "reason": "the library itself"
+  },
+  "-621|Draco's law code in Athens": {
+    "status": "confident",
+    "picks": ["Q16980440"],
+    "labels": ["Draconian constitution"],
+    "runner_up": null,
+    "reason": "the code; 621 BCE"
+  },
+  "-600|First coins minted in Lydia": {
+    "status": "none",
+    "picks": [],
+    "labels": [],
+    "runner_up": null,
+    "reason": "no Wikidata item for Lydian coinage (tried \"Lydian coinage\", \"Lydian Lion\")"
+  },
+  "-587|Nebuchadnezzar destroys Jerusalem": {
+    "status": "confident",
+    "picks": ["Q1290590"],
+    "labels": ["Siege of Jerusalem"],
+    "runner_up": null,
+    "reason": "the siege; 589–587 BCE"
+  },
+  "-551|Confucius born": {
+    "status": "confident",
+    "picks": ["Q4604"],
+    "labels": ["Confucius"],
+    "runner_up": null,
+    "reason": "the person; Wikidata birth 552/551 BCE"
+  },
+  "-550|Cyrus founds the Achaemenid Empire": {
+    "status": "confident",
+    "picks": ["Q389688"],
+    "labels": ["Achaemenid Empire"],
+    "runner_up": null,
+    "reason": "the empire; inception 550 BCE"
+  },
+  "-539|Cyrus takes Babylon": {
+    "status": "confident",
+    "picks": ["Q28169617"],
+    "labels": ["Fall of Babylon"],
+    "runner_up": null,
+    "reason": "the fall of Babylon; 539 BCE"
+  },
+  "-522|Darius I becomes king": {
+    "status": "check",
+    "picks": ["Q44387"],
+    "labels": ["Darius I"],
+    "runner_up": null,
+    "reason": "the person; no item for his accession"
+  },
+  "-518|Persepolis begun": {
+    "status": "confident",
+    "picks": ["Q129072"],
+    "labels": ["Persepolis"],
+    "runner_up": null,
+    "reason": "the city; Wikidata 510 BCE"
+  },
+  "-509|Roman Republic founded": {
+    "status": "confident",
+    "picks": ["Q17167"],
+    "labels": ["Roman Republic"],
+    "runner_up": null,
+    "reason": "the republic; inception 509 BCE"
+  },
+  "-508|Cleisthenes' reforms in Athens": {
+    "status": "check",
+    "picks": ["Q207634"],
+    "labels": ["Cleisthenes"],
+    "runner_up": null,
+    "reason": "the person; no item for the reforms"
+  },
+  "-500|Life of the Buddha (dates debated)": {
+    "status": "confident",
+    "picks": ["Q9441"],
+    "labels": ["The Buddha"],
+    "runner_up": null,
+    "reason": "the person; the anchor is his life"
+  },
+  "-490|Battle of Marathon": {
+    "status": "confident",
+    "picks": ["Q31900"],
+    "labels": ["Battle of Marathon"],
+    "runner_up": null,
+    "reason": "the battle; 490 BCE"
+  },
+  "-480|Thermopylae and Salamis": {
+    "status": "confident",
+    "picks": ["Q131969", "Q178850"],
+    "labels": ["Battle of Thermopylae", "Battle of Salamis"],
+    "runner_up": null,
+    "reason": "the two battles, one item each"
+  },
+  "-475|Warring States period begins": {
+    "status": "confident",
+    "picks": ["Q185063"],
+    "labels": ["Warring States period"],
+    "runner_up": null,
+    "reason": "the period; starts 476 BCE"
+  },
+  "-447|Parthenon built": {
+    "status": "confident",
+    "picks": ["Q10288"],
+    "labels": ["Parthenon"],
+    "runner_up": null,
+    "reason": "the temple itself"
+  },
+  "-431|Peloponnesian War begins": {
+    "status": "confident",
+    "picks": ["Q33745"],
+    "labels": ["Peloponnesian War"],
+    "runner_up": null,
+    "reason": "the war; 431–404 BCE"
+  },
+  "-430|Herodotus' Histories": {
+    "status": "confident",
+    "picks": ["Q746583"],
+    "labels": ["Histories"],
+    "runner_up": null,
+    "reason": "the work; c. 440 BCE"
+  },
+  "-399|Socrates executed": {
+    "status": "confident",
+    "picks": ["Q3110066"],
+    "labels": ["trial of Socrates"],
+    "runner_up": null,
+    "reason": "the trial; 399 BCE"
+  },
+  "-387|Plato founds the Academy": {
+    "status": "confident",
+    "picks": ["Q193093"],
+    "labels": ["Platonic Academy"],
+    "runner_up": null,
+    "reason": "the Academy; inception 387 BCE"
+  },
+  "-331|Alexandria founded": {
+    "status": "check",
+    "picks": ["Q1244206"],
+    "labels": ["Ancient Alexandria"],
+    "runner_up": "Q2595730",
+    "reason": "the ancient city (from the first search; no dates on it)"
+  },
+  "-323|Alexander dies in Babylon": {
+    "status": "confident",
+    "picks": ["Q5247391"],
+    "labels": ["death of Alexander the Great"],
+    "runner_up": null,
+    "reason": "the death itself; 323 BCE"
+  },
+  "-321|Chandragupta founds the Maurya Empire": {
+    "status": "confident",
+    "picks": ["Q62943"],
+    "labels": ["Maurya empire"],
+    "runner_up": null,
+    "reason": "the empire; inception 322 BCE"
+  },
+  "-268|Ashoka becomes emperor": {
+    "status": "check",
+    "picks": ["Q8589"],
+    "labels": ["Ashoka"],
+    "runner_up": null,
+    "reason": "the person; no item for his accession"
+  },
+  "-240|Eratosthenes measures the Earth": {
+    "status": "check",
+    "picks": ["Q43182"],
+    "labels": ["Eratosthenes"],
+    "runner_up": null,
+    "reason": "the person; no item for the measurement"
+  },
+  "-221|Qin unifies China": {
+    "status": "confident",
+    "picks": ["Q2986801"],
+    "labels": ["Qin's Wars of Unification"],
+    "runner_up": null,
+    "reason": "the wars of unification; end 221 BCE"
+  },
+  "-218|Hannibal crosses the Alps": {
+    "status": "confident",
+    "picks": ["Q1337302"],
+    "labels": ["Hannibal's crossing of the Alps"],
+    "runner_up": null,
+    "reason": "the crossing; 218 BCE"
+  },
+  "-210|Qin Shi Huang dies: Terracotta Army": {
+    "status": "confident",
+    "picks": ["Q47672"],
+    "labels": ["Terracotta Army"],
+    "runner_up": null,
+    "reason": "the Terracotta Army"
+  },
+  "-202|Han dynasty founded": {
+    "status": "confident",
+    "picks": ["Q7209"],
+    "labels": ["Han dynasty"],
+    "runner_up": null,
+    "reason": "the dynasty; from 206/202 BCE"
+  },
+  "-196|Rosetta Stone decree": {
+    "status": "confident",
+    "picks": ["Q7368696"],
+    "labels": ["Rosetta Stone decree"],
+    "runner_up": null,
+    "reason": "the decree itself"
+  },
+  "-146|Rome destroys Carthage and Corinth": {
+    "status": "confident",
+    "picks": ["Q6334", "Q587983"],
+    "labels": ["Third Punic War", "Battle of Corinth"],
+    "runner_up": null,
+    "reason": "the Third Punic War and the Battle of Corinth, one item each"
+  },
+  "-138|Zhang Qian's mission opens the Silk Road": {
+    "status": "check",
+    "picks": ["Q197276"],
+    "labels": ["Zhang Qian"],
+    "runner_up": null,
+    "reason": "the person; no item for the mission"
+  },
+  "-133|Gracchi reforms in Rome": {
+    "status": "confident",
+    "picks": ["Q1541018"],
+    "labels": ["Gracchian reforms"],
+    "runner_up": "Q3135206",
+    "reason": "the Gracchan reforms themselves (first search)"
+  },
+  "-73|Spartacus revolt": {
+    "status": "confident",
+    "picks": ["Q194378"],
+    "labels": ["Third Servile War"],
+    "runner_up": null,
+    "reason": "the Third Servile War; 73–71 BCE"
+  },
+  "-63|Pompey takes Jerusalem": {
+    "status": "confident",
+    "picks": ["Q3566991"],
+    "labels": ["Siege of Jerusalem"],
+    "runner_up": null,
+    "reason": "the siege; 63 BCE"
+  },
+  "-49|Caesar crosses the Rubicon": {
+    "status": "confident",
+    "picks": ["Q25238182"],
+    "labels": ["crossing the Rubicon"],
+    "runner_up": null,
+    "reason": "the crossing; 49 BCE"
+  },
+  "-30|Cleopatra dies": {
+    "status": "confident",
+    "picks": ["Q30315441"],
+    "labels": ["death of Cleopatra"],
+    "runner_up": null,
+    "reason": "her death; 30 BCE"
+  },
+  "-30|Rome annexes Egypt": {
+    "status": "confident",
+    "picks": ["Q202311"],
+    "labels": ["Roman Egypt"],
+    "runner_up": null,
+    "reason": "Roman Egypt; from 30 BCE"
+  },
+  "-27|Augustus becomes emperor": {
+    "status": "check",
+    "picks": ["Q1405"],
+    "labels": ["Augustus"],
+    "runner_up": null,
+    "reason": "the person; no item for the title of 27 BCE"
+  },
+  "-5|Birth of Isa (AS) (c. 6-4 BCE)": {
+    "status": "confident",
+    "picks": ["Q51628"],
+    "labels": ["Nativity of Jesus"],
+    "runner_up": null,
+    "reason": "the Nativity (religious; stays a draft)"
+  },
+  "70|Romans destroy the Temple in Jerusalem": {
+    "status": "confident",
+    "picks": ["Q844886"],
+    "labels": ["Siege of Jerusalem"],
+    "runner_up": null,
+    "reason": "the siege; 70 CE"
+  },
+  "79|Vesuvius buries Pompeii": {
+    "status": "confident",
+    "picks": ["Q2411998"],
+    "labels": ["eruption of Mount Vesuvius in 79"],
+    "runner_up": null,
+    "reason": "the eruption; 79 CE"
+  },
+  "100|Kingdom of Aksum rises": {
+    "status": "check",
+    "picks": ["Q139377"],
+    "labels": ["Kingdom of Aksum"],
+    "runner_up": null,
+    "reason": "the kingdom; Wikidata dates it from 400 BCE"
+  },
+  "105|Cai Lun improves papermaking": {
+    "status": "check",
+    "picks": ["Q229235"],
+    "labels": ["Cai Lun"],
+    "runner_up": null,
+    "reason": "the person; no item for the invention"
+  },
+  "117|Roman Empire at its greatest extent": {
+    "status": "check",
+    "picks": ["Q2277"],
+    "labels": ["Roman Empire"],
+    "runner_up": null,
+    "reason": "the empire, not its extent in 117"
+  },
+  "122|Hadrian's Wall begun": {
+    "status": "confident",
+    "picks": ["Q57357"],
+    "labels": ["Hadrian's Wall"],
+    "runner_up": null,
+    "reason": "the wall; 122 CE"
+  },
+  "127|Kanishka rules the Kushan Empire": {
+    "status": "check",
+    "picks": ["Q312544"],
+    "labels": ["Kanishka"],
+    "runner_up": null,
+    "reason": "the person; no item for his reign"
+  },
+  "150|Ptolemy's Almagest": {
+    "status": "confident",
+    "picks": ["Q155952"],
+    "labels": ["Almagest"],
+    "runner_up": null,
+    "reason": "the work; c. 148 CE"
+  },
+  "250|Classic Maya period begins": {
+    "status": "check",
+    "picks": ["Q28567"],
+    "labels": ["Maya civilization"],
+    "runner_up": null,
+    "reason": "the whole civilization, not the Classic period"
+  },
+  "260|Shapur I captures Emperor Valerian": {
+    "status": "confident",
+    "picks": ["Q1165502"],
+    "labels": ["Battle of Edessa"],
+    "runner_up": null,
+    "reason": "the battle; 260 CE"
+  },
+  "272|Aurelian defeats Zenobia of Palmyra": {
+    "status": "confident",
+    "picks": ["Q2530973"],
+    "labels": ["Battle of Emesa"],
+    "runner_up": null,
+    "reason": "the battle; 272 CE"
+  },
+  "313|Edict of Milan": {
+    "status": "confident",
+    "picks": ["Q180764"],
+    "labels": ["Edict of Milan"],
+    "runner_up": null,
+    "reason": "the edict; 313 CE"
+  },
+  "325|Council of Nicaea": {
+    "status": "confident",
+    "picks": ["Q133331"],
+    "labels": ["First Council of Nicaea"],
+    "runner_up": null,
+    "reason": "the council; 325 CE"
+  },
+  "330|Constantinople founded": {
+    "status": "confident",
+    "picks": ["Q16869"],
+    "labels": ["Constantinople"],
+    "runner_up": null,
+    "reason": "the city; inception 330 CE"
+  },
+  "330|Aksum adopts Christianity": {
+    "status": "check",
+    "picks": ["Q379898"],
+    "labels": ["Ezana of Axum"],
+    "runner_up": null,
+    "reason": "the king, not the conversion"
+  },
+  "380|Christianity made Rome's state religion": {
+    "status": "confident",
+    "picks": ["Q1257878"],
+    "labels": ["Edict of Thessalonica"],
+    "runner_up": null,
+    "reason": "the edict; 380 CE"
+  },
+  "395|Roman Empire divided": {
+    "status": "confident",
+    "picks": ["Q42834"],
+    "labels": ["Western Roman Empire"],
+    "runner_up": null,
+    "reason": "the Western Roman Empire; from 395"
+  },
+  "410|Visigoths sack Rome": {
+    "status": "confident",
+    "picks": ["Q1463845"],
+    "labels": ["410 sack of Rome"],
+    "runner_up": null,
+    "reason": "the sack; 410"
+  },
+  "426|Augustine's City of God": {
+    "status": "confident",
+    "picks": ["Q212318"],
+    "labels": ["The City of God"],
+    "runner_up": null,
+    "reason": "the work itself"
+  },
+  "451|Battle of the Catalaunian Plains": {
+    "status": "confident",
+    "picks": ["Q139808"],
+    "labels": ["Battle of the Maureaco Fields"],
+    "runner_up": null,
+    "reason": "the battle; 451"
+  },
+  "476|End of the Western Roman Empire": {
+    "status": "confident",
+    "picks": ["Q608613"],
+    "labels": ["fall of the western Roman Empire"],
+    "runner_up": null,
+    "reason": "the fall; 476"
+  },
+  "499|Aryabhata's astronomy": {
+    "status": "confident",
+    "picks": ["Q3518429"],
+    "labels": ["Āryabhaṭīya"],
+    "runner_up": null,
+    "reason": "the treatise itself"
+  },
+  "508|Clovis and the Frankish kingdom": {
+    "status": "check",
+    "picks": ["Q82339"],
+    "labels": ["Clovis I"],
+    "runner_up": null,
+    "reason": "the person; no item for 508"
+  },
+  "527|Justinian becomes emperor": {
+    "status": "check",
+    "picks": ["Q41866"],
+    "labels": ["Justinian I"],
+    "runner_up": null,
+    "reason": "the person; no item for his accession"
+  },
+  "531|Khosrow I becomes shah": {
+    "status": "check",
+    "picks": ["Q207381"],
+    "labels": ["Khosrow I"],
+    "runner_up": null,
+    "reason": "the person; no item for his accession"
+  },
+  "552|Buddhism reaches Japan": {
+    "status": "check",
+    "picks": ["Q736311"],
+    "labels": ["Buddhism in Japan"],
+    "runner_up": null,
+    "reason": "Buddhism in Japan as a topic, not its arrival in 552"
+  },
+  "570|Birth of the Prophet Muhammad (PBUH) / Year of the Elephant": {
+    "status": "confident",
+    "picks": ["Q1265281"],
+    "labels": ["Year of the Elephant"],
+    "runner_up": null,
+    "reason": "the Year of the Elephant; 570 (religious; stays a draft)"
+  },
+  "589|Sui reunify China": {
+    "status": "check",
+    "picks": ["Q7405"],
+    "labels": ["Sui dynasty"],
+    "runner_up": null,
+    "reason": "the dynasty (from 581), not the reunification of 589"
+  },
+  "590|Gregory the Great becomes pope": {
+    "status": "check",
+    "picks": ["Q42827"],
+    "labels": ["Gregory I"],
+    "runner_up": null,
+    "reason": "the person; no item for his election"
+  },
+  "610|First revelation to the Prophet (PBUH)": {
+    "status": "confident",
+    "picks": ["Q4115424"],
+    "labels": ["Muhammad's first revelation"],
+    "runner_up": null,
+    "reason": "the first revelation; 610 (religious)"
+  },
+  "618|Tang dynasty founded": {
+    "status": "confident",
+    "picks": ["Q9683"],
+    "labels": ["Tang dynasty"],
+    "runner_up": null,
+    "reason": "the dynasty; inception 618"
+  },
+  "622|Hijra to Medina": {
+    "status": "confident",
+    "picks": ["Q131482"],
+    "labels": ["Hijra"],
+    "runner_up": null,
+    "reason": "the Hijra; 622 (religious)"
+  },
+  "629|Xuanzang's journey to India": {
+    "status": "check",
+    "picks": ["Q42063"],
+    "labels": ["Xuanzang"],
+    "runner_up": "Q1146069",
+    "reason": "the person; no item for the journey"
+  },
+  "632|Farewell Pilgrimage": {
+    "status": "confident",
+    "picks": ["Q3352027"],
+    "labels": ["The Farewell Pilgrimage"],
+    "runner_up": null,
+    "reason": "the pilgrimage itself (religious)"
+  },
+  "632|death of the Prophet (PBUH)": {
+    "status": "check",
+    "picks": ["Q9458"],
+    "labels": ["Muhammad"],
+    "runner_up": null,
+    "reason": "Wikipedia's \"Death of Muhammad\" leads to the person; no item for the death"
+  },
+  "636|Battle of Yarmouk": {
+    "status": "confident",
+    "picks": ["Q194226"],
+    "labels": ["Battle of Yarmouk"],
+    "runner_up": null,
+    "reason": "the battle; 636"
+  },
+  "638|Jerusalem enters Muslim rule": {
+    "status": "confident",
+    "picks": ["Q815154"],
+    "labels": ["Siege of Jerusalem"],
+    "runner_up": null,
+    "reason": "the siege that ended with the surrender; 636–637"
+  },
+  "650|Qur'an compiled in one codex under Uthman": {
+    "status": "confident",
+    "picks": ["Q24577654"],
+    "labels": ["Uthman's Quran"],
+    "runner_up": null,
+    "reason": "Uthman's Qur'an, the codex itself (religious)"
+  },
+  "651|End of the Sasanian Empire": {
+    "status": "confident",
+    "picks": ["Q83891"],
+    "labels": ["Sasanian Empire"],
+    "runner_up": null,
+    "reason": "the empire; dissolved 651"
+  },
+  "711|Muslim conquest of al-Andalus begins": {
+    "status": "confident",
+    "picks": ["Q1455917"],
+    "labels": ["Umayyad conquest of Hispania"],
+    "runner_up": null,
+    "reason": "the conquest; 711–726"
+  },
+  "756|Umayyad emirate of Cordoba": {
+    "status": "confident",
+    "picks": ["Q1337854"],
+    "labels": ["Emirate of Córdoba"],
+    "runner_up": null,
+    "reason": "the emirate; 756–929"
+  },
+  "762|Baghdad founded": {
+    "status": "confident",
+    "picks": ["Q1191316"],
+    "labels": ["Round city of Baghdad"],
+    "runner_up": null,
+    "reason": "the Round City; founded 762"
+  },
+  "780|Borobudur begun": {
+    "status": "check",
+    "picks": ["Q42798"],
+    "labels": ["Borobudur"],
+    "runner_up": null,
+    "reason": "the temple; Wikidata dates it 800, not 780"
+  },
+  "793|Viking raid on Lindisfarne": {
+    "status": "confident",
+    "picks": ["Q133850450"],
+    "labels": ["Sack of Lindisfarne"],
+    "runner_up": null,
+    "reason": "the raid; 793"
+  },
+  "794|Paper mill in Baghdad": {
+    "status": "check",
+    "picks": ["Q1811550"],
+    "labels": ["history of paper"],
+    "runner_up": null,
+    "reason": "the history of paper as a topic; no item for the mill"
+  },
+  "800|Charlemagne crowned emperor": {
+    "status": "check",
+    "picks": ["Q3044"],
+    "labels": [null],
+    "runner_up": null,
+    "reason": "\"Coronation of Charlemagne\" leads to the person; no item for the coronation"
+  },
+  "820|Al-Khwarizmi's algebra": {
+    "status": "confident",
+    "picks": ["Q8369"],
+    "labels": ["Al-Jabr"],
+    "runner_up": null,
+    "reason": "the treatise; c. 820"
+  },
+  "846|Al-Bukhari completes his Sahih": {
+    "status": "confident",
+    "picks": ["Q1023470"],
+    "labels": ["Sahih al-Bukhari"],
+    "runner_up": null,
+    "reason": "the collection itself (religious; Wikidata dates it 900)"
+  },
+  "859|Al-Qarawiyyin founded in Fez": {
+    "status": "confident",
+    "picks": ["Q378014"],
+    "labels": ["University of al-Qarawiyyin"],
+    "runner_up": null,
+    "reason": "the university; 859"
+  },
+  "868|Diamond Sutra printed": {
+    "status": "check",
+    "picks": ["Q494235"],
+    "labels": ["Diamond Sutra"],
+    "runner_up": null,
+    "reason": "the sutra as a text, dated 868 on Wikidata; the printed copy may be meant"
+  },
+  "871|Alfred the Great": {
+    "status": "confident",
+    "picks": ["Q83476"],
+    "labels": ["Alfred the Great"],
+    "runner_up": null,
+    "reason": "the king himself"
+  },
+  "882|Kievan Rus' founded": {
+    "status": "confident",
+    "picks": ["Q1108445"],
+    "labels": ["Kievan Rus'"],
+    "runner_up": null,
+    "reason": "the state; inception 882"
+  },
+  "945|Buyids take Baghdad": {
+    "status": "check",
+    "picks": ["Q273874"],
+    "labels": ["Buyid dynasty"],
+    "runner_up": null,
+    "reason": "the dynasty (from 934), not the taking of Baghdad in 945"
+  },
+  "950|Tu'i Tonga dynasty": {
+    "status": "confident",
+    "picks": ["Q842390"],
+    "labels": ["Tuʻi Tonga Empire"],
+    "runner_up": null,
+    "reason": "the Tuʻi Tonga state; from 951"
+  },
+  "960|Song dynasty founded": {
+    "status": "confident",
+    "picks": ["Q7462"],
+    "labels": ["Song dynasty"],
+    "runner_up": null,
+    "reason": "the dynasty; inception 960"
+  },
+  "962|Otto I crowned Holy Roman Emperor": {
+    "status": "confident",
+    "picks": ["Q12548"],
+    "labels": ["Holy Roman Empire"],
+    "runner_up": "Q43915",
+    "reason": "the empire; Wikidata starts it in 962, the coronation"
+  },
+  "972|Al-Azhar opens": {
+    "status": "confident",
+    "picks": ["Q312342"],
+    "labels": ["al-Azhar Mosque"],
+    "runner_up": null,
+    "reason": "the mosque; 971"
+  },
+  "985|Norse settle Greenland": {
+    "status": "confident",
+    "picks": ["Q16488964"],
+    "labels": ["Norse settlements in Greenland"],
+    "runner_up": null,
+    "reason": "the Norse settlements in Greenland"
+  },
+  "988|Baptism of Kievan Rus'": {
+    "status": "confident",
+    "picks": ["Q573211"],
+    "labels": ["Christianization of Kievan Rus'"],
+    "runner_up": null,
+    "reason": "the Christianization; 988"
+  },
+  "1000|Norse reach Vinland": {
+    "status": "check",
+    "picks": ["Q192823"],
+    "labels": ["Vinland"],
+    "runner_up": "Q582948",
+    "reason": "Vinland the place, not the voyages"
+  },
+  "1010|Ferdowsi completes the Shahnameh": {
+    "status": "confident",
+    "picks": ["Q8279"],
+    "labels": ["Shahnameh"],
+    "runner_up": null,
+    "reason": "the epic; 1010"
+  },
+  "1025|Ibn Sina's Canon of Medicine": {
+    "status": "confident",
+    "picks": ["Q466060"],
+    "labels": ["Canon of Medicine"],
+    "runner_up": null,
+    "reason": "the work; 1025"
+  },
+  "1025|Chola expedition to Srivijaya": {
+    "status": "confident",
+    "picks": ["Q16957926"],
+    "labels": ["Chola invasion of Srivijaya"],
+    "runner_up": null,
+    "reason": "the invasion; 1025"
+  },
+  "1055|Seljuks enter Baghdad": {
+    "status": "check",
+    "picks": ["Q144565"],
+    "labels": ["Tughril I"],
+    "runner_up": "Q3708094",
+    "reason": "Tughril the person; no item for 1055"
+  },
+  "1086|Almoravids win at Sagrajas": {
+    "status": "confident",
+    "picks": ["Q392538"],
+    "labels": ["Battle of Sagrajas"],
+    "runner_up": null,
+    "reason": "the battle; 1086"
+  },
+  "1099|Crusaders take Jerusalem": {
+    "status": "confident",
+    "picks": ["Q456993"],
+    "labels": ["Siege of Jerusalem"],
+    "runner_up": null,
+    "reason": "the siege; 1099"
+  },
+  "1100|Great Zimbabwe and Cahokia rise": {
+    "status": "confident",
+    "picks": ["Q209217", "Q333661"],
+    "labels": ["Great Zimbabwe", "Cahokia"],
+    "runner_up": null,
+    "reason": "the two sites, one item each"
+  },
+  "1111|Al-Ghazali dies": {
+    "status": "confident",
+    "picks": ["Q9546"],
+    "labels": ["Al-Ghazali"],
+    "runner_up": null,
+    "reason": "the person; Wikidata death 1111"
+  },
+  "1113|Angkor Wat begun": {
+    "status": "confident",
+    "picks": ["Q43473"],
+    "labels": ["Angkor Wat"],
+    "runner_up": null,
+    "reason": "the temple"
+  },
+  "1144|Zengi takes Edessa": {
+    "status": "confident",
+    "picks": ["Q2083368"],
+    "labels": ["Siege of Edessa"],
+    "runner_up": null,
+    "reason": "the siege; 1144"
+  },
+  "1154|Al-Idrisi's world map": {
+    "status": "confident",
+    "picks": ["Q1089336"],
+    "labels": ["Tabula Rogeriana"],
+    "runner_up": null,
+    "reason": "the Tabula Rogeriana; 1154"
+  },
+  "1171|Saladin ends the Fatimid Caliphate": {
+    "status": "confident",
+    "picks": ["Q160307"],
+    "labels": ["Fatimid Caliphate"],
+    "runner_up": "Q180114",
+    "reason": "the Fatimid Caliphate; Wikidata ends it in 1171"
+  },
+  "1187|Saladin retakes Jerusalem": {
+    "status": "confident",
+    "picks": ["Q815161"],
+    "labels": ["Conquest of Jerusalem"],
+    "runner_up": null,
+    "reason": "the conquest; 1187"
+  },
+  "1192|Battle of Tarain": {
+    "status": "confident",
+    "picks": ["Q2890128"],
+    "labels": ["Second Battle of Tarain"],
+    "runner_up": null,
+    "reason": "the second battle; 1192"
+  },
+  "1198|Ibn Rushd dies": {
+    "status": "confident",
+    "picks": ["Q39837"],
+    "labels": ["Averroes"],
+    "runner_up": null,
+    "reason": "the person; Wikidata death 1198"
+  },
+  "1204|Fourth Crusade sacks Constantinople": {
+    "status": "confident",
+    "picks": ["Q1750892"],
+    "labels": ["Siege of Constantinople"],
+    "runner_up": null,
+    "reason": "the siege; 1204"
+  },
+  "1206|Genghis Khan": {
+    "status": "check",
+    "picks": ["Q12557"],
+    "labels": ["Mongol Empire"],
+    "runner_up": "Q720",
+    "reason": "the Mongol Empire (from 1206) for an anchor that names the man"
+  },
+  "1235|Sundiata founds the Mali Empire": {
+    "status": "confident",
+    "picks": ["Q184536"],
+    "labels": ["Mali Empire"],
+    "runner_up": null,
+    "reason": "the empire; inception 1235"
+  },
+  "1258|Mongols sack Baghdad": {
+    "status": "confident",
+    "picks": ["Q369560"],
+    "labels": ["Siege of Baghdad"],
+    "runner_up": null,
+    "reason": "the siege; 1258"
+  },
+  "1265|Aquinas' Summa Theologica": {
+    "status": "confident",
+    "picks": ["Q653871"],
+    "labels": ["Summa Theologica"],
+    "runner_up": null,
+    "reason": "the work itself"
+  },
+  "1271|Kublai Khan's Yuan dynasty": {
+    "status": "confident",
+    "picks": ["Q7313"],
+    "labels": ["Yuan dynasty"],
+    "runner_up": null,
+    "reason": "the dynasty; inception 1271"
+  },
+  "1271|Marco Polo travels": {
+    "status": "confident",
+    "picks": ["Q654562"],
+    "labels": ["The Travels of Marco Polo"],
+    "runner_up": null,
+    "reason": "the book of the travels"
+  },
+  "1273|Rumi dies": {
+    "status": "confident",
+    "picks": ["Q43347"],
+    "labels": ["Rumi"],
+    "runner_up": null,
+    "reason": "the person; Wikidata death 1273"
+  },
+  "1291|Fall of Acre": {
+    "status": "confident",
+    "picks": ["Q325985"],
+    "labels": ["Siege of Acre"],
+    "runner_up": null,
+    "reason": "the siege; 1291"
+  },
+  "1299|Ottoman state founded": {
+    "status": "confident",
+    "picks": ["Q12560"],
+    "labels": ["Ottoman Empire"],
+    "runner_up": null,
+    "reason": "the state; inception 1299"
+  },
+  "1320|Dante's Divine Comedy": {
+    "status": "confident",
+    "picks": ["Q40185"],
+    "labels": ["The Divine Comedy"],
+    "runner_up": null,
+    "reason": "the poem; 1320"
+  },
+  "1324|Mansa Musa's pilgrimage": {
+    "status": "check",
+    "picks": ["Q309333"],
+    "labels": ["Mansa Musa"],
+    "runner_up": null,
+    "reason": "the person; no item for the pilgrimage"
+  },
+  "1325|Tenochtitlan founded": {
+    "status": "confident",
+    "picks": ["Q13695"],
+    "labels": ["Tenochtitlan"],
+    "runner_up": null,
+    "reason": "the city; founded 1325"
+  },
+  "1325|Ibn Battuta's travels begin": {
+    "status": "check",
+    "picks": ["Q7331"],
+    "labels": ["Ibn Battuta"],
+    "runner_up": null,
+    "reason": "the person; the Rihla is the account of the travels"
+  },
+  "1368|Ming dynasty founded": {
+    "status": "confident",
+    "picks": ["Q9903"],
+    "labels": ["Ming dynasty"],
+    "runner_up": null,
+    "reason": "the dynasty; inception 1368"
+  },
+  "1377|Ibn Khaldun's Muqaddimah": {
+    "status": "confident",
+    "picks": ["Q1259616"],
+    "labels": ["Muqaddimah"],
+    "runner_up": null,
+    "reason": "the work itself"
+  },
+  "1438|Pachacuti builds the Inca Empire": {
+    "status": "confident",
+    "picks": ["Q28573"],
+    "labels": ["Inca Empire"],
+    "runner_up": null,
+    "reason": "the empire; inception 1438"
+  },
+  "1450|Gutenberg's printing press": {
+    "status": "check",
+    "picks": ["Q144334"],
+    "labels": ["printing press"],
+    "runner_up": "Q124274986",
+    "reason": "the printing press in general"
+  },
+  "1464|Sunni Ali builds the Songhai Empire": {
+    "status": "confident",
+    "picks": ["Q202687"],
+    "labels": ["Songhai Empire"],
+    "runner_up": null,
+    "reason": "the empire; inception 1464"
+  },
+  "1492|Fall of Granada": {
+    "status": "check",
+    "picks": ["Q1552718"],
+    "labels": ["Granada War"],
+    "runner_up": null,
+    "reason": "the whole Granada War (1482–1492); \"Fall of Granada\" leads there"
+  },
+  "1492|Columbus reaches the Americas": {
+    "status": "confident",
+    "picks": ["Q18578423"],
+    "labels": ["voyages by Christopher Columbus"],
+    "runner_up": null,
+    "reason": "the voyages; from 1492"
+  },
+  "1498|Vasco da Gama reaches India": {
+    "status": "confident",
+    "picks": ["Q951383"],
+    "labels": ["The Portuguese discovery of the sea route to India"],
+    "runner_up": null,
+    "reason": "the discovery of the sea route; 1498"
+  },
+  "1517|Ottomans take Egypt": {
+    "status": "confident",
+    "picks": ["Q4338038"],
+    "labels": ["Ottoman–Mamluk War of 1516–17"],
+    "runner_up": null,
+    "reason": "the war; 1516–1517"
+  },
+  "1519|Magellan-Elcano circumnavigation begins": {
+    "status": "confident",
+    "picks": ["Q1225170"],
+    "labels": ["Magellan-Elcano expedition"],
+    "runner_up": null,
+    "reason": "the expedition; 1519–1522"
+  },
+  "1526|Battles of Panipat and Mohacs": {
+    "status": "confident",
+    "picks": ["Q605321", "Q178510"],
+    "labels": ["Battle of Panipat", "Battle of Mohács"],
+    "runner_up": null,
+    "reason": "the two battles, one item each"
+  },
+  "1533|Fall of the Inca Empire": {
+    "status": "confident",
+    "picks": ["Q636771"],
+    "labels": ["Spanish conquest of the Inca Empire"],
+    "runner_up": null,
+    "reason": "the conquest; 1532–1572"
+  },
+  "1543|Copernicus' On the Revolutions": {
+    "status": "confident",
+    "picks": ["Q845981"],
+    "labels": ["De revolutionibus orbium coelestium"],
+    "runner_up": null,
+    "reason": "the book; 1543"
+  },
+  "1556|Akbar becomes Mughal emperor": {
+    "status": "check",
+    "picks": ["Q8597"],
+    "labels": ["Akbar"],
+    "runner_up": null,
+    "reason": "the person; no item for his accession"
+  },
+  "1557|Suleymaniye Mosque (Sinan)": {
+    "status": "confident",
+    "picks": ["Q178643"],
+    "labels": ["Süleymaniye Mosque"],
+    "runner_up": null,
+    "reason": "the mosque"
+  },
+  "1607|Jamestown founded": {
+    "status": "confident",
+    "picks": ["Q323813"],
+    "labels": ["Jamestown"],
+    "runner_up": null,
+    "reason": "the settlement; 1607"
+  },
+  "1610|Galileo's telescope discoveries": {
+    "status": "confident",
+    "picks": ["Q1457297"],
+    "labels": ["Sidereus Nuncius"],
+    "runner_up": null,
+    "reason": "Sidereus Nuncius; 1610"
+  },
+  "1632|Taj Mahal begun": {
+    "status": "confident",
+    "picks": ["Q9141"],
+    "labels": ["Taj Mahal"],
+    "runner_up": null,
+    "reason": "the mausoleum; 1631"
+  },
+  "1644|Qing dynasty takes Beijing": {
+    "status": "check",
+    "picks": ["Q3427966"],
+    "labels": ["transition from Ming to Qing"],
+    "runner_up": null,
+    "reason": "the whole Ming–Qing transition (1616–1683)"
+  },
+  "1683|Siege of Vienna": {
+    "status": "confident",
+    "picks": ["Q200855"],
+    "labels": ["Battle of Vienna"],
+    "runner_up": null,
+    "reason": "the Battle of Vienna; 1683"
+  },
+  "1687|Newton's Principia": {
+    "status": "confident",
+    "picks": ["Q205921"],
+    "labels": ["Philosophiæ Naturalis Principia Mathematica"],
+    "runner_up": null,
+    "reason": "the book; 1687"
+  },
+  "1697|Last Maya kingdom (Nojpeten) falls": {
+    "status": "confident",
+    "picks": ["Q7573336"],
+    "labels": ["Spanish conquest of Petén metides"],
+    "runner_up": null,
+    "reason": "the conquest of Petén; to 1697"
+  },
+  "1739|Nader Shah sacks Delhi": {
+    "status": "confident",
+    "picks": ["Q6957844"],
+    "labels": ["Nadir Shah's invasion of India"],
+    "runner_up": null,
+    "reason": "the invasion; 1738–1740"
+  },
+  "1744|Diriyah alliance (first Saudi state)": {
+    "status": "confident",
+    "picks": ["Q146871"],
+    "labels": ["First Saudi State"],
+    "runner_up": null,
+    "reason": "the First Saudi State; from 1744"
+  },
+  "1751|Diderot's Encyclopedie": {
+    "status": "confident",
+    "picks": ["Q447"],
+    "labels": ["Encyclopédie"],
+    "runner_up": null,
+    "reason": "the Encyclopédie; from 1751"
+  },
+  "1756|Seven Years' War": {
+    "status": "confident",
+    "picks": ["Q33143"],
+    "labels": ["Seven Years' War"],
+    "runner_up": null,
+    "reason": "the war; 1756–1763"
+  },
+  "1769|Watt's steam engine": {
+    "status": "confident",
+    "picks": ["Q3099902"],
+    "labels": ["Watt steam engine"],
+    "runner_up": null,
+    "reason": "the engine itself (Wikidata 1776)"
+  },
+  "1770|Cook reaches eastern Australia": {
+    "status": "confident",
+    "picks": ["Q3178839"],
+    "labels": ["first voyage of James Cook"],
+    "runner_up": null,
+    "reason": "Cook's first voyage; 1768–1771"
+  },
+  "1776|Smith's Wealth of Nations": {
+    "status": "confident",
+    "picks": ["Q233562"],
+    "labels": ["The Wealth of Nations"],
+    "runner_up": null,
+    "reason": "the book; 1776"
+  },
+  "1788|First Fleet: British colony at Sydney": {
+    "status": "confident",
+    "picks": ["Q1419429"],
+    "labels": ["First Fleet"],
+    "runner_up": null,
+    "reason": "the First Fleet"
+  },
+  "1798|Napoleon invades Egypt": {
+    "status": "confident",
+    "picks": ["Q253684"],
+    "labels": ["French invasion of Egypt and Syria"],
+    "runner_up": null,
+    "reason": "the campaign; 1798–1801"
+  },
+  "1805|Muhammad Ali rules Egypt": {
+    "status": "check",
+    "picks": ["Q182781"],
+    "labels": ["Muhammad Ali"],
+    "runner_up": null,
+    "reason": "the person; no item for his rule from 1805"
+  },
+  "1834|Slavery abolished in the British Empire": {
+    "status": "confident",
+    "picks": ["Q487420"],
+    "labels": ["Slavery Abolition Act 1833"],
+    "runner_up": null,
+    "reason": "the Act; passed 1833, in force 1834"
+  },
+  "1839|Opium War": {
+    "status": "confident",
+    "picks": ["Q191282"],
+    "labels": ["First Opium War"],
+    "runner_up": null,
+    "reason": "the First Opium War; 1839–1842"
+  },
+  "1848|Revolutions of 1848": {
+    "status": "confident",
+    "picks": ["Q3588"],
+    "labels": ["European Revolutions of 1848"],
+    "runner_up": null,
+    "reason": "the revolutions; 1848–1849"
+  },
+  "1857|Indian Rebellion": {
+    "status": "confident",
+    "picks": ["Q129864"],
+    "labels": ["Indian Mutiny of 1857"],
+    "runner_up": null,
+    "reason": "the rebellion; 1857–1858"
+  },
+  "1859|Darwin's On the Origin of Species": {
+    "status": "confident",
+    "picks": ["Q20124"],
+    "labels": ["On the Origin of Species"],
+    "runner_up": null,
+    "reason": "the book; 1859"
+  },
+  "1861|Italian unification": {
+    "status": "confident",
+    "picks": ["Q51122"],
+    "labels": ["Unification of Italy"],
+    "runner_up": null,
+    "reason": "the unification; to 1871"
+  },
+  "1869|Suez Canal opens": {
+    "status": "confident",
+    "picks": ["Q899"],
+    "labels": ["Suez Canal"],
+    "runner_up": null,
+    "reason": "the canal itself"
+  },
+  "1876|Telephone invented": {
+    "status": "confident",
+    "picks": ["Q13443401"],
+    "labels": ["invention of telephone"],
+    "runner_up": null,
+    "reason": "the invention of the telephone"
+  },
+  "1901|Federation of Australia": {
+    "status": "confident",
+    "picks": ["Q3310872"],
+    "labels": ["Federation of Australia"],
+    "runner_up": null,
+    "reason": "the federation itself"
+  },
+  "1903|First powered flight": {
+    "status": "confident",
+    "picks": ["Q688605"],
+    "labels": ["Flyer I"],
+    "runner_up": null,
+    "reason": "the Wright Flyer; 1903"
+  },
+  "1914|World War I begins": {
+    "status": "confident",
+    "picks": ["Q361"],
+    "labels": ["World War I"],
+    "runner_up": null,
+    "reason": "the war; 1914–1918"
+  },
+  "1932|Kingdom of Saudi Arabia proclaimed": {
+    "status": "confident",
+    "picks": ["Q251600"],
+    "labels": ["Unification of Saudi Arabia"],
+    "runner_up": null,
+    "reason": "the unification; to 1932"
+  },
+  "1939|World War II begins": {
+    "status": "confident",
+    "picks": ["Q362"],
+    "labels": ["World War II"],
+    "runner_up": null,
+    "reason": "the war; 1939–1945"
+  },
+  "1945|United Nations founded": {
+    "status": "confident",
+    "picks": ["Q1065"],
+    "labels": ["United Nations"],
+    "runner_up": null,
+    "reason": "the organization; 1945"
+  },
+  "1948|Creation of Israel and the Nakba": {
+    "status": "confident",
+    "picks": ["Q223732", "Q3266633"],
+    "labels": ["Declaration of the Establishment of the State of Israel", "Nakba"],
+    "runner_up": null,
+    "reason": "the declaration and the Nakba, one item each (sensitive)"
+  },
+  "1957|Sputnik launched": {
+    "status": "confident",
+    "picks": ["Q80811"],
+    "labels": ["Sputnik 1"],
+    "runner_up": null,
+    "reason": "the satellite"
+  },
+  "1960|Year of Africa: 17 countries independent": {
+    "status": "confident",
+    "picks": ["Q387647"],
+    "labels": ["Year of Africa"],
+    "runner_up": null,
+    "reason": "the Year of Africa; 1960"
+  },
+  "1969|Moon landing": {
+    "status": "confident",
+    "picks": ["Q43653"],
+    "labels": ["Apollo 11"],
+    "runner_up": null,
+    "reason": "Apollo 11"
+  },
+  "1973|Oil crisis": {
+    "status": "confident",
+    "picks": ["Q316817"],
+    "labels": ["1973 oil crisis"],
+    "runner_up": null,
+    "reason": "the 1973 oil crisis"
+  },
+  "1991|Soviet Union dissolves": {
+    "status": "confident",
+    "picks": ["Q5167679"],
+    "labels": ["dissolution of the Soviet Union"],
+    "runner_up": null,
+    "reason": "the dissolution; 1991"
+  },
+  "1991|World Wide Web": {
+    "status": "confident",
+    "picks": ["Q466"],
+    "labels": ["World Wide Web"],
+    "runner_up": null,
+    "reason": "the Web itself"
+  },
+  "1994|End of apartheid in South Africa": {
+    "status": "check",
+    "picks": ["Q957012"],
+    "labels": ["1994 South African general election"],
+    "runner_up": "Q3346991",
+    "reason": "the 1994 election, not the end of apartheid as a process"
+  },
+  "2003|Human Genome Project completed": {
+    "status": "confident",
+    "picks": ["Q192446"],
+    "labels": ["Human Genome Project"],
+    "runner_up": null,
+    "reason": "the project; 1990–2003"
+  },
+  "2007|Smartphone era begins": {
+    "status": "check",
+    "picks": ["Q621427"],
+    "labels": ["iPhone"],
+    "runner_up": null,
+    "reason": "the first iPhone, standing for the smartphone era"
+  },
+  "2008|Global financial crisis": {
+    "status": "confident",
+    "picks": ["Q896666"],
+    "labels": ["2007–2008 financial crisis"],
+    "runner_up": null,
+    "reason": "the 2007–2008 financial crisis"
+  },
+  "2022|Russian invasion of Ukraine": {
+    "status": "confident",
+    "picks": ["Q110999040"],
+    "labels": ["full-scale Russo-Ukrainian war"],
+    "runner_up": null,
+    "reason": "the full-scale invasion; 2022"
+  },
+  "2022|generative AI goes mainstream": {
+    "status": "check",
+    "picks": ["Q117246174"],
+    "labels": ["generative artificial intelligence"],
+    "runner_up": null,
+    "reason": "generative AI as a topic, not 2022"
+  }
+}

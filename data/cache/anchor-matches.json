@@ -1,0 +1,8468 @@
+[
+ {
+  "year": -5000,
+  "title": "Ubaid temple building at Eridu",
+  "region": "Mesopotamia",
+  "flags": "dev",
+  "key": "-5000|Ubaid temple building at Eridu",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -5000,
+  "title": "Rice farming at Hemudu (Yangtze)",
+  "region": "China",
+  "flags": "dev",
+  "key": "-5000|Rice farming at Hemudu (Yangtze)",
+  "status": "picked",
+  "qid": "Q948642",
+  "candidates": [
+   {
+    "qid": "Q130772064",
+    "label": "Pollen evidence to interpret the history of rice farming at the Hemudu site on the Ningshao coast, eastern China",
+    "description": "scientific article published in 2016",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -4500,
+  "title": "Megalithic monuments of Carnac (Brittany)",
+  "region": "Europe",
+  "flags": "dev",
+  "key": "-4500|Megalithic monuments of Carnac (Brittany)",
+  "status": "picked",
+  "qid": "Q833850",
+  "candidates": []
+ },
+ {
+  "year": -4400,
+  "title": "Badarian culture in Upper Egypt",
+  "region": "Egypt",
+  "flags": "dev",
+  "key": "-4400|Badarian culture in Upper Egypt",
+  "status": "clear",
+  "qid": "Q798844",
+  "candidates": [
+   {
+    "qid": "Q798844",
+    "label": "Badari culture",
+    "description": "culture in Upper Egypt during the Predynastic Era",
+    "sitelinks": 35,
+    "years": [
+     -4400,
+     -3800
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -4000,
+  "title": "Uruk period begins: first cities in Sumer",
+  "region": "Mesopotamia",
+  "flags": "dev",
+  "key": "-4000|Uruk period begins: first cities in Sumer",
+  "status": "picked",
+  "qid": "Q731494",
+  "candidates": []
+ },
+ {
+  "year": -3500,
+  "title": "Earliest wheeled vehicles appear",
+  "region": "Near East/Europe",
+  "flags": "dev",
+  "key": "-3500|Earliest wheeled vehicles appear",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -3300,
+  "title": "Otzi the Iceman dies in the Alps",
+  "region": "Europe",
+  "flags": "",
+  "key": "-3300|Otzi the Iceman dies in the Alps",
+  "status": "picked",
+  "qid": "Q171291",
+  "candidates": []
+ },
+ {
+  "year": -3300,
+  "title": "Early Harappan towns in the Indus valley",
+  "region": "South Asia",
+  "flags": "dev",
+  "key": "-3300|Early Harappan towns in the Indus valley",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -3200,
+  "title": "Proto-cuneiform writing at Uruk",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-3200|Proto-cuneiform writing at Uruk",
+  "status": "clear",
+  "qid": "Q1650699",
+  "candidates": [
+   {
+    "qid": "Q1650699",
+    "label": "Proto-cuneiform",
+    "description": "early writing system of the ancient Near East",
+    "sitelinks": 6,
+    "years": [
+     -2000,
+     -3500
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q112510928",
+    "label": "Uruk: Early Administration Practices and the Development of Proto-Cuneiform Writing",
+    "description": "scholarly article publushed in 2016",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -3100,
+  "title": "Unification of Egypt (Narmer)",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-3100|Unification of Egypt (Narmer)",
+  "status": "picked",
+  "qid": "Q187979",
+  "candidates": [
+   {
+    "qid": "Q136913886",
+    "label": "Unification of Egypt and Sudan",
+    "description": "political idea",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -3000,
+  "title": "Stonehenge first phase",
+  "region": "Europe",
+  "flags": "",
+  "key": "-3000|Stonehenge first phase",
+  "status": "picked",
+  "qid": "Q39671",
+  "candidates": []
+ },
+ {
+  "year": -3000,
+  "title": "Caral-Supe cities in Peru",
+  "region": "Americas",
+  "flags": "dev",
+  "key": "-3000|Caral-Supe cities in Peru",
+  "status": "picked",
+  "qid": "Q153836",
+  "candidates": []
+ },
+ {
+  "year": -2900,
+  "title": "Early Dynastic Sumerian city-states",
+  "region": "Mesopotamia",
+  "flags": "dev",
+  "key": "-2900|Early Dynastic Sumerian city-states",
+  "status": "picked",
+  "qid": "Q716742",
+  "candidates": []
+ },
+ {
+  "year": -2600,
+  "title": "Mohenjo-daro and Harappa flourish",
+  "region": "South Asia",
+  "flags": "dev",
+  "key": "-2600|Mohenjo-daro and Harappa flourish",
+  "status": "picked",
+  "qid": [
+   "Q5725",
+   "Q185562"
+  ],
+  "candidates": []
+ },
+ {
+  "year": -2600,
+  "title": "Royal Cemetery of Ur",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-2600|Royal Cemetery of Ur",
+  "status": "picked",
+  "qid": "Q1796355",
+  "candidates": [
+   {
+    "qid": "Q60027747",
+    "label": "PG 1237, Royal Cemetery of Ur: Patterns in Death",
+    "description": "scientific article published on 20 September 2011",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q60026688",
+    "label": "Of Priestesses, Princes and Poor Relations: The Dead in the Royal Cemetery of Ur",
+    "description": "scientific article published in October 1991",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1796355",
+    "label": "Royal Cemetery at Ur",
+    "description": "archaeological place in the current province of Dhi Qar, in southern Iraq",
+    "sitelinks": 16,
+    "years": [
+     -3000,
+     -500
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -2560,
+  "title": "Great Pyramid of Giza (Khufu)",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-2560|Great Pyramid of Giza (Khufu)",
+  "status": "clear",
+  "qid": "Q37200",
+  "candidates": [
+   {
+    "qid": "Q37200",
+    "label": "Great Pyramid of Giza",
+    "description": "oldest and largest of the three pyramids in the Giza Necropolis; one of the seven ancient wonders of the world",
+    "sitelinks": 127,
+    "years": [
+     -2560
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -2334,
+  "title": "Sargon of Akkad founds the first empire",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-2334|Sargon of Akkad founds the first empire",
+  "status": "picked",
+  "qid": "Q4461035",
+  "candidates": []
+ },
+ {
+  "year": -2100,
+  "title": "Ziggurat of Ur (Ur-Nammu) and Ur III state",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-2100|Ziggurat of Ur (Ur-Nammu) and Ur III state",
+  "status": "picked",
+  "qid": [
+   "Q202927",
+   "Q723587"
+  ],
+  "candidates": []
+ },
+ {
+  "year": -2100,
+  "title": "Earliest Gilgamesh poems written",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-2100|Earliest Gilgamesh poems written",
+  "status": "picked",
+  "qid": "Q8272",
+  "candidates": []
+ },
+ {
+  "year": -1900,
+  "title": "Minoan palaces at Knossos",
+  "region": "Europe",
+  "flags": "",
+  "key": "-1900|Minoan palaces at Knossos",
+  "status": "picked",
+  "qid": "Q173527",
+  "candidates": []
+ },
+ {
+  "year": -1900,
+  "title": "Erlitou culture (link to Xia disputed)",
+  "region": "China",
+  "flags": "",
+  "key": "-1900|Erlitou culture (link to Xia disputed)",
+  "status": "clear",
+  "qid": "Q1051663",
+  "candidates": [
+   {
+    "qid": "Q1051663",
+    "label": "Erlitou culture",
+    "description": "Bronze age culture found in the Yellow River valley",
+    "sitelinks": 31,
+    "years": [
+     -2000,
+     -1500
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -1792,
+  "title": "Hammurabi becomes king of Babylon",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-1792|Hammurabi becomes king of Babylon",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q36359",
+    "label": "Hammurabi",
+    "description": "sixth king of Babylon (r. 1792–1750 BCE)",
+    "sitelinks": 127,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q371867",
+    "label": "7207 Hammurabi",
+    "description": "asteroid",
+    "sitelinks": 21,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q142972217",
+    "label": "Hammurabi",
+    "description": "episode of Taken",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -1754,
+  "title": "Code of Hammurabi",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-1754|Code of Hammurabi",
+  "status": "picked",
+  "qid": "Q93304",
+  "candidates": [
+   {
+    "qid": "Q93304",
+    "label": "Code of Hammurabi",
+    "description": "Babylonian code of law or conduct",
+    "sitelinks": 100,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -1650,
+  "title": "Hyksos rule in Lower Egypt",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-1650|Hyksos rule in Lower Egypt",
+  "status": "picked",
+  "qid": "Q728479",
+  "candidates": []
+ },
+ {
+  "year": -1600,
+  "title": "Shang dynasty founded",
+  "region": "China",
+  "flags": "",
+  "key": "-1600|Shang dynasty founded",
+  "status": "picked",
+  "qid": "Q128938",
+  "candidates": [
+   {
+    "qid": "Q118936984",
+    "label": "Research on Lives of Two Shang Yu Play Authors in Ming Dynasty Found in Genealogies",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q118486259",
+    "label": "Reconsideration of the Dating of the Founding of China’s Xia and Shang Dynasties",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -1600,
+  "title": "Thera (Santorini) eruption",
+  "region": "Europe",
+  "flags": "",
+  "key": "-1600|Thera (Santorini) eruption",
+  "status": "clear",
+  "qid": "Q1144693",
+  "candidates": [
+   {
+    "qid": "Q1144693",
+    "label": "Minoan eruption",
+    "description": "major volcanic eruption around 1600 BCE",
+    "sitelinks": 34,
+    "years": [
+     -1600
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -1550,
+  "title": "New Kingdom of Egypt begins",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-1550|New Kingdom of Egypt begins",
+  "status": "picked",
+  "qid": "Q180568",
+  "candidates": [
+   {
+    "qid": "Q180568",
+    "label": "Egyptian Empire",
+    "description": "period from 1570 to 1069 BC in Egypt",
+    "sitelinks": 74,
+    "years": [
+     -1550,
+     -1070
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -1500,
+  "title": "Ibrahim (AS) and his family (traditional range)",
+  "region": "West Asia",
+  "flags": "R",
+  "key": "-1500|Ibrahim (AS) and his family (traditional range)",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -1353,
+  "title": "Akhenaten and the Amarna period",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-1353|Akhenaten and the Amarna period",
+  "status": "clear",
+  "qid": "Q455151",
+  "candidates": [
+   {
+    "qid": "Q455151",
+    "label": "Amarna Period",
+    "description": "1358–1336 BC period of the Egyptian 18th Dynasty",
+    "sitelinks": 27,
+    "years": [
+     -1346,
+     -1336
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q96760043",
+    "label": "Akhenaten and His Family (Akhenaten, Nefertiti and their Children)",
+    "description": "House Altar depicting Akhenaten, Nefertiti and Three of their Daughters, limestone, New Kingdom, Amarna period",
+    "sitelinks": 0,
+    "years": [
+     -1353
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -1323,
+  "title": "Tutankhamun dies",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-1323|Tutankhamun dies",
+  "status": "picked",
+  "qid": "Q12154",
+  "candidates": []
+ },
+ {
+  "year": -1274,
+  "title": "Battle of Kadesh",
+  "region": "Levant",
+  "flags": "",
+  "key": "-1274|Battle of Kadesh",
+  "status": "clear",
+  "qid": "Q203729",
+  "candidates": [
+   {
+    "qid": "Q203729",
+    "label": "Battle of Kadesh",
+    "description": "battle between Egyptians and Hittites fought in 1274 BCE",
+    "sitelinks": 57,
+    "years": [
+     -1274
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q25415521",
+    "label": "Battle of Kadesh",
+    "description": "1996 historical novel by Christian Jacq",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -1259,
+  "title": "Egyptian-Hittite peace treaty",
+  "region": "Levant",
+  "flags": "",
+  "key": "-1259|Egyptian-Hittite peace treaty",
+  "status": "clear",
+  "qid": "Q253155",
+  "candidates": [
+   {
+    "qid": "Q253155",
+    "label": "Egyptian–Hittite peace treaty",
+    "description": "peace treaty concluded between Ancient Egypt and the Hittites",
+    "sitelinks": 30,
+    "years": [
+     -1259
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -1250,
+  "title": "Musa (AS) and the Exodus (traditional range)",
+  "region": "Egypt/Sinai",
+  "flags": "R",
+  "key": "-1250|Musa (AS) and the Exodus (traditional range)",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q9190",
+    "label": "Exodus",
+    "description": "second book of the Bible",
+    "sitelinks": 153,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1195680",
+    "label": "Eliezer",
+    "description": "in the Book of Exodus, the second son of Moses",
+    "sitelinks": 9,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1233823",
+    "label": "Crossing the Red Sea",
+    "description": "episode in Exodus in which the Israelites led by Moses successfully evade the pursuing Egyptians",
+    "sitelinks": 22,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -1200,
+  "title": "Late Bronze Age collapse",
+  "region": "Mediterranean",
+  "flags": "",
+  "key": "-1200|Late Bronze Age collapse",
+  "status": "clear",
+  "qid": "Q1059758",
+  "candidates": [
+   {
+    "qid": "Q1059758",
+    "label": "Bronze Age collapse",
+    "description": "collapse of several civilizations at the end of the bronze age",
+    "sitelinks": 45,
+    "years": [
+     -1200,
+     -1150
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -1200,
+  "title": "Olmec centre at San Lorenzo",
+  "region": "Americas",
+  "flags": "",
+  "key": "-1200|Olmec centre at San Lorenzo",
+  "status": "picked",
+  "qid": "Q772613",
+  "candidates": []
+ },
+ {
+  "year": -1046,
+  "title": "Zhou conquer the Shang",
+  "region": "China",
+  "flags": "",
+  "key": "-1046|Zhou conquer the Shang",
+  "status": "picked",
+  "qid": "Q1273506",
+  "candidates": [
+   {
+    "qid": "Q120697744",
+    "label": "On the First Enfeoffment of Cai State and Its Enfeoffed Year──While referring to the Year of Shang Dynasty being conquered by the king Wuwang in Zhou dynasty",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -1000,
+  "title": "Phoenician alphabet spreads",
+  "region": "Levant",
+  "flags": "",
+  "key": "-1000|Phoenician alphabet spreads",
+  "status": "clear",
+  "qid": "Q26752",
+  "candidates": [
+   {
+    "qid": "Q26752",
+    "label": "Phoenician script",
+    "description": "abjad found in Canaanite and Aramaic inscriptions across the Mediterranean from the 11th–2nd centuries BCE",
+    "sitelinks": 94,
+    "years": [
+     -1200,
+     -150,
+     -1050
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q440608",
+    "label": "Paleo-Hebrew alphabet",
+    "description": "abjad found in Canaanite inscriptions from the region of biblical Israel and Judah used to write Hebrew, later replaced by the modern Hebrew square script",
+    "sitelinks": 29,
+    "years": [
+     135,
+     -1000
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -1000,
+  "title": "Dawud (AS) rules in Jerusalem (traditional)",
+  "region": "Levant",
+  "flags": "R",
+  "key": "-1000|Dawud (AS) rules in Jerusalem (traditional)",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -970,
+  "title": "Sulayman (AS) and the Temple (traditional)",
+  "region": "Levant",
+  "flags": "R",
+  "key": "-970|Sulayman (AS) and the Temple (traditional)",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -911,
+  "title": "Neo-Assyrian Empire rises",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-911|Neo-Assyrian Empire rises",
+  "status": "clear",
+  "qid": "Q10914393",
+  "candidates": [
+   {
+    "qid": "Q10914393",
+    "label": "Neo-Assyrian Empire",
+    "description": "historical state in Mesopotamia",
+    "sitelinks": 62,
+    "years": [
+     -911,
+     -609
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q91430659",
+    "label": "Role of climate in the rise and fall of the Neo-Assyrian Empire",
+    "description": "scientific article published on 13 November 2019",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -879,
+  "title": "Ashurnasirpal II builds Nimrud",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-879|Ashurnasirpal II builds Nimrud",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -814,
+  "title": "Carthage founded (traditional date)",
+  "region": "North Africa",
+  "flags": "",
+  "key": "-814|Carthage founded (traditional date)",
+  "status": "clear",
+  "qid": "Q6343",
+  "candidates": [
+   {
+    "qid": "Q6343",
+    "label": "Carthage",
+    "description": "historical city in Tunisia",
+    "sitelinks": 122,
+    "years": [
+     -814,
+     -146
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q27978642",
+    "label": "Dido Founding Carthage",
+    "description": "painting by Giovanni Battista Pittoni",
+    "sitelinks": 1,
+    "years": [
+     1721
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q27102003",
+    "label": "Utica",
+    "description": "ancient city traditionally considered to be the first colony founded by the Phoenicians in North Africa; important Roman colony for seven centuries after the defeat of Carthage",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -776,
+  "title": "First Olympic Games",
+  "region": "Europe",
+  "flags": "",
+  "key": "-776|First Olympic Games",
+  "status": "picked",
+  "qid": "Q188468",
+  "candidates": []
+ },
+ {
+  "year": -771,
+  "title": "Zhou move east: Spring and Autumn period",
+  "region": "China",
+  "flags": "",
+  "key": "-771|Zhou move east: Spring and Autumn period",
+  "status": "picked",
+  "qid": "Q185047",
+  "candidates": []
+ },
+ {
+  "year": -753,
+  "title": "Rome founded (traditional date)",
+  "region": "Europe",
+  "flags": "",
+  "key": "-753|Rome founded (traditional date)",
+  "status": "clear",
+  "qid": "Q220",
+  "candidates": [
+   {
+    "qid": "Q220",
+    "label": "Rome",
+    "description": "capital and largest city of Italy",
+    "sitelinks": 344,
+    "years": [
+     -753
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q6580",
+    "label": "Rome",
+    "description": "county seat of Floyd County, Georgia, United States",
+    "sitelinks": 53,
+    "years": [
+     1834
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q37571708",
+    "label": "Rome",
+    "description": "family name",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -750,
+  "title": "Homeric epics composed",
+  "region": "Europe",
+  "flags": "",
+  "key": "-750|Homeric epics composed",
+  "status": "picked",
+  "qid": [
+   "Q8275",
+   "Q35160"
+  ],
+  "candidates": []
+ },
+ {
+  "year": -744,
+  "title": "Kushite 25th dynasty rules Egypt",
+  "region": "Africa",
+  "flags": "",
+  "key": "-744|Kushite 25th dynasty rules Egypt",
+  "status": "clear",
+  "qid": "Q737648",
+  "candidates": [
+   {
+    "qid": "Q737648",
+    "label": "Twenty-fifth Dynasty of Egypt",
+    "description": "Kushite rule in Egypt during the third intermediate period",
+    "sitelinks": 43,
+    "years": [
+     -747,
+     -656
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -722,
+  "title": "Assyria conquers Samaria",
+  "region": "Levant",
+  "flags": "",
+  "key": "-722|Assyria conquers Samaria",
+  "status": "picked",
+  "qid": "Q3625264",
+  "candidates": []
+ },
+ {
+  "year": -650,
+  "title": "Library of Ashurbanipal at Nineveh",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-650|Library of Ashurbanipal at Nineveh",
+  "status": "picked",
+  "qid": "Q856544",
+  "candidates": []
+ },
+ {
+  "year": -621,
+  "title": "Draco's law code in Athens",
+  "region": "Europe",
+  "flags": "",
+  "key": "-621|Draco's law code in Athens",
+  "status": "picked",
+  "qid": "Q16980440",
+  "candidates": [
+   {
+    "qid": "Q922203",
+    "label": "code of law",
+    "description": "integrated piece of legislation that aims to exhaustively cover an area of law",
+    "sitelinks": 49,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q2759584",
+    "label": "The Law Code of Vinodol",
+    "description": "oldest law texts",
+    "sitelinks": 18,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1078151",
+    "label": "Gortyn code",
+    "description": "ancient Greek legal code and inscription in Gortyn",
+    "sitelinks": 25,
+    "years": [
+     -450
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -612,
+  "title": "Fall of Nineveh",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-612|Fall of Nineveh",
+  "status": "clear",
+  "qid": "Q612286",
+  "candidates": [
+   {
+    "qid": "Q612286",
+    "label": "Fall of Nineveh",
+    "description": "612 BC battle that saw the fall of the Assyrian capital, and the climax of the Conquest of Assyria",
+    "sitelinks": 24,
+    "years": [
+     -612
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -600,
+  "title": "First coins minted in Lydia",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "-600|First coins minted in Lydia",
+  "status": "no-match",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -587,
+  "title": "Nebuchadnezzar destroys Jerusalem",
+  "region": "Levant",
+  "flags": "",
+  "key": "-587|Nebuchadnezzar destroys Jerusalem",
+  "status": "picked",
+  "qid": "Q1290590",
+  "candidates": []
+ },
+ {
+  "year": -551,
+  "title": "Confucius born",
+  "region": "China",
+  "flags": "",
+  "key": "-551|Confucius born",
+  "status": "picked",
+  "qid": "Q4604",
+  "candidates": [
+   {
+    "qid": "Q840352",
+    "label": "Ran Qiu",
+    "description": "Leading disciple of Confucius (born 522 BC)",
+    "sitelinks": 9,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q857146",
+    "label": "Ran Geng",
+    "description": "a prominent disciple of Confucius (born 544 BC)",
+    "sitelinks": 9,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q11091584",
+    "label": "Zeng Dian",
+    "description": "Disciple of Confucius (born 546 BC)",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -550,
+  "title": "Cyrus founds the Achaemenid Empire",
+  "region": "Persia",
+  "flags": "",
+  "key": "-550|Cyrus founds the Achaemenid Empire",
+  "status": "picked",
+  "qid": "Q389688",
+  "candidates": []
+ },
+ {
+  "year": -539,
+  "title": "Cyrus takes Babylon",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-539|Cyrus takes Babylon",
+  "status": "picked",
+  "qid": "Q28169617",
+  "candidates": []
+ },
+ {
+  "year": -522,
+  "title": "Darius I becomes king",
+  "region": "Persia",
+  "flags": "",
+  "key": "-522|Darius I becomes king",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -518,
+  "title": "Persepolis begun",
+  "region": "Persia",
+  "flags": "",
+  "key": "-518|Persepolis begun",
+  "status": "picked",
+  "qid": "Q129072",
+  "candidates": []
+ },
+ {
+  "year": -509,
+  "title": "Roman Republic founded",
+  "region": "Europe",
+  "flags": "",
+  "key": "-509|Roman Republic founded",
+  "status": "picked",
+  "qid": "Q17167",
+  "candidates": [
+   {
+    "qid": "Q55899609",
+    "label": "Roman Population, Territory, Tribe, City, and Army Size from the Republic's Founding to the Veientane War, 509 B.C.-400 B.C",
+    "description": "scholarly article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -508,
+  "title": "Cleisthenes' reforms in Athens",
+  "region": "Europe",
+  "flags": "",
+  "key": "-508|Cleisthenes' reforms in Athens",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q207634",
+    "label": "Cleisthenes",
+    "description": "late 6th century Athenian politician and reformer",
+    "sitelinks": 61,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -500,
+  "title": "Life of the Buddha (dates debated)",
+  "region": "South Asia",
+  "flags": "",
+  "key": "-500|Life of the Buddha (dates debated)",
+  "status": "picked",
+  "qid": "Q9441",
+  "candidates": [
+   {
+    "qid": "Q2280431",
+    "label": "Buddhacharita",
+    "description": "Sanskrit Buddhist epic describing the life of the Buddha",
+    "sitelinks": 25,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q28808951",
+    "label": "Life of the Buddha",
+    "description": "Tibetan painting in the Rubin Museum of Art",
+    "sitelinks": 0,
+    "years": [
+     1350
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q65434167",
+    "label": "life of Gautama Buddha",
+    "description": null,
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -490,
+  "title": "Battle of Marathon",
+  "region": "Europe",
+  "flags": "",
+  "key": "-490|Battle of Marathon",
+  "status": "picked",
+  "qid": "Q31900",
+  "candidates": [
+   {
+    "qid": "Q31900",
+    "label": "Battle of Marathon",
+    "description": "490 BCE battle in the Greco-Persian wars",
+    "sitelinks": 76,
+    "years": [
+     -490,
+     -490,
+     -490
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q12877559",
+    "label": "Battle of Marathon",
+    "description": "painting by Polygnotus of Thasos",
+    "sitelinks": 1,
+    "years": [
+     -450
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q111911292",
+    "label": "Battle of Marathon 1824 CE",
+    "description": "1824 battle in Greek war of independence",
+    "sitelinks": 2,
+    "years": [
+     1824
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -480,
+  "title": "Thermopylae and Salamis",
+  "region": "Europe",
+  "flags": "",
+  "key": "-480|Thermopylae and Salamis",
+  "status": "picked",
+  "qid": [
+   "Q131969",
+   "Q178850"
+  ],
+  "candidates": []
+ },
+ {
+  "year": -475,
+  "title": "Warring States period begins",
+  "region": "China",
+  "flags": "",
+  "key": "-475|Warring States period begins",
+  "status": "picked",
+  "qid": "Q185063",
+  "candidates": []
+ },
+ {
+  "year": -447,
+  "title": "Parthenon built",
+  "region": "Europe",
+  "flags": "",
+  "key": "-447|Parthenon built",
+  "status": "picked",
+  "qid": "Q10288",
+  "candidates": [
+   {
+    "qid": "Q111632444",
+    "label": "Parthenon mosque",
+    "description": "Ottoman mosque built inside the Parthenon of Athens",
+    "sitelinks": 8,
+    "years": [
+     1454
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q84254570",
+    "label": "Parthenon TS",
+    "description": "ship built in 2016",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q122709335",
+    "label": "Parthenon",
+    "description": "ship built in 1974",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -431,
+  "title": "Peloponnesian War begins",
+  "region": "Europe",
+  "flags": "",
+  "key": "-431|Peloponnesian War begins",
+  "status": "picked",
+  "qid": "Q33745",
+  "candidates": [
+   {
+    "qid": "Q58546129",
+    "label": "A Review of “Song of Wrath: The Peloponnesian War Begins”",
+    "description": "article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -430,
+  "title": "Herodotus' Histories",
+  "region": "Europe",
+  "flags": "",
+  "key": "-430|Herodotus' Histories",
+  "status": "picked",
+  "qid": "Q746583",
+  "candidates": [
+   {
+    "qid": "Q128937906",
+    "label": "Herodotus’ Histories as Travel Writing and Geographical Description",
+    "description": "scholarly article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -399,
+  "title": "Socrates executed",
+  "region": "Europe",
+  "flags": "",
+  "key": "-399|Socrates executed",
+  "status": "picked",
+  "qid": "Q3110066",
+  "candidates": []
+ },
+ {
+  "year": -387,
+  "title": "Plato founds the Academy",
+  "region": "Europe",
+  "flags": "",
+  "key": "-387|Plato founds the Academy",
+  "status": "picked",
+  "qid": "Q193093",
+  "candidates": []
+ },
+ {
+  "year": -338,
+  "title": "Battle of Chaeronea",
+  "region": "Europe",
+  "flags": "",
+  "key": "-338|Battle of Chaeronea",
+  "status": "clear",
+  "qid": "Q200716",
+  "candidates": [
+   {
+    "qid": "Q200716",
+    "label": "Battle of Chaeronea",
+    "description": "338 BCE battle during the expansion of Macedonia under Philip II",
+    "sitelinks": 52,
+    "years": [
+     -338
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q233352",
+    "label": "Battle of Chaeronea",
+    "description": "battle in 86 BCE",
+    "sitelinks": 23,
+    "years": [
+     -86
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q3636387",
+    "label": "Battle of Chaeronea",
+    "description": "87 BCE battle",
+    "sitelinks": 3,
+    "years": [
+     -87
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -331,
+  "title": "Battle of Gaugamela",
+  "region": "West Asia/Egypt",
+  "flags": "",
+  "key": "-331|Battle of Gaugamela",
+  "status": "clear",
+  "qid": "Q179670",
+  "candidates": [
+   {
+    "qid": "Q179670",
+    "label": "Battle of Gaugamela",
+    "description": "decisive battle of Alexander the Great's invasion of the Persian Achaemenid Empire",
+    "sitelinks": 64,
+    "years": [
+     -331
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -331,
+  "title": "Alexandria founded",
+  "region": "West Asia/Egypt",
+  "flags": "",
+  "key": "-331|Alexandria founded",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q2280882",
+    "label": "Alexandria Eschate",
+    "description": "city founded by Alexander the Great, at the south-western end of the Fergana Valley (modern Tajikistan) in August 329 BCE",
+    "sitelinks": 22,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1244206",
+    "label": "Ancient Alexandria",
+    "description": "ancient coastal city in Egypt founded by Alexander the Great",
+    "sitelinks": 6,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q11904922",
+    "label": "Alexandria in Orietai",
+    "description": "one of the seventy-plus cities founded or renamed by Alexander the Great",
+    "sitelinks": 6,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -323,
+  "title": "Alexander dies in Babylon",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "-323|Alexander dies in Babylon",
+  "status": "picked",
+  "qid": "Q5247391",
+  "candidates": [
+   {
+    "qid": "Q47424263",
+    "label": null,
+    "description": "theatrical production of Schauspielhaus Zurich during the season 1953-1954",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -321,
+  "title": "Chandragupta founds the Maurya Empire",
+  "region": "South Asia",
+  "flags": "",
+  "key": "-321|Chandragupta founds the Maurya Empire",
+  "status": "picked",
+  "qid": "Q62943",
+  "candidates": []
+ },
+ {
+  "year": -305,
+  "title": "Ptolemaic kingdom of Egypt",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-305|Ptolemaic kingdom of Egypt",
+  "status": "clear",
+  "qid": "Q2320005",
+  "candidates": [
+   {
+    "qid": "Q2320005",
+    "label": "Ptolemaic Kingdom",
+    "description": "period from 305 to 30 BC in ancient Egypt",
+    "sitelinks": 59,
+    "years": [
+     -305,
+     -30
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q635",
+    "label": "Cleopatra",
+    "description": "Queen of Ptolemaic Kingdom of Egypt from 51 to 30 BCE",
+    "sitelinks": 175,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q3732955",
+    "label": "Ptolemaic army",
+    "description": "army of the Egyptian Ptolemaic Kingdom",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -300,
+  "title": "Euclid's Elements",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-300|Euclid's Elements",
+  "status": "clear",
+  "qid": "Q172891",
+  "candidates": [
+   {
+    "qid": "Q172891",
+    "label": "Elements",
+    "description": "mathematical treatise by Euclid",
+    "sitelinks": 94,
+    "years": [
+     -300
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q87280593",
+    "label": "Euclid's Elements",
+    "description": "episode of In Our Time",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q140192406",
+    "label": "Euclidis Elementa",
+    "description": "work by Adelard of Bath",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -268,
+  "title": "Ashoka becomes emperor",
+  "region": "South Asia",
+  "flags": "",
+  "key": "-268|Ashoka becomes emperor",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q85060",
+    "label": "Ashoka",
+    "description": "non-profit organization",
+    "sitelinks": 16,
+    "years": [
+     1980
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q8589",
+    "label": "Ashoka",
+    "description": "Mauryan emperor from 268 to 232 BCE",
+    "sitelinks": 181,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1196605",
+    "label": "Ashoka Chakra",
+    "description": "India's highest peacetime military decoration",
+    "sitelinks": 20,
+    "years": [
+     1952
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -264,
+  "title": "First Punic War begins",
+  "region": "Mediterranean",
+  "flags": "",
+  "key": "-264|First Punic War begins",
+  "status": "clear",
+  "qid": "Q6286",
+  "candidates": [
+   {
+    "qid": "Q6286",
+    "label": "First Punic War",
+    "description": "First War between Rome and Carthage",
+    "sitelinks": 64,
+    "years": [
+     -264,
+     -241
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -247,
+  "title": "Parthian Empire founded",
+  "region": "Persia",
+  "flags": "",
+  "key": "-247|Parthian Empire founded",
+  "status": "clear",
+  "qid": "Q1986139",
+  "candidates": [
+   {
+    "qid": "Q1986139",
+    "label": "Parthian Empire",
+    "description": "second ancient Iranian Empire (247 BC–224 AD)",
+    "sitelinks": 99,
+    "years": [
+     -247,
+     224
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -240,
+  "title": "Eratosthenes measures the Earth",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-240|Eratosthenes measures the Earth",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -221,
+  "title": "Qin unifies China",
+  "region": "China",
+  "flags": "",
+  "key": "-221|Qin unifies China",
+  "status": "picked",
+  "qid": "Q2986801",
+  "candidates": [
+   {
+    "qid": "Q3110592",
+    "label": "written Chinese language",
+    "description": "overview of writing varieties of Chinese, unified in Qin dynasty",
+    "sitelinks": 21,
+    "years": [
+     -221
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q7192",
+    "label": "Qin Shi Huang",
+    "description": "first emperor of Qin Dynasty",
+    "sitelinks": 201,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q34354322",
+    "label": "Development of a unified web-based national HIV/AIDS information system in China",
+    "description": "scientific article published on December 1, 2010",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -218,
+  "title": "Hannibal crosses the Alps",
+  "region": "Europe",
+  "flags": "",
+  "key": "-218|Hannibal crosses the Alps",
+  "status": "picked",
+  "qid": "Q1337302",
+  "candidates": [
+   {
+    "qid": "Q56053290",
+    "label": "Hannibal crosses the Alps. By Cecil Torr, M.A. Cambridge: at the University Press, 1924. pp. viii + 40. 2s. 6d. net",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q56086713",
+    "label": "Hannibal Crosses the Alps. By Cecil Torr, M.A. Second edition with a Counter-blast against Critics. Cambridge: at the University Press, 1925. Pp. viii + 64. 3s. 6d. net",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -210,
+  "title": "Qin Shi Huang dies: Terracotta Army",
+  "region": "China",
+  "flags": "",
+  "key": "-210|Qin Shi Huang dies: Terracotta Army",
+  "status": "picked",
+  "qid": "Q47672",
+  "candidates": []
+ },
+ {
+  "year": -202,
+  "title": "Han dynasty founded",
+  "region": "China",
+  "flags": "",
+  "key": "-202|Han dynasty founded",
+  "status": "picked",
+  "qid": "Q7209",
+  "candidates": [
+   {
+    "qid": "Q7210",
+    "label": "Emperor Gaozu of Han",
+    "description": "founding emperor of the Han dynasty (256–195 BC)",
+    "sitelinks": 72,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q7250",
+    "label": "Wang Mang",
+    "description": "Han dynasty official and founding Emperor of the Xin Dynasty (c.45 BC-23 AD)",
+    "sitelinks": 51,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q708360",
+    "label": "Liu Yin",
+    "description": "Chinese general who founded and ruled the Southern Han Kingdom during China's 10th-century Five Dynasties and Ten Kingdoms Period",
+    "sitelinks": 7,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -196,
+  "title": "Rosetta Stone decree",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-196|Rosetta Stone decree",
+  "status": "picked",
+  "qid": "Q7368696",
+  "candidates": [
+   {
+    "qid": "Q7368696",
+    "label": "Rosetta Stone decree",
+    "description": "decree passed by a council of priests, inscribed on the Rosetta Stone",
+    "sitelinks": 7,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -167,
+  "title": "Maccabean revolt",
+  "region": "Levant",
+  "flags": "",
+  "key": "-167|Maccabean revolt",
+  "status": "clear",
+  "qid": "Q7930888",
+  "candidates": [
+   {
+    "qid": "Q7930888",
+    "label": "Maccabean Revolt",
+    "description": "Jewish rebellion against the Seleucid Empire in the 2nd century BCE",
+    "sitelinks": 43,
+    "years": [
+     -167,
+     -160
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q132147956",
+    "label": "Maccabean Revolt",
+    "description": "fresco in the Abbazia di Pomposa Museum, Codigoro, Italy, by Andrea da Bologna, around 1350-1400",
+    "sitelinks": 1,
+    "years": [
+     1350
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -146,
+  "title": "Rome destroys Carthage and Corinth",
+  "region": "Mediterranean",
+  "flags": "",
+  "key": "-146|Rome destroys Carthage and Corinth",
+  "status": "picked",
+  "qid": [
+   "Q6334",
+   "Q587983"
+  ],
+  "candidates": []
+ },
+ {
+  "year": -138,
+  "title": "Zhang Qian's mission opens the Silk Road",
+  "region": "Central Asia",
+  "flags": "",
+  "key": "-138|Zhang Qian's mission opens the Silk Road",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": -133,
+  "title": "Gracchi reforms in Rome",
+  "region": "Europe",
+  "flags": "",
+  "key": "-133|Gracchi reforms in Rome",
+  "status": "picked",
+  "qid": "Q1541018",
+  "candidates": [
+   {
+    "qid": "Q1541018",
+    "label": "Gracchian reforms",
+    "description": "land reforms in Ancient Rome by, amongst others, the Gracchi in the 2nd century BCE",
+    "sitelinks": 6,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -94,
+  "title": "Sima Qian's Records of the Grand Historian",
+  "region": "China",
+  "flags": "",
+  "key": "-94|Sima Qian's Records of the Grand Historian",
+  "status": "clear",
+  "qid": "Q272530",
+  "candidates": [
+   {
+    "qid": "Q10916201",
+    "label": "Shiji Suoyin",
+    "description": "Historical work by Sima Zhen, commenting on passages in Sima Qian's Records of the Grand Historian",
+    "sitelinks": 4,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q17125461",
+    "label": "Sanhuang Benji",
+    "description": "Sima Zhen's revision of the earliest history of Sima Qian's Records of the Grand Historian (Shiji), including more supernatural and legendary content",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q272530",
+    "label": "Records of the Grand Historian",
+    "description": "historical record of ancient China by Sima Qian",
+    "sitelinks": 61,
+    "years": [
+     -90
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -73,
+  "title": "Spartacus revolt",
+  "region": "Europe",
+  "flags": "",
+  "key": "-73|Spartacus revolt",
+  "status": "picked",
+  "qid": "Q194378",
+  "candidates": [
+   {
+    "qid": "Q135831940",
+    "label": "10 Dollars (Revolt of Spartacus 73-71 BC) [Num35789]",
+    "description": "Non-circulating coins - Milled , Coloured - Liberia",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q32094203",
+    "label": "Category:Victims of the revolt of Spartacus",
+    "description": "Wikimedia category",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q313329",
+    "label": "Spartacist uprising",
+    "description": "general strike and armed struggle in Berlin in Jan. 1919 in connection with the November Revolution that broke out following Germany's defeat in WW1",
+    "sitelinks": 42,
+    "years": [
+     1919,
+     1919,
+     1919
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -63,
+  "title": "Pompey takes Jerusalem",
+  "region": "Levant",
+  "flags": "",
+  "key": "-63|Pompey takes Jerusalem",
+  "status": "picked",
+  "qid": "Q3566991",
+  "candidates": []
+ },
+ {
+  "year": -49,
+  "title": "Caesar crosses the Rubicon",
+  "region": "Europe",
+  "flags": "",
+  "key": "-49|Caesar crosses the Rubicon",
+  "status": "picked",
+  "qid": "Q25238182",
+  "candidates": [
+   {
+    "qid": "Q57478136",
+    "label": "Caesar's Decision to cross the Rubicon",
+    "description": "article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -45,
+  "title": "Julian calendar introduced",
+  "region": "Europe",
+  "flags": "",
+  "key": "-45|Julian calendar introduced",
+  "status": "clear",
+  "qid": "Q11184",
+  "candidates": [
+   {
+    "qid": "Q11184",
+    "label": "Julian calendar",
+    "description": "calendar introduced by Julius Caesar in 45 BC",
+    "sitelinks": 128,
+    "years": [
+     -45
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": -44,
+  "title": "Julius Caesar assassinated",
+  "region": "Europe",
+  "flags": "",
+  "key": "-44|Julius Caesar assassinated",
+  "status": "clear",
+  "qid": "Q1025466",
+  "candidates": [
+   {
+    "qid": "Q1025466",
+    "label": "assassination of Julius Caesar",
+    "description": "stabbing attack that caused the death of Julius Caesar (44 BCE)",
+    "sitelinks": 32,
+    "years": [
+     -44
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q29366916",
+    "label": "The Assassination of Julius Caesar",
+    "description": "Ulver album",
+    "sitelinks": 4,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q74562729",
+    "label": "The Assassination of Julius Caesar",
+    "description": "1888 painting by William Holmes Sullivan",
+    "sitelinks": 3,
+    "years": [
+     1888
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -31,
+  "title": "Battle of Actium",
+  "region": "Mediterranean",
+  "flags": "",
+  "key": "-31|Battle of Actium",
+  "status": "clear",
+  "qid": "Q160387",
+  "candidates": [
+   {
+    "qid": "Q160387",
+    "label": "Battle of Actium",
+    "description": "31 BCE decisive confrontation of the Final War of the Roman Republic",
+    "sitelinks": 65,
+    "years": [
+     -31
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q9173813",
+    "label": "Battle of Actium",
+    "description": "435 BC naval battle",
+    "sitelinks": 1,
+    "years": [
+     -435
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -30,
+  "title": "Cleopatra dies",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-30|Cleopatra dies",
+  "status": "picked",
+  "qid": "Q30315441",
+  "candidates": [
+   {
+    "qid": "Q635",
+    "label": "Cleopatra",
+    "description": "Queen of Ptolemaic Kingdom of Egypt from 51 to 30 BCE",
+    "sitelinks": 175,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1215378",
+    "label": "Die Perlen der Cleopatra",
+    "description": "operetta by Oscar Straus",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q3200538",
+    "label": "Cleopatra",
+    "description": "1970 Japanese anime film",
+    "sitelinks": 15,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -30,
+  "title": "Rome annexes Egypt",
+  "region": "Egypt",
+  "flags": "",
+  "key": "-30|Rome annexes Egypt",
+  "status": "picked",
+  "qid": "Q202311",
+  "candidates": []
+ },
+ {
+  "year": -27,
+  "title": "Augustus becomes emperor",
+  "region": "Europe",
+  "flags": "",
+  "key": "-27|Augustus becomes emperor",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q770041",
+    "label": "Augustus",
+    "description": "male given name",
+    "sitelinks": 6,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q211804",
+    "label": "Augustus",
+    "description": "imperial rank, honorific and title",
+    "sitelinks": 49,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q37552744",
+    "label": "Augustus",
+    "description": "family name",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": -5,
+  "title": "Birth of Isa (AS) (c. 6-4 BCE)",
+  "region": "Levant",
+  "flags": "R",
+  "key": "-5|Birth of Isa (AS) (c. 6-4 BCE)",
+  "status": "picked",
+  "qid": "Q51628",
+  "candidates": [
+   {
+    "qid": "Q26234660",
+    "label": "Category:Births in Mount Isa, Queensland",
+    "description": "Wikimedia category",
+    "sitelinks": 4,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q66363652",
+    "label": "biological father",
+    "description": "man from whose sperm cell a child is born and whose DNA can be found in the child",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q159791",
+    "label": "Anno Domini",
+    "description": "Western calendar era",
+    "sitelinks": 99,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 60,
+  "title": "Boudica's revolt",
+  "region": "Europe",
+  "flags": "",
+  "key": "60|Boudica's revolt",
+  "status": "clear",
+  "qid": "Q56324566",
+  "candidates": [
+   {
+    "qid": "Q56324566",
+    "label": "Boudican revolt",
+    "description": "revolt by Celtic tribes against the Romans (c. 60-61 AD)",
+    "sitelinks": 13,
+    "years": [
+     60,
+     61
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q59171081",
+    "label": "Boudica: the British Revolt against Rome A.D. 60. By Graham Webster. 24 × 16 cm. Pp. 152 + 24 pl. + 8 figs. London: Batsford, 1978. £6·50.",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q58905921",
+    "label": "Graham Webster: Boudica: the British revolt against Rome AD 60. London: Batsford, 1978. 152 pp., 16 pp., 24 pls., 8 figs. £6.50",
+    "description": "article published in 1978",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 64,
+  "title": "Great Fire of Rome",
+  "region": "Europe",
+  "flags": "",
+  "key": "64|Great Fire of Rome",
+  "status": "clear",
+  "qid": "Q215231",
+  "candidates": [
+   {
+    "qid": "Q215231",
+    "label": "Great Fire of Rome",
+    "description": "urban fire in Ancient Rome of July AD 64",
+    "sitelinks": 58,
+    "years": [
+     64,
+     64
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 70,
+  "title": "Romans destroy the Temple in Jerusalem",
+  "region": "Levant",
+  "flags": "",
+  "key": "70|Romans destroy the Temple in Jerusalem",
+  "status": "picked",
+  "qid": "Q844886",
+  "candidates": []
+ },
+ {
+  "year": 79,
+  "title": "Vesuvius buries Pompeii",
+  "region": "Europe",
+  "flags": "",
+  "key": "79|Vesuvius buries Pompeii",
+  "status": "picked",
+  "qid": "Q2411998",
+  "candidates": [
+   {
+    "qid": "Q47348688",
+    "label": "Genetic characterization of Pompeii and Herculaneum Equidae buried by Vesuvius in 79 AD.",
+    "description": "scientific article published in May 2004",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 80,
+  "title": "Colosseum opens",
+  "region": "Europe",
+  "flags": "",
+  "key": "80|Colosseum opens",
+  "status": "clear",
+  "qid": "Q10285",
+  "candidates": [
+   {
+    "qid": "Q11855455",
+    "label": "Colosseum",
+    "description": "Finnish band",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q10285",
+    "label": "Colosseum",
+    "description": "ancient Roman amphitheatre, a landmark of Rome, Italy",
+    "sitelinks": 149,
+    "years": [
+     82
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q18620127",
+    "label": "Colosseum",
+    "description": null,
+    "sitelinks": 1,
+    "years": [
+     1842
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 100,
+  "title": "Kingdom of Aksum rises",
+  "region": "Africa",
+  "flags": "",
+  "key": "100|Kingdom of Aksum rises",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q139377",
+    "label": "Kingdom of Aksum",
+    "description": "trading nation in the area of Eritrea and Northern Ethiopia",
+    "sitelinks": 77,
+    "years": [
+     -400,
+     960
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 105,
+  "title": "Cai Lun improves papermaking",
+  "region": "China",
+  "flags": "",
+  "key": "105|Cai Lun improves papermaking",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 117,
+  "title": "Roman Empire at its greatest extent",
+  "region": "Mediterranean",
+  "flags": "",
+  "key": "117|Roman Empire at its greatest extent",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 122,
+  "title": "Hadrian's Wall begun",
+  "region": "Europe",
+  "flags": "",
+  "key": "122|Hadrian's Wall begun",
+  "status": "picked",
+  "qid": "Q57357",
+  "candidates": []
+ },
+ {
+  "year": 127,
+  "title": "Kanishka rules the Kushan Empire",
+  "region": "Central/South Asia",
+  "flags": "",
+  "key": "127|Kanishka rules the Kushan Empire",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 132,
+  "title": "Bar Kokhba revolt",
+  "region": "Levant",
+  "flags": "",
+  "key": "132|Bar Kokhba revolt",
+  "status": "clear",
+  "qid": "Q334502",
+  "candidates": [
+   {
+    "qid": "Q334502",
+    "label": "Bar Kokhba revolt",
+    "description": "Jewish rebellion against Roman rule (132–136 CE)",
+    "sitelinks": 52,
+    "years": [
+     132,
+     136
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 150,
+  "title": "Ptolemy's Almagest",
+  "region": "Egypt",
+  "flags": "",
+  "key": "150|Ptolemy's Almagest",
+  "status": "picked",
+  "qid": "Q155952",
+  "candidates": [
+   {
+    "qid": "Q140832812",
+    "label": "Ptolemy's Almagest. Ptolemy, G. J. ToomerPreceptum Canonis Ptolomei. David Pingree",
+    "description": "scholarly article published in Isis, vol. 92, no. 1 (2001) (DOI: 10.1086/385069)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q141014063",
+    "label": "Ptolemy'S Almagest--Or Re-Creations Of Textual Communities?",
+    "description": "scholarly article published in Science as Culture, vol. 11, no. 1 (2002) (DOI: 10.1080/09505430120115798)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 165,
+  "title": "Antonine Plague",
+  "region": "Mediterranean",
+  "flags": "",
+  "key": "165|Antonine Plague",
+  "status": "clear",
+  "qid": "Q599141",
+  "candidates": [
+   {
+    "qid": "Q599141",
+    "label": "Antonine Plague",
+    "description": "pandemic",
+    "sitelinks": 42,
+    "years": [
+     165,
+     180
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 184,
+  "title": "Yellow Turban rebellion",
+  "region": "China",
+  "flags": "",
+  "key": "184|Yellow Turban rebellion",
+  "status": "clear",
+  "qid": "Q751743",
+  "candidates": [
+   {
+    "qid": "Q751743",
+    "label": "Yellow Turban Rebellion",
+    "description": "rebellion against corruption of the Imperial Court rooted in Taoist religious principles",
+    "sitelinks": 41,
+    "years": [
+     184,
+     205
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 220,
+  "title": "Han dynasty ends",
+  "region": "China",
+  "flags": "",
+  "key": "220|Han dynasty ends",
+  "status": "clear",
+  "qid": "Q7209",
+  "candidates": [
+   {
+    "qid": "Q7209",
+    "label": "Han dynasty",
+    "description": "imperial dynasty in China from 202 BC to 220 AD",
+    "sitelinks": 134,
+    "years": [
+     -206,
+     220
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q718700",
+    "label": "list of emperors of the Han dynasty",
+    "description": "Wikimedia list article",
+    "sitelinks": 17,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1196056",
+    "label": "Mawangdui",
+    "description": "archaeological site in Changsha, China",
+    "sitelinks": 28,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 224,
+  "title": "Sasanian Empire founded",
+  "region": "Persia",
+  "flags": "",
+  "key": "224|Sasanian Empire founded",
+  "status": "clear",
+  "qid": "Q83891",
+  "candidates": [
+   {
+    "qid": "Q83891",
+    "label": "Sasanian Empire",
+    "description": "last pre-Islamic Iranian empire (224–651 AD)",
+    "sitelinks": 108,
+    "years": [
+     224,
+     651,
+     224,
+     651
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 250,
+  "title": "Classic Maya period begins",
+  "region": "Americas",
+  "flags": "",
+  "key": "250|Classic Maya period begins",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 250,
+  "title": "Kofun period in Japan",
+  "region": "East Asia",
+  "flags": "",
+  "key": "250|Kofun period in Japan",
+  "status": "clear",
+  "qid": "Q459939",
+  "candidates": [
+   {
+    "qid": "Q459939",
+    "label": "Kofun period",
+    "description": "period of Japanese history from 300 to 538",
+    "sitelinks": 51,
+    "years": [
+     250,
+     538
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q103943022",
+    "label": "Kofun period",
+    "description": "encyclopedia article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 260,
+  "title": "Shapur I captures Emperor Valerian",
+  "region": "Persia",
+  "flags": "",
+  "key": "260|Shapur I captures Emperor Valerian",
+  "status": "picked",
+  "qid": "Q1165502",
+  "candidates": []
+ },
+ {
+  "year": 272,
+  "title": "Aurelian defeats Zenobia of Palmyra",
+  "region": "Levant",
+  "flags": "",
+  "key": "272|Aurelian defeats Zenobia of Palmyra",
+  "status": "picked",
+  "qid": "Q2530973",
+  "candidates": []
+ },
+ {
+  "year": 293,
+  "title": "Diocletian's Tetrarchy",
+  "region": "Europe",
+  "flags": "",
+  "key": "293|Diocletian's Tetrarchy",
+  "status": "clear",
+  "qid": "Q174450",
+  "candidates": [
+   {
+    "qid": "Q174450",
+    "label": "Roman Tetrarchy",
+    "description": "division of power in the Roman Empire under Diocletian until Constantine the Great (ca. 293 to 324 AD)",
+    "sitelinks": 59,
+    "years": [
+     284,
+     293,
+     306,
+     324
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q84941988",
+    "label": "Diocletian and the first tetrarchy, a.d. 284–305",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q136184197",
+    "label": null,
+    "description": "book 2004",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 312,
+  "title": "Battle of the Milvian Bridge",
+  "region": "Europe",
+  "flags": "",
+  "key": "312|Battle of the Milvian Bridge",
+  "status": "clear",
+  "qid": "Q339321",
+  "candidates": [
+   {
+    "qid": "Q339321",
+    "label": "Battle of the Milvian Bridge",
+    "description": "312 battle for control of Rome",
+    "sitelinks": 46,
+    "years": [
+     312
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q96657993",
+    "label": "Tapestry showing the Triumph of Constantine over Maxentius at the Battle of the Milvian Bridge",
+    "description": "tapestry designed by Peter Paul Rubens in the Philadelphia Museum of Art",
+    "sitelinks": 0,
+    "years": [
+     1620
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q30056044",
+    "label": "Battle of the Milvian Bridge",
+    "description": "painting by Jacques Courtois",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 313,
+  "title": "Edict of Milan",
+  "region": "Europe",
+  "flags": "",
+  "key": "313|Edict of Milan",
+  "status": "picked",
+  "qid": "Q180764",
+  "candidates": [
+   {
+    "qid": "Q180764",
+    "label": "Edict of Milan",
+    "description": "legalization of Christianity in the Roman Empire, 313",
+    "sitelinks": 70,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 320,
+  "title": "Gupta Empire founded",
+  "region": "South Asia",
+  "flags": "",
+  "key": "320|Gupta Empire founded",
+  "status": "clear",
+  "qid": "Q11774",
+  "candidates": [
+   {
+    "qid": "Q11774",
+    "label": "Gupta Empire",
+    "description": "ancient Indian empire (c. 3rd century CE–575 CE)",
+    "sitelinks": 120,
+    "years": [
+     320,
+     550
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 325,
+  "title": "Council of Nicaea",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "325|Council of Nicaea",
+  "status": "picked",
+  "qid": "Q133331",
+  "candidates": [
+   {
+    "qid": "Q232572",
+    "label": "Council of Nicaea",
+    "description": "Wikimedia disambiguation page",
+    "sitelinks": 26,
+    "years": [
+     325
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 330,
+  "title": "Constantinople founded",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "330|Constantinople founded",
+  "status": "picked",
+  "qid": "Q16869",
+  "candidates": [
+   {
+    "qid": "Q141830969",
+    "label": "Monastery of Dios",
+    "description": "former monastery in Constantinople, founded by Dios of Antioch in the late 4th century",
+    "sitelinks": 0,
+    "years": [
+     350
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q141818724",
+    "label": "Monastery of Dalmatou",
+    "description": "former monastery in Constantinople, founded by Isaac c. 382 and named after his successor Dalmatius",
+    "sitelinks": 0,
+    "years": [
+     382
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q178897",
+    "label": "Latin Empire",
+    "description": "feudal Crusader state founded by the leaders of the Fourth Crusade on lands captured from the Byzantine Empire",
+    "sitelinks": 80,
+    "years": [
+     1204,
+     1261
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 330,
+  "title": "Aksum adopts Christianity",
+  "region": "Africa",
+  "flags": "",
+  "key": "330|Aksum adopts Christianity",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 378,
+  "title": "Battle of Adrianople",
+  "region": "Europe",
+  "flags": "",
+  "key": "378|Battle of Adrianople",
+  "status": "clear",
+  "qid": "Q192473",
+  "candidates": [
+   {
+    "qid": "Q192473",
+    "label": "Battle of Adrianople",
+    "description": "378 battle between Roman Empire and Goths",
+    "sitelinks": 52,
+    "years": [
+     378
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q1427630",
+    "label": "Battle of Adrianople",
+    "description": "part of the Fourth Crusade, in which the Bulgarians defeated the Crusaders",
+    "sitelinks": 26,
+    "years": [
+     1205
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q2887868",
+    "label": "Battle of Adrianople",
+    "description": "1912 Decisive battle during the First Balkan War",
+    "sitelinks": 18,
+    "years": [
+     1912,
+     1913
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 380,
+  "title": "Christianity made Rome's state religion",
+  "region": "Europe",
+  "flags": "",
+  "key": "380|Christianity made Rome's state religion",
+  "status": "picked",
+  "qid": "Q1257878",
+  "candidates": []
+ },
+ {
+  "year": 395,
+  "title": "Roman Empire divided",
+  "region": "Europe",
+  "flags": "",
+  "key": "395|Roman Empire divided",
+  "status": "picked",
+  "qid": "Q42834",
+  "candidates": []
+ },
+ {
+  "year": 410,
+  "title": "Visigoths sack Rome",
+  "region": "Europe",
+  "flags": "",
+  "key": "410|Visigoths sack Rome",
+  "status": "picked",
+  "qid": "Q1463845",
+  "candidates": []
+ },
+ {
+  "year": 426,
+  "title": "Augustine's City of God",
+  "region": "North Africa",
+  "flags": "",
+  "key": "426|Augustine's City of God",
+  "status": "picked",
+  "qid": "Q212318",
+  "candidates": [
+   {
+    "qid": "Q113047772",
+    "label": "Concerning the City of God Against the Pagans",
+    "description": "Translation of Augustine's 'City of God' published in 2003",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q116728072",
+    "label": "Spanish Translation of Saint Augustine's \"City of God\"",
+    "description": "manuscript at the Metropolitan Museum of Art (MET, X.430.1)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q139779317",
+    "label": "The Cambridge Companion to Augustine's City of God",
+    "description": "Fr. David Vincent Meconi, S.J., Saint Louis University, Missouri",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 451,
+  "title": "Battle of the Catalaunian Plains",
+  "region": "Europe/Anatolia",
+  "flags": "",
+  "key": "451|Battle of the Catalaunian Plains",
+  "status": "picked",
+  "qid": "Q139808",
+  "candidates": [
+   {
+    "qid": "Q2481450",
+    "label": "Battle of the Catalaunian Plains",
+    "description": "Wikimedia disambiguation page",
+    "sitelinks": 4,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 451,
+  "title": "Council of Chalcedon",
+  "region": "Europe/Anatolia",
+  "flags": "",
+  "key": "451|Council of Chalcedon",
+  "status": "clear",
+  "qid": "Q170531",
+  "candidates": [
+   {
+    "qid": "Q170531",
+    "label": "Council of Chalcedon",
+    "description": "council of Christian bishops in Chalcedon, 451",
+    "sitelinks": 66,
+    "years": [
+     451,
+     451,
+     451
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 476,
+  "title": "End of the Western Roman Empire",
+  "region": "Europe",
+  "flags": "",
+  "key": "476|End of the Western Roman Empire",
+  "status": "picked",
+  "qid": "Q608613",
+  "candidates": []
+ },
+ {
+  "year": 499,
+  "title": "Aryabhata's astronomy",
+  "region": "South Asia",
+  "flags": "",
+  "key": "499|Aryabhata's astronomy",
+  "status": "picked",
+  "qid": "Q3518429",
+  "candidates": [
+   {
+    "qid": "Q60304118",
+    "label": "The Āryabhaṭīya of Āryabhaṭa, An Ancient Indian Work on Mathematics and Astronomy",
+    "description": "scholarly article by M. J. Babb & Walter Eugene Clark published March 1931 in Journal of the American Oriental Society",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 508,
+  "title": "Clovis and the Frankish kingdom",
+  "region": "Europe",
+  "flags": "",
+  "key": "508|Clovis and the Frankish kingdom",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 527,
+  "title": "Justinian becomes emperor",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "527|Justinian becomes emperor",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q20743259",
+    "label": "Justinian",
+    "description": "male given name",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q22097453",
+    "label": "Justinian",
+    "description": "American executive (born 1978)",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q41866",
+    "label": "Justinian I",
+    "description": "Eastern Roman Emperor who ruled from 527 to 565 (482-565)",
+    "sitelinks": 120,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 531,
+  "title": "Khosrow I becomes shah",
+  "region": "Persia",
+  "flags": "",
+  "key": "531|Khosrow I becomes shah",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 537,
+  "title": "Hagia Sophia completed",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "537|Hagia Sophia completed",
+  "status": "clear",
+  "qid": "Q12506",
+  "candidates": [
+   {
+    "qid": "Q12506",
+    "label": "Hagia Sophia",
+    "description": "mosque, museum, and former church in Istanbul, Turkey",
+    "sitelinks": 153,
+    "years": [
+     537,
+     360,
+     415,
+     532,
+     404,
+     532
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q1568660",
+    "label": "Hagia Sophia",
+    "description": "church in Thessaloniki, Greece",
+    "sitelinks": 29,
+    "years": [
+     700
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q21529510",
+    "label": "Hagia Sophia",
+    "description": "poem by Osip Mandelstam",
+    "sitelinks": 2,
+    "years": [
+     1912
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 541,
+  "title": "Plague of Justinian",
+  "region": "Mediterranean",
+  "flags": "",
+  "key": "541|Plague of Justinian",
+  "status": "clear",
+  "qid": "Q821711",
+  "candidates": [
+   {
+    "qid": "Q821711",
+    "label": "Plague of Justinian",
+    "description": "541–549 AD pandemic in the Byzantine Empire, later northern Europe",
+    "sitelinks": 51,
+    "years": [
+     541,
+     750
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q141544315",
+    "label": "Mauk Tenieb",
+    "description": "Musician and transmedia worldbuilder",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 552,
+  "title": "Buddhism reaches Japan",
+  "region": "East Asia",
+  "flags": "",
+  "key": "552|Buddhism reaches Japan",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 570,
+  "title": "Birth of the Prophet Muhammad (PBUH) / Year of the Elephant",
+  "region": "Arabia",
+  "flags": "R",
+  "key": "570|Birth of the Prophet Muhammad (PBUH) / Year of the Elephant",
+  "status": "picked",
+  "qid": "Q1265281",
+  "candidates": []
+ },
+ {
+  "year": 589,
+  "title": "Sui reunify China",
+  "region": "China",
+  "flags": "",
+  "key": "589|Sui reunify China",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 590,
+  "title": "Gregory the Great becomes pope",
+  "region": "Europe",
+  "flags": "",
+  "key": "590|Gregory the Great becomes pope",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q42827",
+    "label": "Gregory I",
+    "description": "6th-century Roman Pope, theologian and Church Father, Catholic and Orthodox saint, 64th Bishop of Rome and Doctor of the Church",
+    "sitelinks": 113,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q19063910",
+    "label": "Gregory the Great (DNB00)",
+    "description": "entry in Dictionary of National Biography",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q65207957",
+    "label": "Gregory the Great",
+    "description": null,
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 610,
+  "title": "First revelation to the Prophet (PBUH)",
+  "region": "Arabia",
+  "flags": "R",
+  "key": "610|First revelation to the Prophet (PBUH)",
+  "status": "picked",
+  "qid": "Q4115424",
+  "candidates": []
+ },
+ {
+  "year": 618,
+  "title": "Tang dynasty founded",
+  "region": "China",
+  "flags": "",
+  "key": "618|Tang dynasty founded",
+  "status": "picked",
+  "qid": "Q9683",
+  "candidates": [
+   {
+    "qid": "Q9700",
+    "label": "Emperor Gaozu of Tang",
+    "description": "Founding emperor of the Tang Dynasty (566-635) (r. 618–626)",
+    "sitelinks": 53,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1188046",
+    "label": "Yan",
+    "description": "Chinese state (756-763), founded as a rebellion against the Tang Dynasty",
+    "sitelinks": 16,
+    "years": [
+     756,
+     763
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q9738",
+    "label": "Wu Zetian",
+    "description": "founding empress of Zhou dynasty (r. 690–705); de facto ruler of Tang dynasty from 665 to 690",
+    "sitelinks": 77,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 622,
+  "title": "Hijra to Medina",
+  "region": "Arabia",
+  "flags": "R",
+  "key": "622|Hijra to Medina",
+  "status": "picked",
+  "qid": "Q131482",
+  "candidates": [
+   {
+    "qid": "Q131482",
+    "label": "Hijra",
+    "description": "journey of Muhammad from Mecca to Yathrib (Medina)",
+    "sitelinks": 93,
+    "years": [
+     622,
+     622,
+     622,
+     622
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q234300",
+    "label": "Medinan surah",
+    "description": "surahs of the Quran supposed to have been revealed or composed in Medina (as opposed to Mecca), after the Hijra",
+    "sitelinks": 42,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q4086877",
+    "label": "Muhammad in Medina",
+    "description": "life of the founder of Islam from the Hijra until his death",
+    "sitelinks": 11,
+    "years": [
+     700,
+     622,
+     632
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 624,
+  "title": "Battle of Badr",
+  "region": "Arabia",
+  "flags": "R",
+  "key": "624|Battle of Badr",
+  "status": "clear",
+  "qid": "Q486124",
+  "candidates": [
+   {
+    "qid": "Q486124",
+    "label": "Battle of Badr",
+    "description": "624 battle between the Muslims and the Quraysh near Badr (present-day Saudi Arabia)",
+    "sitelinks": 81,
+    "years": [
+     624
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q138121105",
+    "label": "Battle Of Badr",
+    "description": "Mosque in Saudi Arabia",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q137807555",
+    "label": "Battle of Badr Mosque",
+    "description": "mosque in Skikda, Skikda District, Skikda Province, Algeria",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 629,
+  "title": "Xuanzang's journey to India",
+  "region": "Asia",
+  "flags": "",
+  "key": "629|Xuanzang's journey to India",
+  "status": "picked",
+  "qid": "Q42063",
+  "candidates": [
+   {
+    "qid": "Q106865622",
+    "label": "Journey to India",
+    "description": "painting by He Huaishuo [Ho Huai-shuo]",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 630,
+  "title": "Conquest of Mecca",
+  "region": "Arabia",
+  "flags": "R",
+  "key": "630|Conquest of Mecca",
+  "status": "clear",
+  "qid": "Q2092033",
+  "candidates": [
+   {
+    "qid": "Q2092033",
+    "label": "Conquest of Mecca",
+    "description": "Muslim conquest of Mecca in the 7th century",
+    "sitelinks": 42,
+    "years": [
+     629,
+     630
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q143162902",
+    "label": "Conquest of Mecca and Mu'awiya's Conversion",
+    "description": "episode of Moawiya",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 632,
+  "title": "Farewell Pilgrimage",
+  "region": "Arabia",
+  "flags": "R",
+  "key": "632|Farewell Pilgrimage",
+  "status": "picked",
+  "qid": "Q3352027",
+  "candidates": [
+   {
+    "qid": "Q3352027",
+    "label": "The Farewell Pilgrimage",
+    "description": "final and only pilgrimage in which Muhammad participated",
+    "sitelinks": 30,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 632,
+  "title": "death of the Prophet (PBUH)",
+  "region": "Arabia",
+  "flags": "R",
+  "key": "632|death of the Prophet (PBUH)",
+  "status": "picked",
+  "qid": "Q9458",
+  "candidates": [
+   {
+    "qid": "Q130326054",
+    "label": "Death of Muhammad and Hasan ibn Ali",
+    "description": "public holiday in Iran commemorating the death of the Prophet Muhammad and his grandson Ali",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q123135152",
+    "label": "Italianata lanscape with the death of the prophet of Judah (1 Kings 13:24)",
+    "description": "painting attributed to Jacob de Heusch",
+    "sitelinks": 0,
+    "years": [
+     1686
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q122724592",
+    "label": "Landscape with the death of the prophet of Judah, next to his donkey and the lion (1 Kings 13:25)",
+    "description": "painting by Claes Moeyaert",
+    "sitelinks": 0,
+    "years": [
+     1627
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 636,
+  "title": "Battle of Yarmouk",
+  "region": "Levant",
+  "flags": "",
+  "key": "636|Battle of Yarmouk",
+  "status": "picked",
+  "qid": "Q194226",
+  "candidates": []
+ },
+ {
+  "year": 637,
+  "title": "Battle of al-Qadisiyyah",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "637|Battle of al-Qadisiyyah",
+  "status": "clear",
+  "qid": "Q836844",
+  "candidates": [
+   {
+    "qid": "Q836844",
+    "label": "Battle of al-Qadisiyyah",
+    "description": "636 AD battle between the Sasanian Empire and the Rashidun Caliphate",
+    "sitelinks": 43,
+    "years": [
+     636,
+     636
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q142978241",
+    "label": "Battle of al-Qadisiyyah against Sassanids",
+    "description": "episode of Omar",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 638,
+  "title": "Jerusalem enters Muslim rule",
+  "region": "Levant",
+  "flags": "",
+  "key": "638|Jerusalem enters Muslim rule",
+  "status": "picked",
+  "qid": "Q815154",
+  "candidates": []
+ },
+ {
+  "year": 642,
+  "title": "Battle of Nahavand",
+  "region": "Persia",
+  "flags": "",
+  "key": "642|Battle of Nahavand",
+  "status": "clear",
+  "qid": "Q603549",
+  "candidates": [
+   {
+    "qid": "Q603549",
+    "label": "Battle of Nahāvand",
+    "description": "battle between Arabs and the Sassanide Empire",
+    "sitelinks": 32,
+    "years": [
+     642
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q140378233",
+    "label": "Battle of Nahavand",
+    "description": "1730 battle",
+    "sitelinks": 2,
+    "years": [
+     1730
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 645,
+  "title": "Taika reforms in Japan",
+  "region": "East Asia",
+  "flags": "",
+  "key": "645|Taika reforms in Japan",
+  "status": "clear",
+  "qid": "Q570140",
+  "candidates": [
+   {
+    "qid": "Q570140",
+    "label": "Taika Reform",
+    "description": "set of doctrines established by Emperor Kōtoku",
+    "sitelinks": 36,
+    "years": [
+     645
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 650,
+  "title": "Qur'an compiled in one codex under Uthman",
+  "region": "Arabia",
+  "flags": "R",
+  "key": "650|Qur'an compiled in one codex under Uthman",
+  "status": "picked",
+  "qid": "Q24577654",
+  "candidates": []
+ },
+ {
+  "year": 651,
+  "title": "End of the Sasanian Empire",
+  "region": "Persia",
+  "flags": "",
+  "key": "651|End of the Sasanian Empire",
+  "status": "picked",
+  "qid": "Q83891",
+  "candidates": []
+ },
+ {
+  "year": 661,
+  "title": "Umayyad Caliphate founded",
+  "region": "Levant",
+  "flags": "",
+  "key": "661|Umayyad Caliphate founded",
+  "status": "clear",
+  "qid": "Q8575586",
+  "candidates": [
+   {
+    "qid": "Q8575586",
+    "label": "Umayyad Caliphate",
+    "description": "second Islamic caliphate (661–750 CE)",
+    "sitelinks": 91,
+    "years": [
+     661,
+     750
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q171740",
+    "label": "Caliphate of Córdoba",
+    "description": "state in Islamic Iberia (929–1031)",
+    "sitelinks": 71,
+    "years": [
+     929,
+     1031
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q45646",
+    "label": "Umayyad dynasty",
+    "description": "Arab Hijaz dynasty",
+    "sitelinks": 70,
+    "years": [
+     661
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 680,
+  "title": "Battle of Karbala",
+  "region": "Mesopotamia",
+  "flags": "S",
+  "key": "680|Battle of Karbala",
+  "status": "clear",
+  "qid": "Q626058",
+  "candidates": [
+   {
+    "qid": "Q626058",
+    "label": "Battle of Karbala",
+    "description": "battle in October 680 between the army of Ubayd Allah ibn Ziyad and al-Husayn ibn Ali",
+    "sitelinks": 64,
+    "years": [
+     680
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q123396900",
+    "label": "The Battle of Karbala",
+    "description": null,
+    "sitelinks": 0,
+    "years": [
+     1900
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q4178089",
+    "label": "Battle of Karbala",
+    "description": "took place during the 2003 invasion of Iraq",
+    "sitelinks": 11,
+    "years": [
+     2003,
+     2003
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 691,
+  "title": "Dome of the Rock completed",
+  "region": "Levant",
+  "flags": "",
+  "key": "691|Dome of the Rock completed",
+  "status": "clear",
+  "qid": "Q172077",
+  "candidates": [
+   {
+    "qid": "Q172077",
+    "label": "Dome of the Rock",
+    "description": "Islamic building in Al-Aqsa, Jerusalem",
+    "sitelinks": 87,
+    "years": [
+     692
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q67841765",
+    "label": "Dome of the Rock",
+    "description": "2003 album by Muslimgauze",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q119835625",
+    "label": "Dome of the Rock",
+    "description": "painting by Anthony Whishaw (b.1930), Ben Uri Gallery & Museum",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 710,
+  "title": "Nara period in Japan",
+  "region": "East Asia",
+  "flags": "",
+  "key": "710|Nara period in Japan",
+  "status": "clear",
+  "qid": "Q189178",
+  "candidates": [
+   {
+    "qid": "Q189178",
+    "label": "Nara period",
+    "description": "historical medieval period of Japan from CE 710 to 794",
+    "sitelinks": 62,
+    "years": [
+     710,
+     794,
+     710
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q9649815",
+    "label": "Category:Emperors of Japan in the Nara period",
+    "description": "Wikimedia category",
+    "sitelinks": 7,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q17500059",
+    "label": "Category:Princes of Japan in the Nara period",
+    "description": "Wikimedia category",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 711,
+  "title": "Muslim conquest of al-Andalus begins",
+  "region": "Europe",
+  "flags": "",
+  "key": "711|Muslim conquest of al-Andalus begins",
+  "status": "picked",
+  "qid": "Q1455917",
+  "candidates": []
+ },
+ {
+  "year": 732,
+  "title": "Battle of Tours",
+  "region": "Europe",
+  "flags": "",
+  "key": "732|Battle of Tours",
+  "status": "clear",
+  "qid": "Q173077",
+  "candidates": [
+   {
+    "qid": "Q173077",
+    "label": "Battle of Tours",
+    "description": "battle fought in 732 by Merovingian Franks against the Umayyad Caliphate",
+    "sitelinks": 69,
+    "years": [
+     732
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q125178968",
+    "label": "Battle of Tours",
+    "description": "1589 battle",
+    "sitelinks": 1,
+    "years": [
+     1589
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 750,
+  "title": "Abbasid revolution",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "750|Abbasid revolution",
+  "status": "clear",
+  "qid": "Q5933860",
+  "candidates": [
+   {
+    "qid": "Q5933860",
+    "label": "Abbasid Revolution",
+    "description": "overthrow of the Umayyad Caliphate by the Abbasids in 750",
+    "sitelinks": 33,
+    "years": [
+     746,
+     750
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 751,
+  "title": "Battle of Talas",
+  "region": "Central Asia",
+  "flags": "",
+  "key": "751|Battle of Talas",
+  "status": "clear",
+  "qid": "Q492415",
+  "candidates": [
+   {
+    "qid": "Q492415",
+    "label": "Battle of Talas",
+    "description": "751 battle between the Abbasid Caliphate and the Chinese Tang dynasty",
+    "sitelinks": 47,
+    "years": [
+     751,
+     751
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q23751276",
+    "label": "Battle of Talasea",
+    "description": "1944 military engagement on New Britain, Pacific Ocean",
+    "sitelinks": 10,
+    "years": [
+     1944
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 755,
+  "title": "An Lushan rebellion",
+  "region": "China",
+  "flags": "",
+  "key": "755|An Lushan rebellion",
+  "status": "clear",
+  "qid": "Q253774",
+  "candidates": [
+   {
+    "qid": "Q253774",
+    "label": "An Lushan Rebellion",
+    "description": "rebellion against the Tang dynasty of China in 755 C.E",
+    "sitelinks": 40,
+    "years": [
+     755,
+     763
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 756,
+  "title": "Umayyad emirate of Cordoba",
+  "region": "Europe",
+  "flags": "",
+  "key": "756|Umayyad emirate of Cordoba",
+  "status": "picked",
+  "qid": "Q1337854",
+  "candidates": [
+   {
+    "qid": "Q131299614",
+    "label": "Umayyad Emirate of Córdoba",
+    "description": null,
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 762,
+  "title": "Baghdad founded",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "762|Baghdad founded",
+  "status": "picked",
+  "qid": "Q1191316",
+  "candidates": [
+   {
+    "qid": "Q141893371",
+    "label": "Al-Arabiya Library in Baghdad",
+    "description": "Historical library and publishing house in Baghdad, founded by Nu'man al-Adhami in 1905",
+    "sitelinks": 0,
+    "years": [
+     1905
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q643309",
+    "label": "Baghdad Battery",
+    "description": "set of three artifacts which were found together: a ceramic pot, a tube of one metal, and a rod of another",
+    "sitelinks": 44,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q108535748",
+    "label": "Riyad Al Kadi",
+    "description": "author",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 780,
+  "title": "Borobudur begun",
+  "region": "Southeast Asia",
+  "flags": "",
+  "key": "780|Borobudur begun",
+  "status": "picked",
+  "qid": "Q42798",
+  "candidates": []
+ },
+ {
+  "year": 793,
+  "title": "Viking raid on Lindisfarne",
+  "region": "Europe",
+  "flags": "",
+  "key": "793|Viking raid on Lindisfarne",
+  "status": "picked",
+  "qid": "Q133850450",
+  "candidates": []
+ },
+ {
+  "year": 794,
+  "title": "Paper mill in Baghdad",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "794|Paper mill in Baghdad",
+  "status": "picked",
+  "qid": "Q1811550",
+  "candidates": [
+   {
+    "qid": "Q918088",
+    "label": "paper mill",
+    "description": "a mill (factory) that produces paper",
+    "sitelinks": 26,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q2283886",
+    "label": "pulp and paper industry",
+    "description": "industry that belongs to the secondary sector and is involved in the manufacture of paper and paperboard",
+    "sitelinks": 35,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q106506191",
+    "label": "research paper mill",
+    "description": "organisation that produces and sells fraudulent research manuscripts",
+    "sitelinks": 7,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 800,
+  "title": "Charlemagne crowned emperor",
+  "region": "Europe",
+  "flags": "",
+  "key": "800|Charlemagne crowned emperor",
+  "status": "picked",
+  "qid": "Q3044",
+  "candidates": [
+   {
+    "qid": "Q142197909",
+    "label": "Serenissimus Augustus a Deo coronatus, magnus pacificus Imperator Romanorum gubernans Imperium",
+    "description": "style, signature, and title of Charlemagne",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 802,
+  "title": "Khmer Empire founded",
+  "region": "Southeast Asia",
+  "flags": "",
+  "key": "802|Khmer Empire founded",
+  "status": "clear",
+  "qid": "Q201705",
+  "candidates": [
+   {
+    "qid": "Q201705",
+    "label": "Khmer Empire",
+    "description": "802–1431 empire in Southeast Asia",
+    "sitelinks": 83,
+    "years": [
+     802,
+     1431
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q4919413",
+    "label": "Post-Angkor Cambodia",
+    "description": "aspect of Cambodian history",
+    "sitelinks": 15,
+    "years": [
+     1431,
+     1863,
+     1431,
+     1863
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 820,
+  "title": "Al-Khwarizmi's algebra",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "820|Al-Khwarizmi's algebra",
+  "status": "picked",
+  "qid": "Q8369",
+  "candidates": [
+   {
+    "qid": "Q141810734",
+    "label": "Al-Khwarizmi: Father of Algebra & the Algorithm",
+    "description": "2026 AI-animated historical docudrama series created and directed by Spencer Striker",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q8369",
+    "label": "Al-Jabr",
+    "description": "Arabic mathematical treatise of algebra",
+    "sitelinks": 28,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q58444091",
+    "label": "A medieval Arabic report on algebra before al‐khwārizmi",
+    "description": "scholarly article by David A. King published January 1988 in Al-Masaq",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 830,
+  "title": "House of Wisdom flourishes in Baghdad",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "830|House of Wisdom flourishes in Baghdad",
+  "status": "clear",
+  "qid": "Q33018",
+  "candidates": [
+   {
+    "qid": "Q33018",
+    "label": "House of Wisdom",
+    "description": "library, translation institute and research center in medieval Baghdad",
+    "sitelinks": 56,
+    "years": [
+     800,
+     1258
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q133054950",
+    "label": "House of Wisdom",
+    "description": "episode of Prime Target (S1 E5)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q113466851",
+    "label": "House of Wisdom Exhibition",
+    "description": "exhibition in Manchester, England, UK, from 2019",
+    "sitelinks": 0,
+    "years": [
+     2019
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 843,
+  "title": "Treaty of Verdun",
+  "region": "Europe",
+  "flags": "",
+  "key": "843|Treaty of Verdun",
+  "status": "clear",
+  "qid": "Q134840",
+  "candidates": [
+   {
+    "qid": "Q134840",
+    "label": "Treaty of Verdun",
+    "description": "843 treaty dividing the Frankish Empire between the grandsons of Charlemagne",
+    "sitelinks": 70,
+    "years": [
+     843
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 846,
+  "title": "Al-Bukhari completes his Sahih",
+  "region": "Central Asia",
+  "flags": "R",
+  "key": "846|Al-Bukhari completes his Sahih",
+  "status": "picked",
+  "qid": "Q1023470",
+  "candidates": []
+ },
+ {
+  "year": 859,
+  "title": "Al-Qarawiyyin founded in Fez",
+  "region": "North Africa",
+  "flags": "",
+  "key": "859|Al-Qarawiyyin founded in Fez",
+  "status": "picked",
+  "qid": "Q378014",
+  "candidates": [
+   {
+    "qid": "Q12204282",
+    "label": "Al-Qarawiyyin Mosque",
+    "description": "Mosque in Fez, Morocco",
+    "sitelinks": 10,
+    "years": [
+     857,
+     859
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q25293247",
+    "label": "al-Qarawiyyin library",
+    "description": "library",
+    "sitelinks": 0,
+    "years": [
+     859
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q378014",
+    "label": "University of al-Qarawiyyin",
+    "description": "university in Fez, Morocco",
+    "sitelinks": 68,
+    "years": [
+     859
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 868,
+  "title": "Diamond Sutra printed",
+  "region": "China",
+  "flags": "",
+  "key": "868|Diamond Sutra printed",
+  "status": "picked",
+  "qid": "Q494235",
+  "candidates": [
+   {
+    "qid": "Q140365546",
+    "label": "The Diamond Sutra: The Story of the World's Earliest Dated Printed Book. By Frances Wood and Mark Barnard. London: British Library, 2010. 112 pp. $32.50 (cloth).",
+    "description": "scholarly article published in August 2011",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 871,
+  "title": "Alfred the Great",
+  "region": "Europe",
+  "flags": "",
+  "key": "871|Alfred the Great",
+  "status": "picked",
+  "qid": "Q83476",
+  "candidates": [
+   {
+    "qid": "Q83476",
+    "label": "Alfred the Great",
+    "description": "king of Wessex (r. 872–901)",
+    "sitelinks": 102,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1759282",
+    "label": "Alfred the Great",
+    "description": "1969 film by Clive Donner",
+    "sitelinks": 12,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q92731207",
+    "label": "Alfred the Great",
+    "description": "fictional character from the video game Assassin's Creed Valhalla",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 882,
+  "title": "Kievan Rus' founded",
+  "region": "Europe",
+  "flags": "",
+  "key": "882|Kievan Rus' founded",
+  "status": "picked",
+  "qid": "Q1108445",
+  "candidates": [
+   {
+    "qid": "Q680472",
+    "label": "Principality of Volhynia",
+    "description": "western Kievan Rus' principality founded by the Rurik dynasty in 987 centered in the region of Volhynia in modern-day Ukraine",
+    "sitelinks": 24,
+    "years": [
+     987,
+     1452
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 909,
+  "title": "Fatimid Caliphate founded",
+  "region": "North Africa",
+  "flags": "",
+  "key": "909|Fatimid Caliphate founded",
+  "status": "clear",
+  "qid": "Q160307",
+  "candidates": [
+   {
+    "qid": "Q160307",
+    "label": "Fatimid Caliphate",
+    "description": "Egyptian Shia Islamic caliphate (909–1171)",
+    "sitelinks": 83,
+    "years": [
+     909,
+     1171
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 929,
+  "title": "Caliphate of Cordoba proclaimed",
+  "region": "Europe",
+  "flags": "",
+  "key": "929|Caliphate of Cordoba proclaimed",
+  "status": "clear",
+  "qid": "Q171740",
+  "candidates": [
+   {
+    "qid": "Q171740",
+    "label": "Caliphate of Córdoba",
+    "description": "state in Islamic Iberia (929–1031)",
+    "sitelinks": 71,
+    "years": [
+     929,
+     1031
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q1337854",
+    "label": "Emirate of Córdoba",
+    "description": "independent emirate in the Iberian Peninsula (756–929)",
+    "sitelinks": 59,
+    "years": [
+     756,
+     929
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 945,
+  "title": "Buyids take Baghdad",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "945|Buyids take Baghdad",
+  "status": "picked",
+  "qid": "Q273874",
+  "candidates": []
+ },
+ {
+  "year": 950,
+  "title": "Tu'i Tonga dynasty",
+  "region": "Oceania",
+  "flags": "",
+  "key": "950|Tu'i Tonga dynasty",
+  "status": "picked",
+  "qid": "Q842390",
+  "candidates": []
+ },
+ {
+  "year": 960,
+  "title": "Song dynasty founded",
+  "region": "China",
+  "flags": "",
+  "key": "960|Song dynasty founded",
+  "status": "picked",
+  "qid": "Q7462",
+  "candidates": [
+   {
+    "qid": "Q7471",
+    "label": "Emperor Taizu of Song",
+    "description": "founding emperor of the Song Dynasty (reigned 960–976)",
+    "sitelinks": 43,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q112961307",
+    "label": "Fengdongyan Kiln Site",
+    "description": "Kiln site founded in the early Northern Song Dynasty in use until the middle of the Qing Dynasty after 700-800 years.",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q979578",
+    "label": "Quanzhen School",
+    "description": "school of Taoism founded by Wang Chongyang in 12th century Shandong during the Jin dynasty",
+    "sitelinks": 21,
+    "years": [
+     1167
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 962,
+  "title": "Otto I crowned Holy Roman Emperor",
+  "region": "Europe",
+  "flags": "",
+  "key": "962|Otto I crowned Holy Roman Emperor",
+  "status": "picked",
+  "qid": "Q12548",
+  "candidates": []
+ },
+ {
+  "year": 969,
+  "title": "Cairo founded",
+  "region": "Egypt",
+  "flags": "",
+  "key": "969|Cairo founded",
+  "status": "clear",
+  "qid": "Q85",
+  "candidates": [
+   {
+    "qid": "Q85",
+    "label": "Cairo",
+    "description": "capital city of Egypt",
+    "sitelinks": 262,
+    "years": [
+     969
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q16865296",
+    "label": "Cairo",
+    "description": "family name",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q99836774",
+    "label": "Cairo",
+    "description": "given name",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 972,
+  "title": "Al-Azhar opens",
+  "region": "Egypt",
+  "flags": "",
+  "key": "972|Al-Azhar opens",
+  "status": "picked",
+  "qid": "Q312342",
+  "candidates": [
+   {
+    "qid": "Q112680272",
+    "label": "An open-source non-contact thermometer using low-cost electronic components",
+    "description": "scientific article published on 06 March 2021",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q90658429",
+    "label": "Zoonotic tuberculosis—a call for an open One Health debate",
+    "description": "scientific article published on 23 March 2020",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 985,
+  "title": "Norse settle Greenland",
+  "region": "North Atlantic",
+  "flags": "",
+  "key": "985|Norse settle Greenland",
+  "status": "picked",
+  "qid": "Q16488964",
+  "candidates": []
+ },
+ {
+  "year": 988,
+  "title": "Baptism of Kievan Rus'",
+  "region": "Europe",
+  "flags": "",
+  "key": "988|Baptism of Kievan Rus'",
+  "status": "picked",
+  "qid": "Q573211",
+  "candidates": [
+   {
+    "qid": "Q122501147",
+    "label": null,
+    "description": null,
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1000,
+  "title": "Norse reach Vinland",
+  "region": "Americas",
+  "flags": "",
+  "key": "1000|Norse reach Vinland",
+  "status": "picked",
+  "qid": "Q192823",
+  "candidates": []
+ },
+ {
+  "year": 1010,
+  "title": "Ferdowsi completes the Shahnameh",
+  "region": "Persia",
+  "flags": "",
+  "key": "1010|Ferdowsi completes the Shahnameh",
+  "status": "picked",
+  "qid": "Q8279",
+  "candidates": []
+ },
+ {
+  "year": 1010,
+  "title": "The Tale of Genji",
+  "region": "East Asia",
+  "flags": "",
+  "key": "1010|The Tale of Genji",
+  "status": "clear",
+  "qid": "Q8269",
+  "candidates": [
+   {
+    "qid": "Q8269",
+    "label": "The Tale of Genji",
+    "description": "classic work of Japanese literature",
+    "sitelinks": 117,
+    "years": [
+     1010
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q28041824",
+    "label": "The Tale of Genji",
+    "description": "painting by Tosa School artist",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q3226622",
+    "label": "The Tale of Genji",
+    "description": "1951 film",
+    "sitelinks": 11,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1025,
+  "title": "Ibn Sina's Canon of Medicine",
+  "region": "Persia",
+  "flags": "",
+  "key": "1025|Ibn Sina's Canon of Medicine",
+  "status": "picked",
+  "qid": "Q466060",
+  "candidates": [
+   {
+    "qid": "Q50661644",
+    "label": "Ibn Sina's Canon of Medicine: 11th century rules for assessing the effects of drugs",
+    "description": "scientific article published in February 2009",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1025,
+  "title": "Chola expedition to Srivijaya",
+  "region": "South/Southeast Asia",
+  "flags": "",
+  "key": "1025|Chola expedition to Srivijaya",
+  "status": "picked",
+  "qid": "Q16957926",
+  "candidates": []
+ },
+ {
+  "year": 1054,
+  "title": "East-West Schism",
+  "region": "Europe",
+  "flags": "",
+  "key": "1054|East-West Schism",
+  "status": "clear",
+  "qid": "Q51648",
+  "candidates": [
+   {
+    "qid": "Q51648",
+    "label": "East-West Schism",
+    "description": "division of Christianity into two large parts in 1054",
+    "sitelinks": 92,
+    "years": [
+     1054
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q107359819",
+    "label": "Manichaean schisms",
+    "description": null,
+    "sitelinks": 3,
+    "years": [
+     600,
+     1000
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1055,
+  "title": "Seljuks enter Baghdad",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "1055|Seljuks enter Baghdad",
+  "status": "picked",
+  "qid": "Q144565",
+  "candidates": []
+ },
+ {
+  "year": 1066,
+  "title": "Norman conquest of England",
+  "region": "Europe",
+  "flags": "",
+  "key": "1066|Norman conquest of England",
+  "status": "clear",
+  "qid": "Q200485",
+  "candidates": [
+   {
+    "qid": "Q200485",
+    "label": "Norman conquest of England",
+    "description": "1066 invasion and conquest of England by Normans",
+    "sitelinks": 68,
+    "years": [
+     1066,
+     1075
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1067,
+  "title": "Nizamiyya madrasa of Baghdad",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "1067|Nizamiyya madrasa of Baghdad",
+  "status": "clear",
+  "qid": "Q4703031",
+  "candidates": [
+   {
+    "qid": "Q4703031",
+    "label": "Nizamiyya of Baghdad",
+    "description": "medieval university",
+    "sitelinks": 18,
+    "years": [
+     1065,
+     1258
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1071,
+  "title": "Battle of Manzikert",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "1071|Battle of Manzikert",
+  "status": "clear",
+  "qid": "Q200032",
+  "candidates": [
+   {
+    "qid": "Q200032",
+    "label": "Battle of Manzikert",
+    "description": "1071 battle between the Byzantine Empire and Seljuk Turks",
+    "sitelinks": 65,
+    "years": [
+     1071
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q220766",
+    "label": "Battle of Manzikert",
+    "description": "1915 battle in World War I",
+    "sitelinks": 14,
+    "years": [
+     1915
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q3636516",
+    "label": "Siege of Manzikert",
+    "description": "1054 siege",
+    "sitelinks": 15,
+    "years": [
+     1054
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1086,
+  "title": "Almoravids win at Sagrajas",
+  "region": "Europe",
+  "flags": "",
+  "key": "1086|Almoravids win at Sagrajas",
+  "status": "picked",
+  "qid": "Q392538",
+  "candidates": []
+ },
+ {
+  "year": 1099,
+  "title": "Crusaders take Jerusalem",
+  "region": "Levant",
+  "flags": "",
+  "key": "1099|Crusaders take Jerusalem",
+  "status": "picked",
+  "qid": "Q456993",
+  "candidates": [
+   {
+    "qid": "Q1053313",
+    "label": "Jerusalem Delivered",
+    "description": "epic poem by the Italian poet Torquato Tasso first published in 1581; tells a mythified account of the First Crusade in which Christian knights led by Godfrey of Bouillon battle to take Jerusalem",
+    "sitelinks": 38,
+    "years": [
+     1575
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1100,
+  "title": "Great Zimbabwe and Cahokia rise",
+  "region": "Africa/Americas",
+  "flags": "",
+  "key": "1100|Great Zimbabwe and Cahokia rise",
+  "status": "picked",
+  "qid": [
+   "Q209217",
+   "Q333661"
+  ],
+  "candidates": []
+ },
+ {
+  "year": 1111,
+  "title": "Al-Ghazali dies",
+  "region": "Persia",
+  "flags": "",
+  "key": "1111|Al-Ghazali dies",
+  "status": "picked",
+  "qid": "Q9546",
+  "candidates": [
+   {
+    "qid": "Q2736005",
+    "label": "The Incoherence of the Philosophers",
+    "description": "1095 CE book by Al-Ghazali",
+    "sitelinks": 19,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q4165276",
+    "label": "The Revival of the Religious Sciences",
+    "description": "Islamic theological work written by Al-Ghazali between 1095 and 1105 in four parts of ten chapters each",
+    "sitelinks": 21,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q142665632",
+    "label": null,
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1113,
+  "title": "Angkor Wat begun",
+  "region": "Southeast Asia",
+  "flags": "",
+  "key": "1113|Angkor Wat begun",
+  "status": "picked",
+  "qid": "Q43473",
+  "candidates": []
+ },
+ {
+  "year": 1144,
+  "title": "Zengi takes Edessa",
+  "region": "Levant",
+  "flags": "",
+  "key": "1144|Zengi takes Edessa",
+  "status": "picked",
+  "qid": "Q2083368",
+  "candidates": []
+ },
+ {
+  "year": 1154,
+  "title": "Al-Idrisi's world map",
+  "region": "Europe",
+  "flags": "",
+  "key": "1154|Al-Idrisi's world map",
+  "status": "picked",
+  "qid": "Q1089336",
+  "candidates": [
+   {
+    "qid": "Q653848",
+    "label": "world map",
+    "description": "single map of the entire surface of the Earth",
+    "sitelinks": 55,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q87581495",
+    "label": "🗺",
+    "description": "Unicode character",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q64015461",
+    "label": "Tianxia Quanyu Zongtu",
+    "description": "Chinese map(s)",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1171,
+  "title": "Saladin ends the Fatimid Caliphate",
+  "region": "Egypt",
+  "flags": "",
+  "key": "1171|Saladin ends the Fatimid Caliphate",
+  "status": "picked",
+  "qid": "Q160307",
+  "candidates": []
+ },
+ {
+  "year": 1185,
+  "title": "Kamakura shogunate",
+  "region": "East Asia",
+  "flags": "",
+  "key": "1185|Kamakura shogunate",
+  "status": "clear",
+  "qid": "Q736839",
+  "candidates": [
+   {
+    "qid": "Q736839",
+    "label": "Kamakura shogunate",
+    "description": "feudal military government of Japan",
+    "sitelinks": 36,
+    "years": [
+     1200,
+     1333
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q11650914",
+    "label": "Kamakura shogunate expeditions to Goryeo",
+    "description": null,
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q236205",
+    "label": "Kamakura period",
+    "description": "period of Japanese history",
+    "sitelinks": 48,
+    "years": [
+     1185,
+     1333
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1187,
+  "title": "Battle of Hattin",
+  "region": "Levant",
+  "flags": "",
+  "key": "1187|Battle of Hattin",
+  "status": "clear",
+  "qid": "Q233568",
+  "candidates": [
+   {
+    "qid": "Q233568",
+    "label": "Battle of Hattin",
+    "description": "Victory of Ayyubid forces under Saladin against Crusader joint forces, 1187",
+    "sitelinks": 62,
+    "years": [
+     1187,
+     1187
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1187,
+  "title": "Saladin retakes Jerusalem",
+  "region": "Levant",
+  "flags": "",
+  "key": "1187|Saladin retakes Jerusalem",
+  "status": "picked",
+  "qid": "Q815161",
+  "candidates": []
+ },
+ {
+  "year": 1192,
+  "title": "Battle of Tarain",
+  "region": "South Asia",
+  "flags": "",
+  "key": "1192|Battle of Tarain",
+  "status": "picked",
+  "qid": "Q2890128",
+  "candidates": [
+   {
+    "qid": "Q64624277",
+    "label": "Battle of Tarain",
+    "description": "Wikimedia disambiguation page",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1198,
+  "title": "Ibn Rushd dies",
+  "region": "Europe/North Africa",
+  "flags": "",
+  "key": "1198|Ibn Rushd dies",
+  "status": "picked",
+  "qid": "Q39837",
+  "candidates": []
+ },
+ {
+  "year": 1204,
+  "title": "Fourth Crusade sacks Constantinople",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "1204|Fourth Crusade sacks Constantinople",
+  "status": "picked",
+  "qid": "Q1750892",
+  "candidates": [
+   {
+    "qid": "Q58349029",
+    "label": "The Fourth Crusade and the Sack of Constantinople",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1206,
+  "title": "Genghis Khan",
+  "region": "Central/South Asia",
+  "flags": "",
+  "key": "1206|Genghis Khan",
+  "status": "picked",
+  "qid": "Q12557",
+  "candidates": []
+ },
+ {
+  "year": 1206,
+  "title": "Delhi Sultanate founded",
+  "region": "Central/South Asia",
+  "flags": "",
+  "key": "1206|Delhi Sultanate founded",
+  "status": "clear",
+  "qid": "Q229411",
+  "candidates": [
+   {
+    "qid": "Q229411",
+    "label": "Delhi Sultanate",
+    "description": "1206–1526 empire in the Indian subcontinent",
+    "sitelinks": 80,
+    "years": [
+     1206,
+     1526
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q5253821",
+    "label": "Delhi Sultanate literature",
+    "description": "Literary sources of delhi sultanate",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q137116718",
+    "label": "Bihari Vernacular architecture style",
+    "description": "Characterized by the use of locally available materials like bamboo, mud, and thatch, Bihari vernacular architecture reflects the region's climate and cultural traditions, often featuring simple, functional designs. (ID: INHF-784275311-18-11-25-BT)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1215,
+  "title": "Magna Carta",
+  "region": "Europe",
+  "flags": "",
+  "key": "1215|Magna Carta",
+  "status": "clear",
+  "qid": "Q12519",
+  "candidates": [
+   {
+    "qid": "Q490742",
+    "label": "Magna Carta: Tears of Blood",
+    "description": "2004 video game",
+    "sitelinks": 6,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q12519",
+    "label": "Magna Carta",
+    "description": "charter of rights agreed between King John of England and the nobility in 1215",
+    "sitelinks": 112,
+    "years": [
+     1215
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q19928886",
+    "label": "Magna Carta (An Embroidery)",
+    "description": "2015 artwork",
+    "sitelinks": 10,
+    "years": [
+     2015
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1235,
+  "title": "Sundiata founds the Mali Empire",
+  "region": "Africa",
+  "flags": "",
+  "key": "1235|Sundiata founds the Mali Empire",
+  "status": "picked",
+  "qid": "Q184536",
+  "candidates": []
+ },
+ {
+  "year": 1250,
+  "title": "Mamluk Sultanate",
+  "region": "Egypt",
+  "flags": "",
+  "key": "1250|Mamluk Sultanate",
+  "status": "clear",
+  "qid": "Q282428",
+  "candidates": [
+   {
+    "qid": "Q282428",
+    "label": "Mamluk Sultanate of Egypt",
+    "description": "Egyptian state spanning in Hejaz and the Levant (1250–1517)",
+    "sitelinks": 72,
+    "years": [
+     1250,
+     1517
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q847420",
+    "label": "Mamluk Sultanate",
+    "description": "first dynasty in Delhi Sultanate",
+    "sitelinks": 47,
+    "years": [
+     1206,
+     1290
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q6745723",
+    "label": "Kesultanan Mamluk",
+    "description": "Wikimedia disambiguation page",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1258,
+  "title": "Mongols sack Baghdad",
+  "region": "Mesopotamia",
+  "flags": "",
+  "key": "1258|Mongols sack Baghdad",
+  "status": "picked",
+  "qid": "Q369560",
+  "candidates": []
+ },
+ {
+  "year": 1260,
+  "title": "Battle of Ain Jalut",
+  "region": "Levant",
+  "flags": "",
+  "key": "1260|Battle of Ain Jalut",
+  "status": "clear",
+  "qid": "Q244356",
+  "candidates": [
+   {
+    "qid": "Q244356",
+    "label": "Battle of Ain Jalut",
+    "description": "1260 battle between the Mamluk Sultanate and the Mongol Empire",
+    "sitelinks": 52,
+    "years": [
+     1260
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1265,
+  "title": "Aquinas' Summa Theologica",
+  "region": "Europe",
+  "flags": "",
+  "key": "1265|Aquinas' Summa Theologica",
+  "status": "picked",
+  "qid": "Q653871",
+  "candidates": []
+ },
+ {
+  "year": 1271,
+  "title": "Kublai Khan's Yuan dynasty",
+  "region": "China",
+  "flags": "",
+  "key": "1271|Kublai Khan's Yuan dynasty",
+  "status": "picked",
+  "qid": "Q7313",
+  "candidates": [
+   {
+    "qid": "Q471765",
+    "label": "Shangdu",
+    "description": "former summer capital of Kublai Khan's Yuan Dynasty",
+    "sitelinks": 49,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q7523",
+    "label": "Kublai Khan",
+    "description": "founding emperor of the Yuan dynasty, grandson of Genghis Khan (1215–1294)",
+    "sitelinks": 114,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q28413065",
+    "label": "Stele of Kublai Khan occupied Yunnan",
+    "description": null,
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1271,
+  "title": "Marco Polo travels",
+  "region": "China",
+  "flags": "",
+  "key": "1271|Marco Polo travels",
+  "status": "picked",
+  "qid": "Q654562",
+  "candidates": [
+   {
+    "qid": "Q654562",
+    "label": "The Travels of Marco Polo",
+    "description": "13th-century travelogue written down by Rustichello da Pisa from stories told by Marco Polo",
+    "sitelinks": 39,
+    "years": [
+     1298
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q3828512",
+    "label": "Animation Kikō: Marco Polo no Bōken",
+    "description": "Japanese anime television series",
+    "sitelinks": 5,
+    "years": [
+     1979,
+     1980
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q134435166",
+    "label": "Marco Polo's Travels (Latin version A)",
+    "description": "medieval Latin version of Marco Polo's travels",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1273,
+  "title": "Rumi dies",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "1273|Rumi dies",
+  "status": "picked",
+  "qid": "Q43347",
+  "candidates": [
+   {
+    "qid": "Q659567",
+    "label": "Mevlevi Order",
+    "description": "Sufi order founded by the followers of Rumi",
+    "sitelinks": 44,
+    "years": [
+     1273
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q23757",
+    "label": "limestone",
+    "description": "sedimentary rocks made of the chemical substance calcium carbonate",
+    "sitelinks": 102,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q8229",
+    "label": "Latin script",
+    "description": "writing system used to write most Western, Northern and Central European languages",
+    "sitelinks": 149,
+    "years": [
+     -700
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1291,
+  "title": "Fall of Acre",
+  "region": "Levant",
+  "flags": "",
+  "key": "1291|Fall of Acre",
+  "status": "picked",
+  "qid": "Q325985",
+  "candidates": [
+   {
+    "qid": "Q57477736",
+    "label": "The Fall of Acre as a Spiritual Crisis: The Letters of Riccoldo of Monte Croce",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q57481272",
+    "label": "The Rise and Fall of Acre : population and economy between 1700 and 1850",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q117446403",
+    "label": "Crusades after Acre of 1291–1399",
+    "description": "latter period of the Crusades",
+    "sitelinks": 1,
+    "years": [
+     1291,
+     1399
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1299,
+  "title": "Ottoman state founded",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "1299|Ottoman state founded",
+  "status": "picked",
+  "qid": "Q12560",
+  "candidates": [
+   {
+    "qid": "Q58507484",
+    "label": "A History of Palestine: From the Ottoman Conquest to the Founding of the State of Israel",
+    "description": "scholarly article by Colin Shindler published March 2009 in Journal of Israeli History",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1320,
+  "title": "Dante's Divine Comedy",
+  "region": "Europe",
+  "flags": "",
+  "key": "1320|Dante's Divine Comedy",
+  "status": "picked",
+  "qid": "Q40185",
+  "candidates": [
+   {
+    "qid": "Q18689330",
+    "label": "Dante´s Divine Comedy",
+    "description": "drawing by Sandro Botticelli",
+    "sitelinks": 0,
+    "years": [
+     1480
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q136161902",
+    "label": "Dante's Divine Comedy: A Biography",
+    "description": "book 2024",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q30329164",
+    "label": "Dante'sDivine ComedyRevisited: What Can Modern Psychoanalysts Learn from a Medieval “Psychoanalysis”?",
+    "description": "scientific article published on January 1, 2001",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1324,
+  "title": "Mansa Musa's pilgrimage",
+  "region": "Africa",
+  "flags": "",
+  "key": "1324|Mansa Musa's pilgrimage",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 1325,
+  "title": "Tenochtitlan founded",
+  "region": "Americas/World",
+  "flags": "",
+  "key": "1325|Tenochtitlan founded",
+  "status": "picked",
+  "qid": "Q13695",
+  "candidates": [
+   {
+    "qid": "Q60754911",
+    "label": "Monumento de la Fundación de México-Tenochtitlan",
+    "description": "sculpture in Mexico City, Mexico",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1325,
+  "title": "Ibn Battuta's travels begin",
+  "region": "Americas/World",
+  "flags": "",
+  "key": "1325|Ibn Battuta's travels begin",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 1337,
+  "title": "Hundred Years' War begins",
+  "region": "Europe",
+  "flags": "",
+  "key": "1337|Hundred Years' War begins",
+  "status": "clear",
+  "qid": "Q12551",
+  "candidates": [
+   {
+    "qid": "Q12551",
+    "label": "Hundred Years' War",
+    "description": "series of conflicts and wars between England and France between 1337 and 1453",
+    "sitelinks": 128,
+    "years": [
+     1337,
+     1453
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q3778618",
+    "label": "Lancastrian War",
+    "description": "final phase of the Anglo-French Hundred Years' War",
+    "sitelinks": 10,
+    "years": [
+     1453,
+     1415,
+     1453
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q3778613",
+    "label": "Caroline War",
+    "description": "second part of the Hundred Years' War, named after Charles V of France, who resumed the war nine years after the Treaty of Brétigny (signed 1360)",
+    "sitelinks": 7,
+    "years": [
+     1369,
+     1389
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1347,
+  "title": "Black Death",
+  "region": "Eurasia",
+  "flags": "",
+  "key": "1347|Black Death",
+  "status": "clear",
+  "qid": "Q42005",
+  "candidates": [
+   {
+    "qid": "Q42005",
+    "label": "Black Death",
+    "description": "1346–1353 pandemic in Eurasia and North Africa",
+    "sitelinks": 130,
+    "years": [
+     1346,
+     1352
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q4920629",
+    "label": "Black Death",
+    "description": "American musical group; heavy metal band",
+    "sitelinks": 1,
+    "years": [
+     1977
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q217519",
+    "label": "bubonic plague",
+    "description": "human and animal disease",
+    "sitelinks": 70,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1368,
+  "title": "Ming dynasty founded",
+  "region": "China",
+  "flags": "",
+  "key": "1368|Ming dynasty founded",
+  "status": "picked",
+  "qid": "Q9903",
+  "candidates": [
+   {
+    "qid": "Q1087564",
+    "label": "Founding Emperor of Ming Dynasty",
+    "description": "television series",
+    "sitelinks": 4,
+    "years": [
+     2006,
+     2007
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q9957",
+    "label": "Hongwu Emperor",
+    "description": "founding emperor of China's Ming dynasty; ruled 1368–1398",
+    "sitelinks": 70,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q139778529",
+    "label": "The Poyang Campaign, 1363: Inland Naval Warfare in the Founding of the Ming Dynasty",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1370,
+  "title": "Timur's empire",
+  "region": "Central Asia",
+  "flags": "",
+  "key": "1370|Timur's empire",
+  "status": "clear",
+  "qid": "Q484195",
+  "candidates": [
+   {
+    "qid": "Q12544",
+    "label": "Byzantine Empire",
+    "description": "Roman Empire during Late Antiquity and the Middle Ages",
+    "sitelinks": 192,
+    "years": [
+     395,
+     330,
+     286,
+     285,
+     1453
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q484195",
+    "label": "Timurid Empire",
+    "description": "Central Asian Persianate Turco-Mongol empire (1370–1507)",
+    "sitelinks": 83,
+    "years": [
+     1370,
+     1507
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q8462",
+    "label": "Timur",
+    "description": "the founder of the Timurid Empire (1370–1405)",
+    "sitelinks": 164,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1377,
+  "title": "Ibn Khaldun's Muqaddimah",
+  "region": "North Africa",
+  "flags": "",
+  "key": "1377|Ibn Khaldun's Muqaddimah",
+  "status": "picked",
+  "qid": "Q1259616",
+  "candidates": [
+   {
+    "qid": "Q1259616",
+    "label": "Muqaddimah",
+    "description": "book by Ibn Khaldun",
+    "sitelinks": 41,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q126189778",
+    "label": "THE RELATIONSHIP BETWEEN MAN AND NATURE IN IBN KHALDUN’S MUQADDIMAH",
+    "description": "scientific article published in 2023",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q136031508",
+    "label": "Muqaddimah al-ʻallāmah Ibn Khaldūn (al-Maṭbaʻah al-adabīyah, and)",
+    "description": "Edition of a book by Ibn Khaldūn released in 1900",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1389,
+  "title": "Battle of Kosovo",
+  "region": "Europe",
+  "flags": "",
+  "key": "1389|Battle of Kosovo",
+  "status": "clear",
+  "qid": "Q179288",
+  "candidates": [
+   {
+    "qid": "Q179288",
+    "label": "Battle of Kosovo",
+    "description": "battle on 28th June 1389",
+    "sitelinks": 61,
+    "years": [
+     1389
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q698706",
+    "label": "Battle of Kosovo",
+    "description": "1448 battle between Hungarian-led Crusaders and the Ottoman Empire",
+    "sitelinks": 35,
+    "years": [
+     1448,
+     1448
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q4871483",
+    "label": "Battle of Kosovo",
+    "description": "14th century Serbian conflict",
+    "sitelinks": 4,
+    "years": [
+     1369
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1392,
+  "title": "Joseon dynasty founded",
+  "region": "East Asia",
+  "flags": "",
+  "key": "1392|Joseon dynasty founded",
+  "status": "clear",
+  "qid": "Q28179",
+  "candidates": [
+   {
+    "qid": "Q28179",
+    "label": "Joseon",
+    "description": "Korean dynasty / kingdom (1392–1897)",
+    "sitelinks": 85,
+    "years": [
+     1392,
+     1897
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q5869854",
+    "label": "history of the Joseon dynasty",
+    "description": "Korean history 1392 to 1897",
+    "sitelinks": 4,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q11271236",
+    "label": "Joseon dynasty politics",
+    "description": "politics of the Joseon dynasty, which ruled Korea from 1392 to 1897",
+    "sitelinks": 6,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1402,
+  "title": "Battle of Ankara",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "1402|Battle of Ankara",
+  "status": "clear",
+  "qid": "Q209387",
+  "candidates": [
+   {
+    "qid": "Q209387",
+    "label": "Battle of Ankara",
+    "description": "battle near Ankara on 20 July 1402, between the Timurid Empire and the Ottoman Sultanate",
+    "sitelinks": 55,
+    "years": [
+     1402
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q135261480",
+    "label": "Ankara Savaşı (islamansiklopedisi)",
+    "description": "The 1402 Battle of Ankara between Timur and Sultan Bayezid I ended in a major Ottoman defeat and the Sultan’s capture, triggering a nearly decade-long crisis known as the Interregnum.",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1405,
+  "title": "Zheng He's voyages",
+  "region": "Asia/Africa",
+  "flags": "",
+  "key": "1405|Zheng He's voyages",
+  "status": "clear",
+  "qid": "Q699127",
+  "candidates": [
+   {
+    "qid": "Q699127",
+    "label": "Treasure Voyages",
+    "description": "seven Ming-era maritime voyages of the treasure fleet between 1405 and 1433",
+    "sitelinks": 26,
+    "years": [
+     1405,
+     1433
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q118650329",
+    "label": "Zheng He’s Voyages to the Western Oceans and Contemporary China’s African Policy",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q141252595",
+    "label": "Zheng He’s voyages to Africa in the 15th century. The Maritime Silk and Porcelain Road, edited by Li Xinfeng, co-authored with Zheng Yijun, Zheng Ming and Zhang Chunyu, translated by Shelly Bryant. Pretoria: African Institute of South Africa 2023, 36",
+    "description": "scholarly article published in Studies in African Languages and Cultures, vol. 59 (2025) (DOI: 10.32690/SALC59.11)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1420,
+  "title": "Ulugh Beg's observatory in Samarkand",
+  "region": "Central Asia",
+  "flags": "",
+  "key": "1420|Ulugh Beg's observatory in Samarkand",
+  "status": "clear",
+  "qid": "Q608580",
+  "candidates": [
+   {
+    "qid": "Q608580",
+    "label": "Ulugh Beg Observatory",
+    "description": "Observatory in Samarkand, Uzbekistan, built in 1420.",
+    "sitelinks": 38,
+    "years": [
+     1420,
+     1449
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1438,
+  "title": "Pachacuti builds the Inca Empire",
+  "region": "Americas",
+  "flags": "",
+  "key": "1438|Pachacuti builds the Inca Empire",
+  "status": "picked",
+  "qid": "Q28573",
+  "candidates": []
+ },
+ {
+  "year": 1443,
+  "title": "Hangul created",
+  "region": "East Asia",
+  "flags": "",
+  "key": "1443|Hangul created",
+  "status": "clear",
+  "qid": "Q8222",
+  "candidates": [
+   {
+    "qid": "Q8222",
+    "label": "Hangul",
+    "description": "unicameral alphabetic writing system natively used for the Korean languages",
+    "sitelinks": 141,
+    "years": [
+     1443
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q3513170",
+    "label": "Hangul Syllables",
+    "description": "Unicode block (U+AC00-D7AF) containing precomposed characters for the most commonly used syllables in modern Korean",
+    "sitelinks": 19,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q55809450",
+    "label": "Hangul syllable",
+    "description": "combined characters used in the native alphabet of the Korean language",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1450,
+  "title": "Gutenberg's printing press",
+  "region": "Europe",
+  "flags": "",
+  "key": "1450|Gutenberg's printing press",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q124274986",
+    "label": "Gutenberg's press",
+    "description": "A printing press developed by Johannes Gutenberg",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1453,
+  "title": "Fall of Constantinople",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "1453|Fall of Constantinople",
+  "status": "clear",
+  "qid": "Q160077",
+  "candidates": [
+   {
+    "qid": "Q160077",
+    "label": "Fall of Constantinople",
+    "description": "1453 capture of the Byzantine capital by the Ottoman Empire",
+    "sitelinks": 81,
+    "years": [
+     1453,
+     1453
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q142556107",
+    "label": "Fall of Constantinople (Greek folk song)",
+    "description": "Greek folk song about the fall of Constantinople from the 1859 Iatridis collection",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1361212",
+    "label": "Fall of Constantinople",
+    "description": "Wikimedia disambiguation page",
+    "sitelinks": 7,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1464,
+  "title": "Sunni Ali builds the Songhai Empire",
+  "region": "Africa",
+  "flags": "",
+  "key": "1464|Sunni Ali builds the Songhai Empire",
+  "status": "picked",
+  "qid": "Q202687",
+  "candidates": []
+ },
+ {
+  "year": 1492,
+  "title": "Fall of Granada",
+  "region": "Europe/Americas",
+  "flags": "",
+  "key": "1492|Fall of Granada",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 1492,
+  "title": "Columbus reaches the Americas",
+  "region": "Europe/Americas",
+  "flags": "",
+  "key": "1492|Columbus reaches the Americas",
+  "status": "picked",
+  "qid": "Q18578423",
+  "candidates": [
+   {
+    "qid": "Q95561522",
+    "label": "Who was responsible for reaching the Americas—Columbus or his ships?: Focusing on the side of liquid‐based cytology: The importance and role of the cytopathologist as opposed to the cytological method used",
+    "description": "scientific article published on March 3, 2014",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1494,
+  "title": "Treaty of Tordesillas",
+  "region": "Europe",
+  "flags": "",
+  "key": "1494|Treaty of Tordesillas",
+  "status": "clear",
+  "qid": "Q180897",
+  "candidates": [
+   {
+    "qid": "Q180897",
+    "label": "Treaty of Tordesillas",
+    "description": "treaty dividing territory between Portugal and Spain",
+    "sitelinks": 67,
+    "years": [
+     1494,
+     1494
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q118217353",
+    "label": "Treaty of Tordesillas and the Shaping of the Global Order:Origin of the Modern International Law",
+    "description": "article published in 2021",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q117804047",
+    "label": "Treaty of Tordesillas",
+    "description": "Wikimedia disambiguation page",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1498,
+  "title": "Vasco da Gama reaches India",
+  "region": "South Asia",
+  "flags": "",
+  "key": "1498|Vasco da Gama reaches India",
+  "status": "picked",
+  "qid": "Q951383",
+  "candidates": []
+ },
+ {
+  "year": 1501,
+  "title": "Safavid Empire founded",
+  "region": "Persia",
+  "flags": "",
+  "key": "1501|Safavid Empire founded",
+  "status": "clear",
+  "qid": "Q18234383",
+  "candidates": [
+   {
+    "qid": "Q18234383",
+    "label": "Safavid Iran",
+    "description": "historical empire that existed between 1501 and 1736",
+    "sitelinks": 63,
+    "years": [
+     1501,
+     1736
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1517,
+  "title": "Ottomans take Egypt",
+  "region": "Egypt/Europe",
+  "flags": "",
+  "key": "1517|Ottomans take Egypt",
+  "status": "picked",
+  "qid": "Q4338038",
+  "candidates": []
+ },
+ {
+  "year": 1517,
+  "title": "Luther's 95 Theses",
+  "region": "Egypt/Europe",
+  "flags": "",
+  "key": "1517|Luther's 95 Theses",
+  "status": "clear",
+  "qid": "Q134126422",
+  "candidates": [
+   {
+    "qid": "Q80542122",
+    "label": null,
+    "description": "Danish translation from 1883 of Luther's 95 Theses",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q134126422",
+    "label": "posting of the Theses",
+    "description": "posting of Martin Luther's 95 theses at the door of the Castle Church in Wittenberg",
+    "sitelinks": 2,
+    "years": [
+     1517
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q129778763",
+    "label": "Had the Martin Luther's 95 Theses been Posted?",
+    "description": "scholarly article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1519,
+  "title": "Magellan-Elcano circumnavigation begins",
+  "region": "World",
+  "flags": "",
+  "key": "1519|Magellan-Elcano circumnavigation begins",
+  "status": "picked",
+  "qid": "Q1225170",
+  "candidates": []
+ },
+ {
+  "year": 1521,
+  "title": "Fall of Tenochtitlan",
+  "region": "Americas",
+  "flags": "",
+  "key": "1521|Fall of Tenochtitlan",
+  "status": "clear",
+  "qid": "Q593267",
+  "candidates": [
+   {
+    "qid": "Q593267",
+    "label": "Fall of Tenochtitlan",
+    "description": "capture and fall of Tenochtitlan by the Spanish Empire",
+    "sitelinks": 24,
+    "years": [
+     1521,
+     1521
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1526,
+  "title": "Battles of Panipat and Mohacs",
+  "region": "South Asia/Europe",
+  "flags": "",
+  "key": "1526|Battles of Panipat and Mohacs",
+  "status": "picked",
+  "qid": [
+   "Q605321",
+   "Q178510"
+  ],
+  "candidates": []
+ },
+ {
+  "year": 1529,
+  "title": "Ottoman siege of Vienna",
+  "region": "Europe",
+  "flags": "",
+  "key": "1529|Ottoman siege of Vienna",
+  "status": "clear",
+  "qid": "Q207576",
+  "candidates": [
+   {
+    "qid": "Q207576",
+    "label": "First Turkish Siege of Vienna",
+    "description": "first attempt by the Ottoman Empire to capture the city of Vienna, Austria",
+    "sitelinks": 48,
+    "years": [
+     1529,
+     1529
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q7222682",
+    "label": "Second Turkish Siege of Vienna",
+    "description": "1683 siege in the Great Turkish War",
+    "sitelinks": 9,
+    "years": [
+     1683,
+     1683
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q200855",
+    "label": "Battle of Vienna",
+    "description": "1683 battle between the Christian European States and the Ottomans",
+    "sitelinks": 65,
+    "years": [
+     1683
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1533,
+  "title": "Fall of the Inca Empire",
+  "region": "Americas",
+  "flags": "",
+  "key": "1533|Fall of the Inca Empire",
+  "status": "picked",
+  "qid": "Q636771",
+  "candidates": [
+   {
+    "qid": "Q125530969",
+    "label": "Fall of the Inca Empire and the Spanish Rule in Peru: 1530-1780.",
+    "description": "journal article from 'The Hispanic American Historical Review' published in 1933",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1543,
+  "title": "Copernicus' On the Revolutions",
+  "region": "Europe",
+  "flags": "",
+  "key": "1543|Copernicus' On the Revolutions",
+  "status": "picked",
+  "qid": "Q845981",
+  "candidates": [
+   {
+    "qid": "Q140924619",
+    "label": "Book Review: Copernicus Facsimile: The Manuscript of Nicholas Copernicus' “On the Revolutions”: Facsimile",
+    "description": "scholarly article published in History of Science, vol. 11, no. 4 (1973) (DOI: 10.1177/007327537301100407)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q140833117",
+    "label": "Science et astrologie au XVIe siècle. Oronce Fine et son horloge planétaire, 22 Novembre-22 Décembre. Catalogue. Madeleine BoyComplete Works. Volume I: The Manuscript of Nicholas Copernicus' \"On the Revolutions\" Facsimile. Nicholas Copernicus , Pawel",
+    "description": "scholarly article published in Isis, vol. 66, no. 1 (1975) (DOI: 10.1086/351406)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q140846062",
+    "label": "Sixteenth and Seventeenth Centuries - Polish Academy of Science. Nicolas Copernicus Complete Works. Volume I. The Manuscript of Nicolas Copernicus' ‘On the revolutions’. London, Warsaw, and Cracow: Macmillan and Polish Scientific Publishers, 1972. Pp",
+    "description": "scholarly article published in The British Journal for the History of Science, vol. 7, no. 3 (1974) (DOI: 10.1017/S0007087400013522)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1556,
+  "title": "Akbar becomes Mughal emperor",
+  "region": "South Asia",
+  "flags": "",
+  "key": "1556|Akbar becomes Mughal emperor",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q28790469",
+    "label": "Akbar",
+    "description": "male given name",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q42589",
+    "label": "Akbar",
+    "description": "municipality of the Philippines in the province of Basilan",
+    "sitelinks": 24,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q8597",
+    "label": "Akbar",
+    "description": "the third and greatest Mughal emperor from 1556 to 1605",
+    "sitelinks": 170,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1557,
+  "title": "Suleymaniye Mosque (Sinan)",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "1557|Suleymaniye Mosque (Sinan)",
+  "status": "picked",
+  "qid": "Q178643",
+  "candidates": [
+   {
+    "qid": "Q178643",
+    "label": "Süleymaniye Mosque",
+    "description": "mosque in İstanbul, Turkey",
+    "sitelinks": 69,
+    "years": [
+     1550
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q104427807",
+    "label": "Suleymaniye Mosque",
+    "description": "mosque in Rozenburg, Rotterdam, the Netherlands",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q2381974",
+    "label": "Suleymaniye Mosque",
+    "description": "mosque in the London Borough of Hackney",
+    "sitelinks": 12,
+    "years": [
+     1999
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1571,
+  "title": "Battle of Lepanto",
+  "region": "Mediterranean",
+  "flags": "",
+  "key": "1571|Battle of Lepanto",
+  "status": "clear",
+  "qid": "Q165425",
+  "candidates": [
+   {
+    "qid": "Q165425",
+    "label": "Battle of Lepanto",
+    "description": "1571 naval battle between the Holy League and the Ottoman Empire",
+    "sitelinks": 72,
+    "years": [
+     1571
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q125847761",
+    "label": "Battle of Lepanto",
+    "description": "1603 painting by Andrea Vicentino, Doge's Palace, Venice",
+    "sitelinks": 1,
+    "years": [
+     1603
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q131543651",
+    "label": "Battle of Lepanto",
+    "description": "painting by Andrea Vicentino in the Museo Correr",
+    "sitelinks": 1,
+    "years": [
+     1600
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1588,
+  "title": "Spanish Armada",
+  "region": "Europe",
+  "flags": "",
+  "key": "1588|Spanish Armada",
+  "status": "clear",
+  "qid": "Q179684",
+  "candidates": [
+   {
+    "qid": "Q676404",
+    "label": "Spanish Navy",
+    "description": "naval warfare branch of Spain's military",
+    "sitelinks": 37,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q179684",
+    "label": "Spanish Armada",
+    "description": "fleet of Spanish ships, intended to attack England in 1588",
+    "sitelinks": 72,
+    "years": [
+     1588,
+     1588
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q134276821",
+    "label": "Spanish Armada Visitor Centre",
+    "description": "museum in Grange, County Sligo, Ireland",
+    "sitelinks": 1,
+    "years": [
+     2018
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1600,
+  "title": "Battle of Sekigahara",
+  "region": "East Asia",
+  "flags": "",
+  "key": "1600|Battle of Sekigahara",
+  "status": "clear",
+  "qid": "Q234188",
+  "candidates": [
+   {
+    "qid": "Q234188",
+    "label": "Battle of Sekigahara",
+    "description": "1600 battle preceding Tokugawa shogunate in Japan",
+    "sitelinks": 48,
+    "years": [
+     1600
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1602,
+  "title": "Dutch East India Company",
+  "region": "Europe/Asia",
+  "flags": "",
+  "key": "1602|Dutch East India Company",
+  "status": "clear",
+  "qid": "Q159766",
+  "candidates": [
+   {
+    "qid": "Q159766",
+    "label": "Dutch East India Company",
+    "description": "1602–1799 Dutch trading company",
+    "sitelinks": 91,
+    "years": [
+     1602,
+     1799
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q52195992",
+    "label": "Dutch East India Company and Chinese Attack on Chinese Pirates in the Bay of Xiamen (Amoy), 9 February 1630",
+    "description": "painting by Simon de Vlieger",
+    "sitelinks": 0,
+    "years": [
+     1650
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q5317276",
+    "label": "Company rule in the Dutch East Indies",
+    "description": "section of the Dutch East India Company in Indonesia",
+    "sitelinks": 5,
+    "years": [
+     1610,
+     1800
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1607,
+  "title": "Jamestown founded",
+  "region": "Americas",
+  "flags": "",
+  "key": "1607|Jamestown founded",
+  "status": "picked",
+  "qid": "Q323813",
+  "candidates": [
+   {
+    "qid": "Q3378898",
+    "label": "Jamestown Exposition",
+    "description": "fair commemorating the 300th anniversary of the founding of Jamestown in the Virginia Colony",
+    "sitelinks": 7,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q66282318",
+    "label": "Posters Commemorating the 400th Anniversary of the Founding of Jamestown (NAID 16378387)",
+    "description": "series in the National Archives and Records Administration's holdings",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q851412",
+    "label": "He who does not work, neither shall he eat",
+    "description": "aphorism found in 2 Thess 3:10",
+    "sitelinks": 17,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1610,
+  "title": "Galileo's telescope discoveries",
+  "region": "Europe",
+  "flags": "",
+  "key": "1610|Galileo's telescope discoveries",
+  "status": "picked",
+  "qid": "Q1457297",
+  "candidates": []
+ },
+ {
+  "year": 1618,
+  "title": "Thirty Years' War begins",
+  "region": "Europe",
+  "flags": "",
+  "key": "1618|Thirty Years' War begins",
+  "status": "clear",
+  "qid": "Q2487",
+  "candidates": [
+   {
+    "qid": "Q2487",
+    "label": "Thirty Years' War",
+    "description": "war principally fought in Central Europe from 1618 to 1648",
+    "sitelinks": 134,
+    "years": [
+     1618,
+     1648
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q113639495",
+    "label": "Thirty Years' War",
+    "description": "2015 video game",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q100242052",
+    "label": "Thirty Years’ War and Peace Congress 1618–1648",
+    "description": "Room 10 of the exhibition collection of the Münster City Museum",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1632,
+  "title": "Taj Mahal begun",
+  "region": "South Asia",
+  "flags": "",
+  "key": "1632|Taj Mahal begun",
+  "status": "picked",
+  "qid": "Q9141",
+  "candidates": []
+ },
+ {
+  "year": 1642,
+  "title": "English Civil War",
+  "region": "Europe",
+  "flags": "",
+  "key": "1642|English Civil War",
+  "status": "clear",
+  "qid": "Q80330",
+  "candidates": [
+   {
+    "qid": "Q80330",
+    "label": "English Civil War",
+    "description": "series of armed conflicts and political machinations between Parliamentarians and Royalists",
+    "sitelinks": 100,
+    "years": [
+     1642,
+     1651
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q3142505",
+    "label": "First English Civil War",
+    "description": "civil war in England 1642-1646",
+    "sitelinks": 21,
+    "years": [
+     1642,
+     1646
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q1106133",
+    "label": "English Civil War",
+    "description": "1979 single by The Clash",
+    "sitelinks": 4,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1644,
+  "title": "Qing dynasty takes Beijing",
+  "region": "China",
+  "flags": "",
+  "key": "1644|Qing dynasty takes Beijing",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 1648,
+  "title": "Peace of Westphalia",
+  "region": "Europe",
+  "flags": "",
+  "key": "1648|Peace of Westphalia",
+  "status": "clear",
+  "qid": "Q150995",
+  "candidates": [
+   {
+    "qid": "Q150995",
+    "label": "Peace of Westph",
+    "description": "peace treaty ending the Thirty and Eighty Years' Wars",
+    "sitelinks": 81,
+    "years": [
+     1648
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1683,
+  "title": "Siege of Vienna",
+  "region": "Europe",
+  "flags": "",
+  "key": "1683|Siege of Vienna",
+  "status": "picked",
+  "qid": "Q200855",
+  "candidates": [
+   {
+    "qid": "Q207576",
+    "label": "First Turkish Siege of Vienna",
+    "description": "first attempt by the Ottoman Empire to capture the city of Vienna, Austria",
+    "sitelinks": 48,
+    "years": [
+     1529,
+     1529
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q7510505",
+    "label": "Siege of Vienna",
+    "description": "1485 siege of the Austrian–Hungarian War",
+    "sitelinks": 8,
+    "years": [
+     1485,
+     1485
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q130803598",
+    "label": "Siege of Vienna",
+    "description": "1619 siege",
+    "sitelinks": 0,
+    "years": [
+     1619
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1687,
+  "title": "Newton's Principia",
+  "region": "Europe",
+  "flags": "",
+  "key": "1687|Newton's Principia",
+  "status": "picked",
+  "qid": "Q205921",
+  "candidates": [
+   {
+    "qid": "Q140835247",
+    "label": "Newton's Principia and Its Legacy. D. G. King-Hele , A. R. Hall",
+    "description": "scholarly article published in Isis, vol. 80, no. 2 (1989) (DOI: 10.1086/355034)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1688,
+  "title": "Glorious Revolution",
+  "region": "Europe",
+  "flags": "",
+  "key": "1688|Glorious Revolution",
+  "status": "clear",
+  "qid": "Q189508",
+  "candidates": [
+   {
+    "qid": "Q189508",
+    "label": "Glorious Revolution",
+    "description": "British revolution of 1688",
+    "sitelinks": 66,
+    "years": [
+     1688,
+     1688,
+     1689
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q1540751",
+    "label": "Glorious Revolution",
+    "description": "1868 revolution in Spain that deposed Queen Isabella II",
+    "sitelinks": 28,
+    "years": [
+     1868,
+     1868,
+     1868
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q11221664",
+    "label": "Glorious Revolution",
+    "description": "album by Seiko Matsuda",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1697,
+  "title": "Last Maya kingdom (Nojpeten) falls",
+  "region": "Americas",
+  "flags": "",
+  "key": "1697|Last Maya kingdom (Nojpeten) falls",
+  "status": "picked",
+  "qid": "Q7573336",
+  "candidates": []
+ },
+ {
+  "year": 1739,
+  "title": "Nader Shah sacks Delhi",
+  "region": "South Asia",
+  "flags": "",
+  "key": "1739|Nader Shah sacks Delhi",
+  "status": "picked",
+  "qid": "Q6957844",
+  "candidates": []
+ },
+ {
+  "year": 1744,
+  "title": "Diriyah alliance (first Saudi state)",
+  "region": "Arabia",
+  "flags": "S",
+  "key": "1744|Diriyah alliance (first Saudi state)",
+  "status": "picked",
+  "qid": "Q146871",
+  "candidates": []
+ },
+ {
+  "year": 1751,
+  "title": "Diderot's Encyclopedie",
+  "region": "Europe",
+  "flags": "",
+  "key": "1751|Diderot's Encyclopedie",
+  "status": "picked",
+  "qid": "Q447",
+  "candidates": [
+   {
+    "qid": "Q140407088",
+    "label": "Making money: artisans and entrepreneurs in Diderot's Encyclopédie",
+    "description": "chapter published in Using the Encyclopédie: Ways of knowing, ways of reading",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q132753560",
+    "label": "Daring Knowledge: Diderot's Encyclopedie",
+    "description": "online exhibition from Lehigh University",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q77196607",
+    "label": "The history of medicine in Diderot's Encyclopédie",
+    "description": "scientific article published on 01 May 1958",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1756,
+  "title": "Seven Years' War",
+  "region": "World",
+  "flags": "",
+  "key": "1756|Seven Years' War",
+  "status": "picked",
+  "qid": "Q33143",
+  "candidates": []
+ },
+ {
+  "year": 1757,
+  "title": "Battle of Plassey",
+  "region": "South Asia",
+  "flags": "",
+  "key": "1757|Battle of Plassey",
+  "status": "clear",
+  "qid": "Q203233",
+  "candidates": [
+   {
+    "qid": "Q203233",
+    "label": "Battle of Plassey",
+    "description": "1757 battle which established the British Raj in India",
+    "sitelinks": 58,
+    "years": [
+     1757
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q28047685",
+    "label": "Robert Clive and Mir Jafar after the Battle of Plassey, 1757",
+    "description": "painting by Francis Hayman",
+    "sitelinks": 0,
+    "years": [
+     1760
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1769,
+  "title": "Watt's steam engine",
+  "region": "Europe",
+  "flags": "",
+  "key": "1769|Watt's steam engine",
+  "status": "picked",
+  "qid": "Q3099902",
+  "candidates": [
+   {
+    "qid": "Q57690851",
+    "label": "The Earliest News of Watt’s Steam Engine to reach Russia",
+    "description": "journal article; published in 1935",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q58174935",
+    "label": "Seeing the Chemical Steam through the Historical Fog: Watt's Steam Engine as Chemistry",
+    "description": "scholarly article by David Philip Miller published January 2008 in Annals of Science",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q121012972",
+    "label": "A Social Perspective Analysis on Watt’s Steam Engine Technology Innovation",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1770,
+  "title": "Cook reaches eastern Australia",
+  "region": "Oceania",
+  "flags": "",
+  "key": "1770|Cook reaches eastern Australia",
+  "status": "picked",
+  "qid": "Q3178839",
+  "candidates": []
+ },
+ {
+  "year": 1776,
+  "title": "US Declaration of Independence",
+  "region": "Americas/Europe",
+  "flags": "",
+  "key": "1776|US Declaration of Independence",
+  "status": "clear",
+  "qid": "Q127912",
+  "candidates": [
+   {
+    "qid": "Q127912",
+    "label": "United States Declaration of Independence",
+    "description": "1776 assertion of colonial America's independence from Great Britain",
+    "sitelinks": 123,
+    "years": [
+     1776
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1776,
+  "title": "Smith's Wealth of Nations",
+  "region": "Americas/Europe",
+  "flags": "",
+  "key": "1776|Smith's Wealth of Nations",
+  "status": "picked",
+  "qid": "Q233562",
+  "candidates": [
+   {
+    "qid": "Q142983631",
+    "label": "Wealth of Nations",
+    "description": "episode of Joan of Arcadia",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q138746530",
+    "label": "the wealth of nations",
+    "description": "2025 oratorio by David Lang",
+    "sitelinks": 0,
+    "years": [
+     2025
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q21957829",
+    "label": "Wealth Of Nations Mine",
+    "description": "mine in Australia",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1788,
+  "title": "First Fleet: British colony at Sydney",
+  "region": "Oceania",
+  "flags": "",
+  "key": "1788|First Fleet: British colony at Sydney",
+  "status": "picked",
+  "qid": "Q1419429",
+  "candidates": []
+ },
+ {
+  "year": 1789,
+  "title": "French Revolution",
+  "region": "Europe",
+  "flags": "",
+  "key": "1789|French Revolution",
+  "status": "clear",
+  "qid": "Q6534",
+  "candidates": [
+   {
+    "qid": "Q6534",
+    "label": "French Revolution",
+    "description": "A period of political and societal change in France from 1789 to 1799",
+    "sitelinks": 200,
+    "years": [
+     1789,
+     1799
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q207318",
+    "label": "French Revolutionary Wars",
+    "description": "1792–1802 series of conflicts between the French Republic and several European monarchies",
+    "sitelinks": 58,
+    "years": [
+     1792,
+     1802
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q181974",
+    "label": "French Republican calendar",
+    "description": "calendar",
+    "sitelinks": 68,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1791,
+  "title": "Haitian Revolution",
+  "region": "Americas",
+  "flags": "",
+  "key": "1791|Haitian Revolution",
+  "status": "clear",
+  "qid": "Q689128",
+  "candidates": [
+   {
+    "qid": "Q689128",
+    "label": "Haitian Revolution",
+    "description": "1791 slave revolt in the French colony of Saint-Domingue",
+    "sitelinks": 63,
+    "years": [
+     1804,
+     1791,
+     1791,
+     1804
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q137397836",
+    "label": "Haitian Revolutionary Studies",
+    "description": "2002 edition",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q141454201",
+    "label": "Haitian Revolution: from history to fictional perspectives – The kingdom of this world (1949), by Carpentier, and Island beneath the sea, by Allende",
+    "description": "thesis published in 2018",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1798,
+  "title": "Napoleon invades Egypt",
+  "region": "Egypt",
+  "flags": "",
+  "key": "1798|Napoleon invades Egypt",
+  "status": "picked",
+  "qid": "Q253684",
+  "candidates": []
+ },
+ {
+  "year": 1805,
+  "title": "Muhammad Ali rules Egypt",
+  "region": "Egypt",
+  "flags": "",
+  "key": "1805|Muhammad Ali rules Egypt",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 1815,
+  "title": "Battle of Waterloo",
+  "region": "Europe",
+  "flags": "",
+  "key": "1815|Battle of Waterloo",
+  "status": "clear",
+  "qid": "Q48314",
+  "candidates": [
+   {
+    "qid": "Q48314",
+    "label": "Battle of Waterloo",
+    "description": "1815 battle during the War of the Seventh Coalition",
+    "sitelinks": 95,
+    "years": [
+     1815
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q17539747",
+    "label": "Battle of Waterloo",
+    "description": "painting by Hendrik Albert van Trigt",
+    "sitelinks": 0,
+    "years": [
+     1862
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q17985779",
+    "label": "The Battle of Waterloo",
+    "description": "1913 British film",
+    "sitelinks": 6,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1821,
+  "title": "Latin American independence wars",
+  "region": "Americas",
+  "flags": "",
+  "key": "1821|Latin American independence wars",
+  "status": "clear",
+  "qid": "Q3202164",
+  "candidates": [
+   {
+    "qid": "Q1123201",
+    "label": "Spanish American wars of independence",
+    "description": "1808–1833 armed conflicts in the Americas between Spain and independence movements",
+    "sitelinks": 45,
+    "years": [
+     1808,
+     1833
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q3202164",
+    "label": "Latin American wars of independence",
+    "description": "series of armed conflicts in Latin America between 1791 and 1833",
+    "sitelinks": 7,
+    "years": [
+     1808,
+     1824
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q8583768",
+    "label": "Category:Latin American wars of independence",
+    "description": "Wikimedia category",
+    "sitelinks": 10,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1834,
+  "title": "Slavery abolished in the British Empire",
+  "region": "World",
+  "flags": "",
+  "key": "1834|Slavery abolished in the British Empire",
+  "status": "picked",
+  "qid": "Q487420",
+  "candidates": [
+   {
+    "qid": "Q487420",
+    "label": "Slavery Abolition Act 1833",
+    "description": "an act of the Parliament of the United Kingdom, which abolished slavery in the British Empire by way of compensated emancipation.",
+    "sitelinks": 29,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1839,
+  "title": "Opium War",
+  "region": "China/Anatolia",
+  "flags": "",
+  "key": "1839|Opium War",
+  "status": "picked",
+  "qid": "Q191282",
+  "candidates": [
+   {
+    "qid": "Q1071212",
+    "label": "Opium War",
+    "description": "2008 film by Siddiq Barmak",
+    "sitelinks": 9,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q386236",
+    "label": "The Opium War",
+    "description": "1997 film directed by Xie Jin",
+    "sitelinks": 14,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q220984",
+    "label": "Opium Wars",
+    "description": "two 19th century conflicts",
+    "sitelinks": 58,
+    "years": [
+     1839,
+     1860
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1839,
+  "title": "Ottoman Tanzimat",
+  "region": "China/Anatolia",
+  "flags": "",
+  "key": "1839|Ottoman Tanzimat",
+  "status": "clear",
+  "qid": "Q330961",
+  "candidates": [
+   {
+    "qid": "Q138497088",
+    "label": "Economic and social conditions in the Karak district during the Ottoman Tanzimat period",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q31190153",
+    "label": "Supreme Council of Judicial Ordinances",
+    "description": "Ottoman Tanzimat Era Political Body (c. 1838–1868)",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q330961",
+    "label": "Tanzimat",
+    "description": "Ottoman Empire reform period (1839–1876)",
+    "sitelinks": 58,
+    "years": [
+     1839,
+     1876
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1848,
+  "title": "Revolutions of 1848",
+  "region": "Europe",
+  "flags": "",
+  "key": "1848|Revolutions of 1848",
+  "status": "picked",
+  "qid": "Q3588",
+  "candidates": [
+   {
+    "qid": "Q3588",
+    "label": "European Revolutions of 1848",
+    "description": "series of political upheavals throughout Europe in 1848–49",
+    "sitelinks": 73,
+    "years": [
+     1848,
+     1849
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q3699",
+    "label": "Revolutions of 1848 in the German states",
+    "description": "German part of the Revolutions of 1848",
+    "sitelinks": 50,
+    "years": [
+     1848
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q690959",
+    "label": "Revolutions of 1848 in the Habsburg empire",
+    "description": "bourgeois-democratic motivated revolutions",
+    "sitelinks": 29,
+    "years": [
+     1848,
+     1848,
+     1849
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1857,
+  "title": "Indian Rebellion",
+  "region": "South Asia",
+  "flags": "",
+  "key": "1857|Indian Rebellion",
+  "status": "picked",
+  "qid": "Q129864",
+  "candidates": [
+   {
+    "qid": "Q129864",
+    "label": "Indian Mutiny of 1857",
+    "description": "1857–58 uprising against British Company rule",
+    "sitelinks": 82,
+    "years": [
+     1857,
+     1857,
+     1858
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q26910860",
+    "label": "Siege of Arrah",
+    "description": "This was the eight-day defence of a fortified outbuilding during the Indian Rebellion of 1857.",
+    "sitelinks": 4,
+    "years": [
+     1857,
+     1857
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q126342435",
+    "label": "Indian Rebellion and Bourbon Reform in New Granada: Riots in Pasto, 1780–1800",
+    "description": "scholarly article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1859,
+  "title": "Darwin's On the Origin of Species",
+  "region": "Europe",
+  "flags": "",
+  "key": "1859|Darwin's On the Origin of Species",
+  "status": "picked",
+  "qid": "Q20124",
+  "candidates": [
+   {
+    "qid": "Q136209131",
+    "label": "Darwin's On the Origin of Species: A Modern Rendition",
+    "description": "book 2014",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1861,
+  "title": "American Civil War",
+  "region": "Americas/Europe",
+  "flags": "",
+  "key": "1861|American Civil War",
+  "status": "clear",
+  "qid": "Q8676",
+  "candidates": [
+   {
+    "qid": "Q8676",
+    "label": "American Civil War",
+    "description": "1861–1865 civil war in the United States between the North and the South over the enslavement of African-Americans",
+    "sitelinks": 171,
+    "years": [
+     1865,
+     1861,
+     1865
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q33140452",
+    "label": "American Civil War: From Sumter to Appomattox",
+    "description": "1996 video game",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q115242520",
+    "label": "American Civil War veteran",
+    "description": "veteran of the U.S. Civil War of 1861-1865",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1861,
+  "title": "Italian unification",
+  "region": "Americas/Europe",
+  "flags": "",
+  "key": "1861|Italian unification",
+  "status": "picked",
+  "qid": "Q51122",
+  "candidates": [
+   {
+    "qid": "Q3618109",
+    "label": "Anniversary of the Unification of Italy",
+    "description": "Italian national day",
+    "sitelinks": 7,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q51122",
+    "label": "Unification of Italy",
+    "description": "creation of the politically and administratively integrated nation of Italy (1815–1871)",
+    "sitelinks": 85,
+    "years": [
+     1815,
+     1815,
+     1871
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q2966983",
+    "label": "timeline of Italian unification",
+    "description": "timeline",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1868,
+  "title": "Meiji Restoration",
+  "region": "East Asia",
+  "flags": "",
+  "key": "1868|Meiji Restoration",
+  "status": "clear",
+  "qid": "Q8707",
+  "candidates": [
+   {
+    "qid": "Q8707",
+    "label": "Meiji Restoration",
+    "description": "reform restoring the imperial rule in Japan in the last third of the 19th century",
+    "sitelinks": 122,
+    "years": [
+     1868,
+     1889
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q74142575",
+    "label": "Meiji Restoration Mystery Tour: Investigation Chapter",
+    "description": "episode 518 of Detective Conan's Case Closed",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q74142578",
+    "label": "Meiji Restoration Mystery Tour: Decipher Chapter",
+    "description": "episode 519 of Detective Conan's Case Closed",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1869,
+  "title": "Suez Canal opens",
+  "region": "Egypt",
+  "flags": "",
+  "key": "1869|Suez Canal opens",
+  "status": "picked",
+  "qid": "Q899",
+  "candidates": [
+   {
+    "qid": "Q899",
+    "label": "Suez Canal",
+    "description": "artificial sea-level waterway in Egypt",
+    "sitelinks": 177,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q128519606",
+    "label": "Evaluation of Adherence to The Neurocritical Care Society Guidelines in Management of Generalized Convulsive Status Epilepticus at The Emergency Department of Suez Canal University Hospital",
+    "description": "scholarly article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1871,
+  "title": "German unification",
+  "region": "Europe",
+  "flags": "",
+  "key": "1871|German unification",
+  "status": "clear",
+  "qid": "Q154705",
+  "candidates": [
+   {
+    "qid": "Q154705",
+    "label": "unification of Germany",
+    "description": "creation of a politically and administratively integrated nation state of German-speaking populations on 18 January 1871, in the form of the German Empire",
+    "sitelinks": 77,
+    "years": [
+     1871,
+     1866,
+     1871
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q59700740",
+    "label": "German Unification",
+    "description": "Congressional Research Service report",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q2516381",
+    "label": "German Unification Transport Project Number 8",
+    "description": null,
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1876,
+  "title": "Telephone invented",
+  "region": "Americas",
+  "flags": "",
+  "key": "1876|Telephone invented",
+  "status": "picked",
+  "qid": "Q13443401",
+  "candidates": [
+   {
+    "qid": "Q59623158",
+    "label": "Inventing telephone usage : debating ownership, entitlement and purpose in early British telephony",
+    "description": "doctoral thesis by Michael Alfred Kay",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q143207055",
+    "label": "Buried Alive, Who Really Invented the Telephone and Hoover Saves Belgium",
+    "description": "episode of Mysteries at the Museum",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q143070924",
+    "label": "Alexander Graham Bell Invented the Telephone! What Super Surprising Struggle Led to Its Creation?!",
+    "description": "episode of Time Bokan 24",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1884,
+  "title": "Berlin Conference",
+  "region": "Africa/Europe",
+  "flags": "",
+  "key": "1884|Berlin Conference",
+  "status": "clear",
+  "qid": "Q13582",
+  "candidates": [
+   {
+    "qid": "Q13582",
+    "label": "Berlin Conference",
+    "description": "international conference that regulated the distribution of European colonization and trade in Africa",
+    "sitelinks": 72,
+    "years": [
+     1884,
+     1885
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q4892411",
+    "label": "Berlin Conference",
+    "description": "Diplomatic conference",
+    "sitelinks": 9,
+    "years": [
+     1954
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q63903836",
+    "label": "Berlin Conference Files (NAID 561072)",
+    "description": "series in the National Archives and Records Administration's holdings",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1901,
+  "title": "Federation of Australia",
+  "region": "Oceania",
+  "flags": "",
+  "key": "1901|Federation of Australia",
+  "status": "picked",
+  "qid": "Q3310872",
+  "candidates": [
+   {
+    "qid": "Q3310872",
+    "label": "Federation of Australia",
+    "description": "process by which six separate British self-governing colonies became the country of Australia",
+    "sitelinks": 21,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q5440761",
+    "label": "Federation of Australian Historical Societies",
+    "description": "organization",
+    "sitelinks": 1,
+    "years": [
+     1977,
+     1977
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q5440765",
+    "label": "Federation of Australian Scientific and Technological Societies",
+    "description": "Australian science organisation",
+    "sitelinks": 1,
+    "years": [
+     1985
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1903,
+  "title": "First powered flight",
+  "region": "Americas",
+  "flags": "",
+  "key": "1903|First powered flight",
+  "status": "picked",
+  "qid": "Q688605",
+  "candidates": [
+   {
+    "qid": "Q67458349",
+    "label": "First Powered Flight of X24A Lifting Body, Edwards Air Force Base, California (NAID 102044528)",
+    "description": "item in the National Archives and Records Administration's holdings",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1914,
+  "title": "World War I begins",
+  "region": "World",
+  "flags": "",
+  "key": "1914|World War I begins",
+  "status": "picked",
+  "qid": "Q361",
+  "candidates": [
+   {
+    "qid": "Q110999040",
+    "label": "full-scale Russo-Ukrainian war",
+    "description": "full-scale invasion of Ukraine by Russia starting on 24 February 2022, part of Russo-Ukrainian War",
+    "sitelinks": 178,
+    "years": [
+     2022,
+     2022
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q126239452",
+    "label": "<i>Batman</i>(and World War III)<i>Begins</i>",
+    "description": "scholarly article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q393299",
+    "label": "Battle of Vimy Ridge",
+    "description": "1917 World War I battle",
+    "sitelinks": 31,
+    "years": [
+     1917,
+     1917
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1916,
+  "title": "Sykes-Picot Agreement",
+  "region": "Middle East",
+  "flags": "S",
+  "key": "1916|Sykes-Picot Agreement",
+  "status": "clear",
+  "qid": "Q211674",
+  "candidates": [
+   {
+    "qid": "Q211674",
+    "label": "Sykes–Picot Agreement",
+    "description": "secret agreement signed in 1916 between France and the United Kingdom providing for the division of the Middle East at the end of the First World War",
+    "sitelinks": 67,
+    "years": [
+     1916,
+     1916
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1917,
+  "title": "Russian Revolution",
+  "region": "Europe/Middle East",
+  "flags": "S",
+  "key": "1917|Russian Revolution",
+  "status": "clear",
+  "qid": "Q8729",
+  "candidates": [
+   {
+    "qid": "Q8729",
+    "label": "Russian Revolution",
+    "description": "1917-1922 political change in Russia",
+    "sitelinks": 138,
+    "years": [
+     1917
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q184928",
+    "label": "Russian Revolution of 1905",
+    "description": "wave of mass political and social unrest that spread through vast areas of the Russian Empire",
+    "sitelinks": 72,
+    "years": [
+     1905,
+     1905,
+     1907
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q143064017",
+    "label": "Russian Revolution",
+    "description": "British Thoroughbred mare (born 2002)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1917,
+  "title": "Balfour Declaration",
+  "region": "Europe/Middle East",
+  "flags": "S",
+  "key": "1917|Balfour Declaration",
+  "status": "clear",
+  "qid": "Q187152",
+  "candidates": [
+   {
+    "qid": "Q187152",
+    "label": "Balfour Declaration",
+    "description": "public statement written by Arthur Balfour issued by the British government in 1917 in support of a \"national home for the Jewish people\" in Palestine then an Ottoman region",
+    "sitelinks": 88,
+    "years": [
+     1917
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q195559",
+    "label": "Balfour Declaration of 1926",
+    "description": "1926 document",
+    "sitelinks": 25,
+    "years": [
+     1926
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q12481157",
+    "label": "Deklarasi Balfour",
+    "description": "Wikimedia disambiguation page",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1924,
+  "title": "Ottoman caliphate abolished",
+  "region": "Anatolia",
+  "flags": "",
+  "key": "1924|Ottoman caliphate abolished",
+  "status": "clear",
+  "qid": "Q2034358",
+  "candidates": [
+   {
+    "qid": "Q2034358",
+    "label": "Ottoman caliphate",
+    "description": "The fourth and last Islamic caliphate (1517–1924)",
+    "sitelinks": 31,
+    "years": [
+     1517,
+     1924
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q128645757",
+    "label": "Ottoman Caliphate in the Egyptian Press: Examples from Al-Ahram, Al-Muqa??am and Al-Manar",
+    "description": "scholarly article",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1929,
+  "title": "Great Depression",
+  "region": "World",
+  "flags": "",
+  "key": "1929|Great Depression",
+  "status": "clear",
+  "qid": "Q8698",
+  "candidates": [
+   {
+    "qid": "Q8698",
+    "label": "Great Depression",
+    "description": "worldwide economic depression (1929–1939)",
+    "sitelinks": 137,
+    "years": [
+     1929,
+     1939
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q696482",
+    "label": "Great Depression in the United States",
+    "description": "severe economic crisis in the USA in the 1930s",
+    "sitelinks": 11,
+    "years": [
+     1929,
+     1939
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q5599051",
+    "label": "Great Depression in South Africa",
+    "description": "severe economic depression that took place in South Africa",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1932,
+  "title": "Kingdom of Saudi Arabia proclaimed",
+  "region": "Arabia",
+  "flags": "",
+  "key": "1932|Kingdom of Saudi Arabia proclaimed",
+  "status": "picked",
+  "qid": "Q251600",
+  "candidates": []
+ },
+ {
+  "year": 1939,
+  "title": "World War II begins",
+  "region": "World",
+  "flags": "",
+  "key": "1939|World War II begins",
+  "status": "picked",
+  "qid": "Q362",
+  "candidates": [
+   {
+    "qid": "Q207165",
+    "label": "Battle of the Coral Sea",
+    "description": "1942 major naval battle in the Pacific Theater of World War II",
+    "sitelinks": 49,
+    "years": [
+     1942,
+     1942
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q716750",
+    "label": "Battle of Maastricht",
+    "description": "1940 battle in the German Campaign on the Western Front of World War II",
+    "sitelinks": 13,
+    "years": [
+     1940
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q2649762",
+    "label": "Jan Zwartendijk",
+    "description": "Dutch businessman and diplomat who helped Jews escape Lithuania during World War II (1896–1976)",
+    "sitelinks": 12,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1945,
+  "title": "Atomic bombings",
+  "region": "World",
+  "flags": "",
+  "key": "1945|Atomic bombings",
+  "status": "clear",
+  "qid": "Q488",
+  "candidates": [
+   {
+    "qid": "Q488",
+    "label": "atomic bombings of Hiroshima and Nagasaki",
+    "description": "1945 use of nuclear weapons against Japan in World War II",
+    "sitelinks": 103,
+    "years": [
+     1945,
+     1945
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q5193422",
+    "label": "atomic bombings of Hiroshima and Nagasaki in popular culture",
+    "description": "cultural works on the atomic bombings",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1945,
+  "title": "United Nations founded",
+  "region": "World",
+  "flags": "",
+  "key": "1945|United Nations founded",
+  "status": "picked",
+  "qid": "Q1065",
+  "candidates": [
+   {
+    "qid": "Q1504861",
+    "label": "United Nations Conference on International Organization",
+    "description": "Founding conference of the United Nations",
+    "sitelinks": 34,
+    "years": [
+     1945,
+     1945
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q846656",
+    "label": "United Nations Relief and Works Agency for Palestine Refugees in the Near East",
+    "description": "United Nations agency founded in 1949, whose stated purpose is to help and protect Palestinian refugees",
+    "sitelinks": 52,
+    "years": [
+     1949
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q7888333",
+    "label": "United Nations Association in Canada",
+    "description": "Canadian charitable organization, founded 1946",
+    "sitelinks": 2,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1947,
+  "title": "Partition of India",
+  "region": "South Asia",
+  "flags": "S",
+  "key": "1947|Partition of India",
+  "status": "clear",
+  "qid": "Q129053",
+  "candidates": [
+   {
+    "qid": "Q129053",
+    "label": "partition of India",
+    "description": "1947 Partition of British India",
+    "sitelinks": 83,
+    "years": [
+     1947
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q143256171",
+    "label": "Partition of India",
+    "description": null,
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q60163078",
+    "label": "Partition of India: The Human Dimension",
+    "description": "article by Ian Talbot et al published December 2009 in Cultural and Social History",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1948,
+  "title": "Creation of Israel and the Nakba",
+  "region": "Middle East",
+  "flags": "S",
+  "key": "1948|Creation of Israel and the Nakba",
+  "status": "picked",
+  "qid": [
+   "Q223732",
+   "Q3266633"
+  ],
+  "candidates": [
+   {
+    "qid": "Q276172",
+    "label": "Jewish exodus from the Muslim world",
+    "description": "departure of Jews from Arab countries from 1948 to the 1970s",
+    "sitelinks": 34,
+    "years": [
+     2000,
+     1930,
+     1970
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1949,
+  "title": "People's Republic of China",
+  "region": "China",
+  "flags": "",
+  "key": "1949|People's Republic of China",
+  "status": "clear",
+  "qid": "Q148",
+  "candidates": [
+   {
+    "qid": "Q148",
+    "label": "People's Republic of China",
+    "description": "country in East Asia",
+    "sitelinks": 402,
+    "years": [
+     1949
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q22828645",
+    "label": "People's Republic of China",
+    "description": "Wikimedia permanent duplicate item",
+    "sitelinks": 3,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q936190",
+    "label": "government of the People's Republic of China",
+    "description": "administrative bodies of China",
+    "sitelinks": 30,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1956,
+  "title": "Suez Crisis",
+  "region": "Middle East",
+  "flags": "",
+  "key": "1956|Suez Crisis",
+  "status": "clear",
+  "qid": "Q49101",
+  "candidates": [
+   {
+    "qid": "Q49101",
+    "label": "Suez Crisis",
+    "description": "1956 invasion of Egypt by Israel, the United Kingdom, and France",
+    "sitelinks": 88,
+    "years": [
+     1957,
+     1956,
+     1956
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 1957,
+  "title": "Sputnik launched",
+  "region": "World",
+  "flags": "",
+  "key": "1957|Sputnik launched",
+  "status": "picked",
+  "qid": "Q80811",
+  "candidates": [
+   {
+    "qid": "Q40610",
+    "label": "Tyazhely Sputnik",
+    "description": "Soviet unmanned spacecraft launched in 1961 towards Venus, lost in a launch vehicle failure",
+    "sitelinks": 27,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q333352",
+    "label": "Sputnik crisis",
+    "description": "United States response to the launch of Sputnik",
+    "sitelinks": 29,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q1579517",
+    "label": "Venera 2MV-1 No.2",
+    "description": "Soviet spacecraft launched 1962",
+    "sitelinks": 16,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1960,
+  "title": "Year of Africa: 17 countries independent",
+  "region": "Africa",
+  "flags": "",
+  "key": "1960|Year of Africa: 17 countries independent",
+  "status": "picked",
+  "qid": "Q387647",
+  "candidates": []
+ },
+ {
+  "year": 1969,
+  "title": "Moon landing",
+  "region": "World",
+  "flags": "",
+  "key": "1969|Moon landing",
+  "status": "picked",
+  "qid": "Q43653",
+  "candidates": [
+   {
+    "qid": "Q17175022",
+    "label": "Moon Landing",
+    "description": "album by James Blunt",
+    "sitelinks": 14,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q495307",
+    "label": "Moon landing",
+    "description": "arrival of a spacecraft on the surface of the Moon",
+    "sitelinks": 61,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q11989918",
+    "label": "Moon Landing",
+    "description": "album by Sivert Høyem",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1973,
+  "title": "Oil crisis",
+  "region": "World",
+  "flags": "",
+  "key": "1973|Oil crisis",
+  "status": "picked",
+  "qid": "Q316817",
+  "candidates": [
+   {
+    "qid": "Q141099858",
+    "label": "Oil Crisis",
+    "description": "public-domain typeface designed by Ray Larabie",
+    "sitelinks": 0,
+    "years": [
+     2000
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q4574284",
+    "label": "1970s energy crisis",
+    "description": "subclass of energy crisis",
+    "sitelinks": 22,
+    "years": [
+     1970,
+     1973,
+     1980
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q123193388",
+    "label": "oil crisis",
+    "description": "sudden rise of oil prices",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1979,
+  "title": "Iranian Revolution",
+  "region": "Persia",
+  "flags": "S",
+  "key": "1979|Iranian Revolution",
+  "status": "clear",
+  "qid": "Q126065",
+  "candidates": [
+   {
+    "qid": "Q126065",
+    "label": "Iranian Revolution",
+    "description": "1978–1979 revolution that overthrew the Iranian monarchy",
+    "sitelinks": 103,
+    "years": [
+     1970,
+     1978,
+     1979
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q271110",
+    "label": "Islamic Revolutionary Guard Corps",
+    "description": "military organization to protect the political system of the Islamic Republic in Iran",
+    "sitelinks": 80,
+    "years": [
+     1979
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q4410582",
+    "label": "Aerospace Force of the Islamic Revolutionary Guard Corps",
+    "description": "aerospace service branch of Iran's Islamic Revolutionary Guard Corps",
+    "sitelinks": 20,
+    "years": [
+     1985
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1989,
+  "title": "Fall of the Berlin Wall",
+  "region": "Europe",
+  "flags": "",
+  "key": "1989|Fall of the Berlin Wall",
+  "status": "clear",
+  "qid": "Q69163529",
+  "candidates": [
+   {
+    "qid": "Q69163529",
+    "label": "fall of the Berlin Wall",
+    "description": "historical event in November 1989 where the Berlin Wall was opened and demolished",
+    "sitelinks": 39,
+    "years": [
+     1989
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q28028161",
+    "label": "Construction and Fall of the Berlin Wall and the Two-Plus-Four-Treaty of 1990",
+    "description": "Memory of the World inscription, submitted by Germany, added in 2011",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q117070464",
+    "label": "Anarchy and Art: From the Paris Commune to the Fall of the Berlin Wall",
+    "description": "non-fiction work by Allan Antliff",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1991,
+  "title": "Soviet Union dissolves",
+  "region": "World",
+  "flags": "",
+  "key": "1991|Soviet Union dissolves",
+  "status": "picked",
+  "qid": "Q5167679",
+  "candidates": [
+   {
+    "qid": "Q141042229",
+    "label": "Ministry of Power Stations and Electrical Industry of the USSR",
+    "description": "all-Union ministry of the Soviet Union formed in 1953 by merging the ministries responsible for power stations, electrical industry and communications equipment, and dissolved in 1954",
+    "sitelinks": 0,
+    "years": [
+     1953,
+     1954
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1991,
+  "title": "World Wide Web",
+  "region": "World",
+  "flags": "",
+  "key": "1991|World Wide Web",
+  "status": "picked",
+  "qid": "Q466",
+  "candidates": [
+   {
+    "qid": "Q466",
+    "label": "World Wide Web",
+    "description": "global system of interlinked hypertext documents accessed via the Internet",
+    "sitelinks": 159,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q35127",
+    "label": "website",
+    "description": "set of related web pages served from a single web domain",
+    "sitelinks": 164,
+    "years": [
+     1990
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q37033",
+    "label": "World Wide Web Consortium",
+    "description": "main international standards organization for the World Wide Web",
+    "sitelinks": 70,
+    "years": [
+     1994
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 1994,
+  "title": "End of apartheid in South Africa",
+  "region": "Africa",
+  "flags": "",
+  "key": "1994|End of apartheid in South Africa",
+  "status": "unclear",
+  "qid": null,
+  "candidates": [
+   {
+    "qid": "Q7565818",
+    "label": "South African apartheid referendum, 1992",
+    "description": "1992 referendum in South Africa to endorse the moves to end apartheid",
+    "sitelinks": 11,
+    "years": [
+     1992
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q3346991",
+    "label": "negotiations to end apartheid in South Africa",
+    "description": "CODESA",
+    "sitelinks": 9,
+    "years": [
+     1990,
+     1994
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q123521930",
+    "label": "F.W. de Klerk, South Africa President Who Ended Apartheid, Dies at 85",
+    "description": "The New York Times article (November 11, 2021)",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 2001,
+  "title": "September 11 attacks",
+  "region": "Americas",
+  "flags": "S",
+  "key": "2001|September 11 attacks",
+  "status": "clear",
+  "qid": "Q10806",
+  "candidates": [
+   {
+    "qid": "Q10806",
+    "label": "September 11 attacks",
+    "description": "2001 attacks in the United States",
+    "sitelinks": 172,
+    "years": [
+     2001
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q7452070",
+    "label": "September 11 attacks advance-knowledge conspiracy theories",
+    "description": null,
+    "sitelinks": 5,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q17658524",
+    "label": "September 11 attacks remembered in US",
+    "description": "Wikinews article",
+    "sitelinks": 1,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 2003,
+  "title": "Iraq War",
+  "region": "Middle East/World",
+  "flags": "S",
+  "key": "2003|Iraq War",
+  "status": "clear",
+  "qid": "Q545449",
+  "candidates": [
+   {
+    "qid": "Q545449",
+    "label": "Iraq War",
+    "description": "2003–2011 war after an American-led invasion",
+    "sitelinks": 111,
+    "years": [
+     2003,
+     2011
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q37643",
+    "label": "Gulf War",
+    "description": "1990–1991 conflict between Iraq and a 42-country coalition",
+    "sitelinks": 115,
+    "years": [
+     1990,
+     1991
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q122370467",
+    "label": "Iraq War",
+    "description": "2021 video game",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 2003,
+  "title": "Human Genome Project completed",
+  "region": "Middle East/World",
+  "flags": "S",
+  "key": "2003|Human Genome Project completed",
+  "status": "picked",
+  "qid": "Q192446",
+  "candidates": [
+   {
+    "qid": "Q46079452",
+    "label": "Human genome project completed",
+    "description": "scientific article published in April 2003",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 2007,
+  "title": "Smartphone era begins",
+  "region": "World",
+  "flags": "",
+  "key": "2007|Smartphone era begins",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 2008,
+  "title": "Global financial crisis",
+  "region": "World",
+  "flags": "",
+  "key": "2008|Global financial crisis",
+  "status": "picked",
+  "qid": "Q896666",
+  "candidates": [
+   {
+    "qid": "Q896666",
+    "label": "2007–2008 financial crisis",
+    "description": "global financial crisis triggered by bursting of the United States housing bubble and the devaluation of housing-related securities",
+    "sitelinks": 81,
+    "years": [
+     2007
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q143182062",
+    "label": "Global Financial Crisis",
+    "description": "episode of Stewart Lee's Comedy Vehicle",
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q5570842",
+    "label": "Global financial crisis in November 2008",
+    "description": null,
+    "sitelinks": 1,
+    "years": [
+     2008
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 2011,
+  "title": "Arab Spring",
+  "region": "Middle East",
+  "flags": "S",
+  "key": "2011|Arab Spring",
+  "status": "clear",
+  "qid": "Q33761",
+  "candidates": [
+   {
+    "qid": "Q33761",
+    "label": "Arab Spring",
+    "description": "protests and revolutions in the Arab world in the 2010s",
+    "sitelinks": 113,
+    "years": [
+     2010,
+     2010,
+     2012,
+     2012
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q139778944",
+    "label": "Arab Spring in Egypt",
+    "description": null,
+    "sitelinks": 0,
+    "years": [],
+    "near": false
+   },
+   {
+    "qid": "Q65084224",
+    "label": "Second Arab Spring",
+    "description": "protests and revolutions in the Arab world in the late 2010s",
+    "sitelinks": 9,
+    "years": [
+     2018,
+     2019,
+     2020,
+     2024,
+     2024
+    ],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 2020,
+  "title": "COVID-19 pandemic",
+  "region": "World",
+  "flags": "",
+  "key": "2020|COVID-19 pandemic",
+  "status": "clear",
+  "qid": "Q81068910",
+  "candidates": [
+   {
+    "qid": "Q81068910",
+    "label": "COVID-19 pandemic",
+    "description": "pandemic caused by SARS-CoV-2 (2019–2023)",
+    "sitelinks": 215,
+    "years": [
+     2019,
+     2019,
+     2019,
+     2019,
+     2019,
+     2019
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q86694873",
+    "label": "COVID-19 pandemic in Africa",
+    "description": "ongoing coronavirus pandemic in Africa",
+    "sitelinks": 30,
+    "years": [
+     2020
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q84055514",
+    "label": "COVID-19 pandemic in India",
+    "description": "ongoing COVID-19 viral pandemic in India",
+    "sitelinks": 46,
+    "years": [
+     2020
+    ],
+    "near": true
+   }
+  ]
+ },
+ {
+  "year": 2022,
+  "title": "Russian invasion of Ukraine",
+  "region": "Europe/World",
+  "flags": "S",
+  "key": "2022|Russian invasion of Ukraine",
+  "status": "picked",
+  "qid": "Q110999040",
+  "candidates": [
+   {
+    "qid": "Q110999040",
+    "label": "full-scale Russo-Ukrainian war",
+    "description": "full-scale invasion of Ukraine by Russia starting on 24 February 2022, part of Russo-Ukrainian War",
+    "sitelinks": 178,
+    "years": [
+     2022,
+     2022
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q111012213",
+    "label": "timeline of the Russian invasion of Ukraine",
+    "description": "Wikimedia timeline",
+    "sitelinks": 30,
+    "years": [
+     2020,
+     2022
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q111524303",
+    "label": "Template:Campaignbox Russian invasion of Ukraine",
+    "description": "Wikimedia template",
+    "sitelinks": 14,
+    "years": [],
+    "near": false
+   }
+  ]
+ },
+ {
+  "year": 2022,
+  "title": "generative AI goes mainstream",
+  "region": "Europe/World",
+  "flags": "S",
+  "key": "2022|generative AI goes mainstream",
+  "status": "unclear",
+  "qid": null,
+  "candidates": []
+ },
+ {
+  "year": 2023,
+  "title": "Gaza war",
+  "region": "Middle East",
+  "flags": "S",
+  "key": "2023|Gaza war",
+  "status": "clear",
+  "qid": "Q122962941",
+  "candidates": [
+   {
+    "qid": "Q170682",
+    "label": "Gaza War (2008–2009)",
+    "description": "December 2008–January 2009 armed conflict in the Gaza Strip",
+    "sitelinks": 62,
+    "years": [
+     2008,
+     2009
+    ],
+    "near": false
+   },
+   {
+    "qid": "Q122962941",
+    "label": "Gaza War",
+    "description": "armed conflict around the Gaza Strip that started on 7 October 2023",
+    "sitelinks": 120,
+    "years": [
+     2020,
+     2023
+    ],
+    "near": true
+   },
+   {
+    "qid": "Q17511203",
+    "label": "Gaza War Cemetery",
+    "description": "cemetery in Gaza City, Palestine",
+    "sitelinks": 7,
+    "years": [],
+    "near": false
+   }
+  ]
+ }
+]
