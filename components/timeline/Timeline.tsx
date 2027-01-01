@@ -327,12 +327,18 @@ export function Timeline({
   const digits = useDigitStyle();
   const handleLine = useRef<HTMLDivElement>(null);
   const handleMark = useRef<HTMLSpanElement>(null);
-  useHandleSpring([handleLine, handleMark], handleF * width, {
+  useHandleSpring([handleLine, handleMark], handleF, width, {
     enabled: motion,
     rtl: dir === 'rtl',
     dragging,
   });
   const seamF = toViewFraction(view, SEAM);
+  // The 44 px target is centred on the handle except near the track's ends, where it stays
+  // inside the track (centred at 2026 it stuck out 22 px: 6 px of sideways scroll on a phone);
+  // the diamond inside moves back by the same amount, so it still marks the true position.
+  const HIT = 44;
+  const handleStart = Math.max(-handleF * width, Math.min(-HIT / 2, (1 - handleF) * width - HIT));
+  const handleShift = handleStart + HIT / 2;
 
   /** A collapsible lane's name, as its disclosure button (at least 24 px tall: WCAG 2.5.8). */
   const laneToggle = (id: LaneId, testId?: string) => {
@@ -810,11 +816,13 @@ export function Timeline({
                 aria-describedby={keysId}
                 onKeyDown={onKeyDown}
                 data-testid="timeline-handle"
-                className="pointer-events-auto absolute top-0 -ms-[1.375rem] grid size-11 cursor-grab place-items-center rounded-full outline-offset-0 active:cursor-grabbing"
+                className="pointer-events-auto absolute top-0 grid size-11 cursor-grab place-items-center rounded-full outline-offset-0 active:cursor-grabbing"
+                style={{ marginInlineStart: handleStart }}
               >
                 <span
                   ref={handleMark}
-                  className="size-4 rotate-45 border-2 border-obsidian bg-gold-bright shadow-[0_0_0_1px_var(--color-gold)]"
+                  className="relative size-4 rotate-45 border-2 border-obsidian bg-gold-bright shadow-[0_0_0_1px_var(--color-gold)]"
+                  style={{ insetInlineStart: -handleShift }}
                 />
               </div>
             </div>

@@ -1,9 +1,9 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type FocusEvent, type KeyboardEvent } from 'react';
 import { ChevronIcon } from '@/components/ui/icons';
-import type { Locale } from '@/i18n/routing';
+import { dirFor, type Locale } from '@/i18n/routing';
 import { useAllChronicleData } from '@/lib/chronicle/useChronicleData';
 import type { AtlasEvent, EventTopic } from '@/lib/data/schema';
 import { eventRegions, eventTopics } from '@/lib/data/vocab';
@@ -77,6 +77,43 @@ export function EventsPanel() {
     );
   }, [century, pack, bundle]);
   const traditionOf = useMemo(() => eventTraditions(pack?.sources ?? []), [pack]);
+
+  // One tab stop for the grid (up to 70 cards a century): arrows move between cards (←/→
+  // mirrored in RTL, ↑/↓ by a row of the grid as laid out: 2, 3 or 6 columns), Home/End.
+  const onGridKey = (ev: KeyboardEvent<HTMLUListElement>) => {
+    const cards = [...ev.currentTarget.querySelectorAll<HTMLButtonElement>('[data-event]')];
+    const i = cards.indexOf(ev.target as HTMLButtonElement);
+    if (i < 0) return;
+    const cols = Math.max(
+      1,
+      getComputedStyle(ev.currentTarget).gridTemplateColumns.split(' ').filter(Boolean).length,
+    );
+    const rtl = dirFor(locale) === 'rtl';
+    const step: Record<string, number> = {
+      [rtl ? 'ArrowLeft' : 'ArrowRight']: 1,
+      [rtl ? 'ArrowRight' : 'ArrowLeft']: -1,
+      ArrowDown: cols,
+      ArrowUp: -cols,
+    };
+    const to =
+      ev.key === 'Home'
+        ? 0
+        : ev.key === 'End'
+          ? cards.length - 1
+          : ev.key in step
+            ? Math.min(cards.length - 1, Math.max(0, i + step[ev.key]!))
+            : null;
+    if (to === null) return;
+    ev.preventDefault();
+    cards[to]?.focus();
+  };
+  // Roving focus: the card focused last is the one Tab returns to.
+  const onGridFocus = (ev: FocusEvent<HTMLUListElement>) => {
+    const target = ev.target as HTMLElement;
+    if (!target.matches('[data-event]')) return;
+    for (const b of ev.currentTarget.querySelectorAll<HTMLElement>('[data-event]'))
+      b.tabIndex = b === target ? 0 : -1;
+  };
 
   const shown = (events ?? []).filter((e) => {
     if (region !== 'all' && !e.regions.includes(region)) return false;
@@ -205,8 +242,10 @@ export function EventsPanel() {
         <ul
           className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-3 xl:grid-cols-6"
           data-testid="events-panel-grid"
+          onKeyDown={onGridKey}
+          onFocus={onGridFocus}
         >
-          {shown.map((e) => {
+          {shown.map((e, i) => {
             const span = calendarSpan(e.when)!;
             // Hijri where relevant: Islamic focus, or an Islamic-era event (tag islam).
             const hijri = hijriFocus || (span[0] >= 622 && e.tags.includes('islam'));
@@ -227,6 +266,7 @@ export function EventsPanel() {
                 <button
                   type="button"
                   className="flex h-full w-full flex-col gap-1 border border-(--line) p-2 text-start hover:border-(--accent)"
+                  tabIndex={i === 0 ? 0 : -1}
                   onClick={() => open(e, 'panel')}
                   data-event={e.id}
                   data-tier={e.tier ?? undefined}

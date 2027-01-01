@@ -109,7 +109,7 @@ for (const locale of ['en', 'ar'] as const) {
       await page.goto(`/${locale}?t=1100`);
       await ready(page);
       await labelsApart(page);
-      // Once the layout has settled (cards still entering can stick out for a moment).
+      // Once the layout has settled (the entrance itself is checked frame by frame below).
       await expect
         .poll(() =>
           page.evaluate(
@@ -119,6 +119,94 @@ for (const locale of ['en', 'ar'] as const) {
         .toBeLessThanOrEqual(1);
     });
   }
+
+  test(`events grid: one tab stop, arrow keys (${locale})`, async ({ page }) => {
+    await page.goto(`/${locale}?t=1258`);
+    await ready(page);
+    const all = cards(page);
+    const n = await all.count();
+    expect(n).toBeGreaterThan(6);
+    await expect(page.locator('[data-testid="events-panel-grid"] [tabindex="0"]')).toHaveCount(1);
+    await all.first().focus();
+    // Towards the end of the line: right in English, left in Arabic.
+    await page.keyboard.press(locale === 'ar' ? 'ArrowLeft' : 'ArrowRight');
+    await expect(all.nth(1)).toBeFocused();
+    await page.keyboard.press(locale === 'ar' ? 'ArrowRight' : 'ArrowLeft');
+    await expect(all.first()).toBeFocused();
+    await page.keyboard.press('ArrowDown'); // a row down: six columns at 1440 px
+    await expect(all.nth(6)).toBeFocused();
+    await page.keyboard.press('End');
+    await expect(all.last()).toBeFocused();
+    await page.keyboard.press('Home');
+    await expect(all.first()).toBeFocused();
+    // Tab leaves the grid; Shift+Tab comes back to the card focused last.
+    await page.keyboard.press(locale === 'ar' ? 'ArrowLeft' : 'ArrowRight');
+    await expect(all.nth(1)).toBeFocused();
+    await page.keyboard.press('Tab');
+    expect(
+      await page.evaluate(
+        () => !!document.activeElement?.closest('[data-testid="events-panel-grid"]'),
+      ),
+    ).toBe(false);
+    await page.keyboard.press('Shift+Tab');
+    await expect(all.nth(1)).toBeFocused();
+  });
+
+  test(`no sideways scroll during the entrance animation at 375px (${locale})`, async ({
+    page,
+  }) => {
+    // Sampled every 50 ms for 1 s from the first script on the page (before hydration, fonts and
+    // the first layout), then for 1 s after a jump to 2026 (the timeline handle springs there).
+    // The handle once sprang in from -536 px on load: 86 px of sideways scroll in Arabic.
+    await page.setViewportSize({ width: 375, height: 900 });
+    await page.addInitScript(() => {
+      type W = { __overflow: number[]; __span: number; __done: boolean; __sample: () => void };
+      const w = window as unknown as W;
+      // The 1 s window starts at the first sample the body exists for.
+      w.__sample = () => {
+        w.__overflow = [];
+        w.__span = 0;
+        w.__done = false;
+        let t0 = -1;
+        const tick = () => {
+          const d = document.documentElement;
+          if (d && document.body) {
+            if (t0 < 0) t0 = performance.now();
+            w.__overflow.push(d.scrollWidth - window.innerWidth);
+            w.__span = performance.now() - t0;
+          }
+          if (t0 < 0 || performance.now() - t0 < 1000) setTimeout(tick, 50);
+          else w.__done = true;
+        };
+        tick();
+      };
+      w.__sample();
+    });
+    // The samples, once they span the whole second (timers run late while the page hydrates,
+    // so there can be fewer than 20).
+    const samples = async () => {
+      await page.waitForFunction(() => (window as unknown as { __done: boolean }).__done);
+      const r = await page.evaluate(() => {
+        const w = window as unknown as { __overflow: number[]; __span: number };
+        return { list: w.__overflow, span: w.__span };
+      });
+      expect(r.list.length).toBeGreaterThanOrEqual(3);
+      expect(r.span).toBeGreaterThanOrEqual(900);
+      return r.list;
+    };
+    await page.goto(`/${locale}?t=1100`);
+    const load = await samples();
+    expect(Math.max(...load), `overflow samples on load: ${load.join(' ')}`).toBeLessThanOrEqual(0);
+
+    await ready(page);
+    await page.evaluate(() => (window as unknown as { __sample: () => void }).__sample());
+    await page.getByRole('slider').first().focus();
+    await page.keyboard.press('End');
+    const jump = await samples();
+    expect(Math.max(...jump), `overflow samples after End: ${jump.join(' ')}`).toBeLessThanOrEqual(
+      0,
+    );
+  });
 
   for (const [t, name] of [
     ['-2500', '2500bce'],
