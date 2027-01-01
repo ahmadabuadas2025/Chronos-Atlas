@@ -15,8 +15,8 @@
   "region": "China",
   "flags": "dev",
   "key": "-5000|Rice farming at Hemudu (Yangtze)",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q948642",
   "candidates": [
    {
     "qid": "Q130772064",
@@ -34,8 +34,8 @@
   "region": "Europe",
   "flags": "dev",
   "key": "-4500|Megalithic monuments of Carnac (Brittany)",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q833850",
   "candidates": []
  },
  {
@@ -66,8 +66,8 @@
   "region": "Mesopotamia",
   "flags": "dev",
   "key": "-4000|Uruk period begins: first cities in Sumer",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q731494",
   "candidates": []
  },
  {
@@ -86,8 +86,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-3300|Otzi the Iceman dies in the Alps",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q171291",
   "candidates": []
  },
  {
@@ -136,8 +136,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "-3100|Unification of Egypt (Narmer)",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q187979",
   "candidates": [
    {
     "qid": "Q136913886",
@@ -155,8 +155,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-3000|Stonehenge first phase",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q39671",
   "candidates": []
  },
  {
@@ -165,8 +165,8 @@
   "region": "Americas",
   "flags": "dev",
   "key": "-3000|Caral-Supe cities in Peru",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q153836",
   "candidates": []
  },
  {
@@ -175,8 +175,8 @@
   "region": "Mesopotamia",
   "flags": "dev",
   "key": "-2900|Early Dynastic Sumerian city-states",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q716742",
   "candidates": []
  },
  {
@@ -185,8 +185,11 @@
   "region": "South Asia",
   "flags": "dev",
   "key": "-2600|Mohenjo-daro and Harappa flourish",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": [
+   "Q5725",
+   "Q185562"
+  ],
   "candidates": []
  },
  {
@@ -195,8 +198,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "-2600|Royal Cemetery of Ur",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1796355",
   "candidates": [
    {
     "qid": "Q60027747",
@@ -254,8 +257,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "-2334|Sargon of Akkad founds the first empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q4461035",
   "candidates": []
  },
  {
@@ -264,8 +267,11 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "-2100|Ziggurat of Ur (Ur-Nammu) and Ur III state",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": [
+   "Q202927",
+   "Q723587"
+  ],
   "candidates": []
  },
  {
@@ -274,8 +280,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "-2100|Earliest Gilgamesh poems written",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q8272",
   "candidates": []
  },
  {
@@ -284,8 +290,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-1900|Minoan palaces at Knossos",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q173527",
   "candidates": []
  },
  {
@@ -351,8 +357,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "-1754|Code of Hammurabi",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q93304",
   "candidates": [
    {
     "qid": "Q93304",
@@ -370,8 +376,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "-1650|Hyksos rule in Lower Egypt",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q728479",
   "candidates": []
  },
  {
@@ -380,8 +386,8 @@
   "region": "China",
   "flags": "",
   "key": "-1600|Shang dynasty founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q128938",
   "candidates": [
    {
     "qid": "Q118936984",
@@ -428,8 +434,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "-1550|New Kingdom of Egypt begins",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q180568",
   "candidates": [
    {
     "qid": "Q180568",
@@ -492,8 +498,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "-1323|Tutankhamun dies",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q12154",
   "candidates": []
  },
  {
@@ -609,8 +615,8 @@
   "region": "Americas",
   "flags": "",
   "key": "-1200|Olmec centre at San Lorenzo",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q772613",
   "candidates": []
  },
  {
@@ -619,8 +625,8 @@
   "region": "China",
   "flags": "",
   "key": "-1046|Zhou conquer the Shang",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1273506",
   "candidates": [
    {
     "qid": "Q120697744",
@@ -772,8 +778,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-776|First Olympic Games",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q188468",
   "candidates": []
  },
  {
@@ -782,8 +788,8 @@
   "region": "China",
   "flags": "",
   "key": "-771|Zhou move east: Spring and Autumn period",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q185047",
   "candidates": []
  },
  {
@@ -831,8 +837,11 @@
   "region": "Europe",
   "flags": "",
   "key": "-750|Homeric epics composed",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": [
+   "Q8275",
+   "Q35160"
+  ],
   "candidates": []
  },
  {
@@ -863,8 +872,8 @@
   "region": "Levant",
   "flags": "",
   "key": "-722|Assyria conquers Samaria",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3625264",
   "candidates": []
  },
  {
@@ -873,8 +882,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "-650|Library of Ashurbanipal at Nineveh",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q856544",
   "candidates": []
  },
  {
@@ -883,8 +892,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-621|Draco's law code in Athens",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q16980440",
   "candidates": [
    {
     "qid": "Q922203",
@@ -941,7 +950,7 @@
   "region": "Anatolia",
   "flags": "",
   "key": "-600|First coins minted in Lydia",
-  "status": "unclear",
+  "status": "no-match",
   "qid": null,
   "candidates": []
  },
@@ -951,8 +960,8 @@
   "region": "Levant",
   "flags": "",
   "key": "-587|Nebuchadnezzar destroys Jerusalem",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1290590",
   "candidates": []
  },
  {
@@ -961,8 +970,8 @@
   "region": "China",
   "flags": "",
   "key": "-551|Confucius born",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q4604",
   "candidates": [
    {
     "qid": "Q840352",
@@ -996,8 +1005,8 @@
   "region": "Persia",
   "flags": "",
   "key": "-550|Cyrus founds the Achaemenid Empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q389688",
   "candidates": []
  },
  {
@@ -1006,8 +1015,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "-539|Cyrus takes Babylon",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q28169617",
   "candidates": []
  },
  {
@@ -1026,8 +1035,8 @@
   "region": "Persia",
   "flags": "",
   "key": "-518|Persepolis begun",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q129072",
   "candidates": []
  },
  {
@@ -1036,8 +1045,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-509|Roman Republic founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q17167",
   "candidates": [
    {
     "qid": "Q55899609",
@@ -1074,8 +1083,8 @@
   "region": "South Asia",
   "flags": "",
   "key": "-500|Life of the Buddha (dates debated)",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q9441",
   "candidates": [
    {
     "qid": "Q2280431",
@@ -1111,8 +1120,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-490|Battle of Marathon",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q31900",
   "candidates": [
    {
     "qid": "Q31900",
@@ -1154,8 +1163,11 @@
   "region": "Europe",
   "flags": "",
   "key": "-480|Thermopylae and Salamis",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": [
+   "Q131969",
+   "Q178850"
+  ],
   "candidates": []
  },
  {
@@ -1164,8 +1176,8 @@
   "region": "China",
   "flags": "",
   "key": "-475|Warring States period begins",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q185063",
   "candidates": []
  },
  {
@@ -1174,8 +1186,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-447|Parthenon built",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q10288",
   "candidates": [
    {
     "qid": "Q111632444",
@@ -1211,8 +1223,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-431|Peloponnesian War begins",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q33745",
   "candidates": [
    {
     "qid": "Q58546129",
@@ -1230,8 +1242,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-430|Herodotus' Histories",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q746583",
   "candidates": [
    {
     "qid": "Q128937906",
@@ -1249,8 +1261,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-399|Socrates executed",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3110066",
   "candidates": []
  },
  {
@@ -1259,8 +1271,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-387|Plato founds the Academy",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q193093",
   "candidates": []
  },
  {
@@ -1366,8 +1378,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "-323|Alexander dies in Babylon",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q5247391",
   "candidates": [
    {
     "qid": "Q47424263",
@@ -1385,8 +1397,8 @@
   "region": "South Asia",
   "flags": "",
   "key": "-321|Chandragupta founds the Maurya Empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q62943",
   "candidates": []
  },
  {
@@ -1563,8 +1575,8 @@
   "region": "China",
   "flags": "",
   "key": "-221|Qin unifies China",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q2986801",
   "candidates": [
    {
     "qid": "Q3110592",
@@ -1600,8 +1612,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-218|Hannibal crosses the Alps",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1337302",
   "candidates": [
    {
     "qid": "Q56053290",
@@ -1627,8 +1639,8 @@
   "region": "China",
   "flags": "",
   "key": "-210|Qin Shi Huang dies: Terracotta Army",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q47672",
   "candidates": []
  },
  {
@@ -1637,8 +1649,8 @@
   "region": "China",
   "flags": "",
   "key": "-202|Han dynasty founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q7209",
   "candidates": [
    {
     "qid": "Q7210",
@@ -1672,8 +1684,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "-196|Rosetta Stone decree",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q7368696",
   "candidates": [
    {
     "qid": "Q7368696",
@@ -1723,8 +1735,11 @@
   "region": "Mediterranean",
   "flags": "",
   "key": "-146|Rome destroys Carthage and Corinth",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": [
+   "Q6334",
+   "Q587983"
+  ],
   "candidates": []
  },
  {
@@ -1743,8 +1758,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-133|Gracchi reforms in Rome",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1541018",
   "candidates": [
    {
     "qid": "Q1541018",
@@ -1799,8 +1814,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-73|Spartacus revolt",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q194378",
   "candidates": [
    {
     "qid": "Q135831940",
@@ -1838,8 +1853,8 @@
   "region": "Levant",
   "flags": "",
   "key": "-63|Pompey takes Jerusalem",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3566991",
   "candidates": []
  },
  {
@@ -1848,8 +1863,8 @@
   "region": "Europe",
   "flags": "",
   "key": "-49|Caesar crosses the Rubicon",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q25238182",
   "candidates": [
    {
     "qid": "Q57478136",
@@ -1958,8 +1973,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "-30|Cleopatra dies",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q30315441",
   "candidates": [
    {
     "qid": "Q635",
@@ -1993,8 +2008,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "-30|Rome annexes Egypt",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q202311",
   "candidates": []
  },
  {
@@ -2038,8 +2053,8 @@
   "region": "Levant",
   "flags": "R",
   "key": "-5|Birth of Isa (AS) (c. 6-4 BCE)",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q51628",
   "candidates": [
    {
     "qid": "Q26234660",
@@ -2133,8 +2148,8 @@
   "region": "Levant",
   "flags": "",
   "key": "70|Romans destroy the Temple in Jerusalem",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q844886",
   "candidates": []
  },
  {
@@ -2143,8 +2158,8 @@
   "region": "Europe",
   "flags": "",
   "key": "79|Vesuvius buries Pompeii",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q2411998",
   "candidates": [
    {
     "qid": "Q47348688",
@@ -2243,8 +2258,8 @@
   "region": "Europe",
   "flags": "",
   "key": "122|Hadrian's Wall begun",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q57357",
   "candidates": []
  },
  {
@@ -2285,8 +2300,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "150|Ptolemy's Almagest",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q155952",
   "candidates": [
    {
     "qid": "Q140832812",
@@ -2458,8 +2473,8 @@
   "region": "Persia",
   "flags": "",
   "key": "260|Shapur I captures Emperor Valerian",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1165502",
   "candidates": []
  },
  {
@@ -2468,8 +2483,8 @@
   "region": "Levant",
   "flags": "",
   "key": "272|Aurelian defeats Zenobia of Palmyra",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q2530973",
   "candidates": []
  },
  {
@@ -2557,8 +2572,8 @@
   "region": "Europe",
   "flags": "",
   "key": "313|Edict of Milan",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q180764",
   "candidates": [
    {
     "qid": "Q180764",
@@ -2598,8 +2613,8 @@
   "region": "Anatolia",
   "flags": "",
   "key": "325|Council of Nicaea",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q133331",
   "candidates": [
    {
     "qid": "Q232572",
@@ -2619,8 +2634,8 @@
   "region": "Anatolia",
   "flags": "",
   "key": "330|Constantinople founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q16869",
   "candidates": [
    {
     "qid": "Q141830969",
@@ -2713,8 +2728,8 @@
   "region": "Europe",
   "flags": "",
   "key": "380|Christianity made Rome's state religion",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1257878",
   "candidates": []
  },
  {
@@ -2723,8 +2738,8 @@
   "region": "Europe",
   "flags": "",
   "key": "395|Roman Empire divided",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q42834",
   "candidates": []
  },
  {
@@ -2733,8 +2748,8 @@
   "region": "Europe",
   "flags": "",
   "key": "410|Visigoths sack Rome",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1463845",
   "candidates": []
  },
  {
@@ -2743,8 +2758,8 @@
   "region": "North Africa",
   "flags": "",
   "key": "426|Augustine's City of God",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q212318",
   "candidates": [
    {
     "qid": "Q113047772",
@@ -2778,8 +2793,8 @@
   "region": "Europe/Anatolia",
   "flags": "",
   "key": "451|Battle of the Catalaunian Plains",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q139808",
   "candidates": [
    {
     "qid": "Q2481450",
@@ -2820,8 +2835,8 @@
   "region": "Europe",
   "flags": "",
   "key": "476|End of the Western Roman Empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q608613",
   "candidates": []
  },
  {
@@ -2830,8 +2845,8 @@
   "region": "South Asia",
   "flags": "",
   "key": "499|Aryabhata's astronomy",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3518429",
   "candidates": [
    {
     "qid": "Q60304118",
@@ -2990,8 +3005,8 @@
   "region": "Arabia",
   "flags": "R",
   "key": "570|Birth of the Prophet Muhammad (PBUH) / Year of the Elephant",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1265281",
   "candidates": []
  },
  {
@@ -3045,8 +3060,8 @@
   "region": "Arabia",
   "flags": "R",
   "key": "610|First revelation to the Prophet (PBUH)",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q4115424",
   "candidates": []
  },
  {
@@ -3055,8 +3070,8 @@
   "region": "China",
   "flags": "",
   "key": "618|Tang dynasty founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q9683",
   "candidates": [
    {
     "qid": "Q9700",
@@ -3093,8 +3108,8 @@
   "region": "Arabia",
   "flags": "R",
   "key": "622|Hijra to Medina",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q131482",
   "candidates": [
    {
     "qid": "Q131482",
@@ -3223,8 +3238,8 @@
   "region": "Arabia",
   "flags": "R",
   "key": "632|Farewell Pilgrimage",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3352027",
   "candidates": [
    {
     "qid": "Q3352027",
@@ -3281,8 +3296,8 @@
   "region": "Levant",
   "flags": "",
   "key": "636|Battle of Yarmouk",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q194226",
   "candidates": []
  },
  {
@@ -3321,8 +3336,8 @@
   "region": "Levant",
   "flags": "",
   "key": "638|Jerusalem enters Muslim rule",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q815154",
   "candidates": []
  },
  {
@@ -3383,8 +3398,8 @@
   "region": "Arabia",
   "flags": "R",
   "key": "650|Qur'an compiled in one codex under Uthman",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q24577654",
   "candidates": []
  },
  {
@@ -3393,8 +3408,8 @@
   "region": "Persia",
   "flags": "",
   "key": "651|End of the Sasanian Empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q83891",
   "candidates": []
  },
  {
@@ -3564,8 +3579,8 @@
   "region": "Europe",
   "flags": "",
   "key": "711|Muslim conquest of al-Andalus begins",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1455917",
   "candidates": []
  },
  {
@@ -3681,8 +3696,8 @@
   "region": "Europe",
   "flags": "",
   "key": "756|Umayyad emirate of Cordoba",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1337854",
   "candidates": [
    {
     "qid": "Q131299614",
@@ -3700,8 +3715,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "762|Baghdad founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1191316",
   "candidates": [
    {
     "qid": "Q141893371",
@@ -3747,8 +3762,8 @@
   "region": "Europe",
   "flags": "",
   "key": "793|Viking raid on Lindisfarne",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q133850450",
   "candidates": []
  },
  {
@@ -3846,8 +3861,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "820|Al-Khwarizmi's algebra",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q8369",
   "candidates": [
    {
     "qid": "Q141810734",
@@ -3942,8 +3957,8 @@
   "region": "Central Asia",
   "flags": "R",
   "key": "846|Al-Bukhari completes his Sahih",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1023470",
   "candidates": []
  },
  {
@@ -3952,8 +3967,8 @@
   "region": "North Africa",
   "flags": "",
   "key": "859|Al-Qarawiyyin founded in Fez",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q378014",
   "candidates": [
    {
     "qid": "Q12204282",
@@ -4013,8 +4028,8 @@
   "region": "Europe",
   "flags": "",
   "key": "871|Alfred the Great",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q83476",
   "candidates": [
    {
     "qid": "Q83476",
@@ -4048,8 +4063,8 @@
   "region": "Europe",
   "flags": "",
   "key": "882|Kievan Rus' founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1108445",
   "candidates": [
    {
     "qid": "Q680472",
@@ -4135,8 +4150,8 @@
   "region": "Oceania",
   "flags": "",
   "key": "950|Tu'i Tonga dynasty",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q842390",
   "candidates": []
  },
  {
@@ -4145,8 +4160,8 @@
   "region": "China",
   "flags": "",
   "key": "960|Song dynasty founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q7462",
   "candidates": [
    {
     "qid": "Q7471",
@@ -4182,8 +4197,8 @@
   "region": "Europe",
   "flags": "",
   "key": "962|Otto I crowned Holy Roman Emperor",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q12548",
   "candidates": []
  },
  {
@@ -4229,8 +4244,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "972|Al-Azhar opens",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q312342",
   "candidates": [
    {
     "qid": "Q112680272",
@@ -4256,8 +4271,8 @@
   "region": "North Atlantic",
   "flags": "",
   "key": "985|Norse settle Greenland",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q16488964",
   "candidates": []
  },
  {
@@ -4266,8 +4281,8 @@
   "region": "Europe",
   "flags": "",
   "key": "988|Baptism of Kievan Rus'",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q573211",
   "candidates": [
    {
     "qid": "Q122501147",
@@ -4295,8 +4310,8 @@
   "region": "Persia",
   "flags": "",
   "key": "1010|Ferdowsi completes the Shahnameh",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q8279",
   "candidates": []
  },
  {
@@ -4342,8 +4357,8 @@
   "region": "Persia",
   "flags": "",
   "key": "1025|Ibn Sina's Canon of Medicine",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q466060",
   "candidates": [
    {
     "qid": "Q50661644",
@@ -4361,8 +4376,8 @@
   "region": "South/Southeast Asia",
   "flags": "",
   "key": "1025|Chola expedition to Srivijaya",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q16957926",
   "candidates": []
  },
  {
@@ -4498,8 +4513,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1086|Almoravids win at Sagrajas",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q392538",
   "candidates": []
  },
  {
@@ -4508,8 +4523,8 @@
   "region": "Levant",
   "flags": "",
   "key": "1099|Crusaders take Jerusalem",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q456993",
   "candidates": [
    {
     "qid": "Q1053313",
@@ -4529,8 +4544,11 @@
   "region": "Africa/Americas",
   "flags": "",
   "key": "1100|Great Zimbabwe and Cahokia rise",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": [
+   "Q209217",
+   "Q333661"
+  ],
   "candidates": []
  },
  {
@@ -4539,8 +4557,8 @@
   "region": "Persia",
   "flags": "",
   "key": "1111|Al-Ghazali dies",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q9546",
   "candidates": [
    {
     "qid": "Q2736005",
@@ -4574,8 +4592,8 @@
   "region": "Southeast Asia",
   "flags": "",
   "key": "1113|Angkor Wat begun",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q43473",
   "candidates": []
  },
  {
@@ -4584,8 +4602,8 @@
   "region": "Levant",
   "flags": "",
   "key": "1144|Zengi takes Edessa",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q2083368",
   "candidates": []
  },
  {
@@ -4594,8 +4612,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1154|Al-Idrisi's world map",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1089336",
   "candidates": [
    {
     "qid": "Q653848",
@@ -4629,8 +4647,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "1171|Saladin ends the Fatimid Caliphate",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q160307",
   "candidates": []
  },
  {
@@ -4702,8 +4720,8 @@
   "region": "Levant",
   "flags": "",
   "key": "1187|Saladin retakes Jerusalem",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q815161",
   "candidates": []
  },
  {
@@ -4712,8 +4730,8 @@
   "region": "South Asia",
   "flags": "",
   "key": "1192|Battle of Tarain",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q2890128",
   "candidates": [
    {
     "qid": "Q64624277",
@@ -4731,8 +4749,8 @@
   "region": "Europe/North Africa",
   "flags": "",
   "key": "1198|Ibn Rushd dies",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q39837",
   "candidates": []
  },
  {
@@ -4741,8 +4759,8 @@
   "region": "Anatolia",
   "flags": "",
   "key": "1204|Fourth Crusade sacks Constantinople",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1750892",
   "candidates": [
    {
     "qid": "Q58349029",
@@ -4847,8 +4865,8 @@
   "region": "Africa",
   "flags": "",
   "key": "1235|Sundiata founds the Mali Empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q184536",
   "candidates": []
  },
  {
@@ -4898,8 +4916,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "1258|Mongols sack Baghdad",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q369560",
   "candidates": []
  },
  {
@@ -4929,8 +4947,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1265|Aquinas' Summa Theologica",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q653871",
   "candidates": []
  },
  {
@@ -4939,8 +4957,8 @@
   "region": "China",
   "flags": "",
   "key": "1271|Kublai Khan's Yuan dynasty",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q7313",
   "candidates": [
    {
     "qid": "Q471765",
@@ -4974,8 +4992,8 @@
   "region": "China",
   "flags": "",
   "key": "1271|Marco Polo travels",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q654562",
   "candidates": [
    {
     "qid": "Q654562",
@@ -5014,8 +5032,8 @@
   "region": "Anatolia",
   "flags": "",
   "key": "1273|Rumi dies",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q43347",
   "candidates": [
    {
     "qid": "Q659567",
@@ -5053,8 +5071,8 @@
   "region": "Levant",
   "flags": "",
   "key": "1291|Fall of Acre",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q325985",
   "candidates": [
    {
     "qid": "Q57477736",
@@ -5091,8 +5109,8 @@
   "region": "Anatolia",
   "flags": "",
   "key": "1299|Ottoman state founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q12560",
   "candidates": [
    {
     "qid": "Q58507484",
@@ -5110,8 +5128,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1320|Dante's Divine Comedy",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q40185",
   "candidates": [
    {
     "qid": "Q18689330",
@@ -5157,8 +5175,8 @@
   "region": "Americas/World",
   "flags": "",
   "key": "1325|Tenochtitlan founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q13695",
   "candidates": [
    {
     "qid": "Q60754911",
@@ -5271,8 +5289,8 @@
   "region": "China",
   "flags": "",
   "key": "1368|Ming dynasty founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q9903",
   "candidates": [
    {
     "qid": "Q1087564",
@@ -5353,8 +5371,8 @@
   "region": "North Africa",
   "flags": "",
   "key": "1377|Ibn Khaldun's Muqaddimah",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1259616",
   "candidates": [
    {
     "qid": "Q1259616",
@@ -5557,8 +5575,8 @@
   "region": "Americas",
   "flags": "",
   "key": "1438|Pachacuti builds the Inca Empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q28573",
   "candidates": []
  },
  {
@@ -5661,8 +5679,8 @@
   "region": "Africa",
   "flags": "",
   "key": "1464|Sunni Ali builds the Songhai Empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q202687",
   "candidates": []
  },
  {
@@ -5681,8 +5699,8 @@
   "region": "Europe/Americas",
   "flags": "",
   "key": "1492|Columbus reaches the Americas",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q18578423",
   "candidates": [
    {
     "qid": "Q95561522",
@@ -5738,8 +5756,8 @@
   "region": "South Asia",
   "flags": "",
   "key": "1498|Vasco da Gama reaches India",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q951383",
   "candidates": []
  },
  {
@@ -5770,8 +5788,8 @@
   "region": "Egypt/Europe",
   "flags": "",
   "key": "1517|Ottomans take Egypt",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q4338038",
   "candidates": []
  },
  {
@@ -5817,8 +5835,8 @@
   "region": "World",
   "flags": "",
   "key": "1519|Magellan-Elcano circumnavigation begins",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1225170",
   "candidates": []
  },
  {
@@ -5849,8 +5867,11 @@
   "region": "South Asia/Europe",
   "flags": "",
   "key": "1526|Battles of Panipat and Mohacs",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": [
+   "Q605321",
+   "Q178510"
+  ],
   "candidates": []
  },
  {
@@ -5902,8 +5923,8 @@
   "region": "Americas",
   "flags": "",
   "key": "1533|Fall of the Inca Empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q636771",
   "candidates": [
    {
     "qid": "Q125530969",
@@ -5921,8 +5942,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1543|Copernicus' On the Revolutions",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q845981",
   "candidates": [
    {
     "qid": "Q140924619",
@@ -5991,8 +6012,8 @@
   "region": "Anatolia",
   "flags": "",
   "key": "1557|Suleymaniye Mosque (Sinan)",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q178643",
   "candidates": [
    {
     "qid": "Q178643",
@@ -6175,8 +6196,8 @@
   "region": "Americas",
   "flags": "",
   "key": "1607|Jamestown founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q323813",
   "candidates": [
    {
     "qid": "Q3378898",
@@ -6210,8 +6231,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1610|Galileo's telescope discoveries",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1457297",
   "candidates": []
  },
  {
@@ -6258,8 +6279,8 @@
   "region": "South Asia",
   "flags": "",
   "key": "1632|Taj Mahal begun",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q9141",
   "candidates": []
  },
  {
@@ -6340,8 +6361,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1683|Siege of Vienna",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q200855",
   "candidates": [
    {
     "qid": "Q207576",
@@ -6383,8 +6404,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1687|Newton's Principia",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q205921",
   "candidates": [
    {
     "qid": "Q140835247",
@@ -6445,8 +6466,8 @@
   "region": "Americas",
   "flags": "",
   "key": "1697|Last Maya kingdom (Nojpeten) falls",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q7573336",
   "candidates": []
  },
  {
@@ -6455,8 +6476,8 @@
   "region": "South Asia",
   "flags": "",
   "key": "1739|Nader Shah sacks Delhi",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q6957844",
   "candidates": []
  },
  {
@@ -6465,8 +6486,8 @@
   "region": "Arabia",
   "flags": "S",
   "key": "1744|Diriyah alliance (first Saudi state)",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q146871",
   "candidates": []
  },
  {
@@ -6475,8 +6496,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1751|Diderot's Encyclopedie",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q447",
   "candidates": [
    {
     "qid": "Q140407088",
@@ -6510,8 +6531,8 @@
   "region": "World",
   "flags": "",
   "key": "1756|Seven Years' War",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q33143",
   "candidates": []
  },
  {
@@ -6551,8 +6572,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1769|Watt's steam engine",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3099902",
   "candidates": [
    {
     "qid": "Q57690851",
@@ -6586,8 +6607,8 @@
   "region": "Oceania",
   "flags": "",
   "key": "1770|Cook reaches eastern Australia",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3178839",
   "candidates": []
  },
  {
@@ -6617,8 +6638,8 @@
   "region": "Americas/Europe",
   "flags": "",
   "key": "1776|Smith's Wealth of Nations",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q233562",
   "candidates": [
    {
     "qid": "Q142983631",
@@ -6654,8 +6675,8 @@
   "region": "Oceania",
   "flags": "",
   "key": "1788|First Fleet: British colony at Sydney",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1419429",
   "candidates": []
  },
  {
@@ -6745,8 +6766,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "1798|Napoleon invades Egypt",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q253684",
   "candidates": []
  },
  {
@@ -6845,8 +6866,8 @@
   "region": "World",
   "flags": "",
   "key": "1834|Slavery abolished in the British Empire",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q487420",
   "candidates": [
    {
     "qid": "Q487420",
@@ -6864,8 +6885,8 @@
   "region": "China/Anatolia",
   "flags": "",
   "key": "1839|Opium War",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q191282",
   "candidates": [
    {
     "qid": "Q1071212",
@@ -6940,8 +6961,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1848|Revolutions of 1848",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3588",
   "candidates": [
    {
     "qid": "Q3588",
@@ -6984,8 +7005,8 @@
   "region": "South Asia",
   "flags": "",
   "key": "1857|Indian Rebellion",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q129864",
   "candidates": [
    {
     "qid": "Q129864",
@@ -7026,8 +7047,8 @@
   "region": "Europe",
   "flags": "",
   "key": "1859|Darwin's On the Origin of Species",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q20124",
   "candidates": [
    {
     "qid": "Q136209131",
@@ -7084,8 +7105,8 @@
   "region": "Americas/Europe",
   "flags": "",
   "key": "1861|Italian unification",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q51122",
   "candidates": [
    {
     "qid": "Q3618109",
@@ -7161,8 +7182,8 @@
   "region": "Egypt",
   "flags": "",
   "key": "1869|Suez Canal opens",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q899",
   "candidates": [
    {
     "qid": "Q899",
@@ -7227,8 +7248,8 @@
   "region": "Americas",
   "flags": "",
   "key": "1876|Telephone invented",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q13443401",
   "candidates": [
    {
     "qid": "Q59623158",
@@ -7302,8 +7323,8 @@
   "region": "Oceania",
   "flags": "",
   "key": "1901|Federation of Australia",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3310872",
   "candidates": [
    {
     "qid": "Q3310872",
@@ -7342,8 +7363,8 @@
   "region": "Americas",
   "flags": "",
   "key": "1903|First powered flight",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q688605",
   "candidates": [
    {
     "qid": "Q67458349",
@@ -7361,8 +7382,8 @@
   "region": "World",
   "flags": "",
   "key": "1914|World War I begins",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q361",
   "candidates": [
    {
     "qid": "Q110999040",
@@ -7575,8 +7596,8 @@
   "region": "Arabia",
   "flags": "",
   "key": "1932|Kingdom of Saudi Arabia proclaimed",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q251600",
   "candidates": []
  },
  {
@@ -7585,8 +7606,8 @@
   "region": "World",
   "flags": "",
   "key": "1939|World War II begins",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q362",
   "candidates": [
    {
     "qid": "Q207165",
@@ -7655,8 +7676,8 @@
   "region": "World",
   "flags": "",
   "key": "1945|United Nations founded",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1065",
   "candidates": [
    {
     "qid": "Q1504861",
@@ -7732,8 +7753,11 @@
   "region": "Middle East",
   "flags": "S",
   "key": "1948|Creation of Israel and the Nakba",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": [
+   "Q223732",
+   "Q3266633"
+  ],
   "candidates": [
    {
     "qid": "Q276172",
@@ -7815,8 +7839,8 @@
   "region": "World",
   "flags": "",
   "key": "1957|Sputnik launched",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q80811",
   "candidates": [
    {
     "qid": "Q40610",
@@ -7850,8 +7874,8 @@
   "region": "Africa",
   "flags": "",
   "key": "1960|Year of Africa: 17 countries independent",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q387647",
   "candidates": []
  },
  {
@@ -7860,8 +7884,8 @@
   "region": "World",
   "flags": "",
   "key": "1969|Moon landing",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q43653",
   "candidates": [
    {
     "qid": "Q17175022",
@@ -7895,8 +7919,8 @@
   "region": "World",
   "flags": "",
   "key": "1973|Oil crisis",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q316817",
   "candidates": [
    {
     "qid": "Q141099858",
@@ -8016,8 +8040,8 @@
   "region": "World",
   "flags": "",
   "key": "1991|Soviet Union dissolves",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q5167679",
   "candidates": [
    {
     "qid": "Q141042229",
@@ -8038,8 +8062,8 @@
   "region": "World",
   "flags": "",
   "key": "1991|World Wide Web",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q466",
   "candidates": [
    {
     "qid": "Q466",
@@ -8195,8 +8219,8 @@
   "region": "Middle East/World",
   "flags": "S",
   "key": "2003|Human Genome Project completed",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q192446",
   "candidates": [
    {
     "qid": "Q46079452",
@@ -8224,8 +8248,8 @@
   "region": "World",
   "flags": "",
   "key": "2008|Global financial crisis",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q896666",
   "candidates": [
    {
     "qid": "Q896666",
@@ -8355,8 +8379,8 @@
   "region": "Europe/World",
   "flags": "S",
   "key": "2022|Russian invasion of Ukraine",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q110999040",
   "candidates": [
    {
     "qid": "Q110999040",

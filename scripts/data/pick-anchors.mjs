@@ -24,8 +24,10 @@ const REJECTS = 'data/cache/anchor-rejects.json';
 const rejects = existsSync(REJECTS) ? JSON.parse(readFileSync(REJECTS, 'utf8')) : {};
 
 const cache = JSON.parse(readFileSync(CACHE, 'utf8'));
-/** @type {Record<string, string|null>} */
+/** Picks: a QID, a list of QIDs (a row naming two events), or null (no Wikidata item). */
+/** @type {Record<string, string|string[]|null>} */
 const picks = existsSync(PICKS) ? JSON.parse(readFileSync(PICKS, 'utf8')) : {};
+delete picks._note;
 
 /** How far a Wikidata date may be from the seed year: the seed gives round years early on. */
 const tolerance = (/** @type {number} */ year) =>
@@ -111,7 +113,7 @@ for (const a of anchors) {
   let qid = null;
   if (pickKey in picks) {
     qid = picks[pickKey];
-    status = qid ? 'picked' : 'no-match';
+    status = qid && qid.length ? 'picked' : 'no-match';
   } else if (found === undefined) {
     status = 'not-searched';
   } else {
