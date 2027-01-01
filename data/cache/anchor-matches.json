@@ -3189,8 +3189,8 @@
   "region": "Asia",
   "flags": "",
   "key": "629|Xuanzang's journey to India",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q42063",
   "candidates": [
    {
     "qid": "Q106865622",
@@ -3257,8 +3257,8 @@
   "region": "Arabia",
   "flags": "R",
   "key": "632|death of the Prophet (PBUH)",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q9458",
   "candidates": [
    {
     "qid": "Q130326054",
@@ -3752,8 +3752,8 @@
   "region": "Southeast Asia",
   "flags": "",
   "key": "780|Borobudur begun",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q42798",
   "candidates": []
  },
  {
@@ -3772,8 +3772,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "794|Paper mill in Baghdad",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q1811550",
   "candidates": [
    {
     "qid": "Q918088",
@@ -3807,8 +3807,8 @@
   "region": "Europe",
   "flags": "",
   "key": "800|Charlemagne crowned emperor",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q3044",
   "candidates": [
    {
     "qid": "Q142197909",
@@ -4009,8 +4009,8 @@
   "region": "China",
   "flags": "",
   "key": "868|Diamond Sutra printed",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q494235",
   "candidates": [
    {
     "qid": "Q140365546",
@@ -4140,8 +4140,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "945|Buyids take Baghdad",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q273874",
   "candidates": []
  },
  {
@@ -4300,8 +4300,8 @@
   "region": "Americas",
   "flags": "",
   "key": "1000|Norse reach Vinland",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q192823",
   "candidates": []
  },
  {
@@ -4418,8 +4418,8 @@
   "region": "Mesopotamia",
   "flags": "",
   "key": "1055|Seljuks enter Baghdad",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q144565",
   "candidates": []
  },
  {
@@ -4778,8 +4778,8 @@
   "region": "Central/South Asia",
   "flags": "",
   "key": "1206|Genghis Khan",
-  "status": "unclear",
-  "qid": null,
+  "status": "picked",
+  "qid": "Q12557",
   "candidates": []
  },
  {
