@@ -68,8 +68,11 @@ export const FigureLane = memo(function FigureLane({
   locale,
   measure,
   onZoomTo,
+  earliest,
 }: {
   kind: 'prophets' | 'rulers';
+  /** Calendar year the earliest culture or civilization band starts: Ādam opens the lane before it. */
+  earliest?: number | null;
   view: View;
   width: number;
   locale: Locale;
@@ -97,9 +100,9 @@ export const FigureLane = memo(function FigureLane({
   );
   const lane = useMemo(() => {
     if (!data) return null;
-    if (kind === 'prophets') return prophetLane(data.figures, data.sacred ?? []);
+    if (kind === 'prophets') return prophetLane(data.figures, data.sacred ?? [], earliest);
     return { items: rulerLane(data.figures, { polity, focus }), undated: 0, bands: [] };
-  }, [data, kind, polity, focus]);
+  }, [data, kind, polity, focus, earliest]);
 
   const life = useLifeRange();
   const dating = useDatingText();
@@ -120,6 +123,7 @@ export const FigureLane = memo(function FigureLane({
     return `${name} · ${life(f, locale)}`;
   };
   const bandLabel = (b: OrderBand) => {
+    if (b.kind === 'first') return t('orderBandFirst');
     if (b.kind === 'between') return t('orderBandBetween');
     const first = lane?.items.find((x) => x.tier !== 'order' && x.tier !== 'first');
     const f = first ? byId.get(first.figureId) : undefined;
@@ -273,7 +277,9 @@ export const FigureLane = memo(function FigureLane({
             {x.label ? (
               <span
                 className="t-caption absolute leading-[17px] whitespace-nowrap text-(--fg-muted)"
-                style={{ insetInlineStart: x.lx - x.m0, top: x.row * LANE_ROW }}
+                // Arabic (Amiri, 1.8 line box) is 27 px tall on this 17 px line: the first row
+                // goes 5 px down so the lane's top edge never cuts it; the last row fits as is.
+                style={{ insetInlineStart: x.lx - x.m0, top: x.row ? x.row * LANE_ROW : 5 }}
                 data-lane-label
                 data-row={x.row}
               >

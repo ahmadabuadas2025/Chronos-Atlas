@@ -57,15 +57,18 @@ test('Ubaid sits in the Asia row ("+N" where four traditions overlap); ranges an
     .evaluateAll((els) => els.map((e) => e.getAttribute('aria-label') ?? '').join(' | '));
   expect(named).toMatch(/Ubaid \(8,525 years ago – 3800 BCE\)/);
 
-  // A start given as a range is striped and said in the name (Tonga: 10th century).
-  await page.goto('/en?t=1500');
-  const tonga = page.locator('[data-civ-row="oceania"] [data-period="tonga"]');
-  await expect(tonga).toHaveAttribute('data-start-range', '');
-  await expect(tonga.locator('[data-start-range-mark]')).toBeAttached();
-  await expect(tonga).toHaveAttribute(
-    'aria-label',
-    /began between 901 CE and 1000 CE, ended today/,
-  );
+  // A start given as a range is striped and said in the name (Great Zimbabwe: 11th century).
+  await page.goto('/en?t=1200');
+  const zim = page.locator('[data-civ-row="africa"] [data-period="great-zimbabwe"]');
+  await expect(zim).toHaveAttribute('data-start-range', '');
+  await expect(zim.locator('[data-start-range-mark]')).toBeAttached();
+  await expect(zim).toHaveAttribute('aria-label', /began between 1001 CE and 1100 CE/);
+  // Oceania has two band rows: Tonga shares the crowded stretch after 1788 (Aboriginal
+  // peoples, Tonga and the colony of New South Wales at once), so it is named in a "+N" band.
+  const oceania = await page
+    .locator('[data-civ-row="oceania"] button')
+    .evaluateAll((els) => els.map((e) => e.getAttribute('aria-label') ?? '').join(' | '));
+  expect(oceania).toMatch(/Tonga/);
 
   // A band in deep time moves time there (Aboriginal Australians, 65,000 years ago).
   await page.locator('[data-zone="deep"]').click();

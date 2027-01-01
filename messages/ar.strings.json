@@ -290,7 +290,13 @@
       "americas": "الأمريكتان",
       "oceania": "أوقيانوسيا"
     },
-    "continentLane": "{continent}: الحضارات"
+    "continentLane": "{continent}: الحضارات",
+    "civForms": {
+      "legend": "كيف تُرسم الأشرطة",
+      "state": "دولة أو إمبراطورية",
+      "culture": "ثقافة (شعوب، لا دولة)",
+      "period": "حقبة"
+    }
   },
   "country": {
     "title": "عرض الدولة",
@@ -660,7 +666,8 @@
       "legendHistorical": "تاريخي",
       "legendTraditional": "مدى تقريبي",
       "legendOrder": "الترتيب فقط",
-      "legendLabel": "مفتاح مسار الأنبياء"
+      "legendLabel": "مفتاح مسار الأنبياء",
+      "orderBandFirst": "بلا تاريخ حتى النبي التالي"
     },
     "dating": {
       "circa": "نحو {range}",

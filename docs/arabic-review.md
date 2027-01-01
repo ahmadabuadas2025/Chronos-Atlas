@@ -7,8 +7,8 @@ set `"reviewed": true` (UI) or `"ar_reviewed": true` (data), add `notes` if usef
 `npm run i18n` to regenerate this sheet. If an English source later changes, `npm run i18n`
 sets the entry back to unreviewed.
 
-- UI strings: 3 of 634 reviewed
-- Data strings: 1 of 4113 reviewed
+- UI strings: 3 of 639 reviewed
+- Data strings: 1 of 4117 reviewed
 
 ## UI strings (messages/ar.json)
 
@@ -259,6 +259,10 @@ sets the entry back to unreviewed.
 | `timeline.continents.americas` | Americas | الأمريكتان | Needs translation. |
 | `timeline.continents.oceania` | Oceania | أوقيانوسيا | Needs translation. |
 | `timeline.continentLane` | {continent}: civilizations | {continent}: الحضارات | Needs translation. |
+| `timeline.civForms.legend` | How bands are drawn | كيف تُرسم الأشرطة | Needs translation. |
+| `timeline.civForms.state` | State or empire | دولة أو إمبراطورية | Needs translation. |
+| `timeline.civForms.culture` | Culture (peoples, not a state) | ثقافة (شعوب، لا دولة) | Needs translation. |
+| `timeline.civForms.period` | Period | حقبة | Needs translation. |
 | `country.title` | Country view | عرض الدولة |  |
 | `country.notFound` | This country is not in the atlas yet. | هذه الدولة غير موجودة في الأطلس بعد. |  |
 | `country.backToWorld` | Back to world | العودة إلى العالم | Needs translation. |
@@ -566,6 +570,7 @@ sets the entry back to unreviewed.
 | `figures.lanes.legendTraditional` | traditional range | مدى تقريبي |  |
 | `figures.lanes.legendOrder` | order only | الترتيب فقط |  |
 | `figures.lanes.legendLabel` | Prophets lane key | مفتاح مسار الأنبياء |  |
+| `figures.lanes.orderBandFirst` | Undated: from Ādam to the next prophet | بلا تاريخ حتى النبي التالي | Avoids آدم: the madda of آ is clipped at the top of the lane's first row. |
 | `figures.dating.circa` | c. {range} | نحو {range} |  |
 | `figures.dating.onEarth` | on earth c. {range} | في الأرض نحو {range} |  |
 | `figures.dating.traditions.scholarly` | modern scholarship | الدراسات الحديثة |  |
@@ -775,7 +780,7 @@ sets the entry back to unreviewed.
 | `events/cretaceous-begins summary` | The Cretaceous begins about 145 million years ago (the chart marks this boundary as approximate). | يبدأ العصر الطباشيري قبل نحو ١٤٥ مليون سنة (ويعدّ الجدول هذا الحد تقريبيًا). |  |
 | `events/misliya-maxilla title` | Homo sapiens at Misliya Cave | الإنسان العاقل في كهف مسلية |  |
 | `events/misliya-maxilla summary` | A modern human upper jaw from Misliya Cave on Mount Carmel, dated to 177,000–194,000 years ago: the earliest Homo sapiens fossil found outside Africa. | فك علوي لإنسان حديث من كهف مسلية في جبل الكرمل، مؤرخ بين ١٧٧ ألفًا و١٩٤ ألف سنة: أقدم أحفورة للإنسان العاقل وُجدت خارج أفريقيا. |  |
-| `events/madjedbebe title` | People in northern Australia | البشر في شمال أستراليا |  |
+| `events/madjedbebe title` | Madjedbebe: earliest dated occupation of Australia | مادجيدبيبي: أقدم استيطان بشري مؤرخ في أستراليا |  |
 | `events/madjedbebe summary` | At the Madjedbebe rock shelter, human occupation began around 65,000 years ago: a minimum age for the arrival of people in Australia. | في ملجأ مادجيدبيبي الصخري بدأ الاستيطان البشري قبل نحو ٦٥ ألف سنة: وهو أدنى عمر لوصول البشر إلى أستراليا. |  |
 | `events/bacho-kiro title` | Homo sapiens in Europe (Bacho Kiro) | الإنسان العاقل في أوروبا (باتشو كيرو) |  |
 | `events/bacho-kiro summary` | Directly dated Homo sapiens remains from Bacho Kiro Cave, Bulgaria, show modern humans in the mid-latitudes of Eurasia before 45,000 years ago. | بقايا مؤرخة مباشرة للإنسان العاقل من كهف باتشو كيرو في بلغاريا تُظهر وجود الإنسان الحديث في العروض الوسطى من أوراسيا قبل ٤٥ ألف سنة. |  |
@@ -4757,12 +4762,16 @@ sets the entry back to unreviewed.
 | `civilizations_overview/inca note` | Starts with Pachacuti's reign; ends with the Spanish conquest. | يبدأ بعهد باتشاكوتي وينتهي بالغزو الإسباني. |  |
 | `civilizations_overview/united-states name` | United States | الولايات المتحدة |  |
 | `civilizations_overview/united-states summary` | A country, not a civilization: shown from the Declaration of Independence. | دولة لا حضارة: تظهر منذ إعلان الاستقلال. |  |
-| `civilizations_overview/aboriginal-australians name` | Aboriginal Australians | السكان الأصليون في أستراليا |  |
-| `civilizations_overview/aboriginal-australians summary` | People of Australia from at least 65,000 years ago to today. | شعوب أستراليا منذ ٦٥٬٠٠٠ سنة على الأقل حتى اليوم. |  |
+| `civilizations_overview/aboriginal-australians name` | Aboriginal Australian peoples (cultures, not a state) | الشعوب الأصلية في أستراليا (ثقافات وليست دولة) |  |
+| `civilizations_overview/aboriginal-australians summary` | The many peoples and cultures of Australia, from at least 65,000 years ago to today. There was no state in Australia before the British colony of 1788. | شعوب أستراليا وثقافاتها الكثيرة منذ ٦٥٬٠٠٠ سنة على الأقل حتى اليوم. لم تقم في أستراليا دولة قبل المستعمرة البريطانية عام ١٧٨٨. |  |
 | `civilizations_overview/aboriginal-australians note` | Dated at Madjedbebe in northern Australia. | مؤرخة في موقع مادجيدبيبي شمال أستراليا. |  |
 | `civilizations_overview/lapita name` | Lapita | ثقافة لابيتا |  |
 | `civilizations_overview/lapita summary` | The first settlers of Melanesia and much of Polynesia. | أوائل مستوطني ميلانيزيا ومعظم بولينيزيا. |  |
 | `civilizations_overview/tonga name` | Tonga (Tuʻi Tonga, then the kingdom) | تونغا (سلالة توئي تونغا ثم المملكة) |  |
 | `civilizations_overview/tonga summary` | Ruled by the sacred Tuʻi Tonga line, then a unified kingdom from 1845. | حكمتها سلالة توئي تونغا المقدسة، ثم صارت مملكة موحدة منذ ١٨٤٥. |  |
+| `civilizations_overview/new-south-wales name` | Colony of New South Wales | مستعمرة نيو ساوث ويلز |  |
+| `civilizations_overview/new-south-wales summary` | The first British settlement in Australia, founded at Sydney in 1788; a colony until it became a state of the federated Commonwealth in 1901. | أول مستوطنة بريطانية في أستراليا، أُسست في سيدني عام ١٧٨٨، وبقيت مستعمرة حتى صارت ولاية في الكومنولث الاتحادي عام ١٩٠١. |  |
+| `civilizations_overview/australia-federation name` | Commonwealth of Australia | كومنولث أستراليا |  |
+| `civilizations_overview/australia-federation summary` | The federation of the Australian colonies into one country in 1901. | اتحاد المستعمرات الأسترالية في دولة واحدة عام ١٩٠١. |  |
 | `scripture_cards/quran-21-30 title` | In sacred texts | في النصوص المقدسة |  |
 | `scripture_cards/quran-21-30 note` | Scripture, shown as scripture: it is not a scientific source, and the captions do not rest on it. | نصّ مقدّس يُعرض بوصفه نصًّا مقدّسًا: ليس مصدرًا علميًّا، ولا تستند إليه التعليقات. |  |

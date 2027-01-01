@@ -290,7 +290,13 @@
       "americas": "Americas",
       "oceania": "Oceania"
     },
-    "continentLane": "{continent}: civilizations"
+    "continentLane": "{continent}: civilizations",
+    "civForms": {
+      "legend": "How bands are drawn",
+      "state": "State or empire",
+      "culture": "Culture (peoples, not a state)",
+      "period": "Period"
+    }
   },
   "country": {
     "title": "Country view",
@@ -520,7 +526,8 @@
       "legendHistorical": "historical",
       "legendTraditional": "traditional range",
       "legendOrder": "order only",
-      "legendLabel": "Prophets lane key"
+      "legendLabel": "Prophets lane key",
+      "orderBandFirst": "Undated: from Ādam to the next prophet"
     },
     "dating": {
       "circa": "c. {range}",
