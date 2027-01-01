@@ -76,7 +76,7 @@ for (const locale of ['en', 'ar'] as const) {
     await expectNoOverlap(page);
 
     const cookie = (await context.cookies()).find((c) => c.name === 'chronos-lanes');
-    expect(cookie?.value).toBe('civilizations,prophets,rulers');
+    expect(cookie?.value).toBe('v2:civilizations,events,prophets,rulers');
 
     // The server reads the cookie: the reloaded HTML already has the chosen lanes.
     const res = await page.request.get(`/${locale}?t=117`);

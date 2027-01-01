@@ -105,10 +105,13 @@ export function Header() {
       <div className="flex items-center gap-2 px-4 py-1.5">
         <Link
           href={`/${query}`}
-          className="flex min-h-11 shrink-0 items-center gap-2 text-(--accent)"
+          className="flex min-h-11 min-w-0 items-center gap-2 text-(--accent)"
         >
-          <CompassLogo className="size-9" />
-          <span className="t-display-md whitespace-nowrap text-(--accent-strong) [&:lang(en)]:text-[1.125rem]">
+          <CompassLogo className="size-9 shrink-0" />
+          {/* Smaller English wordmark on narrow phones: at 375px the 18px one pushed the buttons
+              19px past the edge. It may also shrink and clip (min-w-0, overflow-x clip) rather than
+              push them: before the self-hosted fonts arrive the fallback is wider (33px at 375px). */}
+          <span className="t-display-md min-w-0 overflow-x-clip whitespace-nowrap text-(--accent-strong) [&:lang(en)]:text-[1.125rem] max-[420px]:[&:lang(en)]:text-[0.9375rem]">
             {t('app.name')}
           </span>
         </Link>

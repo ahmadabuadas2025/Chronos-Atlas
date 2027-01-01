@@ -1,0 +1,9159 @@
+{
+ "items": {
+  "Q4115424": {
+   "en": "Muhammad's first revelation",
+   "ar": "نزول الوحي",
+   "description_en": "foundational event in the Islamic religion, traditionally dated to 610 CE at the Cave of Hira",
+   "description_ar": null,
+   "sitelinks": 21,
+   "enwiki": "Muhammad's first revelation",
+   "arwiki": "نزول الوحي",
+   "dates": {
+    "P585": [
+     {
+      "year": 610,
+      "time": "+0610-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q13418847"
+    ],
+    "P276": [
+     "Q850602"
+    ]
+   },
+   "coord": null,
+   "image": "Hafiz-i Abru - \"Muhammad's Call to Prophecy and the First Revelation\", Folio from a Majma' al-Tavarikh (Compendium of Histories) - c. 1425.png",
+   "britannica": null
+  },
+  "Q9683": {
+   "en": "Tang dynasty",
+   "ar": "سلالة تان",
+   "description_en": "empire in the China proper between 618 and 907 AD",
+   "description_ar": null,
+   "sitelinks": 129,
+   "enwiki": "Tang dynasty",
+   "arwiki": "سلالة تانغ الحاكمة",
+   "dates": {
+    "P580": [
+     {
+      "year": 618,
+      "time": "+0618-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P582": [
+     {
+      "year": 907,
+      "time": "+0907-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P571": [
+     {
+      "year": 618,
+      "time": "+0618-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 907,
+      "time": "+0907-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q50068795",
+     "Q11042",
+     "Q1292119",
+     "Q11514315",
+     "Q12857432"
+    ],
+    "P112": [
+     "Q9700"
+    ],
+    "P361": [
+     "Q24841657",
+     "Q113503179"
+    ]
+   },
+   "coord": null,
+   "image": "Tang Dynasty circa 700 CE.png",
+   "britannica": "topic/Tang-dynasty"
+  },
+  "Q131482": {
+   "en": "Hijra",
+   "ar": "الهجرة النبوية",
+   "description_en": "journey of Muhammad from Mecca to Yathrib (Medina)",
+   "description_ar": "هجرة النبي محمد من مكة المكرمة إلى يثرب (المدينة المنورة)",
+   "sitelinks": 93,
+   "enwiki": "Hijrah",
+   "arwiki": "الهجرة النبوية",
+   "dates": {
+    "P585": [
+     {
+      "year": 622,
+      "time": "+0622-09-13T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     },
+     {
+      "year": 622,
+      "time": "+0622-09-20T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q124607498",
+        "url": null,
+        "pages": "23",
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P580": [
+     {
+      "year": 622,
+      "time": "+0622-09-13T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 622,
+      "time": "+0622-09-27T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q61509",
+     "Q187668"
+    ],
+    "P710": [
+     "Q9458",
+     "Q334923"
+    ]
+   },
+   "coord": null,
+   "image": null,
+   "britannica": "event/Hijrah-Islam"
+  },
+  "Q486124": {
+   "en": "Battle of Badr",
+   "ar": "غزوة بدر",
+   "description_en": "624 battle between the Muslims and the Quraysh near Badr (present-day Saudi Arabia)",
+   "description_ar": "أول معركة كبرى في صدر الإسلام (2هـ / 624م)",
+   "sitelinks": 81,
+   "enwiki": "Battle of Badr",
+   "arwiki": "غزوة بدر",
+   "dates": {
+    "P585": [
+     {
+      "year": 624,
+      "time": "+0624-03-12T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q27256",
+     "Q169977",
+     "Q31945"
+    ],
+    "P17": [
+     "Q851"
+    ],
+    "P710": [
+     "Q76821846",
+     "Q5806"
+    ],
+    "P361": [
+     "Q3249599",
+     "Q642379",
+     "Q111939431"
+    ]
+   },
+   "coord": {
+    "lat": 23.733333333333,
+    "lon": 38.766666666667
+   },
+   "image": "Muhammad at Badr.jpg",
+   "britannica": "event/Battle-of-Badr"
+  },
+  "Q42063": {
+   "en": "Xuanzang",
+   "ar": "تشيونتسانغ",
+   "description_en": "7th-century Chinese Buddhist monk and scholar (602–664)",
+   "description_ar": null,
+   "sitelinks": 78,
+   "enwiki": "Xuanzang",
+   "arwiki": "تشيونتسانغ",
+   "dates": {
+    "P569": [
+     {
+      "year": 602,
+      "time": "+0602-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q5375741",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q29861311",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q1340194",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q259513",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q237227",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q101207543",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q56640487",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 602,
+      "time": "+0602-04-06T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P570": [
+     {
+      "year": 664,
+      "time": "+0664-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q36578",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q5375741",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q29861311",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q1340194",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q259513",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q237227",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q101207543",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q56640487",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q746368",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 664,
+      "time": "+0664-03-07T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5"
+    ]
+   },
+   "coord": null,
+   "image": "Xuanzang w.jpg",
+   "britannica": "biography/Xuanzang"
+  },
+  "Q2092033": {
+   "en": "Conquest of Mecca",
+   "ar": "فتح مكة",
+   "description_en": "Muslim conquest of Mecca in the 7th century",
+   "description_ar": "فتح المسلمين بقيادة النبي محمد لمدينة مكة",
+   "sitelinks": 42,
+   "enwiki": "Conquest of Mecca",
+   "arwiki": "فتح مكة",
+   "dates": {
+    "P585": [
+     {
+      "year": 629,
+      "time": "+0629-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     },
+     {
+      "year": 630,
+      "time": "+0630-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q831663"
+    ],
+    "P276": [
+     "Q5806"
+    ],
+    "P17": [
+     "Q851"
+    ]
+   },
+   "coord": {
+    "lat": 21.4225,
+    "lon": 39.82333333333334
+   },
+   "image": "Muhammad destroying idols - L'Histoire Merveilleuse en Vers de Mahomet BNF.jpg",
+   "britannica": null
+  },
+  "Q3352027": {
+   "en": "The Farewell Pilgrimage",
+   "ar": "حجة الوداع",
+   "description_en": "final and only pilgrimage in which Muhammad participated",
+   "description_ar": "هي آخر حجة حجها النبي سنة 10 هـ",
+   "sitelinks": 30,
+   "enwiki": "Farewell Pilgrimage",
+   "arwiki": "حجة الوداع",
+   "dates": {},
+   "links": {
+    "P31": [
+     "Q234915"
+    ]
+   },
+   "coord": null,
+   "image": "Jabal rahma.jpg",
+   "britannica": null
+  },
+  "Q9458": {
+   "en": "Muhammad",
+   "ar": "محمد",
+   "description_en": "Arabian political leader and the founder of Islam (c. 570–632)",
+   "description_ar": "رسول ونبي الإسلام (53 ق.هـ – 11هـ / 571 – 632 م)",
+   "sitelinks": 293,
+   "enwiki": "Muhammad",
+   "arwiki": "محمد",
+   "dates": {
+    "P569": [
+     {
+      "year": 571,
+      "time": "+0571-04-20T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": "Q113078038",
+        "url": null,
+        "pages": "36",
+        "imported": false
+       },
+       {
+        "stated_in": "Q3472046",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q113496832",
+        "url": null,
+        "pages": "377",
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 570,
+      "time": "+0570-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": "360",
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P570": [
+     {
+      "year": 632,
+      "time": "+0632-06-08T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q746368",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5"
+    ],
+    "P361": [
+     "Q4260004",
+     "Q168827",
+     "Q12180772"
+    ],
+    "P793": [
+     "Q131482"
+    ]
+   },
+   "coord": null,
+   "image": "Muslim depiction of Muhammad - 17th century Ottoman copy from the \"Edinburgh codex\".jpg",
+   "britannica": "biography/Muhammad"
+  },
+  "Q194226": {
+   "en": "Battle of Yarmouk",
+   "ar": "معركة اليرموك",
+   "description_en": "battle of the Arab–Byzantine wars",
+   "description_ar": "معركة ضمن الحروب الاسلامية البيزنطية، فاز المسلمون فيها",
+   "sitelinks": 61,
+   "enwiki": "Battle of the Yarmuk",
+   "arwiki": "معركة اليرموك",
+   "dates": {
+    "P580": [
+     {
+      "year": 636,
+      "time": "+0636-08-15T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 636,
+      "time": "+0636-08-20T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q849470"
+    ],
+    "P361": [
+     "Q248984"
+    ]
+   },
+   "coord": {
+    "lat": 32.814166666667,
+    "lon": 35.954722222222
+   },
+   "image": "Mohammad adeel-Day-4 phase-2.PNG",
+   "britannica": "topic/Battle-of-the-Yarmuk-River"
+  },
+  "Q836844": {
+   "en": "Battle of al-Qadisiyyah",
+   "ar": "معركة القادسية",
+   "description_en": "636 AD battle between the Sasanian Empire and the Rashidun Caliphate",
+   "description_ar": "معركة أثناء الفتح الإسلامي لفارس",
+   "sitelinks": 43,
+   "enwiki": "Battle of al-Qadisiyyah",
+   "arwiki": "معركة القادسية",
+   "dates": {
+    "P580": [
+     {
+      "year": 636,
+      "time": "+0636-11-16T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 636,
+      "time": "+0636-11-19T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q2731997"
+    ],
+    "P17": [
+     "Q83891",
+     "Q796"
+    ],
+    "P710": [
+     "Q12490507",
+     "Q83891"
+    ],
+    "P361": [
+     "Q887684"
+    ]
+   },
+   "coord": {
+    "lat": 31.583333,
+    "lon": 44.5
+   },
+   "image": "Depiction of the Battle of al-Qādisiyyah from a manuscript of the Persian epic Shāh-nāmeh. Source- British Library (MS. I.O.Islamic 3265 (1614) f. 602r).jpg",
+   "britannica": "event/Battle-of-al-Qadisiyyah"
+  },
+  "Q815154": {
+   "en": "Siege of Jerusalem",
+   "ar": "فتح القدس",
+   "description_en": "siege in 637",
+   "description_ar": "فتح بيت المقدس على يد عمر بن الخطاب",
+   "sitelinks": 32,
+   "enwiki": "First Muslim conquest of Jerusalem",
+   "arwiki": "فتح القدس",
+   "dates": {
+    "P580": [
+     {
+      "year": 636,
+      "time": "+0636-11-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 637,
+      "time": "+0637-04-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q188055"
+    ],
+    "P276": [
+     "Q1218"
+    ],
+    "P361": [
+     "Q248984"
+    ]
+   },
+   "coord": {
+    "lat": 31.7833,
+    "lon": 35.2167
+   },
+   "image": "Al aqsa moschee 2.jpg",
+   "britannica": null
+  },
+  "Q603549": {
+   "en": "Battle of Nahāvand",
+   "ar": "معركة نهاوند",
+   "description_en": "battle between Arabs and the Sassanide Empire",
+   "description_ar": "معركة فتح الفتوح (نهاوند )",
+   "sitelinks": 32,
+   "enwiki": "Battle of Nahavand",
+   "arwiki": "معركة نهاوند",
+   "dates": {
+    "P585": [
+     {
+      "year": 642,
+      "time": "+0642-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q720045"
+    ],
+    "P17": [
+     "Q83891",
+     "Q794"
+    ],
+    "P710": [
+     "Q83891",
+     "Q12490507"
+    ],
+    "P361": [
+     "Q887684"
+    ]
+   },
+   "coord": {
+    "lat": 31.583,
+    "lon": 44.5
+   },
+   "image": "Castle Nahavend by Eugène Flandin.jpg",
+   "britannica": "event/Battle-of-Nahavand"
+  },
+  "Q570140": {
+   "en": "Taika Reform",
+   "ar": null,
+   "description_en": "set of doctrines established by Emperor Kōtoku",
+   "description_ar": null,
+   "sitelinks": 36,
+   "enwiki": "Taika Reform",
+   "arwiki": null,
+   "dates": {
+    "P580": [
+     {
+      "year": 645,
+      "time": "+0645-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q6103541"
+    ],
+    "P17": [
+     "Q17"
+    ]
+   },
+   "coord": null,
+   "image": null,
+   "britannica": null
+  },
+  "Q24577654": {
+   "en": "Uthman's Quran",
+   "ar": "مصحف عثمان",
+   "description_en": "Quran collected by Uthman Ibn Affan",
+   "description_ar": "المصحف الذي جمعه عثمان بن عفان وأمر بكتابته وإرسال نسخ منه إلى الأمصار الإسلامية",
+   "sitelinks": 13,
+   "enwiki": "Uthmanic codex",
+   "arwiki": "مصحف عثمان",
+   "dates": {},
+   "links": {
+    "P31": [
+     "Q7725634",
+     "Q179461"
+    ]
+   },
+   "coord": null,
+   "image": null,
+   "britannica": null
+  },
+  "Q83891": {
+   "en": "Sasanian Empire",
+   "ar": "الإمبراطورية الساسانية",
+   "description_en": "last pre-Islamic Iranian empire (224–651 AD)",
+   "description_ar": "إمبراطورية فارسية استمرت لأكثر من أربعة قرون من 224 إلى 651 م",
+   "sitelinks": 108,
+   "enwiki": "Sasanian Empire",
+   "arwiki": "الإمبراطورية الساسانية",
+   "dates": {
+    "P580": [
+     {
+      "year": 224,
+      "time": "+0224-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 651,
+      "time": "+0651-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P571": [
+     {
+      "year": 224,
+      "time": "+0224-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 651,
+      "time": "+0651-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q83311",
+     "Q3024240",
+     "Q816829"
+    ],
+    "P17": [
+     "Q83891"
+    ],
+    "P112": [
+     "Q371319"
+    ],
+    "P361": [
+     "Q83311"
+    ]
+   },
+   "coord": {
+    "lat": 33,
+    "lon": 53
+   },
+   "image": null,
+   "britannica": null
+  },
+  "Q8575586": {
+   "en": "Umayyad Caliphate",
+   "ar": "الدولة الأموية",
+   "description_en": "second Islamic caliphate (661–750 CE)",
+   "description_ar": "دولة إسلامية سابقة، أسسها معاوية بن أبي سفيان واستمرت ما بين (41 – 132هـ / 661 – 750م)",
+   "sitelinks": 91,
+   "enwiki": "Umayyad Caliphate",
+   "arwiki": "الدولة الأموية",
+   "dates": {
+    "P571": [
+     {
+      "year": 661,
+      "time": "+0661-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 750,
+      "time": "+0750-07-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q1323642",
+     "Q131401",
+     "Q3024240",
+     "Q3624078",
+     "Q4204060",
+     "Q12759805"
+    ],
+    "P112": [
+     "Q181154"
+    ]
+   },
+   "coord": {
+    "lat": 33.31527777777778,
+    "lon": 44.36611111111111
+   },
+   "image": "Caliphate 740-ar.svg",
+   "britannica": null
+  },
+  "Q626058": {
+   "en": "Battle of Karbala",
+   "ar": "معركة كربلاء",
+   "description_en": "battle in October 680 between the army of Ubayd Allah ibn Ziyad and al-Husayn ibn Ali",
+   "description_ar": "فتنة إقتتال حدثت بين قوات تتبع للإمام الحسين (ع) وقوات تتبع للدولة الأموية",
+   "sitelinks": 64,
+   "enwiki": "Battle of Karbala",
+   "arwiki": "معركة كربلاء",
+   "dates": {
+    "P585": [
+     {
+      "year": 680,
+      "time": "+0680-10-10T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q199909"
+    ],
+    "P17": [
+     "Q796"
+    ],
+    "P361": [
+     "Q3769089"
+    ]
+   },
+   "coord": {
+    "lat": 32.61527777777778,
+    "lon": 44.03138888888889
+   },
+   "image": "Battle of Karbala.jpg",
+   "britannica": "event/Battle-of-Karbala"
+  },
+  "Q172077": {
+   "en": "Dome of the Rock",
+   "ar": "قبة الصخرة",
+   "description_en": "Islamic building in Al-Aqsa, Jerusalem",
+   "description_ar": "أحد أجزاء المسجد الأقصى وهو جزء من أحد أهم المساجد الاسلامية في مدينة القدس وفلسطين والعالم الإسلامي",
+   "sitelinks": 87,
+   "enwiki": "Dome of the Rock",
+   "arwiki": "قبة الصخرة",
+   "dates": {
+    "P571": [
+     {
+      "year": 692,
+      "time": "+0692-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q12493",
+     "Q32815"
+    ],
+    "P17": [
+     "Q219060"
+    ],
+    "P361": [
+     "Q121610806"
+    ]
+   },
+   "coord": {
+    "lat": 31.778055555556,
+    "lon": 35.235277777778
+   },
+   "image": "16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT 6385.jpg",
+   "britannica": "topic/Dome-of-the-Rock"
+  },
+  "Q189178": {
+   "en": "Nara period",
+   "ar": "فترة نارا",
+   "description_en": "historical medieval period of Japan from CE 710 to 794",
+   "description_ar": "فترة من التاريخ الياباني (710-794م) بدأت بإنتقال الإمبراطور غينمي إلى نارا وإنتهت بنقل العاصمة إلى كيوتو.",
+   "sitelinks": 62,
+   "enwiki": "Nara period",
+   "arwiki": "فترة نارا",
+   "dates": {
+    "P580": [
+     {
+      "year": 710,
+      "time": "+0710-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": "https://www.ancient.eu/Nara_Period/",
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P582": [
+     {
+      "year": 794,
+      "time": "+0794-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": "https://www.ancient.eu/Nara_Period/",
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P571": [
+     {
+      "year": 710,
+      "time": "+0710-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q11514315"
+    ],
+    "P17": [
+     "Q17"
+    ],
+    "P361": [
+     "Q130436",
+     "Q124030889"
+    ],
+    "P793": [
+     "Q60752789"
+    ]
+   },
+   "coord": null,
+   "image": "Japan- Nara, Todaiji Shosoin 2011.jpg",
+   "britannica": "event/Nara-period"
+  },
+  "Q1455917": {
+   "en": "Umayyad conquest of Hispania",
+   "ar": "الفتح الإسلامي للأندلس",
+   "description_en": "war resulting in the destruction of the Visigothic Kingdom and the expansion of the Umayyad Caliphate (711–718)",
+   "description_ar": "سِلسلةٌ من الحملات والمعارك العسكريَّة التي خاضها المُسلمون لفَتْحُ الأَندَلُسِ تحت راية الخلافة الإسلامية الأموية",
+   "sitelinks": 47,
+   "enwiki": "Muslim conquest of the Iberian Peninsula",
+   "arwiki": "الفتح الإسلامي للأندلس",
+   "dates": {
+    "P580": [
+     {
+      "year": 711,
+      "time": "+0711-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 726,
+      "time": "+0726-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q467011",
+     "Q1361229",
+     "Q198"
+    ],
+    "P276": [
+     "Q12837",
+     "Q186513",
+     "Q38060"
+    ],
+    "P710": [
+     "Q8575586",
+     "Q2940142",
+     "Q59551740"
+    ],
+    "P361": [
+     "Q275918"
+    ],
+    "P793": [
+     "Q504172"
+    ]
+   },
+   "coord": null,
+   "image": "فتح الأندلس 92هـ - 711م.jpg",
+   "britannica": null
+  },
+  "Q173077": {
+   "en": "Battle of Tours",
+   "ar": "معركة بلاط الشهداء",
+   "description_en": "battle fought in 732 by Merovingian Franks against the Umayyad Caliphate",
+   "description_ar": "معركة بين الفرنجة والأمويين في فرنسا",
+   "sitelinks": 69,
+   "enwiki": "Battle of Tours",
+   "arwiki": "معركة بلاط الشهداء",
+   "dates": {
+    "P585": [
+     {
+      "year": 732,
+      "time": "+0732-10-10T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q6616"
+    ],
+    "P17": [
+     "Q142"
+    ],
+    "P710": [
+     "Q146246",
+     "Q8575586"
+    ],
+    "P361": [
+     "Q275918",
+     "Q129124"
+    ]
+   },
+   "coord": {
+    "lat": 46.987611111111114,
+    "lon": 0.5343888888888889
+   },
+   "image": "Steuben - Bataille de Poitiers.png",
+   "britannica": "event/Battle-of-Tours"
+  },
+  "Q5933860": {
+   "en": "Abbasid Revolution",
+   "ar": "الثورة العباسية",
+   "description_en": "overthrow of the Umayyad Caliphate by the Abbasids in 750",
+   "description_ar": "الإطاحة بالأمويين على يد العباسيين سنة 750",
+   "sitelinks": 33,
+   "enwiki": "Abbasid revolution",
+   "arwiki": "الثورة العباسية",
+   "dates": {
+    "P580": [
+     {
+      "year": 746,
+      "time": "+0746-06-09T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 750,
+      "time": "+0750-07-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q10931"
+    ],
+    "P276": [
+     "Q2352322"
+    ],
+    "P17": [
+     "Q8575586"
+    ]
+   },
+   "coord": null,
+   "image": "Revolt.png",
+   "britannica": null
+  },
+  "Q492415": {
+   "en": "Battle of Talas",
+   "ar": "معركة نهر طلاس",
+   "description_en": "751 battle between the Abbasid Caliphate and the Chinese Tang dynasty",
+   "description_ar": "معركة وقعت بين الدولة العباسية وسلالة تانج الحاكمة عام 751م",
+   "sitelinks": 47,
+   "enwiki": "Battle of Talas",
+   "arwiki": "معركة نهر طلاس",
+   "dates": {
+    "P580": [
+     {
+      "year": 751,
+      "time": "+0751-05-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 751,
+      "time": "+0751-09-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q745859",
+     "Q486545",
+     "Q643955"
+    ],
+    "P17": [
+     "Q232",
+     "Q813"
+    ],
+    "P710": [
+     "Q12536",
+     "Q2431480",
+     "Q9683"
+    ],
+    "P361": [
+     "Q4817850"
+    ]
+   },
+   "coord": {
+    "lat": 42.525,
+    "lon": 72.233333333333
+   },
+   "image": null,
+   "britannica": null
+  },
+  "Q253774": {
+   "en": "An Lushan Rebellion",
+   "ar": "ثورة آن لوشان",
+   "description_en": "rebellion against the Tang dynasty of China in 755 C.E",
+   "description_ar": "755-763 ثورة ضد حكم تانغ في الصين",
+   "sitelinks": 40,
+   "enwiki": "An Lushan rebellion",
+   "arwiki": "ثورة آن لوشان",
+   "dates": {
+    "P580": [
+     {
+      "year": 755,
+      "time": "+0755-12-16T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P582": [
+     {
+      "year": 763,
+      "time": "+0763-02-17T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q124734"
+    ],
+    "P276": [
+     "Q12060881",
+     "Q148"
+    ],
+    "P17": [
+     "Q9683"
+    ]
+   },
+   "coord": null,
+   "image": "An Lushan Rebellion.png",
+   "britannica": null
+  },
+  "Q1337854": {
+   "en": "Emirate of Córdoba",
+   "ar": "إمارة قرطبة",
+   "description_en": "independent emirate in the Iberian Peninsula (756–929)",
+   "description_ar": "دولة إسلامية سابقة، أسسها عبد الرحمن الداخل واستمرت ما بين (138 – 422هـ / 756 – 1031م)",
+   "sitelinks": 59,
+   "enwiki": "Umayyad state of Córdoba",
+   "arwiki": "الدولة الأموية في الأندلس",
+   "dates": {
+    "P571": [
+     {
+      "year": 756,
+      "time": "+0756-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 929,
+      "time": "+0929-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q189898",
+     "Q3024240"
+    ]
+   },
+   "coord": {
+    "lat": 37.88,
+    "lon": -4.78
+   },
+   "image": "Abd ar-Rahman I.jpg",
+   "britannica": null
+  },
+  "Q1191316": {
+   "en": "Round city of Baghdad",
+   "ar": "مدينة بغداد المدورة",
+   "description_en": "original core of the city of Baghdad",
+   "description_ar": "حي سكني في بغداد، العراق",
+   "sitelinks": 35,
+   "enwiki": "Round City of Baghdad",
+   "arwiki": "مدينة بغداد المدورة",
+   "dates": {
+    "P571": [
+     {
+      "year": 762,
+      "time": "+0762-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q123705",
+     "Q486972",
+     "Q677678"
+    ],
+    "P276": [
+     "Q1530"
+    ],
+    "P17": [
+     "Q12536",
+     "Q796"
+    ],
+    "P112": [
+     "Q31066"
+    ]
+   },
+   "coord": {
+    "lat": 33.3475,
+    "lon": 44.335
+   },
+   "image": "Baghdad 150 to 300 AH.png",
+   "britannica": null
+  },
+  "Q42798": {
+   "en": "Borobudur",
+   "ar": "بوروبودور",
+   "description_en": "Buddhist temple in Java, Indonesia",
+   "description_ar": "موقع أثري في إندونيسيا",
+   "sitelinks": 104,
+   "enwiki": "Borobudur",
+   "arwiki": "بوروبودور",
+   "dates": {
+    "P571": [
+     {
+      "year": 800,
+      "time": "+0800-00-00T00:00:00Z",
+      "precision": 7,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5393308",
+     "Q839954",
+     "Q2736554"
+    ],
+    "P17": [
+     "Q252"
+    ],
+    "P361": [
+     "Q29070"
+    ]
+   },
+   "coord": {
+    "lat": -7.60793,
+    "lon": 110.20384
+   },
+   "image": "Borobudur-Nothwest-view.jpg",
+   "britannica": "topic/Borobudur"
+  },
+  "Q133850450": {
+   "en": "Sack of Lindisfarne",
+   "ar": null,
+   "description_en": "793 sack",
+   "description_ar": null,
+   "sitelinks": 4,
+   "enwiki": "Sack of Lindisfarne",
+   "arwiki": null,
+   "dates": {
+    "P585": [
+     {
+      "year": 793,
+      "time": "+0793-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q192623"
+    ],
+    "P276": [
+     "Q213804"
+    ],
+    "P17": [
+     "Q107299"
+    ],
+    "P710": [
+     "Q12567"
+    ],
+    "P361": [
+     "Q3733063",
+     "Q213649"
+    ]
+   },
+   "coord": {
+    "lat": 55.669,
+    "lon": -1.801
+   },
+   "image": null,
+   "britannica": null
+  },
+  "Q1811550": {
+   "en": "history of paper",
+   "ar": "تاريخ الورق",
+   "description_en": "aspect of history",
+   "description_ar": null,
+   "sitelinks": 17,
+   "enwiki": "History of paper",
+   "arwiki": "تاريخ الورق",
+   "dates": {},
+   "links": {
+    "P31": [
+     "Q17524420"
+    ]
+   },
+   "coord": null,
+   "image": null,
+   "britannica": null
+  },
+  "Q3044": {
+   "en": null,
+   "ar": "شارلمان",
+   "description_en": "king of Franks, regarded as the first Holy Roman Emperor (747–814) (742-814)",
+   "description_ar": "ملك الفرنكيين وملك إيطاليا والإمبراطور الروماني المقدس",
+   "sitelinks": 191,
+   "enwiki": "Charlemagne",
+   "arwiki": "شارلمان",
+   "dates": {
+    "P569": [
+     {
+      "year": 748,
+      "time": "+0748-04-02T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": "Q19509996",
+        "url": null,
+        "pages": "41",
+        "imported": false
+       },
+       {
+        "stated_in": "Q13422577",
+        "url": null,
+        "pages": "191",
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 742,
+      "time": "+0742-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q24436704",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 747,
+      "time": "+0747-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q24436704",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 742,
+      "time": "+0742-04-02T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": "Q27670033",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q27670032",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q18029622",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q1868372",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 742,
+      "time": "+0742-04-10T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": "Q77541206",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 747,
+      "time": "+0747-04-02T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q59035927",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P570": [
+     {
+      "year": 814,
+      "time": "+0814-01-28T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q24436704",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q27670032",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q538574",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q27670033",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q27583331",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q746368",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q18029622",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q1202222",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q136450325",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5"
+    ]
+   },
+   "coord": null,
+   "image": "Charlemagne denier Mayence 812 814.jpg",
+   "britannica": "biography/Charlemagne"
+  },
+  "Q201705": {
+   "en": "Khmer Empire",
+   "ar": "إمبراطورية الخمير",
+   "description_en": "802–1431 empire in Southeast Asia",
+   "description_ar": null,
+   "sitelinks": 83,
+   "enwiki": "Khmer Empire",
+   "arwiki": "إمبراطورية الخمير",
+   "dates": {
+    "P571": [
+     {
+      "year": 802,
+      "time": "+0802-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1431,
+      "time": "+1431-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q48349",
+     "Q11042",
+     "Q11514315",
+     "Q3024240"
+    ]
+   },
+   "coord": {
+    "lat": 13.433333333333,
+    "lon": 103.83333333333
+   },
+   "image": null,
+   "britannica": null
+  },
+  "Q8369": {
+   "en": "Al-Jabr",
+   "ar": "الكتاب المختصر في حساب الجبر والمقابلة",
+   "description_en": "Arabic mathematical treatise of algebra",
+   "description_ar": "كتاب من تأليف محمد بن موسى الخوارزمي",
+   "sitelinks": 28,
+   "enwiki": "Al-Jabr",
+   "arwiki": "كتاب المختصر في حساب الجبر والمقابلة",
+   "dates": {
+    "P577": [
+     {
+      "year": 820,
+      "time": "+0820-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q10383930",
+     "Q13136"
+    ],
+    "P50": [
+     "Q9038"
+    ]
+   },
+   "coord": null,
+   "image": "Image-Al-Kitāb al-muḫtaṣar fī ḥisāb al-ğabr wa-l-muqābala.jpg",
+   "britannica": "topic/Book-of-Restoring-and-Balancing"
+  },
+  "Q33018": {
+   "en": "House of Wisdom",
+   "ar": "بيت الحكمة",
+   "description_en": "library, translation institute and research center in medieval Baghdad",
+   "description_ar": "أول دار علمية أقيم في عمر الحضارة الإسلامية في العصر العبَّاسي تخصصت في ترجمة الكتب والبحوث العلمية المختلفة.",
+   "sitelinks": 56,
+   "enwiki": "House of Wisdom",
+   "arwiki": "بيت الحكمة",
+   "dates": {
+    "P571": [
+     {
+      "year": 800,
+      "time": "+0800-00-00T00:00:00Z",
+      "precision": 7,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P576": [
+     {
+      "year": 1258,
+      "time": "+1258-02-12T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q7075",
+     "Q3914",
+     "Q1664720",
+     "Q15893266",
+     "Q38723"
+    ],
+    "P17": [
+     "Q12536"
+    ],
+    "P112": [
+     "Q131002",
+     "Q61056"
+    ]
+   },
+   "coord": {
+    "lat": 33.3423,
+    "lon": 44.3836
+   },
+   "image": "Maqamat hariri.jpg",
+   "britannica": "place/Bayt-al-Hikmah"
+  },
+  "Q134840": {
+   "en": "Treaty of Verdun",
+   "ar": "معاهدة فيردان",
+   "description_en": "843 treaty dividing the Frankish Empire between the grandsons of Charlemagne",
+   "description_ar": "843 معاهدة تقسيم إمبراطورية الفرنجة بين أحفاد شارلمان",
+   "sitelinks": 70,
+   "enwiki": "Treaty of Verdun",
+   "arwiki": "معاهدة فيردان",
+   "dates": {
+    "P585": [
+     {
+      "year": 843,
+      "time": "+0843-08-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P577": [
+     {
+      "year": 843,
+      "time": "+0843-08-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q43440791",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q24359885",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q131569"
+    ],
+    "P276": [
+     "Q154748"
+    ]
+   },
+   "coord": {
+    "lat": 49.10527777777778,
+    "lon": 5.385
+   },
+   "image": "Louis the Pious blessing the division of the Carolingian Empire in 843 into West Francia, Lotharingia, and East Francia.jpg",
+   "britannica": "event/Treaty-of-Verdun"
+  },
+  "Q1023470": {
+   "en": "Sahih al-Bukhari",
+   "ar": "صحيح البخاري",
+   "description_en": "most famous collection of hadith in Sunni Islam",
+   "description_ar": "أصح كتاب بعد القرآن عند المسلمين السنة",
+   "sitelinks": 68,
+   "enwiki": "Sahih al-Bukhari",
+   "arwiki": "صحيح البخاري",
+   "dates": {
+    "P571": [
+     {
+      "year": 900,
+      "time": "+0900-00-00T00:00:00Z",
+      "precision": 7,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q47461344"
+    ],
+    "P50": [
+     "Q241026"
+    ],
+    "P361": [
+     "Q310756"
+    ]
+   },
+   "coord": null,
+   "image": "Khalili Collection Islamic Art mss 0311 fol 190b-191a.jpg",
+   "britannica": null
+  },
+  "Q378014": {
+   "en": "University of al-Qarawiyyin",
+   "ar": "جامعة القرويين",
+   "description_en": "university in Fez, Morocco",
+   "description_ar": "جامعة في المغرب وتعتبر أقدم جامعة بالعالم",
+   "sitelinks": 68,
+   "enwiki": "University of al-Qarawiyyin",
+   "arwiki": "جامعة القرويين",
+   "dates": {
+    "P571": [
+     {
+      "year": 859,
+      "time": "+0859-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q3918",
+     "Q121614922"
+    ],
+    "P17": [
+     "Q1028",
+     "Q12536"
+    ],
+    "P112": [
+     "Q182363"
+    ],
+    "P361": [
+     "Q2072102"
+    ]
+   },
+   "coord": {
+    "lat": 34.064444444444,
+    "lon": -4.9733333333333
+   },
+   "image": "University of Al Qaraouiyine.jpg",
+   "britannica": "topic/Qarawiyin"
+  },
+  "Q494235": {
+   "en": "Diamond Sutra",
+   "ar": "سوترا ماسية",
+   "description_en": "Mahayana sutra",
+   "description_ar": "عمل مكتوب",
+   "sitelinks": 54,
+   "enwiki": "Diamond Sutra",
+   "arwiki": "سوترا ماسية",
+   "dates": {
+    "P577": [
+     {
+      "year": 868,
+      "time": "+0868-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q23306977",
+        "url": null,
+        "pages": "192",
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q209680",
+     "Q47461344"
+    ]
+   },
+   "coord": null,
+   "image": "Jingangjing.jpg",
+   "britannica": "topic/Diamond-Sutra"
+  },
+  "Q83476": {
+   "en": "Alfred the Great",
+   "ar": "ألفريد العظيم",
+   "description_en": "king of Wessex (r. 872–901)",
+   "description_ar": "ملك أنكلوسكسوني حكم مملكة ويسيكس من سنة 871 حتى سنة 899",
+   "sitelinks": 102,
+   "enwiki": "Alfred the Great",
+   "arwiki": "ألفريد العظيم",
+   "dates": {
+    "P569": [
+     {
+      "year": 849,
+      "time": "+0849-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q36578",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q29861311",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q23781441",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q18609226",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q19098835",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P570": [
+     {
+      "year": 899,
+      "time": "+0899-10-26T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": "Q42327852",
+        "url": null,
+        "pages": "80",
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 899,
+      "time": "+0899-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q19098835",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q746368",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5"
+    ]
+   },
+   "coord": null,
+   "image": "Alfred the Great, silver penny; struck 875–880 (obverse).png",
+   "britannica": "biography/Alfred-king-of-Wessex"
+  },
+  "Q1108445": {
+   "en": "Kievan Rus'",
+   "ar": "روسيا الكييفية",
+   "description_en": "former federation of East Slavic tribes",
+   "description_ar": "دولة سابقة",
+   "sitelinks": 98,
+   "enwiki": "Kievan Rus'",
+   "arwiki": "روسيا الكييفية",
+   "dates": {
+    "P571": [
+     {
+      "year": 882,
+      "time": "+0882-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1240,
+      "time": "+1240-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q3024240",
+     "Q4389937",
+     "Q43702"
+    ],
+    "P17": [
+     "Q1108445"
+    ],
+    "P112": [
+     "Q6131983"
+    ]
+   },
+   "coord": {
+    "lat": 50.45,
+    "lon": 30.525
+   },
+   "image": null,
+   "britannica": "topic/Kievan-Rus"
+  },
+  "Q160307": {
+   "en": "Fatimid Caliphate",
+   "ar": "الدولة الفاطمية",
+   "description_en": "Egyptian Shia Islamic caliphate (909–1171)",
+   "description_ar": "دولة إسلامية سابقة، استمرت ما بين (297 – 567هـ / 909 – 1171م)",
+   "sitelinks": 83,
+   "enwiki": "Fatimid Caliphate",
+   "arwiki": "الدولة الفاطمية",
+   "dates": {
+    "P571": [
+     {
+      "year": 909,
+      "time": "+0909-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1171,
+      "time": "+1171-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q131401",
+     "Q1323642",
+     "Q3024240",
+     "Q4204060"
+    ],
+    "P112": [
+     "Q307629"
+    ]
+   },
+   "coord": null,
+   "image": "Fatimid Islamic Caliphate-ar.png",
+   "britannica": null
+  },
+  "Q171740": {
+   "en": "Caliphate of Córdoba",
+   "ar": "خلافة قرطبة",
+   "description_en": "state in Islamic Iberia (929–1031)",
+   "description_ar": "دولة إسلامية أموية قامت في الأندلس بهيئة إمارة ثُمَّ خلافة",
+   "sitelinks": 71,
+   "enwiki": "Caliphate of Córdoba",
+   "arwiki": "خلافة قرطبة",
+   "dates": {
+    "P571": [
+     {
+      "year": 929,
+      "time": "+0929-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P576": [
+     {
+      "year": 1031,
+      "time": "+1031-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q4204060",
+     "Q3024240"
+    ],
+    "P17": [
+     "Q29",
+     "Q45",
+     "Q142",
+     "Q228",
+     "Q1028",
+     "Q262",
+     "Q1410",
+     "Q38",
+     "Q39"
+    ]
+   },
+   "coord": {
+    "lat": 37.88333333,
+    "lon": -4.76666667
+   },
+   "image": "\"Eine beeindruckende Mischung aus islamischer und christlicher Architektur\". 04.jpg",
+   "britannica": null
+  },
+  "Q273874": {
+   "en": "Buyid dynasty",
+   "ar": "الدولة البويهية",
+   "description_en": "Iranian dynasty ruling of central and western Iran (934–1062)",
+   "description_ar": "سلالة من الديلم هيمنت على الخلافة العبَّاسيَّة ودام حكمهم ما بين سنتيّ 934 و 1062م",
+   "sitelinks": 52,
+   "enwiki": "Buyid dynasty",
+   "arwiki": "الدولة البويهية",
+   "dates": {
+    "P571": [
+     {
+      "year": 934,
+      "time": "+0934-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1062,
+      "time": "+1062-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q164950",
+     "Q3024240",
+     "Q417175"
+    ],
+    "P17": [
+     "Q794",
+     "Q796"
+    ]
+   },
+   "coord": null,
+   "image": null,
+   "britannica": "topic/Buyid-dynasty"
+  },
+  "Q842390": {
+   "en": "Tuʻi Tonga Empire",
+   "ar": "إمبراطورية توي تونغا",
+   "description_en": "former country",
+   "description_ar": null,
+   "sitelinks": 30,
+   "enwiki": "Tuʻi Tonga Empire",
+   "arwiki": null,
+   "dates": {
+    "P571": [
+     {
+      "year": 951,
+      "time": "+0951-00-00T00:00:00Z",
+      "precision": 8,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P576": [
+     {
+      "year": 1826,
+      "time": "+1826-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q3024240",
+     "Q48349"
+    ],
+    "P17": [
+     "Q842390"
+    ]
+   },
+   "coord": {
+    "lat": -21.179,
+    "lon": -175.116
+   },
+   "image": null,
+   "britannica": null
+  },
+  "Q7462": {
+   "en": "Song dynasty",
+   "ar": "سلالة سون الحاكمة",
+   "description_en": "former imperial dynasty of China (960–1279)",
+   "description_ar": "إحدى العائلات الحاكمة في الصين",
+   "sitelinks": 99,
+   "enwiki": "Song dynasty",
+   "arwiki": "سلالة سونغ الحاكمة",
+   "dates": {
+    "P580": [
+     {
+      "year": 960,
+      "time": "+0960-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P582": [
+     {
+      "year": 1279,
+      "time": "+1279-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P571": [
+     {
+      "year": 960,
+      "time": "+0960-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1279,
+      "time": "+1279-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q12857432",
+     "Q50068795"
+    ],
+    "P361": [
+     "Q17023868",
+     "Q113503179"
+    ]
+   },
+   "coord": null,
+   "image": "China - Song Dynasty-fr.svg",
+   "britannica": "topic/Song-dynasty"
+  },
+  "Q12548": {
+   "en": "Holy Roman Empire",
+   "ar": "الإمبراطورية الرومانية المقدسة",
+   "description_en": "multi-ethnic complex of territories in Western and Central Europe (800/962–1806)",
+   "description_ar": "أمبراطورية أوروبية سابقة",
+   "sitelinks": 182,
+   "enwiki": "Holy Roman Empire",
+   "arwiki": "الإمبراطورية الرومانية المقدسة",
+   "dates": {
+    "P571": [
+     {
+      "year": 962,
+      "time": "+0962-02-02T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1806,
+      "time": "+1806-08-06T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q48349",
+     "Q3624078",
+     "Q3024240"
+    ],
+    "P17": [
+     "Q12548"
+    ],
+    "P793": [
+     "Q19902208"
+    ]
+   },
+   "coord": {
+    "lat": 50,
+    "lon": 10
+   },
+   "image": null,
+   "britannica": "place/Holy-Roman-Empire"
+  },
+  "Q85": {
+   "en": "Cairo",
+   "ar": "القاهرة",
+   "description_en": "capital city of Egypt",
+   "description_ar": "عاصمة مصر",
+   "sitelinks": 262,
+   "enwiki": "Cairo",
+   "arwiki": "القاهرة",
+   "dates": {
+    "P571": [
+     {
+      "year": 969,
+      "time": "+0969-07-06T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q1549591",
+     "Q174844",
+     "Q51929311",
+     "Q200250",
+     "Q15661340",
+     "Q1200957",
+     "Q108178728"
+    ],
+    "P17": [
+     "Q79",
+     "Q11696332",
+     "Q127861",
+     "Q370173",
+     "Q124943",
+     "Q282428",
+     "Q12560"
+    ],
+    "P361": [
+     "Q463871"
+    ],
+    "P793": [
+     "Q24962366",
+     "Q5036992",
+     "Q1516910"
+    ]
+   },
+   "coord": {
+    "lat": 30.044444444444444,
+    "lon": 31.235833333333332
+   },
+   "image": "Cairo Skyline (2020).jpg",
+   "britannica": "place/Cairo"
+  },
+  "Q312342": {
+   "en": "al-Azhar Mosque",
+   "ar": "الجامع الأزهر",
+   "description_en": "mosque in Islamic Cairo, Egypt",
+   "description_ar": "مسجد يقع في العاصمة المصرية القاهرة، مصر",
+   "sitelinks": 41,
+   "enwiki": "Al-Azhar Mosque",
+   "arwiki": "الجامع الأزهر",
+   "dates": {
+    "P571": [
+     {
+      "year": 971,
+      "time": "+0971-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q32815",
+     "Q2385804"
+    ],
+    "P276": [
+     "Q85"
+    ],
+    "P17": [
+     "Q79"
+    ],
+    "P112": [
+     "Q559554"
+    ]
+   },
+   "coord": {
+    "lat": 30.045726,
+    "lon": 31.262696
+   },
+   "image": "Cairo - Islamic district - Al Azhar Mosque and University.JPG",
+   "britannica": null
+  },
+  "Q16488964": {
+   "en": "Norse settlements in Greenland",
+   "ar": null,
+   "description_en": "Norse settlements in Greenland during the Middle Age",
+   "description_ar": null,
+   "sitelinks": 11,
+   "enwiki": "Norse settlements in Greenland",
+   "arwiki": null,
+   "dates": {},
+   "links": {
+    "P31": [
+     "Q133156"
+    ],
+    "P17": [
+     "Q223"
+    ]
+   },
+   "coord": null,
+   "image": "Hvalsey Church.jpg",
+   "britannica": null
+  },
+  "Q573211": {
+   "en": "Christianization of Kievan Rus'",
+   "ar": "معمودية كيفانس",
+   "description_en": "10th-century Christianity",
+   "description_ar": null,
+   "sitelinks": 35,
+   "enwiki": "Christianization of Kievan Rus'",
+   "arwiki": "معمودية كييف روس",
+   "dates": {
+    "P585": [
+     {
+      "year": 988,
+      "time": "+0988-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q59532",
+     "Q1969448"
+    ],
+    "P17": [
+     "Q1108445"
+    ],
+    "P361": [
+     "Q6593111"
+    ]
+   },
+   "coord": null,
+   "image": "Lebedev baptism.jpg",
+   "britannica": null
+  },
+  "Q192823": {
+   "en": "Vinland",
+   "ar": "فينلاند",
+   "description_en": "area of coastal North America explored by Norse Vikings",
+   "description_ar": null,
+   "sitelinks": 53,
+   "enwiki": "Vinland",
+   "arwiki": "فينلاند",
+   "dates": {},
+   "links": {
+    "P31": [
+     "Q82794",
+     "Q618123"
+    ],
+    "P61": [
+     "Q42838"
+    ]
+   },
+   "coord": null,
+   "image": "Carlb-ansemeadows-vinland-01.jpg",
+   "britannica": "place/Vinland"
+  },
+  "Q8279": {
+   "en": "Shahnameh",
+   "ar": "الشاهنامه",
+   "description_en": "epic poem written by the Persian poet Ferdowsi",
+   "description_ar": "كتاب من تأليف أبو قاسم الفردوسي",
+   "sitelinks": 132,
+   "enwiki": "Shahnameh",
+   "arwiki": "الشاهنامه",
+   "dates": {
+    "P571": [
+     {
+      "year": 1000,
+      "time": "+1000-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     },
+     {
+      "year": 1011,
+      "time": "+1011-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q7725634"
+    ],
+    "P50": [
+     "Q43459",
+     "Q538902"
+    ]
+   },
+   "coord": null,
+   "image": "The Court of Gayumars (Cropped).jpg",
+   "britannica": "topic/Shah-nameh"
+  },
+  "Q8269": {
+   "en": "The Tale of Genji",
+   "ar": "قصة غنجي",
+   "description_en": "classic work of Japanese literature",
+   "description_ar": "رواية من تأليف موراساكي شيكيبو",
+   "sitelinks": 117,
+   "enwiki": "The Tale of Genji",
+   "arwiki": "قصة غنجي",
+   "dates": {
+    "P571": [
+     {
+      "year": 1010,
+      "time": "+1010-00-00T00:00:00Z",
+      "precision": 8,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q7725634"
+    ],
+    "P50": [
+     "Q81731"
+    ],
+    "P361": [
+     "Q5365930"
+    ]
+   },
+   "coord": null,
+   "image": "Genji emaki 01003 002.jpg",
+   "britannica": "topic/The-Tale-of-Genji"
+  },
+  "Q466060": {
+   "en": "Canon of Medicine",
+   "ar": "القانون في الطب",
+   "description_en": "~1020 encyclopedia of medicine compiled by Ibn Sīnā/Avicenna",
+   "description_ar": "موسوعة طبية من خمس مجلدات تأليف ابن سينا صدر عام 1020م",
+   "sitelinks": 47,
+   "enwiki": "The Canon of Medicine",
+   "arwiki": "القانون في الطب",
+   "dates": {
+    "P577": [
+     {
+      "year": 1025,
+      "time": "+1025-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": "https://books.google.com/books?id=_GMeW9E1IB4C&pg=PA177",
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q47461344"
+    ],
+    "P50": [
+     "Q8011"
+    ]
+   },
+   "coord": null,
+   "image": "Handwritten Arabic Manuscript of Canon Medicinae - BuAli Sina (Avicenna) Mausoleum - Hamadan - Western Iran (7423558016).jpg",
+   "britannica": "topic/The-Canon-of-Medicine"
+  },
+  "Q16957926": {
+   "en": "Chola invasion of Srivijaya",
+   "ar": "غزو تشولا لسريفيجايا",
+   "description_en": "medieval naval raids",
+   "description_ar": null,
+   "sitelinks": 12,
+   "enwiki": "Chola invasion of Srivijaya",
+   "arwiki": "غزو تشولا لسريفيجايا",
+   "dates": {
+    "P585": [
+     {
+      "year": 1025,
+      "time": "+1025-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q467011"
+    ],
+    "P276": [
+     "Q8131"
+    ],
+    "P17": [
+     "Q252"
+    ],
+    "P361": [
+     "Q7565269"
+    ]
+   },
+   "coord": null,
+   "image": "Rajendra map new.svg",
+   "britannica": null
+  },
+  "Q51648": {
+   "en": "East-West Schism",
+   "ar": "الانشقاق العظيم",
+   "description_en": "division of Christianity into two large parts in 1054",
+   "description_ar": "اختلاف عظيم بين الجماعة الدينية المسيحية أدى إلى انقسامها إلى شق شرقي وآخر غربي",
+   "sitelinks": 92,
+   "enwiki": "The Great Schism (1054)",
+   "arwiki": "الانشقاق العظيم",
+   "dates": {
+    "P585": [
+     {
+      "year": 1054,
+      "time": "+1054-07-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       },
+       {
+        "stated_in": "Q645954",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q7311342",
+     "Q65083733"
+    ],
+    "P276": [
+     "Q16869"
+    ],
+    "P17": [
+     "Q12544"
+    ]
+   },
+   "coord": null,
+   "image": null,
+   "britannica": "event/Schism-of-1054"
+  },
+  "Q144565": {
+   "en": "Tughril I",
+   "ar": "طغرل بك",
+   "description_en": "Founder of the Seljuk Empire (1037–1063)",
+   "description_ar": "أول سلاطين سلاجقة العظام (حكم 429 – 455هـ / 1037 – 1063م)",
+   "sitelinks": 55,
+   "enwiki": "Tughril I",
+   "arwiki": "طغرل بك",
+   "dates": {
+    "P569": [
+     {
+      "year": 990,
+      "time": "+0990-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q5375741",
+        "url": "https://www.britannica.com/biography/Toghril-Beg",
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q746368",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 995,
+      "time": "+0995-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q113504685",
+        "url": null,
+        "pages": "120",
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P570": [
+     {
+      "year": 1063,
+      "time": "+1063-09-04T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       },
+       {
+        "stated_in": "Q746368",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 1063,
+      "time": "+1063-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q113504685",
+        "url": null,
+        "pages": "120",
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5"
+    ],
+    "P112": [
+     "Q3708094"
+    ]
+   },
+   "coord": null,
+   "image": "Tugrul bey.jpg",
+   "britannica": "biography/Toghril-Beg"
+  },
+  "Q200485": {
+   "en": "Norman conquest of England",
+   "ar": "غزو النورمان لإنجلترا",
+   "description_en": "1066 invasion and conquest of England by Normans",
+   "description_ar": "غزو واحتلال انجلترا في القرن الحادي عشر من طرف الجيوش النورماندية والبريتونية والفلمنكية",
+   "sitelinks": 68,
+   "enwiki": "Norman Conquest",
+   "arwiki": "غزو النورمان لإنجلترا",
+   "dates": {
+    "P580": [
+     {
+      "year": 1066,
+      "time": "+1066-09-28T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 1075,
+      "time": "+1075-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q1361229"
+    ],
+    "P17": [
+     "Q179876"
+    ],
+    "P361": [
+     "Q3002743"
+    ]
+   },
+   "coord": {
+    "lat": 52.0667,
+    "lon": -1.3167
+   },
+   "image": "Bayeux Tapestry WillelmDux.jpg",
+   "britannica": "event/Norman-Conquest"
+  },
+  "Q4703031": {
+   "en": "Nizamiyya of Baghdad",
+   "ar": "المدرسة النظامية",
+   "description_en": "medieval university",
+   "description_ar": "مؤسسة علمية بناها نظام الملك في بغداد",
+   "sitelinks": 18,
+   "enwiki": "Nizamiyya of Baghdad",
+   "arwiki": "المدرسة النظامية",
+   "dates": {
+    "P571": [
+     {
+      "year": 1065,
+      "time": "+1065-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P576": [
+     {
+      "year": 1258,
+      "time": "+1258-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q132834",
+     "Q3914",
+     "Q1432028",
+     "Q414147"
+    ],
+    "P17": [
+     "Q3708094"
+    ],
+    "P112": [
+     "Q298427"
+    ],
+    "P361": [
+     "Q1432028"
+    ]
+   },
+   "coord": null,
+   "image": null,
+   "britannica": null
+  },
+  "Q200032": {
+   "en": "Battle of Manzikert",
+   "ar": "معركة ملاذكرد",
+   "description_en": "1071 battle between the Byzantine Empire and Seljuk Turks",
+   "description_ar": "معركة دارت بين الإمبراطورية البيزنطية والسلاجقة الأتراك في 1071م بالقرب من ملاذكرد في الأناضول",
+   "sitelinks": 65,
+   "enwiki": "Battle of Manzikert",
+   "arwiki": "معركة ملاذكرد (1071)",
+   "dates": {
+    "P585": [
+     {
+      "year": 1071,
+      "time": "+1071-08-26T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q746811"
+    ],
+    "P17": [
+     "Q43"
+    ],
+    "P710": [
+     "Q12544",
+     "Q3708094"
+    ],
+    "P361": [
+     "Q1827267"
+    ]
+   },
+   "coord": {
+    "lat": 39.1,
+    "lon": 42.59
+   },
+   "image": "131 Bataille de Malazgirt.jpg",
+   "britannica": "event/Battle-of-Manzikert"
+  },
+  "Q392538": {
+   "en": "Battle of Sagrajas",
+   "ar": "معركة الزلاقة",
+   "description_en": "1086 battle of the Reconquista",
+   "description_ar": "معركة بين المسلمين بقيادة يوسف بن تاشفين والقشتاليين بقيادة ألفونسو السادس",
+   "sitelinks": 45,
+   "enwiki": "Battle of Sagrajas",
+   "arwiki": "معركة الزلاقة",
+   "dates": {
+    "P585": [
+     {
+      "year": 1086,
+      "time": "+1086-10-23T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q15679"
+    ],
+    "P17": [
+     "Q29"
+    ],
+    "P710": [
+     "Q75613",
+     "Q217177"
+    ],
+    "P361": [
+     "Q2993574"
+    ]
+   },
+   "coord": {
+    "lat": 38.923056,
+    "lon": -6.901389
+   },
+   "image": "Batalha de Zalaka - História de Portugal, popular e ilustrada.png",
+   "britannica": "topic/Battle-of-al-Zallaqah"
+  },
+  "Q456993": {
+   "en": "Siege of Jerusalem",
+   "ar": "حصار القدس",
+   "description_en": "1099 battle during which the Crusaders captured Jerusalem from the Fatimid Caliphate",
+   "description_ar": "سقوط القدس من قبل الصليبيين",
+   "sitelinks": 49,
+   "enwiki": "Siege of Jerusalem (1099)",
+   "arwiki": "حصار القدس (1099)",
+   "dates": {
+    "P580": [
+     {
+      "year": 1099,
+      "time": "+1099-06-07T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 1099,
+      "time": "+1099-07-15T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561",
+     "Q188055"
+    ],
+    "P276": [
+     "Q1218"
+    ],
+    "P361": [
+     "Q51649"
+    ]
+   },
+   "coord": {
+    "lat": 31.7833,
+    "lon": 35.2167
+   },
+   "image": "1099jerusalem.jpg",
+   "britannica": null
+  },
+  "Q209217": {
+   "en": "Great Zimbabwe",
+   "ar": "زيمبابوي العظمى",
+   "description_en": "ruined city in the south-eastern hills of Zimbabwe near Lake Mutirikwe and the town of Masvingo, was once the capital of the Kingdom of Zimbabwe during the country's Late Iron Age",
+   "description_ar": "موقع أثري في منطقة ماسفينغو، زيمبابوي",
+   "sitelinks": 75,
+   "enwiki": "Great Zimbabwe",
+   "arwiki": "زيمبابوي العظمى",
+   "dates": {},
+   "links": {
+    "P31": [
+     "Q109607",
+     "Q839954",
+     "Q515"
+    ],
+    "P17": [
+     "Q954"
+    ],
+    "P361": [
+     "Q596092"
+    ]
+   },
+   "coord": {
+    "lat": -20.27,
+    "lon": 30.933
+   },
+   "image": "Great-Zimbabwe-6.jpg",
+   "britannica": "place/Great-Zimbabwe"
+  },
+  "Q333661": {
+   "en": "Cahokia",
+   "ar": "كاهوكيا",
+   "description_en": "archaeological site near East St. Louis, Illinois, USA",
+   "description_ar": "موقع أثري في كلينسفيل، الولايات المتحدة",
+   "sitelinks": 54,
+   "enwiki": "Cahokia",
+   "arwiki": "كاهوكيا",
+   "dates": {
+    "P571": [
+     {
+      "year": 1050,
+      "time": "+1050-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": "https://pubs.geoscienceworld.org/gsa/geology/article/42/6/499/131547/A-record-of-sustained-prehistoric-and-historic",
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q839954",
+     "Q5999924",
+     "Q15661340"
+    ],
+    "P276": [
+     "Q577891",
+     "Q577845",
+     "Q115273"
+    ],
+    "P17": [
+     "Q30",
+     "Q96401196"
+    ],
+    "P361": [
+     "Q1052095"
+    ]
+   },
+   "coord": {
+    "lat": 38.653888888889,
+    "lon": -90.064444444444
+   },
+   "image": "Monks Mound in July.JPG",
+   "britannica": "place/Cahokia-Mounds"
+  },
+  "Q9546": {
+   "en": "Al-Ghazali",
+   "ar": "أبو حامد الغزالي",
+   "description_en": "Persian Sunni Muslim scholar and mystic (c.1058–1111)",
+   "description_ar": "فيلسوف ومُتكلِّم وفقيه شافعي (450 – 505هـ / 1058 – 1111م)",
+   "sitelinks": 150,
+   "enwiki": "Al-Ghazali",
+   "arwiki": "أبو حامد الغزالي",
+   "dates": {
+    "P569": [
+     {
+      "year": 1058,
+      "time": "+1058-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q80214076",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q19938912",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 1056,
+      "time": "+1056-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q140694416",
+        "url": null,
+        "pages": "23-25",
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P570": [
+     {
+      "year": 1111,
+      "time": "+1111-12-19T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     },
+     {
+      "year": 1111,
+      "time": "+1111-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q80214076",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5"
+    ]
+   },
+   "coord": null,
+   "image": "Al-Ghazali by Khalil Gibran.png",
+   "britannica": "biography/al-Ghazali"
+  },
+  "Q43473": {
+   "en": "Angkor Wat",
+   "ar": "أنغكور وات",
+   "description_en": "Hindu-Buddhist temple complex in Cambodia",
+   "description_ar": "معبد هندوسي/بوذي في كمبوديا",
+   "sitelinks": 140,
+   "enwiki": "Angkor Wat",
+   "arwiki": "أنغكور وات",
+   "dates": {
+    "P571": [
+     {
+      "year": 1200,
+      "time": "+1200-00-00T00:00:00Z",
+      "precision": 7,
+      "rank": "normal",
+      "refs": []
+     },
+     {
+      "year": 802,
+      "time": "+0802-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5393308",
+     "Q839954",
+     "Q58621988",
+     "Q842402"
+    ],
+    "P276": [
+     "Q43467"
+    ],
+    "P17": [
+     "Q424",
+     "Q201705"
+    ],
+    "P112": [
+     "Q379239",
+     "Q201028"
+    ],
+    "P170": [
+     "Q379239",
+     "Q201705"
+    ],
+    "P361": [
+     "Q163607",
+     "Q2397751"
+    ]
+   },
+   "coord": {
+    "lat": 13.4125,
+    "lon": 103.86666666667
+   },
+   "image": "Angkor Wat.jpg",
+   "britannica": "topic/Angkor-Wat"
+  },
+  "Q2083368": {
+   "en": "Siege of Edessa",
+   "ar": "حصار الرها",
+   "description_en": "1144 siege",
+   "description_ar": null,
+   "sitelinks": 25,
+   "enwiki": "Siege of Edessa (1144)",
+   "arwiki": "حصار الرها",
+   "dates": {
+    "P580": [
+     {
+      "year": 1144,
+      "time": "+1144-11-28T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 1144,
+      "time": "+1144-12-24T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q188055"
+    ],
+    "P276": [
+     "Q1190403"
+    ],
+    "P17": [
+     "Q43"
+    ],
+    "P710": [
+     "Q189545",
+     "Q232806"
+    ],
+    "P361": [
+     "Q52145365"
+    ]
+   },
+   "coord": {
+    "lat": 37.15,
+    "lon": 38.8
+   },
+   "image": "Urfacastle.jpg",
+   "britannica": null
+  },
+  "Q1089336": {
+   "en": "Tabula Rogeriana",
+   "ar": "نزهة المشتاق في اختراق الآفاق",
+   "description_en": "1154 work by Muhammad al Idrisi",
+   "description_ar": "وصف وخارطة للعالم",
+   "sitelinks": 36,
+   "enwiki": "Tabula Rogeriana",
+   "arwiki": "نزهة المشتاق في اختراق الآفاق",
+   "dates": {
+    "P577": [
+     {
+      "year": 1154,
+      "time": "+1154-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q162827",
+     "Q47461344"
+    ],
+    "P50": [
+     "Q173441"
+    ],
+    "P170": [
+     "Q173441"
+    ],
+    "P793": [
+     "Q2250012",
+     "Q760089"
+    ]
+   },
+   "coord": null,
+   "image": "TabulaRogeriana upside-down.jpg",
+   "britannica": null
+  },
+  "Q736839": {
+   "en": "Kamakura shogunate",
+   "ar": null,
+   "description_en": "feudal military government of Japan",
+   "description_ar": null,
+   "sitelinks": 36,
+   "enwiki": "Kamakura shogunate",
+   "arwiki": null,
+   "dates": {
+    "P571": [
+     {
+      "year": 1200,
+      "time": "+1200-00-00T00:00:00Z",
+      "precision": 7,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1333,
+      "time": "+1333-07-04T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q4482688",
+     "Q1074150",
+     "Q3024240"
+    ],
+    "P17": [
+     "Q17"
+    ],
+    "P112": [
+     "Q242800"
+    ]
+   },
+   "coord": {
+    "lat": 35.316666666667,
+    "lon": 139.55
+   },
+   "image": "Kongorikishi statue from 14th century Japan.jpg",
+   "britannica": "topic/Kamakura-shogunate"
+  },
+  "Q233568": {
+   "en": "Battle of Hattin",
+   "ar": "معركة حطين",
+   "description_en": "Victory of Ayyubid forces under Saladin against Crusader joint forces, 1187",
+   "description_ar": "إحدى أبرز المعارك في التاريخ الإسلامي والتي انتهت بفتح القدس بعد انتصار المسلمين على الصليبيين",
+   "sitelinks": 62,
+   "enwiki": "Battle of Hattin",
+   "arwiki": "معركة حطين",
+   "dates": {
+    "P580": [
+     {
+      "year": 1187,
+      "time": "+1187-07-03T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 1187,
+      "time": "+1187-07-04T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q1411801"
+    ],
+    "P17": [
+     "Q55502"
+    ],
+    "P710": [
+     "Q55502",
+     "Q272033",
+     "Q41300",
+     "Q187549",
+     "Q235030",
+     "Q63135869",
+     "Q830796",
+     "Q2029097"
+    ],
+    "P361": [
+     "Q52145976"
+    ]
+   },
+   "coord": {
+    "lat": 32.79830555555556,
+    "lon": 35.45955555555555
+   },
+   "image": "Hattin Estoire d'Eracles.jpg",
+   "britannica": "event/Battle-of-Hattin"
+  },
+  "Q815161": {
+   "en": "Conquest of Jerusalem",
+   "ar": "حصار القدس",
+   "description_en": "1187 conquest that marks the end of Christian dominion over the Greater Jerusalem",
+   "description_ar": "حصار القدس الذي استمر من 20 سبتمبر إلى 2 أكتوبر 1187 ، انتهى بتحرير بيت المقدس من الصليبيين بقيادة صلاح الدين.",
+   "sitelinks": 44,
+   "enwiki": "Siege of Jerusalem (1187)",
+   "arwiki": "حصار القدس (1187)",
+   "dates": {
+    "P580": [
+     {
+      "year": 1187,
+      "time": "+1187-09-20T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 1187,
+      "time": "+1187-10-02T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q188055",
+     "Q178561"
+    ],
+    "P276": [
+     "Q1218"
+    ],
+    "P17": [
+     "Q55502"
+    ],
+    "P710": [
+     "Q63135869",
+     "Q55502",
+     "Q187549",
+     "Q41300",
+     "Q830796",
+     "Q2029097",
+     "Q272033"
+    ],
+    "P361": [
+     "Q52145976"
+    ]
+   },
+   "coord": {
+    "lat": 31.7833,
+    "lon": 35.2167
+   },
+   "image": "BalianofIbelin1490.jpg",
+   "britannica": null
+  },
+  "Q2890128": {
+   "en": "Second Battle of Tarain",
+   "ar": "معركة تارين الثانية",
+   "description_en": "1192 battle near modern Taraori, India",
+   "description_ar": "معركة في عام 1192 بين الغوريون ضد الشاهمانات الهندوس",
+   "sitelinks": 16,
+   "enwiki": "Second Battle of Tarain",
+   "arwiki": "معركة تارين الثانية",
+   "dates": {
+    "P585": [
+     {
+      "year": 1192,
+      "time": "+1192-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q944133"
+    ],
+    "P361": [
+     "Q114024839"
+    ]
+   },
+   "coord": {
+    "lat": 29.78,
+    "lon": 76.94
+   },
+   "image": null,
+   "britannica": "event/Battle-of-Taraori-Second-1192"
+  },
+  "Q39837": {
+   "en": "Averroes",
+   "ar": "ابن رشد",
+   "description_en": "Arab Andalusian Muslim writer and philosopher (1126–1198)",
+   "description_ar": "فيلسوف وطبيب وفقيه وقاضي وفلكي وفيزيائي مسلم أندلسي",
+   "sitelinks": 132,
+   "enwiki": "Averroes",
+   "arwiki": "ابن رشد",
+   "dates": {
+    "P569": [
+     {
+      "year": 1126,
+      "time": "+1126-04-14T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       },
+       {
+        "stated_in": "Q28924058",
+        "url": null,
+        "pages": "188",
+        "imported": false
+       },
+       {
+        "stated_in": "Q746368",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 1126,
+      "time": "+1126-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q19098835",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q108895273",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 1126,
+      "time": "+1126-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q113504685",
+        "url": null,
+        "pages": "318",
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P570": [
+     {
+      "year": 1198,
+      "time": "+1198-12-10T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": [
+       {
+        "stated_in": "Q28924058",
+        "url": null,
+        "pages": "188",
+        "imported": false
+       },
+       {
+        "stated_in": "Q746368",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 1198,
+      "time": "+1198-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q19098835",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q108895273",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     },
+     {
+      "year": 1198,
+      "time": "+1198-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q113504685",
+        "url": null,
+        "pages": "318",
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5"
+    ]
+   },
+   "coord": null,
+   "image": "Statue of Averroes in Córdoba, Spain.jpg",
+   "britannica": "biography/Averroes"
+  },
+  "Q1750892": {
+   "en": "Siege of Constantinople",
+   "ar": "نهب القسطنطينية",
+   "description_en": "1204 siege",
+   "description_ar": "حصار ونهب الجيوش الصليبية المتمردة للقسطنطينية في أبريل 1204 في الحملة الصليبية الرابعة",
+   "sitelinks": 38,
+   "enwiki": "Sack of Constantinople",
+   "arwiki": "نهب القسطنطينية",
+   "dates": {
+    "P585": [
+     {
+      "year": 1204,
+      "time": "+1204-04-13T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P580": [
+     {
+      "year": 1204,
+      "time": "+1204-04-08T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 1204,
+      "time": "+1204-04-13T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q188055"
+    ],
+    "P276": [
+     "Q16869"
+    ],
+    "P17": [
+     "Q12544",
+     "Q178897",
+     "Q43"
+    ],
+    "P361": [
+     "Q51656"
+    ]
+   },
+   "coord": {
+    "lat": 41.0375,
+    "lon": 28.945
+   },
+   "image": "PriseDeConstantinople1204PalmaLeJeune.JPG",
+   "britannica": null
+  },
+  "Q12557": {
+   "en": "Mongol Empire",
+   "ar": "إمبراطورية المغول",
+   "description_en": "13th- and 14th-century empire originating in Mongolia",
+   "description_ar": "إمبراطورية تشكلت في ما يُعرف اليوم بدولة منغوليا وهي ثاني أضخم إمبراطورية بالتاريخ والأضخم ككتلة قارية واحدة",
+   "sitelinks": 145,
+   "enwiki": "Mongol Empire",
+   "arwiki": "إمبراطورية المغول",
+   "dates": {
+    "P571": [
+     {
+      "year": 1206,
+      "time": "+1206-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1368,
+      "time": "+1368-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q3024240",
+     "Q48349",
+     "Q331644"
+    ]
+   },
+   "coord": {
+    "lat": 47.1,
+    "lon": 109.16666666666667
+   },
+   "image": null,
+   "britannica": "place/Mongol-empire"
+  },
+  "Q229411": {
+   "en": "Delhi Sultanate",
+   "ar": "سلطنة دلهي",
+   "description_en": "1206–1526 empire in the Indian subcontinent",
+   "description_ar": "إمبراطورية إسلامية سابقة في وسط الهند وباكستان",
+   "sitelinks": 80,
+   "enwiki": "Delhi Sultanate",
+   "arwiki": "سلطنة دهلي",
+   "dates": {
+    "P571": [
+     {
+      "year": 1206,
+      "time": "+1206-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": "https://ipfs.io/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Delhi_Sultanate.html",
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1526,
+      "time": "+1526-04-21T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q12759805",
+     "Q3024240",
+     "Q48349",
+     "Q4204060"
+    ],
+    "P17": [
+     "Q229411"
+    ]
+   },
+   "coord": null,
+   "image": null,
+   "britannica": "place/Delhi-sultanate"
+  },
+  "Q12519": {
+   "en": "Magna Carta",
+   "ar": "الوثيقة العظمى",
+   "description_en": "charter of rights agreed between King John of England and the nobility in 1215",
+   "description_ar": "ميثاق إنجليزي للحريات (1215)",
+   "sitelinks": 112,
+   "enwiki": "Magna Carta",
+   "arwiki": "الوثيقة العظمى",
+   "dates": {
+    "P571": [
+     {
+      "year": 1215,
+      "time": "+1215-06-15T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": "https://www.historyextra.com/period/medieval/magna-carta-when-signed-date-king-john-debate/",
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q36578",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": null,
+        "url": "http://www.archives.gov/exhibits/featured-documents/magna-carta/",
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q5375741",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q727002",
+     "Q93288",
+     "Q87167",
+     "Q18009587",
+     "Q7755"
+    ],
+    "P17": [
+     "Q179876"
+    ]
+   },
+   "coord": null,
+   "image": "Magna Carta (British Library Cotton MS Augustus II.106).jpg",
+   "britannica": "topic/Magna-Carta"
+  },
+  "Q184536": {
+   "en": "Mali Empire",
+   "ar": "مملكة مالي",
+   "description_en": "empire in West Africa from c.1230 to 1670",
+   "description_ar": "الإمبراطورية في غرب أفريقيا من حوالي 1226 إلى 1610",
+   "sitelinks": 105,
+   "enwiki": "Mali Empire",
+   "arwiki": "مملكة مالي",
+   "dates": {
+    "P571": [
+     {
+      "year": 1235,
+      "time": "+1235-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P576": [
+     {
+      "year": 1670,
+      "time": "+1670-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q3024240",
+     "Q48349"
+    ]
+   },
+   "coord": null,
+   "image": "Catalan Atlas BNF Sheet 6 Western Sahara.jpg",
+   "britannica": "place/Mali-historical-empire-Africa"
+  },
+  "Q282428": {
+   "en": "Mamluk Sultanate of Egypt",
+   "ar": "الدولة المملوكية",
+   "description_en": "Egyptian state spanning in Hejaz and the Levant (1250–1517)",
+   "description_ar": "دولة إسلامية سابقة (648 – 923هـ / 1250 – 1517م)",
+   "sitelinks": 72,
+   "enwiki": "Mamluk Sultanate",
+   "arwiki": "الدولة المملوكية",
+   "dates": {
+    "P571": [
+     {
+      "year": 1250,
+      "time": "+1250-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1517,
+      "time": "+1517-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q12759805",
+     "Q1620908",
+     "Q3024240"
+    ],
+    "P17": [
+     "Q79"
+    ]
+   },
+   "coord": {
+    "lat": 30.0833,
+    "lon": 31.3667
+   },
+   "image": "دولة مصر والشام في عصر المماليك.jpg",
+   "britannica": null
+  },
+  "Q369560": {
+   "en": "Siege of Baghdad",
+   "ar": "سقوط بغداد",
+   "description_en": "1258 Mongol conquest of the Abbasid Caliphate",
+   "description_ar": "إنهيار وسقوط الدولة العباسية وتدمير بغداد والقتل والإبادات الجماعية بقيادة هولاكو خان عام 1258م",
+   "sitelinks": 56,
+   "enwiki": "Siege of Baghdad",
+   "arwiki": "سقوط بغداد (1258)",
+   "dates": {
+    "P580": [
+     {
+      "year": 1258,
+      "time": "+1258-01-29T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 1258,
+      "time": "+1258-02-10T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q188055",
+     "Q178561",
+     "Q19841484"
+    ],
+    "P276": [
+     "Q1530"
+    ],
+    "P17": [
+     "Q12536",
+     "Q796"
+    ],
+    "P710": [
+     "Q178084",
+     "Q154667",
+     "Q335088",
+     "Q12536"
+    ],
+    "P361": [
+     "Q113151289"
+    ]
+   },
+   "coord": {
+    "lat": 33.3475,
+    "lon": 44.335
+   },
+   "image": "Bagdad1258.jpg",
+   "britannica": null
+  },
+  "Q244356": {
+   "en": "Battle of Ain Jalut",
+   "ar": "معركة عين جالوت",
+   "description_en": "1260 battle between the Mamluk Sultanate and the Mongol Empire",
+   "description_ar": "معركة حاسمة بين المماليك والمغول",
+   "sitelinks": 52,
+   "enwiki": "Battle of Ain Jalut",
+   "arwiki": "معركة عين جالوت",
+   "dates": {
+    "P585": [
+     {
+      "year": 1260,
+      "time": "+1260-09-03T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q603425",
+     "Q83241"
+    ],
+    "P710": [
+     "Q282428",
+     "Q178084",
+     "Q154667",
+     "Q335088",
+     "Q180114"
+    ],
+    "P361": [
+     "Q2397066"
+    ]
+   },
+   "coord": {
+    "lat": 32.55,
+    "lon": 35.357
+   },
+   "image": "Campaign of the Battle of Ain Jalut 1260.svg",
+   "britannica": "event/Battle-of-Ayn-Jalut"
+  },
+  "Q653871": {
+   "en": "Summa Theologica",
+   "ar": "الخلاصة اللاهوتية",
+   "description_en": "theological treatise by Thomas Aquinas",
+   "description_ar": null,
+   "sitelinks": 39,
+   "enwiki": "Summa Theologica",
+   "arwiki": "الخلاصة اللاهوتية",
+   "dates": {
+    "P571": [
+     {
+      "year": 1274,
+      "time": "+1274-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q13136",
+     "Q384515"
+    ],
+    "P50": [
+     "Q9438"
+    ]
+   },
+   "coord": null,
+   "image": "Tommaso - Summa theologica, 1596 - 4593718.tif",
+   "britannica": "topic/Summa-theologiae"
+  },
+  "Q7313": {
+   "en": "Yuan dynasty",
+   "ar": "سلالة يوان الحاكمة",
+   "description_en": "Mongol-led imperial dynasty of China (1271–1368)",
+   "description_ar": "دولة تاريخية في الصين",
+   "sitelinks": 105,
+   "enwiki": "Yuan dynasty",
+   "arwiki": "سلالة يوان الحاكمة",
+   "dates": {
+    "P571": [
+     {
+      "year": 1271,
+      "time": "+1271-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P576": [
+     {
+      "year": 1368,
+      "time": "+1368-01-01T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q26883974",
+     "Q331644",
+     "Q50068795",
+     "Q1089515",
+     "Q11042",
+     "Q1292119",
+     "Q11514315",
+     "Q3624078",
+     "Q3024240"
+    ],
+    "P361": [
+     "Q12557",
+     "Q17023867",
+     "Q17018514",
+     "Q6495224"
+    ]
+   },
+   "coord": {
+    "lat": 39.915,
+    "lon": 116.39
+   },
+   "image": "Yuan Provinces.png",
+   "britannica": "topic/Great-Yen-dynasty"
+  },
+  "Q654562": {
+   "en": "The Travels of Marco Polo",
+   "ar": "رحلات ماركو بولو",
+   "description_en": "13th-century travelogue written down by Rustichello da Pisa from stories told by Marco Polo",
+   "description_ar": "كتاب من تأليف ماركو بولو",
+   "sitelinks": 39,
+   "enwiki": "The Travels of Marco Polo",
+   "arwiki": "رحلات ماركو بولو",
+   "dates": {
+    "P571": [
+     {
+      "year": 1298,
+      "time": "+1298-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P577": [
+     {
+      "year": 1298,
+      "time": "+1298-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q47461344"
+    ],
+    "P50": [
+     "Q366741",
+     "Q6101"
+    ],
+    "P361": [
+     "Q16657593"
+    ]
+   },
+   "coord": null,
+   "image": "Dettaglio fr2810 folio 1r.jpg",
+   "britannica": "topic/Travels-of-Marco-Polo"
+  },
+  "Q43347": {
+   "en": "Rumi",
+   "ar": "جلال الدين الرومي",
+   "description_en": "Iranian poet",
+   "description_ar": "شاعر ومتصوف مسلم",
+   "sitelinks": 161,
+   "enwiki": "Rumi",
+   "arwiki": "جلال الدين الرومي",
+   "dates": {
+    "P569": [
+     {
+      "year": 1207,
+      "time": "+1207-09-30T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q29861311",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q504063",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q237227",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q2877812",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ],
+    "P570": [
+     {
+      "year": 1273,
+      "time": "+1273-12-17T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": "Q5375741",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q29861311",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q504063",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q237227",
+        "url": null,
+        "pages": null,
+        "imported": false
+       },
+       {
+        "stated_in": "Q2877812",
+        "url": null,
+        "pages": null,
+        "imported": false
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q5"
+    ]
+   },
+   "coord": null,
+   "image": "مولانا اثر حسین بهزاد (cropped).jpg",
+   "britannica": "biography/Jalal-al-Din-al-Rumi"
+  },
+  "Q325985": {
+   "en": "Siege of Acre",
+   "ar": "فتح عكا",
+   "description_en": "1291 siege by Egyptian Islamic troops",
+   "description_ar": "معركة نشبت بين القوات المصرية الإسلامية والقوات الصليبية في الشام",
+   "sitelinks": 36,
+   "enwiki": "Siege of Acre (1291)",
+   "arwiki": "فتح عكا",
+   "dates": {
+    "P580": [
+     {
+      "year": 1291,
+      "time": "+1291-04-04T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 1291,
+      "time": "+1291-05-18T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q188055",
+     "Q178561"
+    ],
+    "P276": [
+     "Q126084"
+    ],
+    "P17": [
+     "Q55502"
+    ],
+    "P710": [
+     "Q282428",
+     "Q180114",
+     "Q55502",
+     "Q41300",
+     "Q187549",
+     "Q48189",
+     "Q747327",
+     "Q830796"
+    ],
+    "P361": [
+     "Q115867251"
+    ]
+   },
+   "coord": {
+    "lat": 32.93333333,
+    "lon": 35.08333333
+   },
+   "image": "SiegeOfAcre1291.jpg",
+   "britannica": null
+  },
+  "Q12560": {
+   "en": "Ottoman Empire",
+   "ar": "الدولة العثمانية",
+   "description_en": "empire with the monarchs from the Ottoman dynasty (1299–1922)",
+   "description_ar": "دولة إسلامية سابقة، أسسها عثمان الأول واستمرت ما بين (687 – 1341هـ / 1299 – 1922م)",
+   "sitelinks": 214,
+   "enwiki": "Ottoman Empire",
+   "arwiki": "الدولة العثمانية",
+   "dates": {
+    "P571": [
+     {
+      "year": 1299,
+      "time": "+1299-07-29T00:00:00Z",
+      "precision": 11,
+      "rank": "preferred",
+      "refs": []
+     },
+     {
+      "year": 1300,
+      "time": "+1300-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P576": [
+     {
+      "year": 1922,
+      "time": "+1922-11-17T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q48349",
+     "Q3024240",
+     "Q12759805"
+    ],
+    "P17": [
+     "Q12560"
+    ],
+    "P361": [
+     "Q152283"
+    ]
+   },
+   "coord": {
+    "lat": 41,
+    "lon": 29
+   },
+   "image": "Rise of Ottoman empire.png",
+   "britannica": "place/Ottoman-Empire"
+  },
+  "Q488278": {
+   "en": "Battle of Uhud",
+   "ar": "غزوة أحد",
+   "description_en": "early Islamic battle",
+   "description_ar": "إحدى غزوات النبي محمد",
+   "sitelinks": 64,
+   "enwiki": "Battle of Uhud",
+   "arwiki": "غزوة أحد",
+   "dates": {
+    "P585": [
+     {
+      "year": 625,
+      "time": "+0625-03-23T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       },
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q1436040",
+     "Q35484",
+     "Q31945"
+    ],
+    "P17": [
+     "Q851"
+    ],
+    "P710": [
+     "Q485732"
+    ],
+    "P361": [
+     "Q3249599",
+     "Q111939431"
+    ]
+   },
+   "coord": {
+    "lat": 24.503333,
+    "lon": 39.611667
+   },
+   "image": "The Prophet Muhammad and the Muslim Army at the Battle of Uhud.jpg",
+   "britannica": "topic/Battle-of-Uhud"
+  },
+  "Q826083": {
+   "en": "Battle of the Trench",
+   "ar": "غزوة الخندق",
+   "description_en": "failed besieging of early Muslims by Arab and Jewish forces in 627 CE",
+   "description_ar": "إحدى غزوات (معارك) النبي محمد بالقرب من المدينة المنورة، و فيها تحالف العرب الوثنيون مع يهود يثرب لإسقاط الدولة الإسلامية في المدينة المنورة",
+   "sitelinks": 56,
+   "enwiki": "Battle of the Trench",
+   "arwiki": "غزوة الخندق",
+   "dates": {
+    "P585": [
+     {
+      "year": 627,
+      "time": "+0627-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q35484"
+    ],
+    "P17": [
+     "Q851"
+    ],
+    "P361": [
+     "Q3249599",
+     "Q111939431"
+    ]
+   },
+   "coord": {
+    "lat": 24.4667,
+    "lon": 39.6
+   },
+   "image": "Trench.jpeg",
+   "britannica": "event/Battle-of-the-Ditch"
+  },
+  "Q1647162": {
+   "en": "Treaty of Hudaybiyyah",
+   "ar": "صلح الحديبية",
+   "description_en": "treaty between prophet Muhammad, representing the state of Islam, and the Quraish tribe of Mecca",
+   "description_ar": "صلحٌ عُقد قربَ مكةَ في الحديبيَة سنةَ 6 هـ في ذي القَعدة (مارِس 628 م)، بين المسلمين ومشركي قريش، وعليه عُقدت بينهما هدنة مدتها عشر سنوات.",
+   "sitelinks": 46,
+   "enwiki": "Treaty of al-Hudaybiya",
+   "arwiki": "صلح الحديبية",
+   "dates": {
+    "P585": [
+     {
+      "year": 628,
+      "time": "+0628-03-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q9557810"
+    ],
+    "P276": [
+     "Q4804460"
+    ],
+    "P710": [
+     "Q9458",
+     "Q1440361"
+    ],
+    "P361": [
+     "Q3249599",
+     "Q1436115",
+     "Q642379"
+    ]
+   },
+   "coord": {
+    "lat": 21.583305555555555,
+    "lon": 39.683305555555556
+   },
+   "image": "Hudaibiyah Mosque - panoramio.jpg",
+   "britannica": "event/Pact-of-Al-Hudaybiyah"
+  },
+  "Q1639459": {
+   "en": "Battle of Mu'tah",
+   "ar": "غزوة مؤتة",
+   "description_en": "September 629 battle",
+   "description_ar": "أول مواجهة بين الروم والمسلمين في التاريخ",
+   "sitelinks": 44,
+   "enwiki": "Battle of Mu'tah",
+   "arwiki": "غزوة مؤتة",
+   "dates": {
+    "P585": [
+     {
+      "year": 629,
+      "time": "+0629-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q3774958"
+    ],
+    "P17": [
+     "Q810"
+    ],
+    "P710": [
+     "Q76821846",
+     "Q12544",
+     "Q733668"
+    ],
+    "P361": [
+     "Q29100"
+    ]
+   },
+   "coord": {
+    "lat": 31.0333,
+    "lon": 35.6972
+   },
+   "image": "Muta-battle-place.jpg",
+   "britannica": null
+  },
+  "Q1348630": {
+   "en": "Ridda Wars",
+   "ar": "حروب الردة",
+   "description_en": "series of military campaigns (632–633 CE) launched by Abu Bakr against rebel Arabian tribes soon after Muhammad's death; ended with Muslim victory",
+   "description_ar": "حروب وقعت بعد وفاة محمد خاضها الصحابة ضد قبائل العرب المرتدة بقيادة أبي بكر",
+   "sitelinks": 37,
+   "enwiki": "Ridda Wars",
+   "arwiki": "حروب الردة",
+   "dates": {
+    "P580": [
+     {
+      "year": 632,
+      "time": "+0632-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 633,
+      "time": "+0633-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q198"
+    ],
+    "P276": [
+     "Q31945"
+    ],
+    "P710": [
+     "Q12490507",
+     "Q35323"
+    ],
+    "P361": [
+     "Q275918"
+    ]
+   },
+   "coord": null,
+   "image": "حروب الردة.svg",
+   "britannica": null
+  },
+  "Q887684": {
+   "en": "Muslim conquest of Persia",
+   "ar": "الفتح الإسلامي لفارس",
+   "description_en": "historical event (633–651) during which the Rashidun caliphate conquered the Sasanian empire",
+   "description_ar": "سِلسلةُ حملاتٍ ومعاركَ عسكريَّةِ خاضها المُسلمونَ لفَتْحِ فَارِسَ تحتَ رايةِ دولةِ الخِلافة الرَّاشِدَة",
+   "sitelinks": 57,
+   "enwiki": "Muslim conquest of Persia",
+   "arwiki": "الفتح الإسلامي لفارس",
+   "dates": {
+    "P580": [
+     {
+      "year": 633,
+      "time": "+0633-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 654,
+      "time": "+0654-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q198",
+     "Q1361229"
+    ],
+    "P276": [
+     "Q6000379",
+     "Q4121865",
+     "Q2352322",
+     "Q17043605",
+     "Q274536",
+     "Q695111",
+     "Q83891"
+    ],
+    "P710": [
+     "Q12490507",
+     "Q83891",
+     "Q431164",
+     "Q17004913",
+     "Q3313087",
+     "Q769552",
+     "Q2816439",
+     "Q26576",
+     "Q12544"
+    ],
+    "P361": [
+     "Q275918"
+    ]
+   },
+   "coord": null,
+   "image": "الفتح الإسلامي لفارس.svg",
+   "britannica": null
+  },
+  "Q317519": {
+   "en": "Arab conquest of Egypt",
+   "ar": "الفتح الإسلامي لمصر",
+   "description_en": "conquest of Egypt by the Rashidun Empire",
+   "description_ar": "سلسلة من الحملات والمعارك العسكرية التي خاضها الراشدون لفتح مصر تحت راية الخلافة الراشدة.",
+   "sitelinks": 37,
+   "enwiki": "Arab conquest of Egypt",
+   "arwiki": "الفتح الإسلامي لمصر",
+   "dates": {
+    "P580": [
+     {
+      "year": 639,
+      "time": "+0639-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 642,
+      "time": "+0642-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q1361229"
+    ],
+    "P276": [
+     "Q202311"
+    ],
+    "P710": [
+     "Q12490507",
+     "Q12544"
+    ],
+    "P361": [
+     "Q29100"
+    ]
+   },
+   "coord": null,
+   "image": "فتوح مصر والنوبة.jpg",
+   "britannica": null
+  },
+  "Q3625539": {
+   "en": "Siege of Uthman",
+   "ar": "مقتل عثمان بن عفان",
+   "description_en": "event leading to Caliph Uthman's assassination",
+   "description_ar": "مجموعة من الفتن والقلاقل والإضطرابات والنزاعات حدثت في زمن خلافة عثمان بن عفان وانتهت بمقتله",
+   "sitelinks": 16,
+   "enwiki": "Assassination of Uthman",
+   "arwiki": "اغتيال عثمان",
+   "dates": {
+    "P585": [
+     {
+      "year": 656,
+      "time": "+0656-06-17T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q188055"
+    ],
+    "P276": [
+     "Q236027"
+    ],
+    "P17": [
+     "Q851"
+    ]
+   },
+   "coord": {
+    "lat": 25,
+    "lon": 39.5
+   },
+   "image": null,
+   "britannica": null
+  },
+  "Q1417059": {
+   "en": "First Fitna",
+   "ar": "الفتنة الأولى",
+   "description_en": "Rashidun-era Muslim civil war (656 to 661)",
+   "description_ar": "حرب أهلية في زمن الخلافة الراشدة",
+   "sitelinks": 42,
+   "enwiki": "First Fitna",
+   "arwiki": "فتنة مقتل عثمان",
+   "dates": {
+    "P580": [
+     {
+      "year": 656,
+      "time": "+0656-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P582": [
+     {
+      "year": 661,
+      "time": "+0661-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q8465"
+    ],
+    "P276": [
+     "Q31945"
+    ],
+    "P710": [
+     "Q39619",
+     "Q4730963",
+     "Q1110653",
+     "Q1647787",
+     "Q1108678",
+     "Q293565",
+     "Q181154",
+     "Q314781"
+    ]
+   },
+   "coord": null,
+   "image": "First Fitna map blank.svg",
+   "britannica": null
+  },
+  "Q1133574": {
+   "en": "Battle of the Camel",
+   "ar": "موقعة الجمل",
+   "description_en": "656 battle of the First Fitna",
+   "description_ar": "معركة حدثت في زمن خلافة علي بن ابي طالب بين جيشه وجيش تقوده عائشة وطلحة والزبير",
+   "sitelinks": 43,
+   "enwiki": "Battle of the Camel",
+   "arwiki": "موقعة الجمل",
+   "dates": {
+    "P585": [
+     {
+      "year": 656,
+      "time": "+0656-11-07T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     },
+     {
+      "year": 656,
+      "time": "+0656-12-00T00:00:00Z",
+      "precision": 10,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q48195"
+    ],
+    "P17": [
+     "Q796"
+    ],
+    "P361": [
+     "Q1417059"
+    ]
+   },
+   "coord": {
+    "lat": 30.5,
+    "lon": 47.8167
+   },
+   "image": "Ali and Aisha at the Battle of the Camel.jpg",
+   "britannica": "topic/Battle-of-the-Camel"
+  },
+  "Q735876": {
+   "en": "Battle of Siffin",
+   "ar": "معركة صفين",
+   "description_en": "battle of the First Fitna in 657 AD",
+   "description_ar": "معركة حدثت بين جيش علي بن أبي طالب وجيش معاوية بن أبي سفيان",
+   "sitelinks": 41,
+   "enwiki": "Battle of Siffin",
+   "arwiki": "معركة صفين",
+   "dates": {
+    "P580": [
+     {
+      "year": 657,
+      "time": "+0657-07-21T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ],
+    "P582": [
+     {
+      "year": 657,
+      "time": "+0657-07-28T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": [
+       {
+        "stated_in": null,
+        "url": null,
+        "pages": null,
+        "imported": true
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q3960268"
+    ],
+    "P17": [
+     "Q858"
+    ],
+    "P710": [
+     "Q12490507"
+    ],
+    "P361": [
+     "Q1417059"
+    ]
+   },
+   "coord": {
+    "lat": 35.95,
+    "lon": 39.0167
+   },
+   "image": "Balami - Tarikhnama - Battle of Siffin (cropped).jpg",
+   "britannica": "event/Battle-of-Siffin"
+  },
+  "Q20650851": {
+   "en": "assassination of Ali",
+   "ar": "اغتيال علي بن أبي طالب",
+   "description_en": "Fourth Rashidun and first Shia Imam caliph was assassinated by a Kharijite called Abd al-Rahman ibn 'Amr ibn Muljam al-Muradi on 26 January 661, at the Great Mosque of Kufah in present-day Iraq",
+   "description_ar": "عملية منظمة من قبل الخوارج لقتل علي بن أبي طالب",
+   "sitelinks": 16,
+   "enwiki": "Assassination of Ali",
+   "arwiki": "اغتيال علي بن أبي طالب",
+   "dates": {
+    "P585": [
+     {
+      "year": 661,
+      "time": "+0661-01-26T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q3882219"
+    ],
+    "P276": [
+     "Q3906396"
+    ],
+    "P710": [
+     "Q2555442"
+    ]
+   },
+   "coord": {
+    "lat": 32.02861111,
+    "lon": 44.40083333
+   },
+   "image": "Martyrdom of Imam Ali - By Yousef Abdinejad.jp.jpg",
+   "britannica": null
+  },
+  "Q2326099": {
+   "en": "Byzantine–Sassanid War of 602–628",
+   "ar": "الحرب الساسانية البيزنطية 602-628",
+   "description_en": "the last war between Byzantine Empire and Persia",
+   "description_ar": "حرب حاسمة انتصر فيها الفرس على الروم",
+   "sitelinks": 37,
+   "enwiki": "Byzantine–Sasanian War of 602–628",
+   "arwiki": "الحرب الساسانية البيزنطية (602–628)",
+   "dates": {
+    "P580": [
+     {
+      "year": 602,
+      "time": "+0602-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ],
+    "P582": [
+     {
+      "year": 628,
+      "time": "+0628-00-00T00:00:00Z",
+      "precision": 9,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q198"
+    ],
+    "P276": [
+     "Q11767",
+     "Q12824780",
+     "Q202311",
+     "Q81483",
+     "Q23522",
+     "Q34575"
+    ],
+    "P710": [
+     "Q83891",
+     "Q12544",
+     "Q874357",
+     "Q28411",
+     "Q1257426",
+     "Q24089696",
+     "Q7325",
+     "Q35323"
+    ],
+    "P361": [
+     "Q858108"
+    ]
+   },
+   "coord": null,
+   "image": "Piero della Francesca 021.jpg",
+   "britannica": null
+  },
+  "Q755966": {
+   "en": "Battle of Nineveh",
+   "ar": "معركة نينوى",
+   "description_en": "627 battle",
+   "description_ar": "حرب بين الإمبراطورية البيزنطية والفارسية بالقرن السابع الميلادي",
+   "sitelinks": 35,
+   "enwiki": "Battle of Nineveh (627)",
+   "arwiki": "معركة نينوى",
+   "dates": {
+    "P585": [
+     {
+      "year": 627,
+      "time": "+0627-12-12T00:00:00Z",
+      "precision": 11,
+      "rank": "normal",
+      "refs": []
+     }
+    ]
+   },
+   "links": {
+    "P31": [
+     "Q178561"
+    ],
+    "P276": [
+     "Q5680"
+    ],
+    "P17": [
+     "Q796"
+    ],
+    "P710": [
+     "Q12544",
+     "Q83891"
+    ],
+    "P361": [
+     "Q2326099"
+    ]
+   },
+   "coord": {
+    "lat": 36.359444,
+    "lon": 43.152778
+   },
+   "image": "Battle of nineveh-mohammad adil rais.PNG",
+   "britannica": null
+  }
+ },
+ "linked": {
+  "Q13418847": {
+   "en": "historical event",
+   "ar": "حدث تاريخي",
+   "coord": null,
+   "P31": []
+  },
+  "Q850602": {
+   "en": "Hira",
+   "ar": "غار حراء",
+   "coord": {
+    "lat": 21.457555555556,
+    "lon": 39.859416666667
+   },
+   "P31": [
+    "Q35509"
+   ]
+  },
+  "Q50068795": {
+   "en": "historical Chinese state",
+   "ar": null,
+   "coord": null,
+   "P31": []
+  },
+  "Q11042": {
+   "en": "culture",
+   "ar": "ثقافة",
+   "coord": null,
+   "P31": [
+    "Q151885"
+   ]
+  },
+  "Q1292119": {
+   "en": "style",
+   "ar": "نمط",
+   "coord": null,
+   "P31": [
+    "Q151885",
+    "Q3533467"
+   ]
+  },
+  "Q11514315": {
+   "en": "historical period",
+   "ar": "فترة تاريخية",
+   "coord": null,
+   "P31": [
+    "Q17524420"
+   ]
+  },
+  "Q12857432": {
+   "en": "Chinese dynasty",
+   "ar": "سلالات حاكمة في التاريخ الصيني",
+   "coord": null,
+   "P31": []
+  },
+  "Q9700": {
+   "en": "Emperor Gaozu of Tang",
+   "ar": "الإمبراطور غاوزو من تانغ",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q24841657": {
+   "en": "Sui Tang",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q11514315",
+    "Q16887380"
+   ]
+  },
+  "Q113503179": {
+   "en": "Mid-Imperial China",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q11514315"
+   ]
+  },
+  "Q61509": {
+   "en": "travel",
+   "ar": "سفر",
+   "coord": null,
+   "P31": []
+  },
+  "Q187668": {
+   "en": "emigration",
+   "ar": "نزوح",
+   "coord": null,
+   "P31": [
+    "Q1914636",
+    "Q2245405"
+   ]
+  },
+  "Q9458": {
+   "en": "Muhammad",
+   "ar": "محمد",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q334923": {
+   "en": "Abu Bakr",
+   "ar": "أبو بكر الصديق",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q124607498": {
+   "en": "al-Taqwīm al-Hijrī (Maktabat al-ʻUjayrī, 1409H)",
+   "ar": "التقويم الهجري (مكتبة العجيري، 1409هـ)",
+   "coord": null,
+   "P31": [
+    "Q3331189"
+   ]
+  },
+  "Q178561": {
+   "en": "battle",
+   "ar": "معركة",
+   "coord": null,
+   "P31": [
+    "Q125092269"
+   ]
+  },
+  "Q27256": {
+   "en": "Badr",
+   "ar": "محافظة بدر",
+   "coord": {
+    "lat": 23.78,
+    "lon": 38.790555555556
+   },
+   "P31": [
+    "Q66661665"
+   ]
+  },
+  "Q169977": {
+   "en": "Hejaz",
+   "ar": "الحجاز",
+   "coord": {
+    "lat": 23.5036,
+    "lon": 40.8597
+   },
+   "P31": [
+    "Q82794",
+    "Q1620908"
+   ]
+  },
+  "Q31945": {
+   "en": "Arabian Peninsula",
+   "ar": "شبه الجزيرة العربية",
+   "coord": {
+    "lat": 23,
+    "lon": 46
+   },
+   "P31": [
+    "Q34763",
+    "Q3502482",
+    "Q34876"
+   ]
+  },
+  "Q851": {
+   "en": "Saudi Arabia",
+   "ar": "السعودية",
+   "coord": {
+    "lat": 23.716667,
+    "lon": 44.116667
+   },
+   "P31": [
+    "Q3624078",
+    "Q417175",
+    "Q6256"
+   ]
+  },
+  "Q76821846": {
+   "en": "first Islamic state",
+   "ar": "الدولة الإسلامية الأولى",
+   "coord": {
+    "lat": 24.466666666666665,
+    "lon": 39.61666666666667
+   },
+   "P31": [
+    "Q3024240",
+    "Q133442",
+    "Q4204060"
+   ]
+  },
+  "Q5806": {
+   "en": "Mecca",
+   "ar": "مكة المكرمة",
+   "coord": {
+    "lat": 21.4225,
+    "lon": 39.826111111111
+   },
+   "P31": [
+    "Q116291701",
+    "Q692581",
+    "Q486972"
+   ]
+  },
+  "Q3249599": {
+   "en": "battles of Muhammad",
+   "ar": "غزوات الرسول محمد",
+   "coord": null,
+   "P31": [
+    "Q106223176",
+    "Q104212151",
+    "Q44311"
+   ]
+  },
+  "Q642379": {
+   "en": "history of Islam",
+   "ar": "التاريخ الإسلامي",
+   "coord": null,
+   "P31": [
+    "Q17524420"
+   ]
+  },
+  "Q111939431": {
+   "en": "Muslim–Quraysh War",
+   "ar": "الحرب الإسلامية القرشيه",
+   "coord": null,
+   "P31": [
+    "Q198",
+    "Q1361229"
+   ]
+  },
+  "Q5": {
+   "en": "human",
+   "ar": "إنسان",
+   "coord": null,
+   "P31": [
+    "Q55983715",
+    "Q142364219"
+   ]
+  },
+  "Q5375741": {
+   "en": "Encyclopædia Britannica Online",
+   "ar": "موسوعة بريتانيكا على الإنترنت",
+   "coord": null,
+   "P31": [
+    "Q615699"
+   ]
+  },
+  "Q29861311": {
+   "en": "SNAC",
+   "ar": "الشبكات الاجتماعية وسياق الأرشيف",
+   "coord": null,
+   "P31": [
+    "Q8513",
+    "Q35127",
+    "Q36524",
+    "Q194166"
+   ]
+  },
+  "Q1340194": {
+   "en": "Encyclopædia Universalis",
+   "ar": "الموسوعة العالمية",
+   "coord": {
+    "lat": 48.8332446,
+    "lon": 2.2420293
+   },
+   "P31": [
+    "Q1789476",
+    "Q47461344"
+   ]
+  },
+  "Q259513": {
+   "en": "Internet Encyclopedia of Philosophy",
+   "ar": "موسوعة الإنترنت للفلسفة",
+   "coord": null,
+   "P31": [
+    "Q615699"
+   ]
+  },
+  "Q237227": {
+   "en": "Brockhaus Enzyklopädie",
+   "ar": "موسوعة بروكهوس",
+   "coord": null,
+   "P31": [
+    "Q13136"
+   ]
+  },
+  "Q101207543": {
+   "en": "AlKindi",
+   "ar": "فهرس الكندي",
+   "coord": null,
+   "P31": [
+    "Q1982918",
+    "Q856638"
+   ]
+  },
+  "Q56640487": {
+   "en": "Korean Authority File",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q36524",
+    "Q6545185"
+   ]
+  },
+  "Q36578": {
+   "en": "Integrated Authority File",
+   "ar": "ملف استنادي متكامل",
+   "coord": null,
+   "P31": [
+    "Q36524",
+    "Q17152639",
+    "Q1172284"
+   ]
+  },
+  "Q746368": {
+   "en": "Great Norwegian Encyclopedia",
+   "ar": "الموسوعة النرويجية العظمى",
+   "coord": null,
+   "P31": [
+    "Q1239328",
+    "Q35127",
+    "Q615699",
+    "Q18168594"
+   ]
+  },
+  "Q831663": {
+   "en": "military campaign",
+   "ar": "حملة عسكرية",
+   "coord": null,
+   "P31": [
+    "Q125092269"
+   ]
+  },
+  "Q234915": {
+   "en": "Hajj",
+   "ar": "الحج",
+   "coord": {
+    "lat": 21.4225,
+    "lon": 39.826166666667
+   },
+   "P31": [
+    "Q1644573",
+    "Q844614"
+   ]
+  },
+  "Q4260004": {
+   "en": "Ulu'l-azm",
+   "ar": "أولو العزم",
+   "coord": null,
+   "P31": []
+  },
+  "Q168827": {
+   "en": "prophet of Islam",
+   "ar": "النبوة في الإسلام",
+   "coord": null,
+   "P31": [
+    "Q4504549"
+   ]
+  },
+  "Q12180772": {
+   "en": "Arab prophets",
+   "ar": "أنبياء عرب",
+   "coord": null,
+   "P31": []
+  },
+  "Q131482": {
+   "en": "Hijra",
+   "ar": "الهجرة النبوية",
+   "coord": null,
+   "P31": [
+    "Q61509",
+    "Q187668"
+   ]
+  },
+  "Q113078038": {
+   "en": "Siyar A'lam al-Nubala (Muʼassasat al-Risālah, 1985)",
+   "ar": "سير أعلام النبلاء (مؤسسة الرسالة، 1985)",
+   "coord": null,
+   "P31": [
+    "Q3331189"
+   ]
+  },
+  "Q3472046": {
+   "en": "Ar-Raheeq Al-Makhtum",
+   "ar": "الرحيق المختوم",
+   "coord": null,
+   "P31": [
+    "Q47461344"
+   ]
+  },
+  "Q113496832": {
+   "en": "Al-Bidāyah wa-al-nihāyah (Hajr, 1997)",
+   "ar": "البداية والنهاية (دار هجر، 1997)",
+   "coord": null,
+   "P31": [
+    "Q3331189"
+   ]
+  },
+  "Q849470": {
+   "en": "Yarmuk",
+   "ar": "نهر اليرموك",
+   "coord": {
+    "lat": 32.708986,
+    "lon": 35.69325
+   },
+   "P31": [
+    "Q4022",
+    "Q108822533"
+   ]
+  },
+  "Q248984": {
+   "en": "Muslim conquest of the Levant",
+   "ar": "الفتح الإسلامي للشام",
+   "coord": null,
+   "P31": [
+    "Q198",
+    "Q1361229"
+   ]
+  },
+  "Q2731997": {
+   "en": "Al-Qādisiyyah",
+   "ar": "القادسية",
+   "coord": {
+    "lat": 31.583,
+    "lon": 44.433
+   },
+   "P31": [
+    "Q15661340"
+   ]
+  },
+  "Q83891": {
+   "en": "Sasanian Empire",
+   "ar": "الإمبراطورية الساسانية",
+   "coord": {
+    "lat": 33,
+    "lon": 53
+   },
+   "P31": [
+    "Q83311",
+    "Q3024240",
+    "Q816829"
+   ]
+  },
+  "Q796": {
+   "en": "Iraq",
+   "ar": "العراق",
+   "coord": {
+    "lat": 33,
+    "lon": 43
+   },
+   "P31": [
+    "Q3624078",
+    "Q6256"
+   ]
+  },
+  "Q12490507": {
+   "en": "Rashidun Caliphate",
+   "ar": "الخلافة الراشدة",
+   "coord": null,
+   "P31": [
+    "Q4204060",
+    "Q1323642",
+    "Q3024240"
+   ]
+  },
+  "Q887684": {
+   "en": "Muslim conquest of Persia",
+   "ar": "الفتح الإسلامي لفارس",
+   "coord": null,
+   "P31": [
+    "Q198",
+    "Q1361229"
+   ]
+  },
+  "Q188055": {
+   "en": "siege",
+   "ar": "حصار",
+   "coord": null,
+   "P31": [
+    "Q207645",
+    "Q125092269"
+   ]
+  },
+  "Q1218": {
+   "en": "Jerusalem",
+   "ar": "القدس",
+   "coord": {
+    "lat": 31.776679,
+    "lon": 35.234156
+   },
+   "P31": [
+    "Q515",
+    "Q116291627",
+    "Q1200957",
+    "Q1549591",
+    "Q2202509",
+    "Q15661340",
+    "Q15239622",
+    "Q108178728",
+    "Q1135201",
+    "Q3505887",
+    "Q51929311"
+   ]
+  },
+  "Q720045": {
+   "en": "Nahavand",
+   "ar": "نهاوند",
+   "coord": {
+    "lat": 34.188333333333,
+    "lon": 48.376944444444
+   },
+   "P31": [
+    "Q56557504"
+   ]
+  },
+  "Q794": {
+   "en": "Iran",
+   "ar": "إيران",
+   "coord": {
+    "lat": 32,
+    "lon": 53
+   },
+   "P31": [
+    "Q3624078",
+    "Q6256",
+    "Q127693126"
+   ]
+  },
+  "Q6103541": {
+   "en": "political reform",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q151885",
+    "Q66762677"
+   ]
+  },
+  "Q17": {
+   "en": "Japan",
+   "ar": "اليابان",
+   "coord": {
+    "lat": 35,
+    "lon": 136
+   },
+   "P31": [
+    "Q3624078",
+    "Q112099",
+    "Q6256"
+   ]
+  },
+  "Q7725634": {
+   "en": "literary work",
+   "ar": "عمل أدبي",
+   "coord": null,
+   "P31": [
+    "Q116474095",
+    "Q133449656"
+   ]
+  },
+  "Q179461": {
+   "en": "religious text",
+   "ar": "نصوص مقدسة",
+   "coord": null,
+   "P31": [
+    "Q223393"
+   ]
+  },
+  "Q83311": {
+   "en": "Persian Empire",
+   "ar": "الإمبراطورية الفارسية",
+   "coord": {
+    "lat": 33,
+    "lon": 53
+   },
+   "P31": [
+    "Q48349",
+    "Q11514315",
+    "Q7269",
+    "Q2221906",
+    "Q7275",
+    "Q3024240"
+   ]
+  },
+  "Q3024240": {
+   "en": "historical country",
+   "ar": "بلد سابق",
+   "coord": null,
+   "P31": []
+  },
+  "Q816829": {
+   "en": "periodization",
+   "ar": "تحقيب",
+   "coord": null,
+   "P31": [
+    "Q1047113"
+   ]
+  },
+  "Q371319": {
+   "en": "Ardashir I",
+   "ar": "أردشير الأول",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q1323642": {
+   "en": "transcontinental country",
+   "ar": "دول عابرة للقارات",
+   "coord": null,
+   "P31": [
+    "Q66747521"
+   ]
+  },
+  "Q131401": {
+   "en": "caliphate",
+   "ar": "خلافة إسلامية",
+   "coord": null,
+   "P31": [
+    "Q1307214",
+    "Q15617994"
+   ]
+  },
+  "Q3624078": {
+   "en": "sovereign state",
+   "ar": "دولة ذات سيادة",
+   "coord": null,
+   "P31": []
+  },
+  "Q4204060": {
+   "en": "Islamic state",
+   "ar": "الدولة الإسلامية (مصطلح)",
+   "coord": null,
+   "P31": [
+    "Q1307214",
+    "Q183039"
+   ]
+  },
+  "Q12759805": {
+   "en": "sultanate",
+   "ar": "سلطنة",
+   "coord": null,
+   "P31": [
+    "Q1307214"
+   ]
+  },
+  "Q181154": {
+   "en": "Mu'awiya I",
+   "ar": "معاوية بن أبي سفيان",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q199909": {
+   "en": "Karbala",
+   "ar": "كربلاء",
+   "coord": {
+    "lat": 32.616666666667,
+    "lon": 44.033333333333
+   },
+   "P31": [
+    "Q515",
+    "Q1549591"
+   ]
+  },
+  "Q3769089": {
+   "en": "Second Fitna",
+   "ar": "الفتنة الثانية",
+   "coord": null,
+   "P31": [
+    "Q180684"
+   ]
+  },
+  "Q12493": {
+   "en": "dome",
+   "ar": "قبة",
+   "coord": null,
+   "P31": [
+    "Q1156686"
+   ]
+  },
+  "Q32815": {
+   "en": "mosque",
+   "ar": "مسجد",
+   "coord": null,
+   "P31": [
+    "Q811102"
+   ]
+  },
+  "Q219060": {
+   "en": "Palestine",
+   "ar": "فلسطين",
+   "coord": {
+    "lat": 32,
+    "lon": 35.25
+   },
+   "P31": [
+    "Q6256",
+    "Q82794",
+    "Q3624078",
+    "Q10711424",
+    "Q51576574"
+   ]
+  },
+  "Q121610806": {
+   "en": "Masjid Al-Aqsa",
+   "ar": "المسجد الأقصى",
+   "coord": {
+    "lat": 31.778,
+    "lon": 35.236
+   },
+   "P31": [
+    "Q98116669",
+    "Q1454820",
+    "Q2319498",
+    "Q2385804"
+   ]
+  },
+  "Q130436": {
+   "en": "history of Japan",
+   "ar": "تاريخ اليابان",
+   "coord": null,
+   "P31": [
+    "Q17544377"
+   ]
+  },
+  "Q124030889": {
+   "en": "classical Japan",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q11514315"
+   ]
+  },
+  "Q60752789": {
+   "en": "735–737 Japanese smallpox epidemic",
+   "ar": "وباء الجدري الياباني (735-737)",
+   "coord": null,
+   "P31": [
+    "Q30103545"
+   ]
+  },
+  "Q467011": {
+   "en": "invasion",
+   "ar": "غزو",
+   "coord": null,
+   "P31": []
+  },
+  "Q1361229": {
+   "en": "conquest",
+   "ar": "فتح عسكري",
+   "coord": null,
+   "P31": []
+  },
+  "Q198": {
+   "en": "war",
+   "ar": "حرب",
+   "coord": null,
+   "P31": [
+    "Q125092269",
+    "Q17524420"
+   ]
+  },
+  "Q12837": {
+   "en": "Iberian Peninsula",
+   "ar": "شبه الجزيرة الإيبيرية",
+   "coord": {
+    "lat": 40.24,
+    "lon": -4.2391666666667
+   },
+   "P31": [
+    "Q34763"
+   ]
+  },
+  "Q186513": {
+   "en": "Hispania",
+   "ar": "هسبانيا",
+   "coord": {
+    "lat": 40.21,
+    "lon": -4.35
+   },
+   "P31": [
+    "Q1620908",
+    "Q2221906",
+    "Q24457356",
+    "Q11514315",
+    "Q182547"
+   ]
+  },
+  "Q38060": {
+   "en": "Gaul",
+   "ar": "بلاد الغال",
+   "coord": {
+    "lat": 46.5,
+    "lon": 2.9
+   },
+   "P31": [
+    "Q1620908",
+    "Q28171280",
+    "Q19953632"
+   ]
+  },
+  "Q8575586": {
+   "en": "Umayyad Caliphate",
+   "ar": "الدولة الأموية",
+   "coord": {
+    "lat": 33.31527777777778,
+    "lon": 44.36611111111111
+   },
+   "P31": [
+    "Q1323642",
+    "Q131401",
+    "Q3024240",
+    "Q3624078",
+    "Q4204060",
+    "Q12759805"
+   ]
+  },
+  "Q2940142": {
+   "en": "Kingdom of Toledo",
+   "ar": "مملكة طليطلة",
+   "coord": {
+    "lat": 39.85638889,
+    "lon": -4.025
+   },
+   "P31": [
+    "Q1250464",
+    "Q3624078",
+    "Q3024240",
+    "Q417175"
+   ]
+  },
+  "Q59551740": {
+   "en": "Umayyad Army",
+   "ar": "جيش الدولة الأموية",
+   "coord": null,
+   "P31": [
+    "Q772547",
+    "Q8473"
+   ]
+  },
+  "Q275918": {
+   "en": "Muslim conquests",
+   "ar": "فتوحات إسلامية",
+   "coord": {
+    "lat": 34,
+    "lon": 36
+   },
+   "P31": [
+    "Q1361229"
+   ]
+  },
+  "Q504172": {
+   "en": "Battle of Guadalete",
+   "ar": "معركة وادي لكة",
+   "coord": {
+    "lat": 36.6,
+    "lon": -6.21667
+   },
+   "P31": [
+    "Q178561"
+   ]
+  },
+  "Q6616": {
+   "en": "Poitiers",
+   "ar": "بواتييه",
+   "coord": {
+    "lat": 46.581111111111,
+    "lon": 0.33527777777778
+   },
+   "P31": [
+    "Q484170",
+    "Q515"
+   ]
+  },
+  "Q142": {
+   "en": "France",
+   "ar": "فرنسا",
+   "coord": {
+    "lat": 47,
+    "lon": 2
+   },
+   "P31": [
+    "Q3624078",
+    "Q20181813",
+    "Q51576574",
+    "Q7270",
+    "Q6256"
+   ]
+  },
+  "Q146246": {
+   "en": "Francia",
+   "ar": "مملكة الفرنجة",
+   "coord": {
+    "lat": 47.24,
+    "lon": 6.02
+   },
+   "P31": [
+    "Q5402094",
+    "Q3024240"
+   ]
+  },
+  "Q129124": {
+   "en": "Umayyad invasion of Gaul",
+   "ar": "الفتح الإسلامي للغال",
+   "coord": null,
+   "P31": [
+    "Q467011"
+   ]
+  },
+  "Q10931": {
+   "en": "revolution",
+   "ar": "ثورة",
+   "coord": null,
+   "P31": [
+    "Q116505632"
+   ]
+  },
+  "Q2352322": {
+   "en": "Khorasan",
+   "ar": "خراسان الكبرى",
+   "coord": {
+    "lat": 36,
+    "lon": 62
+   },
+   "P31": [
+    "Q1620908",
+    "Q82794"
+   ]
+  },
+  "Q745859": {
+   "en": "Talas River",
+   "ar": "نهر طلاس",
+   "coord": {
+    "lat": 43.916666666667,
+    "lon": 70.5
+   },
+   "P31": [
+    "Q4022"
+   ]
+  },
+  "Q486545": {
+   "en": "Taraz",
+   "ar": "تاراز",
+   "coord": {
+    "lat": 42.883333333333,
+    "lon": 71.366666666667
+   },
+   "P31": [
+    "Q902814",
+    "Q1549591",
+    "Q129725870"
+   ]
+  },
+  "Q643955": {
+   "en": "Talas",
+   "ar": "تالاس",
+   "coord": {
+    "lat": 42.516666666667,
+    "lon": 72.233333333333
+   },
+   "P31": [
+    "Q486972",
+    "Q515"
+   ]
+  },
+  "Q232": {
+   "en": "Kazakhstan",
+   "ar": "كازاخستان",
+   "coord": {
+    "lat": 48,
+    "lon": 68
+   },
+   "P31": [
+    "Q3624078",
+    "Q179164",
+    "Q123480",
+    "Q140892892",
+    "Q6256"
+   ]
+  },
+  "Q813": {
+   "en": "Kyrgyzstan",
+   "ar": "قرغيزستان",
+   "coord": {
+    "lat": 41,
+    "lon": 75
+   },
+   "P31": [
+    "Q3624078",
+    "Q123480",
+    "Q7270",
+    "Q6256"
+   ]
+  },
+  "Q12536": {
+   "en": "Abbasid Caliphate",
+   "ar": "الدولة العباسية",
+   "coord": {
+    "lat": 33.31527777777778,
+    "lon": 44.36611111111111
+   },
+   "P31": [
+    "Q131401",
+    "Q7275",
+    "Q3024240",
+    "Q4204060",
+    "Q7275",
+    "Q6256"
+   ]
+  },
+  "Q2431480": {
+   "en": "Tibetan Empire",
+   "ar": "الإمبراطورية التبتية",
+   "coord": {
+    "lat": 29.64576,
+    "lon": 91.14082
+   },
+   "P31": [
+    "Q3024240",
+    "Q48349"
+   ]
+  },
+  "Q9683": {
+   "en": "Tang dynasty",
+   "ar": "سلالة تان",
+   "coord": null,
+   "P31": [
+    "Q50068795",
+    "Q11042",
+    "Q1292119",
+    "Q11514315",
+    "Q12857432"
+   ]
+  },
+  "Q4817850": {
+   "en": "Muslim conquest of Transoxiana",
+   "ar": "الفتح الإسلامي لما وراء النهر",
+   "coord": null,
+   "P31": [
+    "Q1361229",
+    "Q198"
+   ]
+  },
+  "Q124734": {
+   "en": "rebellion",
+   "ar": "تمرد",
+   "coord": null,
+   "P31": [
+    "Q130583773"
+   ]
+  },
+  "Q12060881": {
+   "en": "Chinese Empire",
+   "ar": "الإمبراطورية الصينية",
+   "coord": {
+    "lat": 40,
+    "lon": 110
+   },
+   "P31": [
+    "Q3024240",
+    "Q11514315",
+    "Q6256",
+    "Q3624078",
+    "Q48349",
+    "Q8432"
+   ]
+  },
+  "Q148": {
+   "en": "People's Republic of China",
+   "ar": "الصين",
+   "coord": {
+    "lat": 35.844722222222224,
+    "lon": 103.45194444444445
+   },
+   "P31": [
+    "Q3624078",
+    "Q842112",
+    "Q859563",
+    "Q1520223",
+    "Q465613",
+    "Q118365",
+    "Q849866",
+    "Q6256",
+    "Q185145",
+    "Q10711424"
+   ]
+  },
+  "Q189898": {
+   "en": "Emirate",
+   "ar": "إمارة",
+   "coord": null,
+   "P31": [
+    "Q1307214"
+   ]
+  },
+  "Q123705": {
+   "en": "neighborhood",
+   "ar": "حي",
+   "coord": null,
+   "P31": [
+    "Q15617994",
+    "Q98966309"
+   ]
+  },
+  "Q486972": {
+   "en": "human settlement",
+   "ar": "مستوطنة",
+   "coord": null,
+   "P31": [
+    "Q137018865"
+   ]
+  },
+  "Q677678": {
+   "en": "fortified town",
+   "ar": "مدينة محصنة",
+   "coord": null,
+   "P31": []
+  },
+  "Q1530": {
+   "en": "Baghdad",
+   "ar": "بغداد",
+   "coord": {
+    "lat": 33.31527777777778,
+    "lon": 44.36611111111111
+   },
+   "P31": [
+    "Q1549591",
+    "Q51929311",
+    "Q257391"
+   ]
+  },
+  "Q31066": {
+   "en": "Al-Mansur",
+   "ar": "أبو جعفر المنصور",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q5393308": {
+   "en": "Buddhist temple",
+   "ar": "معبد بوذي",
+   "coord": null,
+   "P31": []
+  },
+  "Q839954": {
+   "en": "archaeological site",
+   "ar": "موقع أثري",
+   "coord": null,
+   "P31": []
+  },
+  "Q2736554": {
+   "en": "Candi",
+   "ar": "معابد إندونيسيا",
+   "coord": null,
+   "P31": []
+  },
+  "Q252": {
+   "en": "Indonesia",
+   "ar": "إندونيسيا",
+   "coord": {
+    "lat": -2,
+    "lon": 118
+   },
+   "P31": [
+    "Q3624078",
+    "Q11815167",
+    "Q1520223",
+    "Q112099",
+    "Q6256",
+    "Q99541706",
+    "Q179164"
+   ]
+  },
+  "Q29070": {
+   "en": "Borobudur Temple Compounds",
+   "ar": "مجمع معابد بوروبودور",
+   "coord": {
+    "lat": -7.60778,
+    "lon": 110.20361
+   },
+   "P31": [
+    "Q5393308",
+    "Q1497375"
+   ]
+  },
+  "Q192623": {
+   "en": "looting",
+   "ar": "نهب",
+   "coord": null,
+   "P31": []
+  },
+  "Q213804": {
+   "en": "Lindisfarne",
+   "ar": "ليندسفارن",
+   "coord": {
+    "lat": 55.68,
+    "lon": -1.8025
+   },
+   "P31": [
+    "Q555937"
+   ]
+  },
+  "Q107299": {
+   "en": "Kingdom of Northumbria",
+   "ar": "نورثمبريا",
+   "coord": {
+    "lat": 55,
+    "lon": -2.5
+   },
+   "P31": [
+    "Q3024240"
+   ]
+  },
+  "Q12567": {
+   "en": "Vikings",
+   "ar": "فايكنج",
+   "coord": null,
+   "P31": [
+    "Q11514315",
+    "Q11042",
+    "Q1292119",
+    "Q4204501"
+   ]
+  },
+  "Q3733063": {
+   "en": "viking expansion",
+   "ar": "توسع الفايكنغ",
+   "coord": null,
+   "P31": [
+    "Q11514315"
+   ]
+  },
+  "Q213649": {
+   "en": "Viking Age",
+   "ar": "عصر الفايكنج",
+   "coord": null,
+   "P31": [
+    "Q11514315",
+    "Q15401633"
+   ]
+  },
+  "Q17524420": {
+   "en": "aspect of history",
+   "ar": "وصف تاريخ",
+   "coord": null,
+   "P31": [
+    "Q19478619"
+   ]
+  },
+  "Q19509996": {
+   "en": "Karl der Große (1st edition)",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q3331189"
+   ]
+  },
+  "Q13422577": {
+   "en": "La Préhistoire des Capétiens",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q3331189"
+   ]
+  },
+  "Q24436704": {
+   "en": null,
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q13433827"
+   ]
+  },
+  "Q27670033": {
+   "en": "CE / Charlemagne",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q13433827"
+   ]
+  },
+  "Q27670032": {
+   "en": "EB-11 / Charlemagne",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q13433827"
+   ]
+  },
+  "Q18029622": {
+   "en": "Vienna History Wiki",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q35127"
+   ]
+  },
+  "Q1868372": {
+   "en": "Biografisch Portaal",
+   "ar": "بوابة السيرة الذاتية",
+   "coord": null,
+   "P31": [
+    "Q43229",
+    "Q36570165"
+   ]
+  },
+  "Q77541206": {
+   "en": "BeWeB",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q35127"
+   ]
+  },
+  "Q59035927": {
+   "en": "Historisches Lexikon des Fürstentums Liechtenstein",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q7725634",
+    "Q615699"
+   ]
+  },
+  "Q538574": {
+   "en": "Vita Karoli Magni",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q7725634"
+   ]
+  },
+  "Q27583331": {
+   "en": "Karl I. der Große (ADB)",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q19389637"
+   ]
+  },
+  "Q1202222": {
+   "en": "Deutsche Biographie",
+   "ar": "السيرة الذاتية الألمانية",
+   "coord": null,
+   "P31": [
+    "Q1787111",
+    "Q7094076"
+   ]
+  },
+  "Q136450325": {
+   "en": "Lex",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q615699",
+    "Q186165"
+   ]
+  },
+  "Q48349": {
+   "en": "empire",
+   "ar": "إمبراطورية",
+   "coord": null,
+   "P31": [
+    "Q7269"
+   ]
+  },
+  "Q10383930": {
+   "en": "academic work",
+   "ar": "عمل بحثي",
+   "coord": null,
+   "P31": [
+    "Q4263830"
+   ]
+  },
+  "Q13136": {
+   "en": "reference work",
+   "ar": "عمل مرجعي",
+   "coord": null,
+   "P31": [
+    "Q223393",
+    "Q133449656"
+   ]
+  },
+  "Q9038": {
+   "en": "Muḥammad ibn Musa al-Khwarizmi",
+   "ar": "محمد بن موسى الخوارزمي",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q7075": {
+   "en": "library",
+   "ar": "مكتبة",
+   "coord": null,
+   "P31": []
+  },
+  "Q3914": {
+   "en": "school",
+   "ar": "مدرسة",
+   "coord": null,
+   "P31": [
+    "Q122754124"
+   ]
+  },
+  "Q1664720": {
+   "en": "institute",
+   "ar": "معهد",
+   "coord": null,
+   "P31": []
+  },
+  "Q15893266": {
+   "en": "former entity",
+   "ar": "كيان سابق",
+   "coord": null,
+   "P31": [
+    "Q86098365"
+   ]
+  },
+  "Q38723": {
+   "en": "higher education institution",
+   "ar": "مؤسسة تعليم عالي",
+   "coord": null,
+   "P31": [
+    "Q112872396"
+   ]
+  },
+  "Q131002": {
+   "en": "Harun al-Rashid",
+   "ar": "هارون الرشيد",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q61056": {
+   "en": "al-Maʾmun",
+   "ar": "عبد الله المأمون",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q131569": {
+   "en": "treaty",
+   "ar": "معاهدة",
+   "coord": null,
+   "P31": []
+  },
+  "Q154748": {
+   "en": "Verdun",
+   "ar": "فردان",
+   "coord": {
+    "lat": 49.159722222222,
+    "lon": 5.3827777777778
+   },
+   "P31": [
+    "Q484170"
+   ]
+  },
+  "Q43440791": {
+   "en": null,
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q13433827"
+   ]
+  },
+  "Q24359885": {
+   "en": null,
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q13433827"
+   ]
+  },
+  "Q47461344": {
+   "en": "written work",
+   "ar": "عمل مكتوب",
+   "coord": null,
+   "P31": [
+    "Q133449656"
+   ]
+  },
+  "Q241026": {
+   "en": "Muḥammad ibn Ismā‘īl al-Bukhārī",
+   "ar": "محمد بن إسماعيل البخاري",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q310756": {
+   "en": "Al-Kutub al-Sittah",
+   "ar": "الكتب الستة",
+   "coord": null,
+   "P31": [
+    "Q7725634"
+   ]
+  },
+  "Q3918": {
+   "en": "university",
+   "ar": "جامعة",
+   "coord": null,
+   "P31": [
+    "Q112872396"
+   ]
+  },
+  "Q121614922": {
+   "en": "Moroccan public institution",
+   "ar": "مؤسسة عمومية",
+   "coord": null,
+   "P31": []
+  },
+  "Q1028": {
+   "en": "Morocco",
+   "ar": "المغرب",
+   "coord": {
+    "lat": 32,
+    "lon": -6
+   },
+   "P31": [
+    "Q41614",
+    "Q3624078",
+    "Q51576574",
+    "Q6256"
+   ]
+  },
+  "Q182363": {
+   "en": "Fatima al-Fihriya",
+   "ar": "فاطمة بنت محمد الفهري",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q2072102": {
+   "en": "Medina of Fez",
+   "ar": "مدينة فاس القديمة",
+   "coord": {
+    "lat": 34.0625,
+    "lon": -4.9725
+   },
+   "P31": [
+    "Q1128906",
+    "Q702492"
+   ]
+  },
+  "Q209680": {
+   "en": "sutra",
+   "ar": "سوترا",
+   "coord": null,
+   "P31": [
+    "Q23847174",
+    "Q223393"
+   ]
+  },
+  "Q23306977": {
+   "en": "The Cambridge Encyclopedia of Language",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q3331189"
+   ]
+  },
+  "Q23781441": {
+   "en": null,
+   "ar": "المعجم الموسوعي الروسي / ألفريد العظيم",
+   "coord": null,
+   "P31": [
+    "Q13433827"
+   ]
+  },
+  "Q18609226": {
+   "en": "Trove",
+   "ar": "الدفين",
+   "coord": null,
+   "P31": [
+    "Q7094076",
+    "Q35127",
+    "Q19967801"
+   ]
+  },
+  "Q19098835": {
+   "en": "Library of the World's Best Literature",
+   "ar": "مكتبة أفضل آداب العالم",
+   "coord": null,
+   "P31": [
+    "Q7725634"
+   ]
+  },
+  "Q42327852": {
+   "en": "An Introduction to Anglo-Saxon England 2nd ed.",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q3331189"
+   ]
+  },
+  "Q4389937": {
+   "en": "early feudal monarchy",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q28108"
+   ]
+  },
+  "Q43702": {
+   "en": "federation",
+   "ar": "اتحاد",
+   "coord": null,
+   "P31": [
+    "Q1307214"
+   ]
+  },
+  "Q1108445": {
+   "en": "Kievan Rus'",
+   "ar": "روسيا الكييفية",
+   "coord": {
+    "lat": 50.45,
+    "lon": 30.525
+   },
+   "P31": [
+    "Q3024240",
+    "Q4389937",
+    "Q43702"
+   ]
+  },
+  "Q6131983": {
+   "en": "Oleg the Wise",
+   "ar": "أوليغ النبوي",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q307629": {
+   "en": "Abdullah al-Mahdi Billah",
+   "ar": "عبيد الله المهدي",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q29": {
+   "en": "Spain",
+   "ar": "إسبانيا",
+   "coord": {
+    "lat": 40.2,
+    "lon": -3.5
+   },
+   "P31": [
+    "Q3624078",
+    "Q1250464",
+    "Q6256",
+    "Q51576574",
+    "Q179671"
+   ]
+  },
+  "Q45": {
+   "en": "Portugal",
+   "ar": "البرتغال",
+   "coord": {
+    "lat": 38.7,
+    "lon": -9.183333333333334
+   },
+   "P31": [
+    "Q3624078",
+    "Q6256",
+    "Q20181813",
+    "Q140892892"
+   ]
+  },
+  "Q228": {
+   "en": "Andorra",
+   "ar": "أندورا",
+   "coord": {
+    "lat": 42.5425,
+    "lon": 1.6
+   },
+   "P31": [
+    "Q6256",
+    "Q3624078",
+    "Q123480",
+    "Q208500"
+   ]
+  },
+  "Q262": {
+   "en": "Algeria",
+   "ar": "الجزائر",
+   "coord": {
+    "lat": 28,
+    "lon": 1
+   },
+   "P31": [
+    "Q3624078",
+    "Q51576574",
+    "Q6256"
+   ]
+  },
+  "Q1410": {
+   "en": "Gibraltar",
+   "ar": "جبل طارق",
+   "coord": {
+    "lat": 36.14,
+    "lon": -5.35
+   },
+   "P31": [
+    "Q46395",
+    "Q2264924",
+    "Q900119",
+    "Q15239622",
+    "Q902814",
+    "Q51576574",
+    "Q1200957",
+    "Q515"
+   ]
+  },
+  "Q38": {
+   "en": "Italy",
+   "ar": "إيطاليا",
+   "coord": {
+    "lat": 42.5,
+    "lon": 12.5
+   },
+   "P31": [
+    "Q6256",
+    "Q3624078",
+    "Q619610",
+    "Q179164",
+    "Q7270",
+    "Q51576574"
+   ]
+  },
+  "Q39": {
+   "en": "Switzerland",
+   "ar": "سويسرا",
+   "coord": {
+    "lat": 46.798562,
+    "lon": 8.231973
+   },
+   "P31": [
+    "Q7275",
+    "Q123480",
+    "Q170156",
+    "Q687554",
+    "Q43702",
+    "Q206696",
+    "Q3624078",
+    "Q6256"
+   ]
+  },
+  "Q164950": {
+   "en": "dynasty",
+   "ar": "سلالة حاكمة",
+   "coord": null,
+   "P31": []
+  },
+  "Q417175": {
+   "en": "kingdom",
+   "ar": "مملكة",
+   "coord": null,
+   "P31": []
+  },
+  "Q842390": {
+   "en": "Tuʻi Tonga Empire",
+   "ar": "إمبراطورية توي تونغا",
+   "coord": {
+    "lat": -21.179,
+    "lon": -175.116
+   },
+   "P31": [
+    "Q3024240",
+    "Q48349"
+   ]
+  },
+  "Q17023868": {
+   "en": "Song Liao Jin Xia",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q11514315",
+    "Q16887380"
+   ]
+  },
+  "Q12548": {
+   "en": "Holy Roman Empire",
+   "ar": "الإمبراطورية الرومانية المقدسة",
+   "coord": {
+    "lat": 50,
+    "lon": 10
+   },
+   "P31": [
+    "Q48349",
+    "Q3624078",
+    "Q3024240"
+   ]
+  },
+  "Q19902208": {
+   "en": "Dissolution of the Holy Roman Empire",
+   "ar": "حل الإمبراطورية الرومانية المقدسة",
+   "coord": null,
+   "P31": [
+    "Q18603729"
+   ]
+  },
+  "Q1549591": {
+   "en": "big city",
+   "ar": "مدينة كبيرة (>100,000)",
+   "coord": null,
+   "P31": [
+    "Q98966309"
+   ]
+  },
+  "Q174844": {
+   "en": "megacity",
+   "ar": "مدينة كبيرة",
+   "coord": null,
+   "P31": [
+    "Q98966309"
+   ]
+  },
+  "Q51929311": {
+   "en": "largest city",
+   "ar": "أكبر مدينة",
+   "coord": null,
+   "P31": [
+    "Q1789452"
+   ]
+  },
+  "Q200250": {
+   "en": "metropolis",
+   "ar": "حاضرة",
+   "coord": null,
+   "P31": [
+    "Q98966309"
+   ]
+  },
+  "Q15661340": {
+   "en": "ancient city",
+   "ar": "مدينة قديمة",
+   "coord": null,
+   "P31": []
+  },
+  "Q1200957": {
+   "en": "tourist destination",
+   "ar": "مقصد سياحي",
+   "coord": null,
+   "P31": [
+    "Q29028649"
+   ]
+  },
+  "Q108178728": {
+   "en": "national capital",
+   "ar": "عاصمة الدولة",
+   "coord": null,
+   "P31": []
+  },
+  "Q79": {
+   "en": "Egypt",
+   "ar": "مصر",
+   "coord": {
+    "lat": 27,
+    "lon": 29
+   },
+   "P31": [
+    "Q3624078",
+    "Q1323642",
+    "Q51576574",
+    "Q6256"
+   ]
+  },
+  "Q11696332": {
+   "en": "Medieval Egypt",
+   "ar": "مصر",
+   "coord": null,
+   "P31": [
+    "Q3024240"
+   ]
+  },
+  "Q127861": {
+   "en": "Khedivate of Egypt",
+   "ar": "الخديوية المصرية",
+   "coord": {
+    "lat": 30.05,
+    "lon": 31.216666666667
+   },
+   "P31": [
+    "Q3024240",
+    "Q3241965",
+    "Q1323642"
+   ]
+  },
+  "Q370173": {
+   "en": "Sultanate of Egypt",
+   "ar": "السلطنة المصرية",
+   "coord": {
+    "lat": 30.05,
+    "lon": 31.2167
+   },
+   "P31": [
+    "Q12759805",
+    "Q1323642",
+    "Q21479969",
+    "Q3024240"
+   ]
+  },
+  "Q124943": {
+   "en": "Kingdom of Egypt",
+   "ar": "المملكة المصرية",
+   "coord": {
+    "lat": 30.05,
+    "lon": 31.216666666666665
+   },
+   "P31": [
+    "Q3024240",
+    "Q1151405",
+    "Q1323642"
+   ]
+  },
+  "Q282428": {
+   "en": "Mamluk Sultanate of Egypt",
+   "ar": "الدولة المملوكية",
+   "coord": {
+    "lat": 30.0833,
+    "lon": 31.3667
+   },
+   "P31": [
+    "Q12759805",
+    "Q1620908",
+    "Q3024240"
+   ]
+  },
+  "Q12560": {
+   "en": "Ottoman Empire",
+   "ar": "الدولة العثمانية",
+   "coord": {
+    "lat": 41,
+    "lon": 29
+   },
+   "P31": [
+    "Q48349",
+    "Q3024240",
+    "Q12759805"
+   ]
+  },
+  "Q463871": {
+   "en": "Lower Egypt",
+   "ar": "مصر السفلى",
+   "coord": {
+    "lat": 30.6,
+    "lon": 31.1
+   },
+   "P31": [
+    "Q82794"
+   ]
+  },
+  "Q24962366": {
+   "en": "Siege of Cairo",
+   "ar": "حصار القاهرة",
+   "coord": {
+    "lat": 30.056111111111,
+    "lon": 31.239444444444
+   },
+   "P31": [
+    "Q188055"
+   ]
+  },
+  "Q5036992": {
+   "en": "Capture of Cairo",
+   "ar": "الاستيلاء على القاهرة (1517)",
+   "coord": {
+    "lat": 30.06666667,
+    "lon": 31.21666667
+   },
+   "P31": [
+    "Q188055"
+   ]
+  },
+  "Q1516910": {
+   "en": "plague epidemic",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q17524420"
+   ]
+  },
+  "Q2385804": {
+   "en": "educational institution",
+   "ar": "مؤسسة تعليمية",
+   "coord": null,
+   "P31": [
+    "Q104086571",
+    "Q117023459"
+   ]
+  },
+  "Q85": {
+   "en": "Cairo",
+   "ar": "القاهرة",
+   "coord": {
+    "lat": 30.044444444444444,
+    "lon": 31.235833333333332
+   },
+   "P31": [
+    "Q1549591",
+    "Q174844",
+    "Q51929311",
+    "Q200250",
+    "Q15661340",
+    "Q1200957",
+    "Q108178728"
+   ]
+  },
+  "Q559554": {
+   "en": "Jawhar al-Siqilli",
+   "ar": "جوهر الصقلي",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q133156": {
+   "en": "colony",
+   "ar": "مستعمرة",
+   "coord": null,
+   "P31": []
+  },
+  "Q223": {
+   "en": "Greenland",
+   "ar": "جرينلاند",
+   "coord": {
+    "lat": 72,
+    "lon": -40
+   },
+   "P31": [
+    "Q66724388",
+    "Q192611",
+    "Q112099",
+    "Q161243",
+    "Q788176",
+    "Q140892892"
+   ]
+  },
+  "Q59532": {
+   "en": "christianization",
+   "ar": "تنصير",
+   "coord": null,
+   "P31": []
+  },
+  "Q1969448": {
+   "en": "term",
+   "ar": "مصطلح",
+   "coord": null,
+   "P31": []
+  },
+  "Q6593111": {
+   "en": "Christianization of the Slavs",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q59532"
+   ]
+  },
+  "Q82794": {
+   "en": "region",
+   "ar": "منطقة",
+   "coord": null,
+   "P31": [
+    "Q137022846"
+   ]
+  },
+  "Q618123": {
+   "en": "geographical feature",
+   "ar": "معلم جغرافي",
+   "coord": null,
+   "P31": [
+    "Q96251598"
+   ]
+  },
+  "Q42838": {
+   "en": "Leif Erikson",
+   "ar": "ليف إريكسون",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q43459": {
+   "en": "Ferdowsi",
+   "ar": "أبو قاسم الفردوسي",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q538902": {
+   "en": "Abu-Mansur Daqiqi",
+   "ar": "أبو منصور الدقيقي الطوسي",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q81731": {
+   "en": "Murasaki Shikibu",
+   "ar": "موراساكي شيكيبو",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q5365930": {
+   "en": "Heian literature",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q109551565"
+   ]
+  },
+  "Q8011": {
+   "en": "Avicenna",
+   "ar": "ابن سينا",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q8131": {
+   "en": "Palembang",
+   "ar": "فلمبان",
+   "coord": {
+    "lat": -2.9833333333333,
+    "lon": 104.76444444444
+   },
+   "P31": [
+    "Q3199141",
+    "Q137890005",
+    "Q19943591",
+    "Q3147563"
+   ]
+  },
+  "Q7565269": {
+   "en": "South-East Asia campaign of Rajendra Chola I",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q1384277"
+   ]
+  },
+  "Q7311342": {
+   "en": "religious controversy",
+   "ar": "نزاع ديني",
+   "coord": null,
+   "P31": [
+    "Q125092269"
+   ]
+  },
+  "Q65083733": {
+   "en": "schism in Christianity",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q1190554",
+    "Q13418847"
+   ]
+  },
+  "Q16869": {
+   "en": "Constantinople",
+   "ar": "القسطنطينية",
+   "coord": {
+    "lat": 41.01224,
+    "lon": 28.976018
+   },
+   "P31": [
+    "Q515",
+    "Q56061",
+    "Q15661340"
+   ]
+  },
+  "Q12544": {
+   "en": "Byzantine Empire",
+   "ar": "الإمبراطورية البيزنطية",
+   "coord": {
+    "lat": 41.0125,
+    "lon": 28.98
+   },
+   "P31": [
+    "Q48349",
+    "Q3024240",
+    "Q11514315",
+    "Q392160",
+    "Q56061",
+    "Q11042"
+   ]
+  },
+  "Q645954": {
+   "en": "Catholic–Orthodox Joint Declaration of 1965",
+   "ar": "الإعلان المشترك بين الكاثوليك والأرثوذكس 1965",
+   "coord": null,
+   "P31": [
+    "Q49848"
+   ]
+  },
+  "Q3708094": {
+   "en": "Seljuk Empire",
+   "ar": "الدولة السلجوقية",
+   "coord": {
+    "lat": 36.2,
+    "lon": 58.8
+   },
+   "P31": [
+    "Q3024240",
+    "Q48349"
+   ]
+  },
+  "Q113504685": {
+   "en": "al-Aʻlām (Dār al-ʻIlm, 2002)",
+   "ar": "الأعلام (طبعة دار العلم، 2002)",
+   "coord": null,
+   "P31": [
+    "Q3331189"
+   ]
+  },
+  "Q179876": {
+   "en": "Kingdom of England",
+   "ar": "مملكة إنجلترا",
+   "coord": {
+    "lat": 52.066666666667,
+    "lon": -1.3166666666667
+   },
+   "P31": [
+    "Q3624078",
+    "Q3024240",
+    "Q3624078"
+   ]
+  },
+  "Q3002743": {
+   "en": "English succession crisis of 1066",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q15813155"
+   ]
+  },
+  "Q132834": {
+   "en": "madrasa",
+   "ar": "مدرسة إسلامية",
+   "coord": null,
+   "P31": []
+  },
+  "Q1432028": {
+   "en": "Nizamiyya",
+   "ar": "المدارس النظامية",
+   "coord": null,
+   "P31": []
+  },
+  "Q414147": {
+   "en": "academy of sciences",
+   "ar": "أكاديمية علوم",
+   "coord": null,
+   "P31": []
+  },
+  "Q298427": {
+   "en": "Nizam al-Mulk",
+   "ar": "نظام الملك",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q746811": {
+   "en": null,
+   "ar": "ملاذكرد",
+   "coord": {
+    "lat": 39.1475,
+    "lon": 42.545
+   },
+   "P31": [
+    "Q3957"
+   ]
+  },
+  "Q43": {
+   "en": "Turkey",
+   "ar": "تركيا",
+   "coord": {
+    "lat": 39,
+    "lon": 36
+   },
+   "P31": [
+    "Q3624078",
+    "Q1323642",
+    "Q51576574",
+    "Q6256",
+    "Q619610",
+    "Q339834",
+    "Q859563",
+    "Q127693126"
+   ]
+  },
+  "Q1827267": {
+   "en": "Byzantine–Seljuq Wars",
+   "ar": "الحروب السلجوقية البيزنطية",
+   "coord": null,
+   "P31": [
+    "Q104212151"
+   ]
+  },
+  "Q15679": {
+   "en": "Badajoz",
+   "ar": "بطليوس",
+   "coord": {
+    "lat": 38.87789,
+    "lon": -6.970609
+   },
+   "P31": [
+    "Q2074737",
+    "Q515"
+   ]
+  },
+  "Q75613": {
+   "en": "Almoravid dynasty",
+   "ar": "الدولة المرابطية",
+   "coord": null,
+   "P31": [
+    "Q164950",
+    "Q3024240"
+   ]
+  },
+  "Q217177": {
+   "en": "taifa",
+   "ar": "ملوك الطوائف",
+   "coord": null,
+   "P31": [
+    "Q104086571"
+   ]
+  },
+  "Q2993574": {
+   "en": "Almoravid conquest of al-Andalus",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q1361229"
+   ]
+  },
+  "Q51649": {
+   "en": "First Crusade",
+   "ar": "الحملة الصليبية الأولى",
+   "coord": null,
+   "P31": [
+    "Q1827102"
+   ]
+  },
+  "Q109607": {
+   "en": "ruins",
+   "ar": "أطلال",
+   "coord": null,
+   "P31": []
+  },
+  "Q515": {
+   "en": "city",
+   "ar": "مدينة",
+   "coord": null,
+   "P31": [
+    "Q98966309",
+    "Q137018865"
+   ]
+  },
+  "Q954": {
+   "en": "Zimbabwe",
+   "ar": "زيمبابوي",
+   "coord": {
+    "lat": -19,
+    "lon": 30
+   },
+   "P31": [
+    "Q7270",
+    "Q3624078",
+    "Q123480",
+    "Q6256"
+   ]
+  },
+  "Q596092": {
+   "en": "Kingdom of Zimbabwe",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q3024240",
+    "Q1250464"
+   ]
+  },
+  "Q5999924": {
+   "en": "Illinois state park",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q1761072"
+   ]
+  },
+  "Q577891": {
+   "en": "East St. Louis",
+   "ar": "سانت لويس الشرقية",
+   "coord": {
+    "lat": 38.625,
+    "lon": -90.1575
+   },
+   "P31": [
+    "Q1093829"
+   ]
+  },
+  "Q577845": {
+   "en": "Collinsville",
+   "ar": "كلينسفيل",
+   "coord": {
+    "lat": 38.6805452,
+    "lon": -89.9813252
+   },
+   "P31": [
+    "Q1093829"
+   ]
+  },
+  "Q115273": {
+   "en": "St. Clair County",
+   "ar": "مقاطعة سانت كلير",
+   "coord": {
+    "lat": 42.93,
+    "lon": -82.67
+   },
+   "P31": [
+    "Q13410496"
+   ]
+  },
+  "Q30": {
+   "en": "United States",
+   "ar": "الولايات المتحدة",
+   "coord": {
+    "lat": 39.828175,
+    "lon": -98.5795
+   },
+   "P31": [
+    "Q3624078",
+    "Q1489259",
+    "Q6256",
+    "Q99541706",
+    "Q1520223",
+    "Q5035794"
+   ]
+  },
+  "Q96401196": {
+   "en": "Ramey state",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q23037160"
+   ]
+  },
+  "Q1052095": {
+   "en": "Mississippian culture",
+   "ar": "حضارة المسيسيبي",
+   "coord": null,
+   "P31": [
+    "Q465299",
+    "Q262714"
+   ]
+  },
+  "Q80214076": {
+   "en": null,
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q13433827"
+   ]
+  },
+  "Q19938912": {
+   "en": "BnF authorities",
+   "ar": "استنادات المكتبة الوطنية الفرنسية",
+   "coord": null,
+   "P31": [
+    "Q36524",
+    "Q7094076",
+    "Q27031827",
+    "Q595971"
+   ]
+  },
+  "Q140694416": {
+   "en": "Archive.org",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q35127",
+    "Q2352616"
+   ]
+  },
+  "Q58621988": {
+   "en": "temple complex",
+   "ar": null,
+   "coord": null,
+   "P31": []
+  },
+  "Q842402": {
+   "en": "Hindu temple",
+   "ar": "معبد هندوسي",
+   "coord": null,
+   "P31": []
+  },
+  "Q43467": {
+   "en": "Mainland Southeast Asia",
+   "ar": "الهند الصينية",
+   "coord": {
+    "lat": 16,
+    "lon": 102
+   },
+   "P31": [
+    "Q34763",
+    "Q82794"
+   ]
+  },
+  "Q424": {
+   "en": "Cambodia",
+   "ar": "كمبوديا",
+   "coord": {
+    "lat": 12.5,
+    "lon": 105
+   },
+   "P31": [
+    "Q3624078",
+    "Q6256",
+    "Q1250464"
+   ]
+  },
+  "Q201705": {
+   "en": "Khmer Empire",
+   "ar": "إمبراطورية الخمير",
+   "coord": {
+    "lat": 13.433333333333,
+    "lon": 103.83333333333
+   },
+   "P31": [
+    "Q48349",
+    "Q11042",
+    "Q11514315",
+    "Q3024240"
+   ]
+  },
+  "Q379239": {
+   "en": "Jayavaraman II",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q201028": {
+   "en": "Khmer people",
+   "ar": "خمير",
+   "coord": null,
+   "P31": [
+    "Q41710"
+   ]
+  },
+  "Q163607": {
+   "en": "Angkor",
+   "ar": "أنغكور",
+   "coord": {
+    "lat": 13.433333333333,
+    "lon": 103.83333333333
+   },
+   "P31": [
+    "Q515",
+    "Q15661340",
+    "Q109607",
+    "Q839954"
+   ]
+  },
+  "Q2397751": {
+   "en": "Angkor",
+   "ar": null,
+   "coord": {
+    "lat": 13.440881,
+    "lon": 103.859081
+   },
+   "P31": [
+    "Q18247357"
+   ]
+  },
+  "Q1190403": {
+   "en": "Edessa",
+   "ar": "الرها",
+   "coord": {
+    "lat": 37.15,
+    "lon": 38.7825
+   },
+   "P31": [
+    "Q15661340",
+    "Q839954",
+    "Q148837"
+   ]
+  },
+  "Q189545": {
+   "en": "Zengid dynasty",
+   "ar": "الدولة الزنكية",
+   "coord": null,
+   "P31": [
+    "Q164950",
+    "Q3024240"
+   ]
+  },
+  "Q232806": {
+   "en": "County of Edessa",
+   "ar": "كونتية الرها",
+   "coord": null,
+   "P31": [
+    "Q353344",
+    "Q3024240"
+   ]
+  },
+  "Q52145365": {
+   "en": "Crusader battles between 1101 and 1145",
+   "ar": "معارك الحروب الصليبية بين 1101 و1145",
+   "coord": null,
+   "P31": [
+    "Q178561"
+   ]
+  },
+  "Q162827": {
+   "en": "atlas",
+   "ar": "أطلس خرائط",
+   "coord": null,
+   "P31": [
+    "Q223393",
+    "Q483394",
+    "Q124608594"
+   ]
+  },
+  "Q173441": {
+   "en": "Abu Abdullah Muhammad al-Idrisi al-Qurtubi al-Hasani as-Sabti",
+   "ar": "الإدريسي",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q2250012": {
+   "en": "writing",
+   "ar": "كتابة",
+   "coord": null,
+   "P31": []
+  },
+  "Q760089": {
+   "en": "commission",
+   "ar": null,
+   "coord": null,
+   "P31": []
+  },
+  "Q4482688": {
+   "en": "feudal monarchy",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q1307214"
+   ]
+  },
+  "Q1074150": {
+   "en": "shogunate",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q7188"
+   ]
+  },
+  "Q242800": {
+   "en": "Minamoto no Yoritomo",
+   "ar": "ميناموتو نو يوريتومو",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q1411801": {
+   "en": "Horns of Hattin",
+   "ar": "قرون حطين",
+   "coord": {
+    "lat": 32.799722222222,
+    "lon": 35.459722222222
+   },
+   "P31": [
+    "Q8502",
+    "Q8072"
+   ]
+  },
+  "Q55502": {
+   "en": "Kingdom of Jerusalem",
+   "ar": "مملكة بيت المقدس",
+   "coord": null,
+   "P31": [
+    "Q190967",
+    "Q3024240"
+   ]
+  },
+  "Q272033": {
+   "en": "County of Tripoli",
+   "ar": "كونتية طرابلس",
+   "coord": null,
+   "P31": [
+    "Q353344",
+    "Q3024240"
+   ]
+  },
+  "Q41300": {
+   "en": "Knights Templar",
+   "ar": "فرسان الهيكل",
+   "coord": null,
+   "P31": [
+    "Q474717",
+    "Q137455968"
+   ]
+  },
+  "Q187549": {
+   "en": "Knights Hospitaller",
+   "ar": "فرسان الإسبتارية",
+   "coord": null,
+   "P31": [
+    "Q474717",
+    "Q2311325",
+    "Q55097243"
+   ]
+  },
+  "Q235030": {
+   "en": "Principality of Antioch",
+   "ar": "إمارة أنطاكية",
+   "coord": {
+    "lat": 36.2,
+    "lon": 36.15
+   },
+   "P31": [
+    "Q3024240"
+   ]
+  },
+  "Q63135869": {
+   "en": "Ayyubid Sultanate",
+   "ar": "السلطنة الأيوبية",
+   "coord": null,
+   "P31": [
+    "Q3024240",
+    "Q1323642",
+    "Q12759805"
+   ]
+  },
+  "Q830796": {
+   "en": "Order of Saint Lazarus",
+   "ar": "فرسان القديس لازاروس",
+   "coord": null,
+   "P31": [
+    "Q474717",
+    "Q2311325",
+    "Q2003221"
+   ]
+  },
+  "Q2029097": {
+   "en": "order of Mountjoy",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q474717",
+    "Q15893266"
+   ]
+  },
+  "Q52145976": {
+   "en": "Crusader battles between 1149 and 1189",
+   "ar": "معارك الحروب الصليبية بين 1149 و1189م",
+   "coord": null,
+   "P31": [
+    "Q178561"
+   ]
+  },
+  "Q944133": {
+   "en": "Taraori",
+   "ar": "تراوري",
+   "coord": {
+    "lat": 29.78,
+    "lon": 76.94
+   },
+   "P31": [
+    "Q486972"
+   ]
+  },
+  "Q114024839": {
+   "en": "Ghurid campaigns in India",
+   "ar": "حملات الغوريين في الهند",
+   "coord": null,
+   "P31": [
+    "Q831663"
+   ]
+  },
+  "Q28924058": {
+   "en": null,
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q3331189"
+   ]
+  },
+  "Q108895273": {
+   "en": "HMML Authority File",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q36524"
+   ]
+  },
+  "Q178897": {
+   "en": "Latin Empire",
+   "ar": "الإمبراطورية اللاتينية",
+   "coord": null,
+   "P31": [
+    "Q190967",
+    "Q3024240"
+   ]
+  },
+  "Q51656": {
+   "en": "Fourth Crusade",
+   "ar": "الحملة الصليبية الرابعة",
+   "coord": null,
+   "P31": [
+    "Q1827102"
+   ]
+  },
+  "Q331644": {
+   "en": "khanate",
+   "ar": "خانية",
+   "coord": null,
+   "P31": []
+  },
+  "Q229411": {
+   "en": "Delhi Sultanate",
+   "ar": "سلطنة دلهي",
+   "coord": null,
+   "P31": [
+    "Q12759805",
+    "Q3024240",
+    "Q48349",
+    "Q4204060"
+   ]
+  },
+  "Q727002": {
+   "en": "charter",
+   "ar": "ميثاق",
+   "coord": null,
+   "P31": []
+  },
+  "Q93288": {
+   "en": "contract",
+   "ar": "عقد",
+   "coord": null,
+   "P31": [
+    "Q2135465"
+   ]
+  },
+  "Q87167": {
+   "en": "manuscript",
+   "ar": "مخطوط",
+   "coord": null,
+   "P31": [
+    "Q25499317",
+    "Q110452794"
+   ]
+  },
+  "Q18009587": {
+   "en": "Act of the Parliament of England",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q110430875"
+   ]
+  },
+  "Q7755": {
+   "en": "constitution",
+   "ar": "دستور",
+   "coord": null,
+   "P31": [
+    "Q63718619"
+   ]
+  },
+  "Q1620908": {
+   "en": "historical region",
+   "ar": "منطقة تاريخية",
+   "coord": null,
+   "P31": [
+    "Q137022846"
+   ]
+  },
+  "Q19841484": {
+   "en": "sack",
+   "ar": null,
+   "coord": null,
+   "P31": []
+  },
+  "Q178084": {
+   "en": "Ilkhanate",
+   "ar": "الدولة الإلخانية",
+   "coord": {
+    "lat": 33.31527777777778,
+    "lon": 44.36611111111111
+   },
+   "P31": [
+    "Q331644",
+    "Q2495771",
+    "Q3024240"
+   ]
+  },
+  "Q154667": {
+   "en": "Kingdom of Georgia",
+   "ar": "مملكة جورجيا",
+   "coord": null,
+   "P31": [
+    "Q3024240",
+    "Q417175"
+   ]
+  },
+  "Q335088": {
+   "en": "Armenian Kingdom of Cilicia",
+   "ar": "مملكة أرمينيا الصغرى",
+   "coord": {
+    "lat": 37,
+    "lon": 35.5
+   },
+   "P31": [
+    "Q3624078",
+    "Q3024240"
+   ]
+  },
+  "Q113151289": {
+   "en": "Mongol invasion of Persia and Mesopotamia",
+   "ar": "الغزو المغولي لخوارزم",
+   "coord": null,
+   "P31": [
+    "Q467011"
+   ]
+  },
+  "Q603425": {
+   "en": "Well of Harod",
+   "ar": "عين جالوت",
+   "coord": {
+    "lat": 32.548611111111,
+    "lon": 35.355833333333
+   },
+   "P31": [
+    "Q124714"
+   ]
+  },
+  "Q83241": {
+   "en": "Galilee",
+   "ar": "الجليل",
+   "coord": {
+    "lat": 33,
+    "lon": 35.3
+   },
+   "P31": [
+    "Q82794",
+    "Q1620908"
+   ]
+  },
+  "Q180114": {
+   "en": "Ayyubid dynasty",
+   "ar": "الدولة الأيوبية",
+   "coord": null,
+   "P31": [
+    "Q164950",
+    "Q3024240"
+   ]
+  },
+  "Q2397066": {
+   "en": "Mongol invasions of the Levant",
+   "ar": "غزوات المغول للشام",
+   "coord": null,
+   "P31": [
+    "Q467011"
+   ]
+  },
+  "Q384515": {
+   "en": "treatise",
+   "ar": "رسالة بحثية",
+   "coord": null,
+   "P31": [
+    "Q4263830"
+   ]
+  },
+  "Q9438": {
+   "en": "Thomas Aquinas",
+   "ar": "توما الأكويني",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q26883974": {
+   "en": "nomadic confederacy",
+   "ar": null,
+   "coord": null,
+   "P31": []
+  },
+  "Q1089515": {
+   "en": "conquest dynasty",
+   "ar": null,
+   "coord": null,
+   "P31": []
+  },
+  "Q12557": {
+   "en": "Mongol Empire",
+   "ar": "إمبراطورية المغول",
+   "coord": {
+    "lat": 47.1,
+    "lon": 109.16666666666667
+   },
+   "P31": [
+    "Q3024240",
+    "Q48349",
+    "Q331644"
+   ]
+  },
+  "Q17023867": {
+   "en": "Liao Song Xia Jin Yuan",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q11514315",
+    "Q16887380"
+   ]
+  },
+  "Q17018514": {
+   "en": "Yuan Ming Qing",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q11514315",
+    "Q16887380"
+   ]
+  },
+  "Q6495224": {
+   "en": "Late Imperial China",
+   "ar": "الإمبراطورية الصينية الأخيرة",
+   "coord": null,
+   "P31": [
+    "Q11514315"
+   ]
+  },
+  "Q366741": {
+   "en": "Rustichello da Pisa",
+   "ar": "روستيشيلو دا بيزا",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q6101": {
+   "en": "Marco Polo",
+   "ar": "ماركو بولو",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q16657593": {
+   "en": "Livre des merveilles",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q48498"
+   ]
+  },
+  "Q504063": {
+   "en": "Discogs",
+   "ar": "ديسكوغز",
+   "coord": null,
+   "P31": [
+    "Q59825643",
+    "Q847959"
+   ]
+  },
+  "Q2877812": {
+   "en": "Babelio",
+   "ar": "بابيليو",
+   "coord": null,
+   "P31": [
+    "Q35127",
+    "Q81201196",
+    "Q847959",
+    "Q3220391",
+    "Q1789476"
+   ]
+  },
+  "Q126084": {
+   "en": "Acre",
+   "ar": "عكا",
+   "coord": {
+    "lat": 32.926111111111,
+    "lon": 35.083888888889
+   },
+   "P31": [
+    "Q515"
+   ]
+  },
+  "Q48189": {
+   "en": "Teutonic Order",
+   "ar": "فرسان تيوتون",
+   "coord": null,
+   "P31": [
+    "Q474717",
+    "Q2311325"
+   ]
+  },
+  "Q747327": {
+   "en": "Knights of Saint Thomas",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q474717"
+   ]
+  },
+  "Q115867251": {
+   "en": "Fall of Outremer",
+   "ar": null,
+   "coord": null,
+   "P31": [
+    "Q18603729"
+   ]
+  },
+  "Q152283": {
+   "en": "Central Powers",
+   "ar": "قوى المركز",
+   "coord": null,
+   "P31": [
+    "Q1127126"
+   ]
+  },
+  "Q1436040": {
+   "en": "Mount Uhud",
+   "ar": "جبل أحد",
+   "coord": {
+    "lat": 24.510277777778,
+    "lon": 39.613888888889
+   },
+   "P31": [
+    "Q8502"
+   ]
+  },
+  "Q35484": {
+   "en": "Medina",
+   "ar": "المدينة المنورة",
+   "coord": {
+    "lat": 24.47,
+    "lon": 39.61
+   },
+   "P31": [
+    "Q1549591",
+    "Q116291701"
+   ]
+  },
+  "Q485732": {
+   "en": "Quraysh",
+   "ar": "قريش",
+   "coord": null,
+   "P31": [
+    "Q133311",
+    "Q41710"
+   ]
+  },
+  "Q9557810": {
+   "en": "bilateral treaty",
+   "ar": "معاهدة ثنائية",
+   "coord": null,
+   "P31": []
+  },
+  "Q4804460": {
+   "en": "Ash Shumaysi",
+   "ar": "الشميسي (الحديبية)",
+   "coord": {
+    "lat": 21.5833,
+    "lon": 39.6833
+   },
+   "P31": [
+    "Q486972",
+    "Q532"
+   ]
+  },
+  "Q1440361": {
+   "en": "Suhayl ibn Amr",
+   "ar": "سهيل بن عمرو",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q1436115": {
+   "en": "prophetic biography",
+   "ar": "السيرة النبوية",
+   "coord": null,
+   "P31": [
+    "Q223393"
+   ]
+  },
+  "Q3774958": {
+   "en": "Mu'tah",
+   "ar": "مؤتة",
+   "coord": {
+    "lat": 31.03333333,
+    "lon": 35.68333333
+   },
+   "P31": [
+    "Q486972",
+    "Q23828031"
+   ]
+  },
+  "Q810": {
+   "en": "Jordan",
+   "ar": "الأردن",
+   "coord": {
+    "lat": 31.2,
+    "lon": 36.5
+   },
+   "P31": [
+    "Q3624078",
+    "Q41614",
+    "Q6256"
+   ]
+  },
+  "Q733668": {
+   "en": "Ghassanids",
+   "ar": "غساسنة",
+   "coord": null,
+   "P31": [
+    "Q417175",
+    "Q164950"
+   ]
+  },
+  "Q29100": {
+   "en": "Arab–Byzantine wars",
+   "ar": "الحروب الإسلامية البيزنطية",
+   "coord": null,
+   "P31": [
+    "Q104212151"
+   ]
+  },
+  "Q35323": {
+   "en": "Arabs",
+   "ar": "عرب",
+   "coord": null,
+   "P31": [
+    "Q41710"
+   ]
+  },
+  "Q6000379": {
+   "en": "Arab Iraq",
+   "ar": "عراق العرب",
+   "coord": null,
+   "P31": [
+    "Q1620908"
+   ]
+  },
+  "Q4121865": {
+   "en": "Fars (land)",
+   "ar": "بلاد فارس",
+   "coord": null,
+   "P31": [
+    "Q1620908"
+   ]
+  },
+  "Q17043605": {
+   "en": "Persian Iraq",
+   "ar": "عراق العجم",
+   "coord": null,
+   "P31": [
+    "Q1620908",
+    "Q34876"
+   ]
+  },
+  "Q274536": {
+   "en": "Azerbaijan (Iran)",
+   "ar": "أذربيجان",
+   "coord": {
+    "lat": 37.6,
+    "lon": 47
+   },
+   "P31": [
+    "Q82794",
+    "Q1620908"
+   ]
+  },
+  "Q695111": {
+   "en": "Makran",
+   "ar": "مكران",
+   "coord": {
+    "lat": 25.509495,
+    "lon": 64.1443776
+   },
+   "P31": [
+    "Q82794"
+   ]
+  },
+  "Q431164": {
+   "en": "Arab-Christians",
+   "ar": "مسيحيون عرب",
+   "coord": null,
+   "P31": [
+    "Q11197007"
+   ]
+  },
+  "Q17004913": {
+   "en": "House of Ispahbudhan",
+   "ar": "أسرة إسباهبودان",
+   "coord": null,
+   "P31": [
+    "Q13417114"
+   ]
+  },
+  "Q3313087": {
+   "en": "House of Mihrān",
+   "ar": "بنو مهران",
+   "coord": null,
+   "P31": [
+    "Q13417114"
+   ]
+  },
+  "Q769552": {
+   "en": "House of Karen",
+   "ar": "أسرة كارين",
+   "coord": null,
+   "P31": [
+    "Q13417114"
+   ]
+  },
+  "Q2816439": {
+   "en": "Dabuyid dynasty",
+   "ar": "السلالة الدابوية",
+   "coord": null,
+   "P31": [
+    "Q164950"
+   ]
+  },
+  "Q26576": {
+   "en": "Hephthalites",
+   "ar": "الهياطلة",
+   "coord": null,
+   "P31": [
+    "Q4204501",
+    "Q3024240"
+   ]
+  },
+  "Q202311": {
+   "en": "Roman Egypt",
+   "ar": "مصر",
+   "coord": {
+    "lat": 28,
+    "lon": 32.1
+   },
+   "P31": [
+    "Q182547"
+   ]
+  },
+  "Q236027": {
+   "en": "Medina Province",
+   "ar": "منطقة المدينة المنورة",
+   "coord": {
+    "lat": 25,
+    "lon": 39.5
+   },
+   "P31": [
+    "Q74063"
+   ]
+  },
+  "Q8465": {
+   "en": "civil war",
+   "ar": "حرب أهلية",
+   "coord": null,
+   "P31": [
+    "Q124867660"
+   ]
+  },
+  "Q39619": {
+   "en": "Alī ibn Abī Ṭālib",
+   "ar": "علي بن أبي طالب",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q4730963": {
+   "en": "Aisha",
+   "ar": "عائشة بنت أبي بكر",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q1110653": {
+   "en": "Ammar ibn Yasir",
+   "ar": "عمار بن ياسر",
+   "coord": {
+    "lat": 35.94222222,
+    "lon": 39.02944444
+   },
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q1647787": {
+   "en": "Talha ibn Ubaydullah",
+   "ar": "طلحة بن عبيد الله",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q1108678": {
+   "en": "Malik al-Ashtar",
+   "ar": "مالك بن الحارث الأشتر",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q293565": {
+   "en": "Zubayr ibn al-Awwam",
+   "ar": "الزبير بن العوام",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q314781": {
+   "en": "'Amr ibn al-'As",
+   "ar": "عمرو بن العاص",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q48195": {
+   "en": "Basra",
+   "ar": "البصرة",
+   "coord": {
+    "lat": 30.515,
+    "lon": 47.81
+   },
+   "P31": [
+    "Q2264924",
+    "Q1549591"
+   ]
+  },
+  "Q1417059": {
+   "en": "First Fitna",
+   "ar": "الفتنة الأولى",
+   "coord": null,
+   "P31": [
+    "Q8465"
+   ]
+  },
+  "Q3960268": {
+   "en": "Siffin",
+   "ar": "صفين",
+   "coord": null,
+   "P31": [
+    "Q3257686",
+    "Q16127605"
+   ]
+  },
+  "Q858": {
+   "en": "Syria",
+   "ar": "سوريا",
+   "coord": {
+    "lat": 35.216667,
+    "lon": 38.583333
+   },
+   "P31": [
+    "Q6256",
+    "Q3624078",
+    "Q51576574"
+   ]
+  },
+  "Q3882219": {
+   "en": "assassination",
+   "ar": "اغتيال",
+   "coord": null,
+   "P31": [
+    "Q130583773"
+   ]
+  },
+  "Q3906396": {
+   "en": "Great Mosque of Kufa",
+   "ar": "مسجد الكوفة",
+   "coord": {
+    "lat": 32.02861111,
+    "lon": 44.40083333
+   },
+   "P31": [
+    "Q32815"
+   ]
+  },
+  "Q2555442": {
+   "en": "Abd al-Rahman ibn Muljam",
+   "ar": "عبد الرحمن بن ملجم",
+   "coord": null,
+   "P31": [
+    "Q5"
+   ]
+  },
+  "Q11767": {
+   "en": "Mesopotamia",
+   "ar": "بلاد الرافدين",
+   "coord": {
+    "lat": 33.7,
+    "lon": 43.5
+   },
+   "P31": [
+    "Q1129474",
+    "Q28171280",
+    "Q1620908",
+    "Q3502482"
+   ]
+  },
+  "Q12824780": {
+   "en": "Asia Minor",
+   "ar": "آسيا الصغرى",
+   "coord": {
+    "lat": 39,
+    "lon": 34
+   },
+   "P31": [
+    "Q34763",
+    "Q1620908"
+   ]
+  },
+  "Q81483": {
+   "en": "Levant",
+   "ar": "الشام",
+   "coord": {
+    "lat": 34,
+    "lon": 36
+   },
+   "P31": [
+    "Q82794",
+    "Q3502482"
+   ]
+  },
+  "Q23522": {
+   "en": "Balkans",
+   "ar": "البلقان",
+   "coord": {
+    "lat": 42,
+    "lon": 22
+   },
+   "P31": [
+    "Q34763",
+    "Q3502482",
+    "Q1620908",
+    "Q82794"
+   ]
+  },
+  "Q34575": {
+   "en": "Aegean Sea",
+   "ar": "بحر إيجة",
+   "coord": {
+    "lat": 38.5,
+    "lon": 25.3
+   },
+   "P31": [
+    "Q165",
+    "Q166620"
+   ]
+  },
+  "Q874357": {
+   "en": "Western Turkic Khaganate",
+   "ar": "خاقانية تركية غربية",
+   "coord": null,
+   "P31": [
+    "Q331644"
+   ]
+  },
+  "Q28411": {
+   "en": "Avar Khaganate",
+   "ar": "خاقانية الآفار",
+   "coord": null,
+   "P31": [
+    "Q3024240"
+   ]
+  },
+  "Q1257426": {
+   "en": "Sclaveni",
+   "ar": "سكلافيني",
+   "coord": null,
+   "P31": [
+    "Q4204501"
+   ]
+  },
+  "Q24089696": {
+   "en": "Sasanian Iberia",
+   "ar": "إيبيريا الساسانية",
+   "coord": null,
+   "P31": [
+    "Q2577883"
+   ]
+  },
+  "Q7325": {
+   "en": "Jewish people",
+   "ar": "يهود",
+   "coord": null,
+   "P31": [
+    "Q11197007",
+    "Q2472587",
+    "Q41710"
+   ]
+  },
+  "Q858108": {
+   "en": "Byzantine–Sassanian Wars",
+   "ar": "الحروب البيزنطية الساسانية",
+   "coord": null,
+   "P31": [
+    "Q104212151"
+   ]
+  },
+  "Q5680": {
+   "en": "Nineveh",
+   "ar": "نينوى",
+   "coord": {
+    "lat": 36.366667,
+    "lon": 43.15
+   },
+   "P31": [
+    "Q15661340",
+    "Q755017",
+    "Q839954",
+    "Q3247173"
+   ]
+  },
+  "Q2326099": {
+   "en": "Byzantine–Sassanid War of 602–628",
+   "ar": "الحرب الساسانية البيزنطية 602-628",
+   "coord": null,
+   "P31": [
+    "Q198"
+   ]
+  }
+ }
+}

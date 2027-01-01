@@ -1122,6 +1122,76 @@
         "reviewed": false,
         "notes": "Needs translation."
       }
+    },
+    "eventDetails": {
+      "people": {
+        "en": "People",
+        "ar": "الأشخاص",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "documents": {
+        "en": "Documents (primary sources)",
+        "ar": "الوثائق (مصادر أولية)",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "images": {
+        "en": "More pictures",
+        "ar": "صور أخرى",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "quotes": {
+        "en": "What the sources say",
+        "ar": "ما تقوله المصادر",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
+    },
+    "topics": {
+      "politics-war": {
+        "en": "Politics and war",
+        "ar": "السياسة والحرب",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "religion": {
+        "en": "Religion",
+        "ar": "الدين",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "science-technology": {
+        "en": "Science and technology",
+        "ar": "العلوم والتقنية",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "culture-art": {
+        "en": "Culture and art",
+        "ar": "الثقافة والفن",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "economy-trade": {
+        "en": "Economy and trade",
+        "ar": "الاقتصاد والتجارة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "exploration": {
+        "en": "Exploration",
+        "ar": "الاستكشاف",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "disaster": {
+        "en": "Disaster",
+        "ar": "الكوارث",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
     }
   },
   "timeline": {
@@ -1345,6 +1415,12 @@
         "reviewed": false,
         "notes": "Needs translation."
       }
+    },
+    "laneEvents": {
+      "en": "Events",
+      "ar": "الأحداث",
+      "reviewed": false,
+      "notes": "Needs translation."
     }
   },
   "country": {
@@ -3504,6 +3580,174 @@
     "markersGroup": {
       "en": "{count} stages: {names}",
       "ar": "{count} مراحل: {names}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    }
+  },
+  "events": {
+    "lane": {
+      "en": "Events on the timeline",
+      "ar": "الأحداث على الخط الزمني",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "noneInView": {
+      "en": "No ranked event in this stretch.",
+      "ar": "لا حدث مصنّفًا في هذه الفترة.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "topics": {
+      "politics-war": {
+        "en": "Politics and war",
+        "ar": "السياسة والحرب",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "religion": {
+        "en": "Religion",
+        "ar": "الدين",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "science-technology": {
+        "en": "Science and technology",
+        "ar": "العلوم والتقنية",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "culture-art": {
+        "en": "Culture and art",
+        "ar": "الثقافة والفن",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "economy-trade": {
+        "en": "Economy and trade",
+        "ar": "الاقتصاد والتجارة",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "exploration": {
+        "en": "Exploration",
+        "ar": "الاستكشاف",
+        "reviewed": false,
+        "notes": "Needs translation."
+      },
+      "disaster": {
+        "en": "Disaster",
+        "ar": "الكوارث",
+        "reviewed": false,
+        "notes": "Needs translation."
+      }
+    }
+  },
+  "eventsPanel": {
+    "centuryCe": {
+      "en": "{n, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} century CE",
+      "ar": "القرن {nText} الميلادي",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "centuryBce": {
+      "en": "{n, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} century BCE",
+      "ar": "القرن {nText} قبل الميلاد",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "previous": {
+      "en": "Previous century",
+      "ar": "القرن السابق",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "next": {
+      "en": "Next century",
+      "ar": "القرن التالي",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "region": {
+      "en": "Region",
+      "ar": "المنطقة",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "topic": {
+      "en": "Category",
+      "ar": "الفئة",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "tradition": {
+      "en": "Sources",
+      "ar": "المصادر",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "all": {
+      "en": "All",
+      "ar": "الكل",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "world": {
+      "en": "World",
+      "ar": "العالم",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "islamic": {
+      "en": "Islamic sources",
+      "ar": "مصادر إسلامية",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "western": {
+      "en": "Western sources",
+      "ar": "مصادر غربية",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "both": {
+      "en": "Both",
+      "ar": "كلاهما",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "count": {
+      "en": "{n, plural, one {# event} other {# events}} shown",
+      "ar": "{n, plural, zero {لا أحداث معروضة} one {حدث واحد معروض} two {حدثان معروضان} few {{nText} أحداث معروضة} many {{nText} حدثًا معروضًا} other {{nText} حدث معروض}}",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "loading": {
+      "en": "Loading the century’s events…",
+      "ar": "جارٍ تحميل أحداث القرن…",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "none": {
+      "en": "No ranked events for this century yet.",
+      "ar": "لا أحداث مصنّفة لهذا القرن بعد.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "noneFiltered": {
+      "en": "No event matches these filters.",
+      "ar": "لا حدث يطابق هذه المرشحات.",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "topTen": {
+      "en": "One of the ten most important events of this century",
+      "ar": "من أهم عشرة أحداث في هذا القرن",
+      "reviewed": false,
+      "notes": "Needs translation."
+    },
+    "topTenShort": {
+      "en": "Top 10",
+      "ar": "أهم ١٠",
       "reviewed": false,
       "notes": "Needs translation."
     }

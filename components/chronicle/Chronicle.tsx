@@ -1,5 +1,7 @@
 'use client';
 
+import { EventDetails } from './EventDetails';
+import { neverPictured } from '@/lib/figures/imagePolicy';
 import { AnimatePresence, LayoutGroup, MotionConfig, m } from 'motion/react';
 import { useLocale, useTranslations } from 'next-intl';
 import {
@@ -268,8 +270,16 @@ const ChronicleView = memo(function ChronicleView({
     const rulers = sel.figures.filter((f) => reigningAt(f, shownTime));
     const opened = openEvent ? eventsById.get(openEvent) : undefined;
     // Pictures of events (deep-time markers), never of prophets or companions (select.ts).
-    const pictureOf = (id: string) =>
-      data.images.find((i) => i.subject.kind === 'event' && i.subject.id === id) ?? null;
+    const pictureOf = (id: string) => {
+      // None when a prophet or companion takes part: no picture may stand for them.
+      const ev = eventsById.get(id);
+      const withProphet = ev?.figure_ids.some((fid) => {
+        const f = data.figures.find((x) => x.id === fid);
+        return f ? neverPictured(f) : false;
+      });
+      if (withProphet) return null;
+      return data.images.find((i) => i.subject.kind === 'event' && i.subject.id === id) ?? null;
+    };
     body = (
       <div className="flex flex-col gap-4">
         {opened ? (
@@ -299,6 +309,15 @@ const ChronicleView = memo(function ChronicleView({
               detail
               picture={pictureOf(opened.id)}
             />
+            {data ? (
+              <EventDetails
+                event={opened}
+                data={data}
+                sources={sources}
+                locale={locale}
+                onOpenPerson={(f) => openPerson(f, 'list')}
+              />
+            ) : null}
           </section>
         ) : null}
         {selected?.detail ? (

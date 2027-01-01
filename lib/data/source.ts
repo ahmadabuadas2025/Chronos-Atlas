@@ -4,6 +4,8 @@
  * it later with the same queries. Every method is async for that reason.
  */
 import type { ChronicleBundle } from '@/lib/chronicle/select';
+import type { Century } from '@/lib/events/century';
+import type { CenturyEvents, EventIndexEntry } from '@/lib/events/types';
 import type { StoryView } from '@/lib/story/types';
 import type { FocusMode as Focus } from '@/lib/url/state';
 import type { TimePoint } from '@/lib/time/types';
@@ -108,6 +110,10 @@ export interface DataSource {
   getRulers(): Promise<Figure[]>;
   /** Every published event, figure, document and image, plus the sources they cite. */
   getChronicle(): Promise<ChronicleBundle>;
+  /** The ranked events of one century, with the sources they cite. */
+  getCenturyEvents(c: Century): Promise<CenturyEvents>;
+  /** Every ranked event, light (id, title, years, tier, topic, regions): the Events lane. */
+  getEventIndex(): Promise<EventIndexEntry[]>;
   /** Stories, each step resolved to its record; steps whose record is hidden are left out. */
   getStories(): Promise<StoryView[]>;
   /** The deep-time scenes' stages (oldest first) and the sources they cite. */

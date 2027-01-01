@@ -4,11 +4,30 @@ import { useEffect, useMemo, useState } from 'react';
 import { useCountry, useCountryBorder } from '@/lib/country/context';
 import { filterBundle } from '@/lib/country/logic';
 import type { ChronicleBundle } from './select';
+import { useCenturyPacks } from '@/lib/events/useCenturyEvents';
 
 let cached: Promise<ChronicleBundle> | null = null;
 
-/** Every published record (GET /api/chronicle), fetched once per page load. */
+/**
+ * Every published record (GET /api/chronicle, fetched once per page load), with the ranked
+ * events of the moment's century and its neighbours merged in (loaded on demand).
+ */
 export function useAllChronicleData(): ChronicleBundle | null {
+  const base = useBaseChronicle();
+  const centuries = useCenturyPacks();
+  return useMemo(() => {
+    if (!base || !centuries.length) return base;
+    const events = new Map(base.events.map((e) => [e.id, e]));
+    const sources = new Map(base.sources.map((x) => [x.id, x]));
+    for (const p of centuries) {
+      for (const e of p.events) events.set(e.id, e);
+      for (const x of p.sources) if (!sources.has(x.id)) sources.set(x.id, x);
+    }
+    return { ...base, events: [...events.values()], sources: [...sources.values()] };
+  }, [base, centuries]);
+}
+
+function useBaseChronicle(): ChronicleBundle | null {
   const [data, setData] = useState<ChronicleBundle | null>(null);
   useEffect(() => {
     let live = true;

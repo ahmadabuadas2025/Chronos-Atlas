@@ -28,7 +28,12 @@ const drafts = (() => {
 describe('review queue', () => {
   it('lists drafts and records with unreviewed Arabic', () => {
     expect(queue(drafts, 'events', 'pending').length).toBeGreaterThan(40);
-    expect(queue(data, 'events', 'pending')).toEqual([]);
+    // Everything the owner approved (2026-12-31) stays approved: what is pending now is only
+    // the century events agents added since, awaiting review.
+    const pending = queue(data, 'events', 'pending').map((q) => q.record);
+    expect(
+      pending.filter((r) => r.created_by !== 'agent' || String(r.updated_at) < '2027-01-01'),
+    ).toEqual([]);
     const arabic = queue(data, 'events', 'arabic');
     expect(arabic.find((q) => q.id === 'kitos-war')!.unreviewedArabic).toEqual(['summary']);
     expect(counts(drafts).sacred_sequence.pending).toBe(27);

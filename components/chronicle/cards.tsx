@@ -151,8 +151,15 @@ export function EventCard({
       data-testid={detail ? 'chronicle-event-detail' : 'chronicle-event'}
       data-id={event.id}
     >
+      {detail && picture ? (
+        // Opened: the picture first.
+        <div className="mb-2" data-testid="event-picture-top">
+          <ImageCard image={picture} locale={locale} />
+        </div>
+      ) : null}
       <p className="t-caption text-(--fg-muted)">
-        {t(`categories.${event.category}`)} · <WhenText when={event.when} locale={locale} />
+        {event.topic ? t(`topics.${event.topic}`) : t(`categories.${event.category}`)} ·{' '}
+        <WhenText when={event.when} locale={locale} />
       </p>
       <h4
         id={detail ? 'event-detail-title' : undefined}
@@ -164,7 +171,7 @@ export function EventCard({
       <p className="t-body-sm mt-1">{text(event.summary, locale)}</p>
       <RangeText when={event.when} locale={locale} label={t('range')} />
       <QuranRefs refs={event.quran_refs} locale={locale} />
-      {picture ? (
+      {picture && !detail ? (
         <div className="mt-2">
           <ImageCard image={picture} locale={locale} />
         </div>

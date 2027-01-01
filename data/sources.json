@@ -544,7 +544,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-19"
+    "updated_at": "2026-12-19",
+    "tradition": "western"
   },
   {
     "id": "ibn-kathir-qisas",
@@ -628,7 +629,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "tradition": "western"
   },
   {
     "id": "hershkovitz-2018",
@@ -751,7 +753,8 @@
     "agent_model": "claude-sonnet-5-6",
     "verified_by": null,
     "review_status": "agent_verified",
-    "updated_at": "2026-12-28"
+    "updated_at": "2026-12-28",
+    "tradition": "western"
   },
   {
     "id": "web-cambridge-org-546781b1",
@@ -769,7 +772,8 @@
     "agent_model": "claude-sonnet-5-6",
     "verified_by": null,
     "review_status": "agent_verified",
-    "updated_at": "2026-12-28"
+    "updated_at": "2026-12-28",
+    "tradition": "western"
   },
   {
     "id": "esa-planck-2013",
@@ -1307,7 +1311,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "ucl-egypt-chronology",
@@ -1379,7 +1384,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "unesco-caral",
@@ -1397,7 +1403,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "shady-solis-2001",
@@ -1437,7 +1444,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "unesco-ebla",
@@ -1455,7 +1463,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "inomata-2020",
@@ -1558,7 +1567,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "unesco-gobekli",
@@ -1576,7 +1586,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "unesco-jericho",
@@ -1594,7 +1605,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "unesco-catalhoyuk",
@@ -1612,7 +1624,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "unesco-ahwar",
@@ -1630,7 +1643,8 @@
     "agent_model": "claude-opus-5-5",
     "verified_by": null,
     "review_status": "draft",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-30",
+    "tradition": "western"
   },
   {
     "id": "ebsco-ubaid",
@@ -2831,5 +2845,77 @@
     "verified_by": null,
     "review_status": "draft",
     "updated_at": "2026-12-31"
+  },
+  {
+    "id": "tabari-tarikh",
+    "kind": "book",
+    "title": "Tārīkh al-rusul wa-l-mulūk (History of the Prophets and Kings)",
+    "authors": [
+      "al-Ṭabarī, Muḥammad ibn Jarīr (d. 310/923)"
+    ],
+    "year": null,
+    "publisher": "OpenITI (machine-readable text; printed volume:page in each locator)",
+    "url": "https://github.com/OpenITI/0325AH/tree/master/data/0310Tabari/0310Tabari.Tarikh",
+    "doi": null,
+    "license": {
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "version": "0310Tabari.Tarikh.Shamela0009783BK1-ara1, OpenITI release 2025.1.9 (doi:10.5281/zenodo.17767721)",
+    "accessed": 2027,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "tradition": "islamic"
+  },
+  {
+    "id": "ibn-athir-kamil",
+    "kind": "book",
+    "title": "al-Kāmil fī l-taʾrīkh",
+    "authors": [
+      "Ibn al-Athīr, ʿIzz al-Dīn (d. 630/1233)"
+    ],
+    "year": null,
+    "publisher": "OpenITI (machine-readable text; printed volume:page in each locator)",
+    "url": "https://github.com/OpenITI/0650AH/tree/master/data/0630IbnAthirCizzDin/0630IbnAthirCizzDin.Kamil",
+    "doi": null,
+    "license": {
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "version": "0630IbnAthirCizzDin.Kamil.JK000911-ara1, OpenITI release 2025.1.9 (doi:10.5281/zenodo.17767721)",
+    "accessed": 2027,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "tradition": "islamic"
+  },
+  {
+    "id": "ibn-kathir-bidaya",
+    "kind": "book",
+    "title": "al-Bidāya wa-l-nihāya",
+    "authors": [
+      "Ibn Kathīr, Ismāʿīl ibn ʿUmar (d. 774/1373)"
+    ],
+    "year": null,
+    "publisher": "OpenITI (machine-readable text; printed volume:page in each locator)",
+    "url": "https://github.com/OpenITI/0775AH/tree/master/data/0774IbnKathir/0774IbnKathir.Bidaya",
+    "doi": null,
+    "license": {
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "version": "0774IbnKathir.Bidaya.Shamela0004445-ara1, OpenITI release 2025.1.9 (doi:10.5281/zenodo.17767721)",
+    "accessed": 2027,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2027-01-01",
+    "tradition": "islamic"
   }
 ]

@@ -36,6 +36,7 @@ import { useHandleSpring } from './useHandleSpring';
 import { StoryMenu } from '@/components/story/StoryMenu';
 import { setDigitStyle, useDigitStyle } from '@/lib/i18n/digits';
 import { setMotionSetting, useMotion, useMotionSetting } from '@/lib/motion/settings';
+import { EventLane } from './EventLane';
 import { FigureLane, ProphetLegend, useRulerLaneTitle } from './FigureLane';
 import { BandLane, ERA_ROWS, PeriodLane, type LaneBand } from './PeriodLane';
 import { useCountry } from '@/lib/country/context';
@@ -169,6 +170,7 @@ export function Timeline({
   const laneNames: Record<LaneId, string> = {
     eras: t('laneEras'),
     civilizations: t('laneCivilizations'),
+    events: t('laneEvents'),
     markers: t('laneMarkers'),
     prophets: tf('prophets'),
     rulers: rulersTitle,
@@ -325,12 +327,18 @@ export function Timeline({
   const digits = useDigitStyle();
   const handleLine = useRef<HTMLDivElement>(null);
   const handleMark = useRef<HTMLSpanElement>(null);
-  useHandleSpring([handleLine, handleMark], handleF * width, {
+  useHandleSpring([handleLine, handleMark], handleF, width, {
     enabled: motion,
     rtl: dir === 'rtl',
     dragging,
   });
   const seamF = toViewFraction(view, SEAM);
+  // The 44 px target is centred on the handle except near the track's ends, where it stays
+  // inside the track (centred at 2026 it stuck out 22 px: 6 px of sideways scroll on a phone);
+  // the diamond inside moves back by the same amount, so it still marks the true position.
+  const HIT = 44;
+  const handleStart = Math.max(-handleF * width, Math.min(-HIT / 2, (1 - handleF) * width - HIT));
+  const handleShift = handleStart + HIT / 2;
 
   /** A collapsible lane's name, as its disclosure button (at least 24 px tall: WCAG 2.5.8). */
   const laneToggle = (id: LaneId, testId?: string) => {
@@ -554,6 +562,7 @@ export function Timeline({
           ) : (
             laneToggle('civilizations')
           )}
+          {laneToggle('events')}
           {laneToggle('markers')}
           {laneToggle('prophets')}
           {laneToggle('rulers', 'lane-rulers-title')}
@@ -704,6 +713,19 @@ export function Timeline({
             collapsedLane('civilizations')
           )}
 
+          {/* Ranked events (tiers follow the zoom) */}
+          {openLanes.has('events') ? (
+            <EventLane
+              view={view}
+              width={width}
+              locale={locale}
+              measure={measure}
+              onZoomTo={zoomTo}
+            />
+          ) : (
+            collapsedLane('events')
+          )}
+
           {/* Deep-time markers lane */}
           {openLanes.has('markers') ? (
             <MarkerLane
@@ -794,11 +816,13 @@ export function Timeline({
                 aria-describedby={keysId}
                 onKeyDown={onKeyDown}
                 data-testid="timeline-handle"
-                className="pointer-events-auto absolute top-0 -ms-[1.375rem] grid size-11 cursor-grab place-items-center rounded-full outline-offset-0 active:cursor-grabbing"
+                className="pointer-events-auto absolute top-0 grid size-11 cursor-grab place-items-center rounded-full outline-offset-0 active:cursor-grabbing"
+                style={{ marginInlineStart: handleStart }}
               >
                 <span
                   ref={handleMark}
-                  className="size-4 rotate-45 border-2 border-obsidian bg-gold-bright shadow-[0_0_0_1px_var(--color-gold)]"
+                  className="relative size-4 rotate-45 border-2 border-obsidian bg-gold-bright shadow-[0_0_0_1px_var(--color-gold)]"
+                  style={{ insetInlineStart: -handleShift }}
                 />
               </div>
             </div>
